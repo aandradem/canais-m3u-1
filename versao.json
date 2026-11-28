@@ -1,14 +1,14 @@
 {
-  "tag": "v4.1.4",
-  "versao": "4.1.4",
-  "codigo": 40104,
+  "tag": "v4.1.5",
+  "versao": "4.1.5",
+  "codigo": 40105,
   "data": "2026-11-28",
-  "notas": "TV & Filmes v4.1.4: Correção de tela cheia após seleção de servidor/fonte no painel lateral; restauração garantida de tela cheia com proteção contra concorrência e retorno pelo botão voltar.",
+  "notas": "TV & Filmes v4.1.5: Estabilização de canais ao vivo; correção que impedia falsos congelamentos e trocas indevidas de servidor com canal em reprodução; aumento dos tempos de verificação e checagem de tráfego de dados antes de alternar fontes.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4038529,
-      "sha256": "f545c1a026a0226768553ef91347bd921a8a7d3608251fd01cb25b6cf09aa730"
+      "bytes": 4039166,
+      "sha256": "26eada37cb8e6f1527d6b5cb0dd128bc52f6ecf94ed96273c64c2f9dc15afebf"
     }
   }
 }
