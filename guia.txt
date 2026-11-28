@@ -1,0 +1,190 @@
+# Tabelas do guia de programacao do TV & Filmes
+# Formato: [tipo]<TAB>[chave]<TAB>[valor]
+
+# Feeds XMLTV oficiais de alta disponibilidade
+feed	-	https://www.open-epg.com/files/brazil3.xml
+feed	-	https://iptv-epg.org/files/epg-br.xml
+
+# Feed Pluto TV
+pluto	-	https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml
+
+# Apelidos para emissoras regionais e variantes casarem com os feeds nacionais
+alias	band sp	band
+alias	sbt sp	sbt
+alias	record sp	record
+alias	globo es	globo sp
+alias	globo rj	globo sp
+alias	globo rs	globo sp
+alias	record rj	record
+alias	globo df	globo sp
+alias	globo mg	globo sp
+alias	record df	record
+alias	band rj	band
+alias	sbt rj	sbt
+alias	sbt tv aratu bahia	sbt
+alias	cultura	tv cultura
+alias	futura	canal futura
+alias	globo eptv campinas	globo sp
+alias	globo eptv ribeirao preto	globo sp
+alias	globo eptv sao carlos	globo sp
+alias	globo eptv sul de minas	globo sp
+alias	globo inter tv alto litoral	globo sp
+alias	globo inter tv cabugi	globo sp
+alias	globo inter tv dos vales	globo sp
+alias	globo inter tv grande minas	globo sp
+alias	globo inter tv serra mar	globo sp
+alias	globo nordeste	globo sp
+alias	globo nsc tv blumenau	globo sp
+alias	globo nsc tv centro oeste	globo sp
+alias	globo nsc tv chapeco	globo sp
+alias	globo nsc tv criciuma	globo sp
+alias	globo nsc tv florianopolis	globo sp
+alias	globo nsc tv joinville	globo sp
+alias	globo rbs tv caxias do sul	globo sp
+alias	globo rbs tv passo fundo	globo sp
+alias	globo rbs tv pelotas	globo sp
+alias	globo rbs tv porto alegre	globo sp
+alias	globo rbs tv santa maria	globo sp
+alias	globo rede amazonica amapa	globo sp
+alias	globo rede amazonica boa vista	globo sp
+alias	globo rede amazonica manaus	globo sp
+alias	globo rede amazonica porto velho	globo sp
+alias	globo rede amazonica rio branco	globo sp
+alias	globo rede bahia	globo sp
+alias	globo rpc cascavel	globo sp
+alias	globo rpc londrina	globo sp
+alias	globo rpc paranavai	globo sp
+alias	globo rpc tv curitiba	globo sp
+alias	globo rpc tv foz do iguacu	globo sp
+alias	globo rpc tv maringa	globo sp
+alias	globo rpc tv ponta grossa	globo sp
+alias	globo tv anhanguera	globo sp
+alias	globo tv asa branca	globo sp
+alias	globo tv cabo branco	globo sp
+alias	globo tv centro america	globo sp
+alias	globo tv clube teresina	globo sp
+alias	globo tv diario mogi das cruzes	globo sp
+alias	globo tv fronteira presidente prudente	globo sp
+alias	globo tv gazeta alagoas	globo sp
+alias	globo tv gazeta sul	globo sp
+alias	globo tv gazeta vitoria	globo sp
+alias	globo tv integracao araxa	globo sp
+alias	globo tv integracao juiz de fora	globo sp
+alias	globo tv integracao uberaba	globo sp
+alias	globo tv integracao uberlandia	globo sp
+alias	globo tv liberal belem	globo sp
+alias	globo tv mirante cocais	globo sp
+alias	globo tv mirante sao luis	globo sp
+alias	globo tv morena	globo sp
+alias	globo tv rio sul	globo sp
+alias	globo tv sergipe	globo sp
+alias	globo tv subae	globo sp
+alias	globo tv sudoeste	globo sp
+alias	globo tv tem bauru	globo sp
+alias	globo tv tem itapetininga	globo sp
+alias	globo tv tem sao jose do rio preto	globo sp
+alias	globo tv tem sorocaba	globo sp
+alias	globo tv tribuna santos	globo sp
+alias	globo tv vanguarda s j dos campos	globo sp
+alias	globo tv vanguarda taubate	globo sp
+alias	globo tv verdes mares	globo sp
+alias	sbt rede massa pr	sbt
+alias	sbt rs	sbt
+alias	sbt tv alterosa	sbt
+alias	globo rbs tv cruz alta	globo sp
+alias	band ribeirao preto	band
+alias	sbt ribeirao preto	sbt
+alias	globo rbs tv santa cruz do sul	globo sp
+alias	globo rede bahia tv oeste	globo sp
+alias	globo tv morena ponta pora	globo sp
+alias	globo tv integracao ituiutaba	globo sp
+alias	globo tv centro america rondonopolis	globo sp
+alias	globo tv anhanguera itumbiara	globo sp
+alias	globo rpc tv guarapuava	globo sp
+alias	globo rbs tv uruguaiana	globo sp
+alias	globo rbs tv santa rosa	globo sp
+alias	globo rbs tv erechim	globo sp
+alias	globo rbs tv bage	globo sp
+alias	globo tv anhanguera anapolis	globo sp
+alias	globo tv anhanguera luziania	globo sp
+alias	globo tv anhanguera palmas	globo sp
+alias	globo tv anhanguera rio verde	globo sp
+alias	globo tv centro america sinop	globo sp
+alias	globo tv grande rio	globo sp
+alias	globo tv liberal castanhal	globo sp
+alias	globo tv liberal maraba	globo sp
+alias	globo tv mirante imperatriz	globo sp
+alias	globo tv paraiba	globo sp
+alias	globo rede bahia tv santa cruz	globo sp
+alias	globo tv sao francisco	globo sp
+alias	globo tv verdes mares cariri	globo sp
+alias	globo tv alvorada do sul	globo sp
+alias	globo rede amazonas macapa	globo sp
+alias	globo rede amazonas arquemes	globo sp
+alias	globo inter tv costa branca	globo sp
+alias	sbt vtv santos campinas	sbt
+alias	sbt thathi vale	sbt
+alias	band sports	band
+alias	sbt news	sbt
+alias	band news	band
+alias	record news	record
+alias	globo news	globo sp
+alias	globo	globo sp
+alias	tv globo	globo sp
+alias	rede globo	globo sp
+alias	canal futura	futura
+alias	tve bahia	tv brasil
+alias	tv cultura	cultura
+alias	sportv 1	sportv
+alias	sportv	sportv
+alias	sportv 2	sportv2
+alias	sportv 3	sportv3
+alias	espn 1	espn
+alias	espn brasil	espn
+alias	espn 2	espn 2
+alias	espn 3	espn 3
+alias	espn 4	espn 4
+alias	espn 5	espn 5
+alias	espn 6	espn 6
+alias	telecine premium	telecine premium
+alias	telecine action	telecine action
+alias	telecine touch	telecine touch
+alias	telecine pipoca	telecine pipoca
+alias	telecine fun	telecine fun
+alias	telecine cult	telecine cult
+alias	hbo 1	hbo
+alias	hbo 2	hbo 2
+alias	hbo plus	hbo plus
+alias	hbo signature	hbo signature
+alias	hbo family	hbo family
+alias	hbo mundi	hbo mundi
+alias	hbo pop	hbo pop
+alias	hbo xtreme	hbo xtreme
+alias	warner channel	warner
+alias	warner tv	warner
+alias	universal channel	universal tv
+alias	universal	universal tv
+alias	sony channel	sony
+alias	sony tv	sony
+alias	axn	axn
+alias	a e	a e
+alias	history channel	history
+alias	history 2	history 2
+alias	discovery channel	discovery
+alias	discovery kids	discovery kids
+alias	cartoon network	cartoon network
+alias	megapix	megapix
+alias	space	space
+alias	tnt	tnt
+alias	tnt series	tnt series
+alias	tnt novelas	tnt novelas
+alias	combate	combate
+alias	premiere clubess	premiere
+alias	premiere 1	premiere
+alias	premiere 2	premiere 2
+alias	premiere 3	premiere 3
+alias	premiere 4	premiere 4
+alias	premiere 5	premiere 5
+alias	premiere 6	premiere 6
+alias	premiere 7	premiere 7
+alias	premiere 8	premiere 8
