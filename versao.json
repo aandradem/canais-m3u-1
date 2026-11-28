@@ -1,14 +1,14 @@
 {
-  "tag": "v4.1.5",
-  "versao": "4.1.5",
-  "codigo": 40105,
+  "tag": "v4.1.6",
+  "versao": "4.1.6",
+  "codigo": 40106,
   "data": "2026-11-28",
-  "notas": "TV & Filmes v4.1.5: Estabilização de canais ao vivo; correção que impedia falsos congelamentos e trocas indevidas de servidor com canal em reprodução; aumento dos tempos de verificação e checagem de tráfego de dados antes de alternar fontes.",
+  "notas": "TV & Filmes v4.1.6: Fim dos engasgos e pequenas congeladas; remoção da aceleração artificial do ao vivo que esvaziava o buffer; aumento do buffer de reprodução para 2,5s e rebuffer para 5s; recuperação instantânea e suave na borda ao vivo sem recriar o player.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4039166,
-      "sha256": "26eada37cb8e6f1527d6b5cb0dd128bc52f6ecf94ed96273c64c2f9dc15afebf"
+      "bytes": 4039289,
+      "sha256": "9a791df98e0357cbbec54ad9149effa8b0da95a9da40b0abc9b042ee39f7728c"
     }
   }
 }
