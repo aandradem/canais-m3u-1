@@ -102,7 +102,7 @@
 12 Horas Para Sobreviver: O Ano da Eleicao (2016)	dub=https://embedplayer2.xyz/cdn/hls/d25b07cd8bd6aa2adb766893d21fe6fd/master.txt,0:309812,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=316727&versao=dub	leg=0:309816,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=316727&versao=leg
 12 Hour Shift	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=667141&versao=dub	leg=2:1878035,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=667141&versao=leg
 12 Moedas	dub=2:1864268,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=797998&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=797998&versao=leg
-12 Noites	dub=2:1812266,0:22048,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=603488&versao=dub	leg=0:59609,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=603488&versao=leg
+12 Noites	dub=0:22048,2:1812266,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=603488&versao=dub	leg=0:59609,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=603488&versao=leg
 12 Órfãos Poderosos	dub=0:22062,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=625169&versao=dub	leg=0:59623,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=625169&versao=leg
 12 Presentes de Natal	dub=0:41082,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=363483&versao=dub	leg=0:59618,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=363483&versao=leg
 12 Rodadas	dub=0:1418
@@ -269,7 +269,7 @@
 3096 Dias de Cativeiro (2013)	dub=https://embedplayer2.xyz/cdn/hls/bad974825d4396917db41b80fc3a2930/master.txt,0:22123,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=166666&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=166666&versao=leg
 31 - A Morte é a Única Saída	dub=0:309836,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=284564&versao=dub	leg=0:309819,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=284564&versao=leg
 31 Minutos: Natal Escaldante	dub=https://embedplayer2.xyz/cdn/hls/516d2327e6c57d256fcc5586ff87da8c/master.txt,0:144,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1237082&versao=dub	leg=0:59781,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1237082&versao=leg
-316	dub=2:1813978,0:22132,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=205107&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=912675&versao=dub	leg=0:59786,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=205107&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=912675&versao=leg
+316	dub=0:22132,2:1813978,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=205107&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=912675&versao=dub	leg=0:59786,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=205107&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=912675&versao=leg
 32 – A Guerra Civil	dub=0:308401,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=404957&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=404957&versao=leg
 33 Photos from the Ghetto	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1462871&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1462871&versao=leg
 35 - O Assalto ao Poder (2002)	dub=6:6250765,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=404958&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=404958&versao=leg
@@ -366,7 +366,7 @@
 8/1 – A Democracia Resiste	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1226964&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1226964&versao=leg
 8 - Harry Potter e as Reliquias da Morte - Parte 2	dub=https://embedplayer2.xyz/cdn/hls/cd2c24fb76872fc337cfee90589c00b4/master.txt,0:53909,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12445&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12445&versao=leg
 8 Mil Metros e 7 Meses	dub=2:1866924,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=890825&versao=dub	leg=2:1866924,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=890825&versao=leg
-8 Mil Metros e 7 Meses (2021)	dub=2:1866924,https://embedplayer2.xyz/cdn/hls/adab971bef6caef42b609152836ae770/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=890825&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=890825&versao=leg
+8 Mil Metros e 7 Meses (2021)	dub=https://embedplayer2.xyz/cdn/hls/adab971bef6caef42b609152836ae770/master.txt,2:1866924,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=890825&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=890825&versao=leg
 8 Mile: Rua das Ilusões	dub=0:22190,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65&versao=dub	leg=0:59930,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65&versao=leg
 8 Mulheres e 1 Segredo	dub=0:12243
 8 Presidentes 1 Juramento: A História de um Tempo Presente	dub=2:1865687,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=896559&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=896559&versao=leg
@@ -653,7 +653,7 @@ O Último Paraíso	dub=0:30026,https://saimo-tv.pages.dev/api/stream?tipo=movie&
 O Último Passageiro (2013)	dub=2:1886532,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=104329&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=104329&versao=leg
 O Último Portal	dub=0:51006,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=622&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=622&versao=leg
 O Último Refúgio	dub=https://embedplayer2.xyz/cdn/hls/04009c0ef66a197d9693de574a3ad706/master.txt,0:36276,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=524047&versao=dub	leg=0:84453,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=524047&versao=leg
-O Último Refúgio (2018)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=472715&versao=dub	leg=2:1872207,https://embedplayer2.xyz/cdn/hls/04009c0ef66a197d9693de574a3ad706/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=472715&versao=leg
+O Último Refúgio (2018)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=472715&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/04009c0ef66a197d9693de574a3ad706/master.txt,2:1872207,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=472715&versao=leg
 O Último Refúgio (2024)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1319951&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/04009c0ef66a197d9693de574a3ad706/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1319951&versao=leg
 O Último Rei da Escócia	dub=0:30040,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1523&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1523&versao=leg
 O Último Reino: Sete Reis Devem Morrer	dub=0:57777,0:6187,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=948713&versao=dub	leg=0:84458,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=948713&versao=leg

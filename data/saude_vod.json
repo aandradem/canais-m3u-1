@@ -1,15 +1,15 @@
 {
-  "data": "2026-11-27T23:30:25.173476+00:00",
+  "data": "2026-11-29T14:59:28.982734+00:00",
   "servidores_testados": 32,
   "servidores_ativos": 23,
   "servidores_caidos": 9,
   "hosts_caidos": [
+    "aponteiecair.lat:80",
     "comprarebom.xyz",
     "dry-frost-f2e2.gin4uxm3xv9o.workers.dev",
     "husky-denny-fenixflixaddon-ec8e842b.koyeb.app",
     "muddy-art-490f.playerscdnns.workers.dev",
     "nsrv1.appanimeplus.tk",
-    "passing-melinda-onomed1-d0cbec40.koyeb.app",
     "sparkling-art-6d5f.playerscdnn.workers.dev",
     "streaming-de-2.flyfile.app",
     "zunderflix.lat"

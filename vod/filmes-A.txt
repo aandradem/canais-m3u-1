@@ -67,7 +67,7 @@ A Avó	dub=0:22240,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=661791&ve
 a Caça Vampiros	dub=2:1857943,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10206&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10206&versao=leg
 a Caçadora de Recompensas	dub=2:1859887,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9923&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9923&versao=leg
 a Cidade Sem Luz	dub=2:1823174,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=192911&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=192911&versao=leg
-a Concha de Sapatos	dub=2:1852247,0:53954,0:8342,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=869626&versao=dub	leg=0:60441,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=869626&versao=leg
+a Concha de Sapatos	dub=0:53954,0:8342,2:1852247,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=869626&versao=dub	leg=0:60441,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=869626&versao=leg
 a Espada do Poder (1981)	dub=0:310626,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11527&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11527&versao=leg
 a Feiticeira e o Guarda-Roupa	dub=2:1862766,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=411&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=411&versao=leg
 a Filha do Sol	dub=2:2344258,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=231567&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=231567&versao=leg
@@ -75,7 +75,7 @@ a Garota	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1024452&versao=
 A.I.: Inteligência Artificial	dub=0:250832,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=644&versao=dub	leg=0:313354,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=644&versao=leg
 a Lenda de Lady Dragon	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726684&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726684&versao=leg
 a Lenda de Ladydragon	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726684&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726684&versao=leg
-a Menina Chamada Passarinha	dub=2:1854054,0:54192,0:11886,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=795109&versao=dub	leg=0:61672,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=795109&versao=leg
+a Menina Chamada Passarinha	dub=0:54192,0:11886,2:1854054,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=795109&versao=dub	leg=0:61672,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=795109&versao=leg
 a Primeira Fatia do Pão de Forma - O Filme (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=638693&versao=dub
 a Qualquer Hora	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1319870&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1319870&versao=leg
 A.R.C.H.I.E. 2 - Missão Impecável	dub=2:1861375,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=537034&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=537034&versao=leg
@@ -89,7 +89,7 @@ a Rinoceronte	dub=https://embedplayer2.xyz/cdn/hls/db663902b18f3685c5e29dcca07f7
 a Travessa (1998)	dub=2:1819610,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50124&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50124&versao=leg
 a Viúva e o Guarda-Roupa (2011)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=315623&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=315623&versao=leg
 a Voz da Bossa Nova	dub=2:1888295,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1016206&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1016206&versao=leg
-a Voz da Bossa Nova (2022)	dub=2:1888295,https://embedplayer2.xyz/cdn/hls/0a0694e14e6a519d10ba3397d145b7af/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1016206&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1016206&versao=leg
+a Voz da Bossa Nova (2022)	dub=https://embedplayer2.xyz/cdn/hls/0a0694e14e6a519d10ba3397d145b7af/master.txt,2:1888295,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1016206&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1016206&versao=leg
 A.X.L O Cao Robo	dub=0:1829,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438590&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438590&versao=leg
 A2 Racer - Riscando o Asfalto	dub=0:1833,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11930&versao=dub	leg=0:62886,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11930&versao=leg
 AA do Amor	dub=0:12829,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=648723&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=648723&versao=leg
@@ -172,7 +172,7 @@ Acampamento Intergaláctico	dub=0:11909,https://saimo-tv.pages.dev/api/stream?ti
 Acampamento Maldito	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=636010&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=636010&versao=leg
 Acampamento Maldito (2019)	dub=https://embedplayer2.xyz/cdn/hls/1d2fbfe92fff91b9277378ca508af6b2/master.txt,0:47525,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=636010&versao=dub	leg=0:62999,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=636010&versao=leg
 Acampamento no Inferno: Pesadelo Adolescente	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1215278&versao=dub	leg=0:63010,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1215278&versao=leg
-Ação	dub=2:1866524,https://embedplayer2.xyz/cdn/hls/d24b8015f4a8100575314277849f381f/master.txt,0:2299,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1569947&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=341529&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1117269&versao=dub	leg=0:65566,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1569947&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=341529&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1117269&versao=leg
+Ação	dub=https://embedplayer2.xyz/cdn/hls/d24b8015f4a8100575314277849f381f/master.txt,0:2299,2:1866524,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1569947&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=341529&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1117269&versao=dub	leg=0:65566,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1569947&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=341529&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1117269&versao=leg
 ACAO (2004)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26486&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26486&versao=leg
 Ação Imediata (2009)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20236&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20236&versao=leg
 ACASALADA COM MEU ALFA RIVAL	leg=0:303026
@@ -251,7 +251,7 @@ Adeus (2022)	dub=2:1875487,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8
 Adeus à Inocência (1979)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10912&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10912&versao=leg
 ADEUS AOS VELHOS SONHOS	dub=0:301727	leg=0:302540
 Adeus Christopher Robin (2017)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=418680&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=418680&versao=leg
-Adeus e Tudo Mais	dub=2:1818519,0:41291,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=745376&versao=dub	leg=0:63108,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=745376&versao=leg
+Adeus e Tudo Mais	dub=0:41291,2:1818519,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=745376&versao=dub	leg=0:63108,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=745376&versao=leg
 Adeus Júlia	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1111750&versao=dub	leg=2:1813595,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1111750&versao=leg
 Adeus June (2025)	dub=https://embedplayer2.xyz/cdn/hls/c208cb6af58d9b7d6ef8ff84d920b146/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1435092&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1435092&versao=leg
 ADEUS MARIDO DESPREZIVEL	leg=0:301858
@@ -415,7 +415,7 @@ Albatroz	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=72842&versao=du
 Albatroz (2019)	dub=0:37637,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=586441&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=586441&versao=leg
 Albert Nobbs (2011)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73873&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73873&versao=leg
 Albertina	dub=0:37632,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=823656&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=823656&versao=leg
-Alberto	dub=2:1822775,0:12920,0:256515,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=876716&versao=dub	leg=0:63327,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=876716&versao=leg
+Alberto	dub=0:12920,0:256515,2:1822775,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=876716&versao=dub	leg=0:63327,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=876716&versao=leg
 Alcorão de Cor	dub=2:1864234,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=82326&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=82326&versao=leg
 Aldeia dos Sussurros	dub=https://embedplayer2.xyz/cdn/hls/e32e51b3862ce575f5edaa35544d0fd0/master.txt,0:260,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=997660&versao=dub	leg=0:63337,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=997660&versao=leg
 Aldeia Maldita	dub=0:47548,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1005772&versao=dub	leg=0:63332,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1005772&versao=leg
@@ -445,7 +445,7 @@ Alem de um Olhar (2025)	dub=https://embedplayer2.xyz/cdn/hls/b7008b0aca4655c686f
 Além do Alcance	dub=0:43836,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=80806&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=80806&versao=leg
 Além do Céu	dub=0:8624,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=680041&versao=dub	leg=0:63545,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=680041&versao=leg
 Alem do Dever (2026)	dub=https://embedplayer2.xyz/cdn/hls/616d52ce36f5f8f15ebe5e1851e9abc1/master.txt,0:255431,0:255486,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1628367&versao=dub	leg=0:255443,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1628367&versao=leg
-Além do Espetáculo	dub=2:2053466,0:250597,0:254696,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1270612&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1270612&versao=leg
+Além do Espetáculo	dub=0:250597,0:254696,2:2053466,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1270612&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1270612&versao=leg
 Alem Do Sol	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1023585&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1023585&versao=leg
 Além do Tempo	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=381284&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=381284&versao=leg
 Além do Tempo (2022)	dub=https://embedplayer2.xyz/cdn/hls/67da3395c67b0f8e3f9b7a28dee7ea53/master.txt,0:23502,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1002125&versao=dub	leg=0:63560,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1002125&versao=leg
@@ -508,7 +508,7 @@ Aliados (2016)	dub=2:1890229,https://saimo-tv.pages.dev/api/stream?tipo=movie&id
 Alianca do Crime (2015)	dub=https://embedplayer2.xyz/cdn/hls/1e802ecfa0f91eae70a6dd170db2ec2d/master.txt,0:23466,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=261023&versao=dub	leg=0:255441,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=261023&versao=leg
 Aliança Mortal	dub=0:1936,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=238589&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=238589&versao=leg
 Alibi.com 2	dub=0:12959,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967585&versao=dub	leg=0:63413,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967585&versao=leg
-Alice	dub=2:1852389,0:54427,0:23461,0:47553,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12155&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850028&versao=dub	leg=0:63407,0:63409,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12155&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850028&versao=leg
+Alice	dub=0:54427,0:23461,0:47553,2:1852389,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12155&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850028&versao=dub	leg=0:63407,0:63409,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12155&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850028&versao=leg
 Alice Atraves do Espelho	dub=0:33553,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=241259&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=241259&versao=leg
 Alice dos Anjos	dub=0:37655,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=912643&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=912643&versao=leg
 Alice e Peter: Onde Nascem os Sonhos	dub=0:33561,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=527400&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=527400&versao=leg
@@ -667,7 +667,7 @@ Amantes e Traições	dub=0:12999,https://saimo-tv.pages.dev/api/stream?tipo=movi
 Amantes Eternos (2013)	dub=0:1397,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=152603&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=152603&versao=leg
 Amar	dub=0:250816,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=51822&versao=dub	leg=0:250455,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=51822&versao=leg
 Amar (2010)	dub=0:24747,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38167&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38167&versao=leg
-Amar e Aprender	dub=2:1807618,0:23540,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=590304&versao=dub	leg=0:63620,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=590304&versao=leg
+Amar e Aprender	dub=0:23540,2:1807618,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=590304&versao=dub	leg=0:63620,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=590304&versao=leg
 Amar é para Os Fortes	dub=0:53037,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=547105&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=547105&versao=leg
 AMAR E VINGAR	leg=0:302776
 Amar Voce Alem de seis Meses	leg=0:303249
@@ -758,7 +758,7 @@ Amigas Sem Filtro	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134113
 Amigo de Ninguém	dub=0:23584,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=646646&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=646646&versao=leg
 Amigo Imaginário (2019)	dub=2:1818706,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=528807&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=528807&versao=leg
 Amigo Secreto	dub=2:1866182,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=569424&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=569424&versao=leg
-Amigos	dub=2:1888158,0:20085,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14906&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8388&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14906&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8388&versao=leg
+Amigos	dub=0:20085,2:1888158,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14906&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8388&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14906&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8388&versao=leg
 Amigos Alienígenas	dub=0:8628,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=432383&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=432383&versao=leg
 Amigos Até A Morte	dub=2:2367540,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1151238&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1151238&versao=leg
 Amigos Até A Morte (2023)	dub=2:2367540,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1151238&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1151238&versao=leg
@@ -790,7 +790,7 @@ Amizade de Férias	dub=0:54496,0:13043,https://saimo-tv.pages.dev/api/stream?tip
 Amizade de Férias 2	dub=0:54486,0:13047,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=869641&versao=dub	leg=0:63769,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=869641&versao=leg
 Amizade Desfeita	dub=0:47658,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=277685&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=277685&versao=leg
 Amizade Desfeita 2 - Dark Web	dub=0:47663,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=505058&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=505058&versao=leg
-Amizade e Maternidade	dub=2:1808292,0:13051,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=663294&versao=dub	leg=0:63789,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=663294&versao=leg
+Amizade e Maternidade	dub=0:13051,2:1808292,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=663294&versao=dub	leg=0:63789,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=663294&versao=leg
 Amizade Maldita	dub=0:47668,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=623520&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=623520&versao=leg
 Amizade Mortal (2014)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=264555&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=264555&versao=leg
 Amizade Radical	dub=0:2016,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=663657&versao=dub	leg=0:63784,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=663657&versao=leg
@@ -1014,7 +1014,7 @@ Ana Cecília	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1321457&ver
 Ana Cecília (2024)	dub=0:313729,0:313736,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1321457&versao=dub	leg=0:313710,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1321457&versao=leg
 Ana e Vitória (2018)	dub=2:1888767,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=531122&versao=dub
 Ana. Sem Título	dub=2:1864809,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=747002&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=747002&versao=leg
-Ana. Sem Título (2020)	dub=2:1864809,https://embedplayer2.xyz/cdn/hls/b5187bb34497a59f7219c147f7d5ddd9/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=747002&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=747002&versao=leg
+Ana. Sem Título (2020)	dub=https://embedplayer2.xyz/cdn/hls/b5187bb34497a59f7219c147f7d5ddd9/master.txt,2:1864809,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=747002&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=747002&versao=leg
 Ana Uma Adaptacao da Serie Reis	dub=0:40718,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1432614&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1432614&versao=leg
 Anaconda	dub=0:97407,0:2020,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1234731&versao=dub	leg=0:64110,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1234731&versao=leg
 Anaconda 2 - A Caçada pela Orquídea Sangrenta	dub=0:2028,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11237&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11237&versao=leg
@@ -1495,12 +1495,12 @@ As Aventuras de Porco e Amendoim	dub=https://embedplayer2.xyz/cdn/hls/65ff59ff6f
 As Aventuras de Robin Hood	dub=0:13244,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10907&versao=dub	leg=0:64752,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10907&versao=leg
 As Aventuras de Robinson Crusoé	dub=0:8702,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=368940&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=368940&versao=leg
 As Aventuras De Sammy	dub=0:8703,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49953&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49953&versao=leg
-As Aventuras De Shadybug e Claw Noir	dub=2:1820452,0:8707,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1147400&versao=dub	leg=0:64757,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1147400&versao=leg
+As Aventuras De Shadybug e Claw Noir	dub=0:8707,2:1820452,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1147400&versao=dub	leg=0:64757,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1147400&versao=leg
 As Aventuras de Sharkboy e Lavagirl	dub=0:33618,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14199&versao=dub	leg=0:64762,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14199&versao=leg
 As Aventuras de Shoom	dub=0:8712,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=641364&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=641364&versao=leg
 As aventuras de stinky dog	dub=0:8716,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=700066&versao=dub	leg=0:64767,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=700066&versao=leg
 As Aventuras de Tadeo	dub=0:8720,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=121734&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=121734&versao=leg
-As Aventuras de Tadeo e a Lâmpada Mágica (2026)	dub=2:2381880,https://saimo-tv.pages.dev/api/proxy?url=http%3A%2F%2Ffenixflix.fenixhub.online%2Fr%2FbnUWXANmtQu3y-jcgbENP1l73VmzaSBE72xvnHDGH_frP81cZum7WGUrRGd3snjJzn78mQ2giHZX4PKBqV75c2lno6y2nR4yB5w,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1187326&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1187326&versao=leg
+As Aventuras de Tadeo e a Lâmpada Mágica (2026)	dub=https://saimo-tv.pages.dev/api/proxy?url=http%3A%2F%2Ffenixflix.fenixhub.online%2Fr%2FbnUWXANmtQu3y-jcgbENP1l73VmzaSBE72xvnHDGH_frP81cZum7WGUrRGd3snjJzn78mQ2giHZX4PKBqV75c2lno6y2nR4yB5w,2:2381880,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1187326&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1187326&versao=leg
 As Aventuras de Tadeo e a Tábua de Esmeralda	dub=0:11926,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=676701&versao=dub	leg=0:64773,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=676701&versao=leg
 As Aventuras de Timmy Failure	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=550440&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=550440&versao=leg
 As Aventuras de Tintim	dub=0:8729,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17578&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17578&versao=leg

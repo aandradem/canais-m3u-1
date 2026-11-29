@@ -1,9 +1,9 @@
 base: 0 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
 base: 1 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/
 base: 2 http://aponteiecair.lat:80/movie/65689527/29278256/
-base: 3 https://nsrv.classotaku.app/file/classgg/750/
-base: 4 https://nsrv.classotaku.app/file/classgg/2722/
-base: 5 http://64.31.23.207:80/series/96795792/50165825/
+base: 3 http://64.31.23.207:80/series/96795792/50165825/
+base: 4 https://nsrv.classotaku.app/file/classgg/750/
+base: 5 https://nsrv.classotaku.app/file/classgg/2722/
 base: 6 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
 base: 7 https://nsrv.classotaku.app/file/classgg/1169/
 base: 8 https://nsrv.classotaku.app/file/classgg/2772/
@@ -12,16 +12,16 @@ base: 10 https://nsrv.classotaku.app/file/classgg/2720/
 base: 11 https://nsrv.classotaku.app/file/classgg/1165/
 base: 12 https://nsrv.classotaku.app/file/classgg/6805/
 base: 13 https://nsrv.classotaku.app/file/classgg/1171/
-base: 14 https://nsrv.classotaku.app/file/classgg/1170/
-base: 15 https://nsrv.classotaku.app/file/classgg/1173/
-base: 16 https://nsrv.classotaku.app/file/classgg/2719/
-base: 17 https://nsrv.classotaku.app/file/classgg/1162/
-base: 18 https://nsrv.classotaku.app/file/classgg/1172/
-base: 19 https://nsrv.classotaku.app/file/classgg/2183/
-base: 20 https://nsrv.classotaku.app/file/classgg/291/
-base: 21 https://nsrv.classotaku.app/file/classgg/1166/
-base: 22 https://nsrv.classotaku.app/file/classgg/6843/
-base: 23 https://nsrv.classotaku.app/file/classtaku/00_lanc/
+base: 14 https://nsrv.classotaku.app/file/classtaku/00_lanc/
+base: 15 https://nsrv.classotaku.app/file/classgg/1170/
+base: 16 https://nsrv.classotaku.app/file/classgg/1173/
+base: 17 https://nsrv.classotaku.app/file/classgg/2719/
+base: 18 https://nsrv.classotaku.app/file/classgg/1162/
+base: 19 https://nsrv.classotaku.app/file/classgg/1172/
+base: 20 https://nsrv.classotaku.app/file/classgg/2183/
+base: 21 https://nsrv.classotaku.app/file/classgg/291/
+base: 22 https://nsrv.classotaku.app/file/classgg/1166/
+base: 23 https://nsrv.classotaku.app/file/classgg/6843/
 base: 24 https://nsrv.classotaku.app/file/classgg/2868/
 base: 25 https://nsrv.classotaku.app/file/classgg/2184/
 base: 26 https://nsrv.classotaku.app/file/classgg/1160/
@@ -60,28 +60,28 @@ base: 58 https://nsrv.classotaku.app/file/classgg/2842/
 base: 59 https://nsrv.classotaku.app/file/classgg/2522/
 #	739	0	0
 A	2173	3	0
-B	1245	3	0
-C	2455	7	0
-D	1657	9	0
+B	1245	4	0
+C	2455	8	0
+D	1657	11	0
 E	1437	1	0
 F	1104	1	0
 G	814	0	0
 H	797	1	0
-I	665	1	0
+I	665	2	0
 J	602	2	0
 K	220	0	0
-L	954	3	0
-M	2422	3	0
-N	974	3	0
+L	954	4	0
+M	2422	5	0
+N	974	4	0
 O	798	5	0
 P	1884	2	0
 Q	397	1	0
-R	1123	4	0
+R	1123	2	0
 S	2034	11	0
 T	1277	2	0
-U	1248	0	0
-V	928	1	0
+U	1248	1	0
+V	928	2	0
 W	182	0	0
 X	41	0	0
-Y	45	1	0
+Y	45	2	0
 Z	110	0	0

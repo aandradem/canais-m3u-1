@@ -1,4 +1,2 @@
-O Rastreador		0	55
-R.J. Decker: Investigador Privado		0	9
 Rancho Dutton		0	9
-Rivais		0	14
+Ranma1/2		0	173

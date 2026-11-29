@@ -1,13 +1,15 @@
-@A Imperatriz	
-1	1	dub	https://embedplayer2.xyz/cdn/hls/7d29dff803111e52e05b9df9d6ea5e51/master.txt,1:132114
-1	2	dub	https://embedplayer2.xyz/cdn/hls/a078896f8abacc8e2e84abc42a741586/master.txt,1:132115
-1	3	dub	https://embedplayer2.xyz/cdn/hls/b65ae81d13b277f73e891188ec38f45a/master.txt,1:132116
-1	4	dub	https://embedplayer2.xyz/cdn/hls/fa019f951c82d8180bfd30eed9df4c26/master.txt,1:132117
-1	5	dub	https://embedplayer2.xyz/cdn/hls/fcc7d4ec97e4f91c90ef722d7e2b1e1a/master.txt,1:132118
-1	6	dub	https://embedplayer2.xyz/cdn/hls/6b9c90484dfc3c042dcd8cfb769283a1/master.txt,1:132119
-2	1	dub	https://embedplayer2.xyz/cdn/hls/b4bbb103fa740c5d0bc09ee5387f8d7b/master.txt,1:132120
-2	2	dub	https://embedplayer2.xyz/cdn/hls/d2b3e685a0690d21e80a20ab4a168a6a/master.txt,1:132121
-2	3	dub	1:132122
-2	4	dub	https://embedplayer2.xyz/cdn/hls/0fd8400102ab64406e866001ba74f48e/master.txt,1:132123
-2	5	dub	1:132124
-2	6	dub	https://embedplayer2.xyz/cdn/hls/23bd6e1cc09894ba6108752a6c027b91/master.txt,1:132125
+@A Imperatriz Se Casou Novamente	
+1	1	dub	3:5726931
+1	2	dub	3:5726932
+1	3	dub	3:5726933
+1	4	dub	3:5726934
+@O Instituto	
+1	1	dub	3:5654901,1:15371
+1	2	dub	3:5654902,1:15372
+1	3	dub	3:5654903,1:15373
+1	4	dub	https://embedplayer2.xyz/cdn/hls/7867474d251ad81f7f3e7af8665825fe/master.txt,1:15375
+1	5	dub	3:5654905,1:15376
+1	6	dub	3:5654906,1:15377
+1	7	dub	https://embedplayer2.xyz/cdn/hls/d622c248764011348024fbabacc1823f/master.txt,1:15379
+1	8	dub	https://embedplayer2.xyz/cdn/hls/824929cd68dc3f41aabd71415ebd7ef2/master.txt,1:15380
+2	1	dub	3:5728029

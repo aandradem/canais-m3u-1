@@ -1,2 +1,2 @@
-Parede de Gelo		0	14
+Parede de Gelo		0	20
 Percy Jackson e os Olimpianos		0	16

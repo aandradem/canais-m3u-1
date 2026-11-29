@@ -3924,6 +3924,7 @@ f	The Burnt Orange Heresy	566872	/blApdSV7109sOhLijJ2T09XWFwW.jpg	Mistério
 f	The Butcher (2009)	19988	/lJtW2MUf3Od4DVqaEcdNV3opqhb.jpg	Ação
 s	Black Clover	73223	/p3rUhlE81nWxPqpPR8F2u7a01Tl.jpg	Animes
 s	Bleach	30984	/dx28DE7EgLy0FatOvnaUg0k9j92.jpg	Animes
+s	Blue Box	207347	/shXf4cTKUbMpx5AVBKi4V0dMwY3.jpg	Séries
 s	Boruto: Naruto Next Generations	70881	/n4OLeeHqP4tpdvDxiloV65N6M5h.jpg	Animes
 f	A Cabana	345938	/yf2WNfO1b0E1IcJDLUiGj7ccKRm.jpg	Drama
 f	A Cabana da Morte	415633	/piSpzW9vjUejGDnLDkuhu8F0ate.jpg	Terror
@@ -6216,11 +6217,12 @@ f	The Curse of La Llorona Legendado	0	/x7GUGVMn8c9sMZeD1jZRsLoGQUc.jpg
 f	The Curse of the Necklace	1293263	/stU9sQl1DBMrGMFuExnIIOrbdWs.jpg	Terror
 f	The Cursed	630392	/bewmBcjJxHeipS1PNu9Lfyvt3zY.jpg	Terror
 f	The Cycle (2026)	1290418	/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg	Crime
-s	A Casa do Dragão	0	/oKJDm4QCKbp6mR4FnxXrFlPJP8Y.jpg	Séries
+s	Campus Drivers	0	/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg	Séries
 s	Carrie, a Estranha	0	/pgi67D7ERtedbywBHXY9Tj2vk2L.jpg	Séries
 s	Casadas e Cacadoras	0	/knR0tDKgFwsUMxe0MqZSWQYhwpL.jpg	Séries
 s	Chainsaw Man	114410	/mIz0eKhzHuSPeRSePCyoCt9bKVp.jpg	Animes
 s	CIA	0	/8XbgWv137Umc8resTDeWh9ff7Y0.jpg	Séries
+s	Cyberpunk: Mercenários	105248	/nWvAY8yHE873adMws83XqBPf7W2.jpg	Séries
 s	O Cavaleiro dos Sete Reinos	0	/whIZtYminSyVOwjxhjxYcOaCuBg.jpg	Séries
 s	The Chosen: Os Escolhidos	0	/9lL4etMuaZnqlSzkf0zEm3gbvlR.jpg	Séries
 f	A Dália Negra (2006)	9676	/lM09kkf1cdM3nIHz8L14eqg2wQM.jpg	Crime
@@ -6296,7 +6298,7 @@ f	Da Fome ao Sonho	1630527	/rvxJou2HXEeG5VFYlHyNepfIFqv.jpg	Documentário
 f	Dá-lhe Duro Trinity (1972)	1721	/gXOR9kdoik5R6l6MvIIbCv28txX.jpg	Aventura
 f	Da Magia A Seducao	6435	/84LJR9XekzXvGJgBGhC13eboL4b.jpg	Romance
 f	Da Magia à Sedução	6435	/84LJR9XekzXvGJgBGhC13eboL4b.jpg	Romance
-f	Da Magia à Sedução: Feitiço de Amor (2026)	1302904	/6xb6fv7MluhncJkNU6VtUWCBz3S.jpg	Romance
+f	Da Magia à Sedução: Feitiço de Amor (2026)	1302904	/6xb6fv7MluhncJkNU6VtUWCBz3S.jpg	
 f	Daddio	843416	/nJfeI9Q8gjOa3TGfjjbNbG71ZSN.jpg	Drama
 f	Daddy&#039;s Head (2024)	1089123		
 f	Daddy Cool: Ex em Domicílio	452188	/hrvJ9udxSMSy3GhJeDWuYTZB93x.jpg	Comédia
@@ -7753,12 +7755,14 @@ f	The Dutchman	1180417	/zvRBvOyDifX3HNgqscIBtQO9jtP.jpg	Drama
 s	Death Note	0	/iigTJJskR1PcjjXqxdyJwVB3BoU.jpg	Animes
 s	Demon Slayer Kimetsu no Yaiba	0	/7Uj6vqmznWQ3w3hpQ1eIY9mMyMw.jpg	Animes
 s	Dexter: Ressurreição	0	/wnQ99OpwyVUxRZbfeqhNE1aab6h.jpg	Séries
+s	Diários de uma Apotecária	220542	/t8fC3K3XnwE6Iso6b1bi5Fdo93n.jpg	Séries
 s	Dragon Ball Daima	0	/qlLJvJO8rsltmnWWbKgT13hP90I.jpg	Animes
 s	Dragon Ball GT	0	/kxXsfMR9lQr3Gem6aDFbvmyRyqd.jpg	Animes
 s	Dragon Ball Super	62715	/cQDCIp92rTzTnd8mjb1syLhrAqy.jpg	Animes
 s	Dragon Ball Super: Beerus	0	/w5ai45092PIlV1Vbt7kswry2C03.jpg	Animes
 s	Dragon Ball Z	12971	/kbkuYkaFsDwL6cyMgnBf77LczEo.jpg	Animes
 s	Dragon Ball Z Kai	0	/uAZmpZY9oCRgJ06f342sagwdjYL.jpg	Animes
+s	The Daily Life of a Part Time Torturer	305163	/bDQVbF2zrLOrbbx3FQgI5MZb8IU.jpg	Séries
 f	A Edição do Nordeste (2023)	1141546	/iCY5jx25RLZT9HeI5fxOFoQhhl5.jpg	Documentário
 f	A Elefanta do Mágico	776835	/g7weieVLynnkcFqOWA5WAmjffNB.jpg	Animação
 f	A Empregada	1368166	/qaqAdyuk8Fcgfsj19Cj3OpJ8hN.jpg	Mistério
@@ -11598,7 +11602,7 @@ f	O Homem de Aço (2013)	49521	/cheo9jDPfyW1GevfPjXtnO91KNe.jpg	Ação
 f	O Homem de Argila	962318	/1v13Txw4LMT2lbDz9DqnqonMGoz.jpg	Drama
 f	O Homem de Branco	863924	/cyI0NUIDkLPbCO6IWjyJfbwb4W5.jpg	Terror
 f	O Homem de Gelo (2012)	68812	/haVKLgonLjvLxriFwKPain39KL3.jpg	Suspense
-f	O Homem de Lugar Nenhum	51608	/6TpnjpnFcQDNSBFp6TxBIl6Bnht.jpg	Suspense
+f	O Homem de Lugar Nenhum	51608	/iO4PWIZDhyALn5KYFgph57bIYtK.jpg	Ação e aventura
 f	O Homem de Lugar Nenhum (2023)	1186270	/6TpnjpnFcQDNSBFp6TxBIl6Bnht.jpg	Suspense
 f	O Homem de Palha (1973)	16307	/2eDub2VaMdy8mntxwGTE63g388q.jpg	Terror
 f	O Homem de Toronto	667739	/A7WtrzlvLAhdmXObY9aZCRhtAMs.jpg	Ação
@@ -12341,7 +12345,8 @@ f	The Invisible Man	570670	/67gVCA33yHpFkFyqhDJrt21MvYI.jpg	Suspense
 f	The Invite (2021)	880557	/yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg	Comédia
 f	The Island (2023)	1147827	/xxE3yZh33Y26OWGMRAymx9CetLV.jpg	
 f	The Isolate Thief	1404304	/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg	Faroeste
-s	A Imperatriz	0	/7TAbbWAbuqz66a8jYR5BajHDKlf.jpg	Séries
+s	A Imperatriz Se Casou Novamente	0	/oef7j9VDmSTlnb6pQQz8Wpb5ATa.jpg	Séries
+s	O Instituto	0	/qAKTcetmDruSH1Cp5pPcIWZPQOJ.jpg	Séries
 f	A Janela Secreta	1586	/dJ2XE9EQVixJVLfMUSF85E4TiaA.jpg	Mistério
 f	A Jangada	889357	/5b5JmtUvQZxJdDCBKyr9hBde2o.jpg	Aventura
 f	A Jangada (2020)	985101	/5b5JmtUvQZxJdDCBKyr9hBde2o.jpg	Aventura
@@ -14054,6 +14059,7 @@ f	The Loud House: O Filme	410113	/hTZe8H3vhgmGEyxvhcoEuFFGEtU.jpg	Animação
 f	The Loud House: Um Natal Muito Loud	674610	/kfJ5CTqYwC094H5HoVH4FnjJ514.jpg	Família
 f	The Loud House: Uma Verdadeira Família Assombrada	1146147	/3TT1na5ox9EfWrRiWfmjIysIN81.jpg	
 f	The Loud House: Uma Verdadeira Família Assombrada (2023)	1146147	/3TT1na5ox9EfWrRiWfmjIysIN81.jpg	
+s	A Leste do Éden	0	/3j5f8RkkbHIoBR1W4NwAQo61giR.jpg	Séries
 s	Lanternas	0	/wiF1C97GuJEOBSKWrtub517THjF.jpg	Séries
 s	LEGO ONE PIECE: A Série	318918	/lNEzS2CbwpIwMmhhlj3Utw8MhY7.jpg	Animes
 s	Lupin	0	/sOUWRai0215iUSMackrZx3Y1j05.jpg	Séries
@@ -16271,7 +16277,9 @@ f	The Munsters	804413	/ySrC3UYRmesDCV2MmFAqMZmgAiv.jpg	Comédia
 f	The Mustang (2019)	500860	/wk4ci9iK4CaUW7uhzQxmFz1bU0T.jpg	Drama
 f	The Mustang Legendado	0	/wk4ci9iK4CaUW7uhzQxmFz1bU0T.jpg	
 f	The Mustangs	1533932	/wk4ci9iK4CaUW7uhzQxmFz1bU0T.jpg	Drama
+s	A Mentira Perfeita	0	/pGrxyb8VSwugLpx80FiYKKTXwia.jpg	Séries
 s	Marshals: Uma História de Yellowstone	0	/kqzWUZKQYomcJhXA5mDcaZFTWiG.jpg	Séries
+s	Miraculous: As Aventuras de Ladybug	65334	/24wf3O8SJeUSJJvDowQR5FDgHGO.jpg	Séries
 s	Monstro: A História de Lizzie Borden	0	/zeUdYvw2DKRsiabu2ptTaUlairp.jpg	Séries
 s	Mugyutto! Black Clover	97067	/wc421LF4gcEFDgKZFCyniYB0i8X.jpg	Animes
 f	A Namorada do Meu Irmão	489327	/wEZhXtc7Ni05kMIs4wrQKrE0xYH.jpg	Comédia
@@ -16423,8 +16431,8 @@ f	Na Trilha da Fama (2004)	14024	/fH33MyjG59ps9Kli0mHiOiP98Ti.jpg	Música
 f	Na Trilha da Vingança	150229	/wUIlv31rlnOM7YJUfTSdEGuQelb.jpg	Suspense
 f	Na Trilha do Assassino (2009)	22398	/vu2sUz03ga1KLVyhzrX7YPkCQqG.jpg	Crime
 f	Na Trilha do Perigo	972619	/oS8i40c2srBdb3hDcq3U8KjhzVe.jpg	Suspense
-f	Na Zona Cinzenta	1122573	/h1eUeDH35Tdvsfu7Ouefa7CPwLa.jpg	Ação
-f	Na Zona Cinzenta (2026)	1122573	/h1eUeDH35Tdvsfu7Ouefa7CPwLa.jpg	Ação
+f	Na Zona Cinzenta	1122573	/h1eUeDH35Tdvsfu7Ouefa7CPwLa.jpg	
+f	Na Zona Cinzenta (2026)	1122573	/h1eUeDH35Tdvsfu7Ouefa7CPwLa.jpg	
 f	Nacho Libre	9353	/bzKGUvSAUzKcF7ZsUq3jG4avQZw.jpg	
 f	Nada a Esconder	487476	/1juJkwaqoJShq5NhdC7q7sBGApa.jpg	Drama
 f	Nada a Perder	502581	/yRWweQgRvTBZznCp7CI3PwGLY3X.jpg	Drama
@@ -17127,7 +17135,7 @@ f	O Natal Extraordinário de Zoey (2021)	872130	/g9y1PDZQ4MBV9OQ0dLi92Ft7u3m.jpg
 f	O Natal Foi Cancelado (2021)	899382	/qi5vnjspWNNxmWNBjq78n07Yink.jpg	Comédia
 f	O Natal Mágico do Mickey - Nevou na Casa do Mickey (2001)	21448	/rUkFRdxLDKqvPkIlWk5FJEIkigL.jpg	Animação
 f	O Natal Maluco de Harold e Kumar (2011)	55465	/e3YARdWgpJu6EhKfD3rddy8Vklo.jpg	Comédia
-f	O Natal Perfeito de um Cachorro (2026)	1570488	/2YhgEEGYOQfl3CzoRcYys8b6JxH.jpg	Comédia
+f	O Natal Perfeito de um Cachorro (2026)	1570488	/2YhgEEGYOQfl3CzoRcYys8b6JxH.jpg	
 f	O Natal Prometido	1010711	/4hyNPgk6V3T2QgNvO59XKwQOWER.jpg	
 f	O Natal Volta para Casa (2023)	1142767	/1DBU6XlpYlzFMSg1mBde4hC4Fip.jpg	Romance
 f	O Navio Fantasma Voador (1969)	76722	/a0cMFOZW75oxtPvBeKGj2nFvUIk.jpg	Animação
@@ -17175,6 +17183,7 @@ f	The Night Clerk	526007	/8Mr1efvuQKAtUN8sSiBM0uJbO8e.jpg	Suspense
 f	The Night They Knocked	762832	/AjlVJ8y62Sx34eXsugV4htv8wpQ.jpg	Terror
 f	The Nightingale Legendado	0	/wEzqFiatOJSbGBu6pb8z5sQuZt1.jpg	
 f	The Non-Actor	1396608	/6IxsnLmPxKALEpiz9ktwh3GAdAd.jpg	Drama
+s	A Nobreza do Amor	0	/eKWeDBBVlFTeBjCJKr9Dc7A1OGz.jpg	Séries
 s	Naruto	46260	/9ptbVZpKNy5NY9D4zq4KGiYWRQY.jpg	Animes
 s	Naruto Shippuden	31910	/nRJmByfK9XdtOY73VArcN8KpKVs.jpg	Animes
 s	Neagley: Detetive Particular	0	/kdERESUYePDvSrJ1kTNV8PiLOqJ.jpg	Séries
@@ -21118,10 +21127,8 @@ f	The Royal Hotel	944952	/oJwb2PV1LGxDp6Q3lynrjADxOIv.jpg	Drama
 f	The Royal Hotel (2023)	944952	/oJwb2PV1LGxDp6Q3lynrjADxOIv.jpg	Drama
 f	The Rule of Jenny Pen	1212742	/xFuOp0qrLgona5P30n41BUNt762.jpg	Terror
 f	The Runaways - Garotas do Rock	27586	/v2BcOL7pAYB4EhuRfJ1jCn9d3yd.jpg	Drama
-s	O Rastreador	0	/xvtWn3DfjiN6fBfOZmpJYfFNufr.jpg	Séries
-s	R.J. Decker: Investigador Privado	0	/6fl67oS4Ia60jitn7L0uxqqRhIa.jpg	Séries
 s	Rancho Dutton	0	/aJVroxZZKReiSlASpODQ23qrdGa.jpg	Séries
-s	Rivais	0	/7WfpVftZuo9eSGcPdXEYhnMERRf.jpg	Séries
+s	Ranma1/2	259140	/2xhhNHGVeNzUSqHU8etqTsu30Fg.jpg	Séries
 f	A Sabiá Sabiazinha	649928	/aNh44s4NuVpZO0hOzs2o3pAx59B.jpg	Animação
 f	A Sacada	301608	/xpbOOqMlbAVD7IVhybqbAP4njrs.jpg	Ação
 f	A Sacrifice (2024)	931628	/ihhVo12QRbZeD9gGAYO5bwPBwRy.jpg	Suspense
@@ -21516,8 +21523,8 @@ f	Sabrina Vai à Roma (1998)	33271	/zzJPgh0ntXQw5XEC6XFKTIU7LBl.jpg
 f	Sabrina Vai Para a Austrália (1999)	32874	/tP1LusmPXokmwccnZG04RVnKMhx.jpg	
 f	Sacramento	842931	/hVhDtbVs6PIxvIbAKL5zom4BnkO.jpg	Comédia
 f	Sacred Soil: The Piney Woods School Story	1249333	/e1BKTqnkW4YhTW9YJCrRwOlK8e1.jpg	Documentário
-f	Sacrifício (2016)	394661	/gMXvBWlDqJZ0Gow7KAc96fChrzD.jpg	
-f	Sacrifício (2026)	1284186	/gMXvBWlDqJZ0Gow7KAc96fChrzD.jpg	
+f	Sacrifício (2016)	394661	/gMXvBWlDqJZ0Gow7KAc96fChrzD.jpg	Drama
+f	Sacrifício (2026)	1284186	/gMXvBWlDqJZ0Gow7KAc96fChrzD.jpg	Drama
 f	Sadako: Capítulo Final (2019)	583132	/wRCTXZ6z24akgCcFU3woJFYUTmi.jpg	Terror
 f	Sadako: Ressurreição	767585	/oJOgaocqPVOzodTWiHsgSCaEIcJ.jpg	Terror
 f	Safári na África (2013)	225570	/gMmhIZfFziNCdLyPMQalu9jJJo6.jpg	Documentário
@@ -23045,7 +23052,7 @@ s	Solo Leveling	127532	/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg	Animes
 s	South Park	2190	/ojwZ7dO7CUVUjbUDW81XaBjqy6h.jpg	Séries
 s	Spider-Noir	0	/rfrzXSaiuvRMLo8PRQds0TfFrZC.jpg	Séries
 s	SPY x FAMILY	120089	/vaIREdPGZOnW9Jrs86mheVVlIQQ.jpg	Animes
-s	Stick	0	/y8EWrf5Ry1WmYksWT7MOPWexvr5.jpg	Séries
+s	Stranger Things	0	/twfKp60THrcOIep9sjHODOOfO8d.jpg	Séries
 s	Super Dragon Ball Heroes	0	/79C1S70I2nR4o0WpVETIezT3jyG.jpg	Animes
 s	Sweetpea	0	/feoDYCy0AUD031gLqBmA9gC4pw1.jpg	Séries
 f	A Tabacaria (2018)	538061	/ufrrXI2BYCEcPuRf2MYhmOxGh73.jpg	
@@ -25490,6 +25497,7 @@ f	Utopia Distopia	740842	/amMBFvXCv8Opc0RrAtRRmy3AnsI.jpg	Documentário
 f	Utopia Muda	1262577	/8T17fu0qEeO7O9OXrDTYOBzrzaL.jpg	Documentário
 f	Utopia Tropical	1174816	/xAfC8VZ61857ul9tQ5AweQAeaNj.jpg	Documentário
 f	Uýra - A Retomada da Floresta	967831	/auVsD3LaFdnQg2K3OZ9n5aQ0guL.jpg	Documentário
+s	Um Trabalho do Inferno	0	/lhQY8ilmv0XrB58pSgJr66XBVz9.jpg	Séries
 f	A Vastidão da Noite	565743	/vcZb17z4szf7ovmsjTGc2qDmaoQ.jpg	Drama
 f	A Velha Com a Faca	1247002	/du65x58CJrMMThuiT85kBFMYi0Z.jpg	Ação
 f	A Venezuela em Solo Brasileiro	1151772	/cdYFiGE3ClOCd4eocV2VQnVRbxj.jpg	Documentário
@@ -26358,6 +26366,7 @@ f	Vulcao Whakaari: Resgate na Nova Zelandia (2022)	1018645	/gSTZ7B1yn6AeTAbxKvwq
 f	Vulcões: A Tragédia de Katia e Maurice Krafft	913823	/jT8R2lqEpC49odCc1fCzAi6Z0ZE.jpg	Documentário
 f	Vulcões e Tubarões: Havaí	1126543	/q3N44XL6l1AHRyDgTN1BRTEfRvV.jpg	Documentário
 s	Verdade Oculta	0	/mM3vPLFMzE1J4Yc8WJPkDgNiyuX.jpg	Séries
+s	VisionQuest	0	/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg	Séries
 f	A Wedding for Belle (2025)	1501192	/fGIG9GhObggqyvJ6Cri0SN0GA6v.jpg	
 f	A Weekend to Forget	1174928	/qwO7vjOcmcGLGzirCILSqmQVa32.jpg	Suspense
 f	As We Speak: Rap Music on Trial (2024)	1214516	/7JnegXpSsxbghd7suwovP2PdDqv.jpg	Música
@@ -26624,6 +26633,7 @@ f	Yummy	633604	/nychvxBaGEijaMmgRzkeMNSfPpT.jpg	Terror
 f	Yuri Marçal: Ledo Engano	979522	/92c9LKcFquhk9zsjuce6PlYB7Ja.jpg	Comédia
 f	Yves Saint Laurent	245775	/c3OQ4DtCzm4JfBxviXk5g7grsxM.jpg	Drama
 s	Yellowjackets	0	/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg	Séries
+s	You and I Are Polar Opposites	278043	/lLjcMT7fwuO5fgswb2drlbFwoTJ.jpg	Séries
 f	O Zelador	1710920	/sv6DONy98rvz1ZP5aENQK19UYLN.jpg	Suspense
 f	O Zelador (2018)	463022	/sv6DONy98rvz1ZP5aENQK19UYLN.jpg	Suspense
 f	O Zelador Animal	38317	/k8XEkCbaBwjdHMhBgG3PLEmY0sv.jpg	Comédia

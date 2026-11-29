@@ -405,7 +405,7 @@ Lenita	dub=0:53576,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1188596&v
 Leo	dub=0:9854,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=758330&versao=dub	leg=0:76862,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=758330&versao=leg
 Leo Da Vinci: Missão Mona Lisa	dub=0:9845,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=486072&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=486072&versao=leg
 LEO EM ACAO A VARREDURA TOTAL	leg=0:302564,0:302581
-Leo Grande	dub=2:1818513,0:15978,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=758330&versao=dub	leg=0:76858,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=758330&versao=leg
+Leo Grande	dub=0:15978,2:1818513,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=758330&versao=dub	leg=0:76858,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=758330&versao=leg
 Leões e Cordeiros	dub=0:4666,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4515&versao=dub	leg=0:76909,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4515&versao=leg
 Leões-Marinhos de Galápagos	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1452827&versao=dub	leg=0:76917,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1452827&versao=leg
 Leona	dub=0:27337,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=541187&versao=dub	leg=0:76865,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=541187&versao=leg
@@ -577,7 +577,7 @@ Livre: Encanto Criminal	dub=0:56666,0:4706,https://saimo-tv.pages.dev/api/stream
 Livre Pensar	dub=2:1866611,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=731547&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=731547&versao=leg
 Livro de Sangue	dub=0:49530,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19599&versao=dub	leg=0:77140,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19599&versao=leg
 Livros Restantes	dub=https://embedplayer2.xyz/cdn/hls/0ee12ee0fde88864cbc9ce30f05a48f8/master.txt,0:97290,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1220970&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1220970&versao=leg
-Liza	dub=2:1809585,0:16032,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15395&versao=dub	leg=0:77142,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15395&versao=leg
+Liza	dub=0:16032,2:1809585,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15395&versao=dub	leg=0:77142,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15395&versao=leg
 Lizzie	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1644878&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1644878&versao=leg
 Lizzie (2018)	dub=0:27396,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=460071&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=460071&versao=leg
 Lizzie McGuire Um Sonho Popstar	dub=0:16037,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18736&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18736&versao=leg

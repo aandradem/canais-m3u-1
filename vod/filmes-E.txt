@@ -859,7 +859,7 @@ Espanglês (2004)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2539&v
 Espantalho	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=651753&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=651753&versao=leg
 Espantalho (2011)	dub=0:48711,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=56906&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/2d136d2c7d44760deec9e14339edab3b/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=56906&versao=leg
 Espantalho Assassino (2013)	dub=2:1883063,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=226948&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=226948&versao=leg
-Espantosa e Horrorosa	dub=2:1854072,0:55769,0:14991,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=774100&versao=dub	leg=0:71802,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=774100&versao=leg
+Espantosa e Horrorosa	dub=0:55769,0:14991,2:1854072,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=774100&versao=dub	leg=0:71802,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=774100&versao=leg
 Espartalhoes	dub=0:14999,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=7278&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=7278&versao=leg
 Especial Beleza Fatal	dub=0:55776,0:483,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1598778&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1598778&versao=leg
 Especial De Natal Porta Dos Fundos - A Primeira Tentacao De Cristo	dub=0:39811,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=652020&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=652020&versao=leg
@@ -935,7 +935,7 @@ Esquadrão Tigre	dub=0:3595,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=
 Esquadrao Trovao	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615678&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615678&versao=leg
 Esquadrao Trovao (2021)	dub=https://embedplayer2.xyz/cdn/hls/4dbce22dfbcc41337e720c8236e02718/master.txt,0:3570,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615678&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615678&versao=leg
 Esqueça Paris	dub=0:15043,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10525&versao=dub	leg=0:71846,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10525&versao=leg
-Esqueceram de Mim	dub=2:1862941,https://comprarebom.xyz/cdn/down/a5f5966c804631b7443814de/index.m3u8,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9714&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=771&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9714&versao=leg
+Esqueceram de Mim	dub=https://comprarebom.xyz/cdn/down/a5f5966c804631b7443814de/index.m3u8,2:1862941,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9714&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=771&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9714&versao=leg
 Esqueceram de Mim (1990)	dub=0:15018,https://comprarebom.xyz/cdn/down/a5f5966c804631b7443814de/index.m3u8,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=771&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=771&versao=leg
 Esqueceram de Mim 2: Perdido em Nova York	dub=https://comprarebom.xyz/cdn/down/8f5485a81c9fffc273bf847d/index.m3u8,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=772&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=772&versao=leg
 Esqueceram de Mim 2: Perdido em Nova York (1992)	dub=https://embedplayer2.xyz/cdn/hls/0d95d2bb1afcd21f373e5bcea8d5110f/master.txt,0:15027,https://comprarebom.xyz/cdn/down/8f5485a81c9fffc273bf847d/index.m3u8,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=772&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=772&versao=leg
@@ -1043,7 +1043,7 @@ Eu Antes de Mim	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1616674&
 Eu Antes de Mim (2026)	dub=0:309047,0:309057,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1616674&versao=dub	leg=0:309050,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1616674&versao=leg
 EU ATRAI MEU MARIDO DE DIAMANTE NIVEL MAXIMO	leg=0:301919
 Eu Danço	dub=2:1887176,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9762&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9762&versao=leg
-Eu Danço 2	dub=2:1887798,0:25918,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8328&versao=dub	leg=0:71978,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8328&versao=leg
+Eu Danço 2	dub=0:25918,2:1887798,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8328&versao=dub	leg=0:71978,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8328&versao=leg
 Eu Danço 3	dub=2:1816914,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41233&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41233&versao=leg
 Eu Danço 4	dub=2:1887780,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=85446&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=85446&versao=leg
 Eu Danço 5: Tudo ou Nada	dub=2:1886850,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=243683&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=243683&versao=leg
@@ -1109,7 +1109,7 @@ Eu Sou Brasileiro	dub=0:38215,https://saimo-tv.pages.dev/api/stream?tipo=movie&i
 Eu Sou: Celine Dion (2024)	dub=https://embedplayer2.xyz/cdn/hls/2cd908cbb0aad0b9c248d55fe490c8c6/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=879805&versao=dub	leg=0:72015,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=879805&versao=leg
 Eu Sou Charlie Walker	dub=https://embedplayer2.xyz/cdn/hls/ad801cb0d1365c9a781ee8bedb981e1a/master.txt,0:25957,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=380097&versao=dub	leg=0:72010,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=380097&versao=leg
 Eu Sou Cuba	dub=0:306341,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=32015&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=32015&versao=leg
-eu sou do futuro	dub=2:1881729,0:35817,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=994133&versao=dub	leg=0:72025,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=994133&versao=leg
+eu sou do futuro	dub=0:35817,2:1881729,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=994133&versao=dub	leg=0:72025,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=994133&versao=leg
 Eu sou Frankelda (2025)	dub=0:311227,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119090&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119090&versao=leg
 Eu Sou Mais Eu (2019)	dub=2:1811244,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=568700&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=568700&versao=leg
 Eu Sou Maria	dub=0:38220,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1174803&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1174803&versao=leg
@@ -1122,7 +1122,7 @@ Eu Sou Todas as Meninas	dub=0:3622,https://saimo-tv.pages.dev/api/stream?tipo=mo
 EU SOU TUDO O QUE TENHO - NAO SOU SANTO SACRIFICIO	leg=0:301882
 eu sou uma zumbi (2012)	dub=2:1857397,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=89247&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=89247&versao=leg
 Eu Sou Vanessa Guillen	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1030323&versao=dub	leg=0:72030,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1030323&versao=leg
-Eu Te Amo	dub=2:1819053,0:15090,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=16538&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=211166&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=16538&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=211166&versao=leg
+Eu Te Amo	dub=0:15090,2:1819053,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=16538&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=211166&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=16538&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=211166&versao=leg
 Eu Te Amo (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=401686&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=401686&versao=leg
 Eu Te Amo é no Sol	dub=0:38226,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=931521&versao=dub	leg=0:72041,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=931521&versao=leg
 Eu Te Chutaria	dub=0:97246,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1160360&versao=dub	leg=0:97263,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1160360&versao=leg
@@ -1253,7 +1253,7 @@ O Efeito Mandela	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=491037&
 O Efeito Mandela (2019)	dub=https://embedplayer2.xyz/cdn/hls/33cbf5312cb82642ab6818885e8dfe98/master.txt,0:36189,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=491037&versao=dub	leg=0:81921,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=491037&versao=leg
 O Efeito Marco	dub=https://embedplayer2.xyz/cdn/hls/ad4b73d44097d168f529c68ae46c95af/master.txt,0:45170,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=659940&versao=dub	leg=0:81928,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=659940&versao=leg
 O Elenco da Morte	dub=https://embedplayer2.xyz/cdn/hls/318d571501f33124ab8fff2818b385e2/master.txt,0:50350,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=926092&versao=dub	leg=0:81933,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=926092&versao=leg
-O Elfo Construtor	dub=2:1855157,0:17576,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=938030&versao=dub	leg=0:81925,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=938030&versao=leg
+O Elfo Construtor	dub=0:17576,2:1855157,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=938030&versao=dub	leg=0:81925,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=938030&versao=leg
 O Elixir	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1306525&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1306525&versao=leg
 O Elixir (2025)	dub=https://embedplayer2.xyz/cdn/hls/3daba815e6047dd2f208fd4c0241de90/master.txt,0:57395,0:50355,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1306525&versao=dub	leg=0:81938,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1306525&versao=leg
 O Elo Perdido	dub=0:12041,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18162&versao=dub	leg=0:81939,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18162&versao=leg

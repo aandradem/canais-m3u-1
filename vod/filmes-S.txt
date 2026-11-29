@@ -645,7 +645,7 @@ Se Beber Nao Case 3	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1094
 Se Beber Não Pesque (2020)	dub=https://embedplayer2.xyz/cdn/hls/9411a43ae0c2bd3a98c5f259ac942976/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=713132&versao=dub	leg=0:88925,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=713132&versao=leg
 SE CASOU COM O NOIVO RICO DA MINHA IRMA	dub=0:302325
 Se Casou com o Noivo rico da Minha Irma Gemea	leg=0:303104
-se Conseguir	dub=2:1872440,0:1095,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=989872&versao=dub	leg=0:88926,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=989872&versao=leg
+se Conseguir	dub=0:1095,2:1872440,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=989872&versao=dub	leg=0:88926,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=989872&versao=leg
 Se Deus Vier Que Venha Armado (2014)	dub=2:1815475,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=300820&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=300820&versao=leg
 Se Essa Rua Fosse Minha	dub=0:39251,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=889848&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=889848&versao=leg
 Se Esse Amor Desaparecesse Hoje	dub=0:96771,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1466115&versao=dub	leg=0:96863,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1466115&versao=leg
@@ -823,7 +823,7 @@ Sem Filhos (2020)	dub=0:7171,https://saimo-tv.pages.dev/api/stream?tipo=movie&id
 Sem Fôlego	dub=0:7178,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=942605&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=942605&versao=leg
 SEM FREIOS	dub=0:24710,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=94123&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=94123&versao=leg
 Sem Ganho	dub=2:1860328,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134374&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134374&versao=leg
-Sem Ganho (2013)	dub=2:1860328,https://embedplayer2.xyz/cdn/hls/6d78f6e35cbd01c1715e852f63453cb6/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134374&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134374&versao=leg
+Sem Ganho (2013)	dub=https://embedplayer2.xyz/cdn/hls/6d78f6e35cbd01c1715e852f63453cb6/master.txt,2:1860328,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134374&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134374&versao=leg
 Sem Gêmeos	dub=https://embedplayer2.xyz/cdn/hls/48920387ea452085ffcd2d88a2debc60/master.txt	leg=0:89160
 Sem Identidade (2009)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=21191&versao=dub
 Sem Justiça (1990)	dub=0:55524,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=31598&versao=dub
@@ -1028,10 +1028,10 @@ Sexa (2025)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1401339&vers
 Sexo a Três	dub=0:306324,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=539069&versao=dub	leg=0:301247,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=539069&versao=leg
 Sexo &amp; Pandemia (2022)	dub=2:1813952,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=926771&versao=dub
 Sexo com Amor?	dub=0:39293,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75883&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75883&versao=leg
-Sexo e 30 Velinhas	dub=2:1819913,0:31601,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1162172&versao=dub	leg=0:89345,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1162172&versao=leg
+Sexo e 30 Velinhas	dub=0:31601,2:1819913,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1162172&versao=dub	leg=0:89345,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1162172&versao=leg
 Sexo e Morte	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1240889&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1240889&versao=leg
 Sexo Música e Amor	dub=0:19408,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=502145&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=502145&versao=leg
-Sexo & Pandemia	dub=2:1813952,0:31592,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=926771&versao=dub	leg=0:89351,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=926771&versao=leg
+Sexo & Pandemia	dub=0:31592,2:1813952,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=926771&versao=dub	leg=0:89351,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=926771&versao=leg
 SEXO PARA REATAR	leg=0:302245
 Sexo sem Complicações	dub=0:313911,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13019&versao=dub	leg=0:313958,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13019&versao=leg
 Sexo Sem Compromisso	dub=0:19413,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41630&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41630&versao=leg
@@ -1226,8 +1226,8 @@ Sinfonia da Necrópole	dub=0:42929,https://saimo-tv.pages.dev/api/stream?tipo=mo
 Sinfonia da Sobrevivência	dub=0:99800,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1370678&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1370678&versao=leg
 Sinfonia de Guerra	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1262815&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1262815&versao=leg
 Sinfonia de Guerra (2025)	dub=https://embedplayer2.xyz/cdn/hls/89d38c1623588dc0efddeb390b346b04/master.txt,0:97685,0:53701,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1262815&versao=dub	leg=0:89583,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1262815&versao=leg
-Sinfonia do Mal	dub=2:1853154,0:58587,0:51994,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845643&versao=dub	leg=0:89578,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845643&versao=leg
-Sinfonia do Mal (2023)	dub=2:1853154,https://embedplayer2.xyz/cdn/hls/c47915d92643a20b651076b049640bfa/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845643&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845643&versao=leg
+Sinfonia do Mal	dub=0:58587,0:51994,2:1853154,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845643&versao=dub	leg=0:89578,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845643&versao=leg
+Sinfonia do Mal (2023)	dub=https://embedplayer2.xyz/cdn/hls/c47915d92643a20b651076b049640bfa/master.txt,2:1853154,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845643&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845643&versao=leg
 Sing 2	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438695&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438695&versao=leg
 Sing 2 (2021)	dub=https://embedplayer2.xyz/cdn/hls/e234a9f100f41637302766536c0c99c8/master.txt,0:19473,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438695&versao=dub	leg=0:89584,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438695&versao=leg
 Sing Geetham	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1626170&versao=dub	leg=0:310629,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1626170&versao=leg

@@ -51,7 +51,7 @@ o Assassino	dub=2:2053312,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=96
 o Assassino (2001)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9696&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/76e1d41d5d4541fe17c0849031030f2b/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9696&versao=leg
 o Assassino BTK	dub=2:1864714,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1550785&versao=dub	leg=2:1864714,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1550785&versao=leg
 o Bárbaro	dub=2:1857352,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9387&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9387&versao=leg
-o Bárbaro (1982)	dub=2:1857352,https://embedplayer2.xyz/cdn/hls/22a209b4ec2eabe878dae34ef5865a76/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9387&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9387&versao=leg
+o Bárbaro (1982)	dub=https://embedplayer2.xyz/cdn/hls/22a209b4ec2eabe878dae34ef5865a76/master.txt,2:1857352,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9387&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9387&versao=leg
 o Bart e o Loki	dub=2:1822637,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=846214&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=846214&versao=leg
 o Bom de Cama (1979)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=320618&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=320618&versao=leg
 o Caçador	dub=2:1864543,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=781791&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=781791&versao=leg
@@ -67,13 +67,13 @@ o Curioso	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9975&versao=du
 o Curioso: Aventuras no Mar	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=918832&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=918832&versao=leg
 o Curioso Aventuras no Mar	dub=0:10289,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=918832&versao=dub	leg=0:81625,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=918832&versao=leg
 o Curioso: Aventuras no Mar (2021)	dub=https://embedplayer2.xyz/cdn/hls/7ee9c46e5cec22e3a265faf8534ad159/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=918832&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=918832&versao=leg
-o Cyborg do Futuro	dub=2:1827118,0:33765,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9886&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10134&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9886&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10134&versao=leg
+o Cyborg do Futuro	dub=0:33765,2:1827118,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9886&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10134&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9886&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10134&versao=leg
 O'Dessa	dub=0:57793,0:36296,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1075456&versao=dub	leg=0:84484,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1075456&versao=leg
-o Destruidor (1984)	dub=2:1856861,https://embedplayer2.xyz/cdn/hls/ceec766e5ac14bf0e30ea5a4669db512/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9610&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9610&versao=leg
+o Destruidor (1984)	dub=https://embedplayer2.xyz/cdn/hls/ceec766e5ac14bf0e30ea5a4669db512/master.txt,2:1856861,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9610&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9610&versao=leg
 o Dilúvio (2024)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119203&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119203&versao=leg
 o Exterminador de Aço	dub=2:2325255,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=67221&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=67221&versao=leg
 o Fantasma Trapalhão (1998)	dub=2:1861259,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=128449&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=128449&versao=leg
-o Fantasminha Camarada	dub=2:1855371,0:34328,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8839&versao=dub	leg=0:308650,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8839&versao=leg
+o Fantasminha Camarada	dub=0:34328,2:1855371,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8839&versao=dub	leg=0:308650,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8839&versao=leg
 o Filho do Brasil (2010)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=43615&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=43615&versao=leg
 o Filme	dub=2:1819554,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=64397&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=64397&versao=leg
 o Filme (2015)	dub=2:1824189,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227973&versao=dub
@@ -87,7 +87,7 @@ o Gigante Cão Vermelho	dub=0:10373,https://saimo-tv.pages.dev/api/stream?tipo=m
 o Gladiador	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=43332&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=43332&versao=leg
 o Golfinho	dub=2:1863239,2:1863116,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=565839&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=62837&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=565839&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=62837&versao=leg
 o Golfinho 2	dub=2:1863095,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227735&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227735&versao=leg
-o Golfinho 2 (2014)	dub=2:1863095,https://embedplayer2.xyz/cdn/hls/11fda433e8bb3859b054001093512e80/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227735&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227735&versao=leg
+o Golfinho 2 (2014)	dub=https://embedplayer2.xyz/cdn/hls/11fda433e8bb3859b054001093512e80/master.txt,2:1863095,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227735&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227735&versao=leg
 o Homem-Ideia	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1273196&versao=dub	leg=2:1867282,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1273196&versao=leg
 o Impulso e a Razão	dub=https://embedplayer2.xyz/cdn/hls/f8af1915311ac0e218f8f3bfd85ad33e/master.txt,0:251736,0:254790,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1588155&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1588155&versao=leg
 o Justiceiro (1987)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27342&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27342&versao=leg
@@ -123,7 +123,7 @@ O Ouro do Mal	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1174487&ve
 O Outro (2021)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=784685&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=784685&versao=leg
 O Outro Lado da Dor (2023)	dub=https://embedplayer2.xyz/cdn/hls/71ddaa2e04896ec737987dabf244af72/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1036619&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1036619&versao=leg
 O Outro Lado da Rua	dub=0:307333,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=77705&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=77705&versao=leg
-O Outro Lado das Redes (2026)	dub=https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F12%2Fbeab831c783550ad003eddaed2d0849d%2Fmaster.txt%3Fs%3D1%26id%3D41843%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DCFI9RNH1&seg=direct,0:39642,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1281331&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1281331&versao=leg
+O Outro Lado das Redes (2026)	dub=0:39642,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F12%2Fbeab831c783550ad003eddaed2d0849d%2Fmaster.txt%3Fs%3D1%26id%3D41843%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DCFI9RNH1&seg=direct,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1281331&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1281331&versao=leg
 O Outro Lado do Céu 2: Fogo da Fé	dub=0:29418,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555748&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555748&versao=leg
 O Outro Lado do Céu (2001)	dub=2:1826179,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=16651&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=16651&versao=leg
 O Outro Lado do Lago	dub=0:50740,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=566556&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=566556&versao=leg
@@ -145,7 +145,7 @@ o Super-Herói (1986)	dub=2:1827502,https://saimo-tv.pages.dev/api/stream?tipo=m
 o Super Sayajin	dub=https://embedplayer2.xyz/cdn/hls/1d7598d33f0fd9b9a47ab0a388b36e5d/master.txt,0:10525
 O.T.H.E.R - Presença Maligna	dub=0:97243,0:289510,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1314452&versao=dub	leg=0:97225,0:289503,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1314452&versao=leg
 o Unicórnio	dub=2:1825373,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=57752&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=57752&versao=leg
-o Vagabundo	dub=2:1861251,0:53995,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=189883&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=512895&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=189883&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=512895&versao=leg
+o Vagabundo	dub=0:53995,2:1861251,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=189883&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=512895&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=189883&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=512895&versao=leg
 o Viking (1989)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11828&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11828&versao=leg
 o Vilão (1979)	dub=2:1890631,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=163907&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=163907&versao=leg
 o Vingador (1971)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1485&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1485&versao=leg
@@ -313,95 +313,95 @@ One Piece Gold: O Filme	dub=0:10563,https://saimo-tv.pages.dev/api/stream?tipo=m
 ONE PIECE HEROINES	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1659389&versao=dub	leg=2:2382128,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1659389&versao=leg
 One Piece: O Grande Pirata do Ouro!	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19576&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19576&versao=leg
 One Piece Red (2022)	dub=https://embedplayer2.xyz/cdn/hls/63e7adfdf2341cfdb2549e062631a7bf/master.txt,0:10565,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=900667&versao=dub	leg=0:84736,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=900667&versao=leg
-One Piece  S01E1000	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1000&versao=dub	leg=4:1000,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1000&versao=leg
-One Piece  S01E1001	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1001&versao=dub	leg=4:1001,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1001&versao=leg
-One Piece  S01E1002	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1002&versao=dub	leg=4:1002,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1002&versao=leg
-One Piece  S01E1003	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1003&versao=dub	leg=4:1003,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1003&versao=leg
-One Piece  S01E1004	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1004&versao=dub	leg=4:1004,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1004&versao=leg
-One Piece  S01E1005	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1005&versao=dub	leg=4:1005,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1005&versao=leg
-One Piece  S01E1006	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1006&versao=dub	leg=4:1006,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1006&versao=leg
-One Piece  S01E1007	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1007&versao=dub	leg=4:1007,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1007&versao=leg
-One Piece  S01E1008	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1008&versao=dub	leg=4:1008,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1008&versao=leg
-One Piece  S01E1009	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1009&versao=dub	leg=4:1009,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1009&versao=leg
-One Piece  S01E1010	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1010&versao=dub	leg=4:1010,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1010&versao=leg
-One Piece  S01E1011	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1011&versao=dub	leg=4:1011,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1011&versao=leg
-One Piece  S01E1012	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1012&versao=dub	leg=4:1012,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1012&versao=leg
-One Piece  S01E1013	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1013&versao=dub	leg=4:1013,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1013&versao=leg
-One Piece  S01E1014	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1014&versao=dub	leg=4:1014,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1014&versao=leg
-One Piece  S01E1015	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1015&versao=dub	leg=4:1015,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1015&versao=leg
-One Piece  S01E1016	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1016&versao=dub	leg=4:1016,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1016&versao=leg
-One Piece  S01E1017	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1017&versao=dub	leg=4:1017,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1017&versao=leg
-One Piece  S01E1018	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1018&versao=dub	leg=4:1018,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1018&versao=leg
-One Piece  S01E1019	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1019&versao=dub	leg=4:1019,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1019&versao=leg
-One Piece  S01E1020	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1020&versao=dub	leg=4:1020,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1020&versao=leg
-One Piece  S01E1021	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1021&versao=dub	leg=4:1021,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1021&versao=leg
-One Piece  S01E1022	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1022&versao=dub	leg=4:1022,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1022&versao=leg
-One Piece  S01E1023	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1023&versao=dub	leg=4:1023,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1023&versao=leg
-One Piece  S01E1024	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1024&versao=dub	leg=4:1024,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1024&versao=leg
-One Piece  S01E1025	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1025&versao=dub	leg=4:1025,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1025&versao=leg
-One Piece  S01E1026	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1026&versao=dub	leg=4:1026,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1026&versao=leg
-One Piece  S01E1027	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1027&versao=dub	leg=4:1027,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1027&versao=leg
-One Piece  S01E1028	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1028&versao=dub	leg=4:1028,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1028&versao=leg
-One Piece  S01E1029	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1029&versao=dub	leg=4:1029,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1029&versao=leg
-One Piece  S01E1030	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1030&versao=dub	leg=4:1030,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1030&versao=leg
-One Piece  S01E1031	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1031&versao=dub	leg=4:1031,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1031&versao=leg
-One Piece  S01E1032	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1032&versao=dub	leg=4:1032,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1032&versao=leg
-One Piece  S01E1033	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1033&versao=dub	leg=4:1033,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1033&versao=leg
-One Piece  S01E1034	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1034&versao=dub	leg=4:1034,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1034&versao=leg
-One Piece  S01E1035	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1035&versao=dub	leg=4:1035,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1035&versao=leg
-One Piece  S01E1036	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1036&versao=dub	leg=4:1036,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1036&versao=leg
-One Piece  S01E1037	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1037&versao=dub	leg=4:1037,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1037&versao=leg
-One Piece  S01E1038	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1038&versao=dub	leg=4:1038,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1038&versao=leg
-One Piece  S01E1039	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1039&versao=dub	leg=4:1039,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1039&versao=leg
-One Piece  S01E1040	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1040&versao=dub	leg=4:1040,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1040&versao=leg
-One Piece  S01E1041	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1041&versao=dub	leg=4:1041,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1041&versao=leg
-One Piece  S01E1042	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1042&versao=dub	leg=4:1042,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1042&versao=leg
-One Piece  S01E1043	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1043&versao=dub	leg=4:1043,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1043&versao=leg
-One Piece  S01E1044	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1044&versao=dub	leg=4:1044,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1044&versao=leg
-One Piece  S01E1045	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1045&versao=dub	leg=4:1045,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1045&versao=leg
-One Piece  S01E1046	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1046&versao=dub	leg=4:1046,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1046&versao=leg
-One Piece  S01E1047	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1047&versao=dub	leg=4:1047,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1047&versao=leg
-One Piece  S01E1048	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1048&versao=dub	leg=4:1048,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1048&versao=leg
-One Piece  S01E1049	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1049&versao=dub	leg=4:1049,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1049&versao=leg
-One Piece  S01E1050	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1050&versao=dub	leg=4:1050,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1050&versao=leg
-One Piece  S01E1051	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1051&versao=dub	leg=4:1051,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1051&versao=leg
-One Piece  S01E1052	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1052&versao=dub	leg=4:1052,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1052&versao=leg
-One Piece  S01E1053	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1053&versao=dub	leg=4:1053,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1053&versao=leg
-One Piece  S01E1054	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1054&versao=dub	leg=4:1054,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1054&versao=leg
-One Piece  S01E1055	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1055&versao=dub	leg=4:1055,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1055&versao=leg
-One Piece  S01E1056	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1056&versao=dub	leg=4:1056,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1056&versao=leg
-One Piece  S01E1057	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1057&versao=dub	leg=4:1057,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1057&versao=leg
-One Piece  S01E1058	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1058&versao=dub	leg=4:1058,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1058&versao=leg
-One Piece  S01E1059	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1059&versao=dub	leg=4:1059,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1059&versao=leg
-One Piece  S01E1060	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1060&versao=dub	leg=4:1060,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1060&versao=leg
-One Piece  S01E1061	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1061&versao=dub	leg=4:1061,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1061&versao=leg
-One Piece  S01E1062	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1062&versao=dub	leg=4:1062,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1062&versao=leg
-One Piece  S01E1063	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1063&versao=dub	leg=4:1063,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1063&versao=leg
-One Piece  S01E1064	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1064&versao=dub	leg=4:1064,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1064&versao=leg
-One Piece  S01E1065	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1065&versao=dub	leg=4:1065,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1065&versao=leg
-One Piece  S01E1066	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1066&versao=dub	leg=4:1066,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1066&versao=leg
-One Piece  S01E1067	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1067&versao=dub	leg=4:1067,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1067&versao=leg
-One Piece  S01E1068	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1068&versao=dub	leg=4:1068,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1068&versao=leg
-One Piece  S01E1069	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1069&versao=dub	leg=4:1069,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1069&versao=leg
-One Piece  S01E1070	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1070&versao=dub	leg=4:1070,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1070&versao=leg
-One Piece  S01E1071	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1071&versao=dub	leg=4:1071,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1071&versao=leg
-One Piece  S01E1072	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1072&versao=dub	leg=4:1072,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1072&versao=leg
-One Piece  S01E1073	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1073&versao=dub	leg=4:1073,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1073&versao=leg
-One Piece  S01E1074	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1074&versao=dub	leg=4:1074,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1074&versao=leg
-One Piece  S01E1075	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1075&versao=dub	leg=4:1075,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1075&versao=leg
-One Piece  S01E1076	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1076&versao=dub	leg=4:1076,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1076&versao=leg
-One Piece  S01E1077	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1077&versao=dub	leg=4:1077,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1077&versao=leg
-One Piece  S01E1078	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1078&versao=dub	leg=4:1078,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1078&versao=leg
-One Piece  S01E1079	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1079&versao=dub	leg=4:1079,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1079&versao=leg
-One Piece  S01E1080	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1080&versao=dub	leg=4:1080,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1080&versao=leg
-One Piece  S01E1081	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1081&versao=dub	leg=4:1081,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1081&versao=leg
-One Piece  S01E1082	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1082&versao=dub	leg=4:1082,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1082&versao=leg
-One Piece  S01E1083	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1083&versao=dub	leg=4:1083,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1083&versao=leg
-One Piece  S01E1084	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1084&versao=dub	leg=4:1084,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1084&versao=leg
-One Piece  S01E1085	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1085&versao=dub	leg=4:1085,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1085&versao=leg
-One Piece  S01E1086	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1086&versao=dub	leg=4:1086,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1086&versao=leg
-One Piece  S01E1087	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1087&versao=dub	leg=4:1087,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1087&versao=leg
-One Piece  S01E1088	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1088&versao=dub	leg=4:1088,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1088&versao=leg
+One Piece  S01E1000	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1000&versao=dub	leg=5:1000,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1000&versao=leg
+One Piece  S01E1001	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1001&versao=dub	leg=5:1001,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1001&versao=leg
+One Piece  S01E1002	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1002&versao=dub	leg=5:1002,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1002&versao=leg
+One Piece  S01E1003	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1003&versao=dub	leg=5:1003,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1003&versao=leg
+One Piece  S01E1004	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1004&versao=dub	leg=5:1004,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1004&versao=leg
+One Piece  S01E1005	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1005&versao=dub	leg=5:1005,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1005&versao=leg
+One Piece  S01E1006	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1006&versao=dub	leg=5:1006,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1006&versao=leg
+One Piece  S01E1007	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1007&versao=dub	leg=5:1007,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1007&versao=leg
+One Piece  S01E1008	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1008&versao=dub	leg=5:1008,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1008&versao=leg
+One Piece  S01E1009	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1009&versao=dub	leg=5:1009,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1009&versao=leg
+One Piece  S01E1010	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1010&versao=dub	leg=5:1010,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1010&versao=leg
+One Piece  S01E1011	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1011&versao=dub	leg=5:1011,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1011&versao=leg
+One Piece  S01E1012	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1012&versao=dub	leg=5:1012,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1012&versao=leg
+One Piece  S01E1013	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1013&versao=dub	leg=5:1013,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1013&versao=leg
+One Piece  S01E1014	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1014&versao=dub	leg=5:1014,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1014&versao=leg
+One Piece  S01E1015	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1015&versao=dub	leg=5:1015,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1015&versao=leg
+One Piece  S01E1016	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1016&versao=dub	leg=5:1016,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1016&versao=leg
+One Piece  S01E1017	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1017&versao=dub	leg=5:1017,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1017&versao=leg
+One Piece  S01E1018	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1018&versao=dub	leg=5:1018,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1018&versao=leg
+One Piece  S01E1019	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1019&versao=dub	leg=5:1019,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1019&versao=leg
+One Piece  S01E1020	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1020&versao=dub	leg=5:1020,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1020&versao=leg
+One Piece  S01E1021	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1021&versao=dub	leg=5:1021,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1021&versao=leg
+One Piece  S01E1022	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1022&versao=dub	leg=5:1022,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1022&versao=leg
+One Piece  S01E1023	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1023&versao=dub	leg=5:1023,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1023&versao=leg
+One Piece  S01E1024	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1024&versao=dub	leg=5:1024,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1024&versao=leg
+One Piece  S01E1025	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1025&versao=dub	leg=5:1025,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1025&versao=leg
+One Piece  S01E1026	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1026&versao=dub	leg=5:1026,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1026&versao=leg
+One Piece  S01E1027	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1027&versao=dub	leg=5:1027,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1027&versao=leg
+One Piece  S01E1028	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1028&versao=dub	leg=5:1028,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1028&versao=leg
+One Piece  S01E1029	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1029&versao=dub	leg=5:1029,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1029&versao=leg
+One Piece  S01E1030	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1030&versao=dub	leg=5:1030,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1030&versao=leg
+One Piece  S01E1031	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1031&versao=dub	leg=5:1031,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1031&versao=leg
+One Piece  S01E1032	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1032&versao=dub	leg=5:1032,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1032&versao=leg
+One Piece  S01E1033	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1033&versao=dub	leg=5:1033,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1033&versao=leg
+One Piece  S01E1034	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1034&versao=dub	leg=5:1034,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1034&versao=leg
+One Piece  S01E1035	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1035&versao=dub	leg=5:1035,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1035&versao=leg
+One Piece  S01E1036	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1036&versao=dub	leg=5:1036,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1036&versao=leg
+One Piece  S01E1037	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1037&versao=dub	leg=5:1037,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1037&versao=leg
+One Piece  S01E1038	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1038&versao=dub	leg=5:1038,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1038&versao=leg
+One Piece  S01E1039	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1039&versao=dub	leg=5:1039,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1039&versao=leg
+One Piece  S01E1040	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1040&versao=dub	leg=5:1040,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1040&versao=leg
+One Piece  S01E1041	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1041&versao=dub	leg=5:1041,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1041&versao=leg
+One Piece  S01E1042	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1042&versao=dub	leg=5:1042,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1042&versao=leg
+One Piece  S01E1043	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1043&versao=dub	leg=5:1043,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1043&versao=leg
+One Piece  S01E1044	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1044&versao=dub	leg=5:1044,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1044&versao=leg
+One Piece  S01E1045	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1045&versao=dub	leg=5:1045,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1045&versao=leg
+One Piece  S01E1046	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1046&versao=dub	leg=5:1046,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1046&versao=leg
+One Piece  S01E1047	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1047&versao=dub	leg=5:1047,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1047&versao=leg
+One Piece  S01E1048	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1048&versao=dub	leg=5:1048,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1048&versao=leg
+One Piece  S01E1049	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1049&versao=dub	leg=5:1049,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1049&versao=leg
+One Piece  S01E1050	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1050&versao=dub	leg=5:1050,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1050&versao=leg
+One Piece  S01E1051	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1051&versao=dub	leg=5:1051,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1051&versao=leg
+One Piece  S01E1052	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1052&versao=dub	leg=5:1052,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1052&versao=leg
+One Piece  S01E1053	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1053&versao=dub	leg=5:1053,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1053&versao=leg
+One Piece  S01E1054	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1054&versao=dub	leg=5:1054,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1054&versao=leg
+One Piece  S01E1055	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1055&versao=dub	leg=5:1055,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1055&versao=leg
+One Piece  S01E1056	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1056&versao=dub	leg=5:1056,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1056&versao=leg
+One Piece  S01E1057	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1057&versao=dub	leg=5:1057,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1057&versao=leg
+One Piece  S01E1058	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1058&versao=dub	leg=5:1058,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1058&versao=leg
+One Piece  S01E1059	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1059&versao=dub	leg=5:1059,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1059&versao=leg
+One Piece  S01E1060	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1060&versao=dub	leg=5:1060,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1060&versao=leg
+One Piece  S01E1061	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1061&versao=dub	leg=5:1061,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1061&versao=leg
+One Piece  S01E1062	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1062&versao=dub	leg=5:1062,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1062&versao=leg
+One Piece  S01E1063	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1063&versao=dub	leg=5:1063,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1063&versao=leg
+One Piece  S01E1064	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1064&versao=dub	leg=5:1064,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1064&versao=leg
+One Piece  S01E1065	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1065&versao=dub	leg=5:1065,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1065&versao=leg
+One Piece  S01E1066	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1066&versao=dub	leg=5:1066,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1066&versao=leg
+One Piece  S01E1067	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1067&versao=dub	leg=5:1067,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1067&versao=leg
+One Piece  S01E1068	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1068&versao=dub	leg=5:1068,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1068&versao=leg
+One Piece  S01E1069	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1069&versao=dub	leg=5:1069,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1069&versao=leg
+One Piece  S01E1070	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1070&versao=dub	leg=5:1070,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1070&versao=leg
+One Piece  S01E1071	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1071&versao=dub	leg=5:1071,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1071&versao=leg
+One Piece  S01E1072	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1072&versao=dub	leg=5:1072,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1072&versao=leg
+One Piece  S01E1073	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1073&versao=dub	leg=5:1073,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1073&versao=leg
+One Piece  S01E1074	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1074&versao=dub	leg=5:1074,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1074&versao=leg
+One Piece  S01E1075	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1075&versao=dub	leg=5:1075,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1075&versao=leg
+One Piece  S01E1076	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1076&versao=dub	leg=5:1076,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1076&versao=leg
+One Piece  S01E1077	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1077&versao=dub	leg=5:1077,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1077&versao=leg
+One Piece  S01E1078	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1078&versao=dub	leg=5:1078,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1078&versao=leg
+One Piece  S01E1079	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1079&versao=dub	leg=5:1079,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1079&versao=leg
+One Piece  S01E1080	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1080&versao=dub	leg=5:1080,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1080&versao=leg
+One Piece  S01E1081	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1081&versao=dub	leg=5:1081,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1081&versao=leg
+One Piece  S01E1082	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1082&versao=dub	leg=5:1082,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1082&versao=leg
+One Piece  S01E1083	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1083&versao=dub	leg=5:1083,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1083&versao=leg
+One Piece  S01E1084	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1084&versao=dub	leg=5:1084,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1084&versao=leg
+One Piece  S01E1085	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1085&versao=dub	leg=5:1085,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1085&versao=leg
+One Piece  S01E1086	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1086&versao=dub	leg=5:1086,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1086&versao=leg
+One Piece  S01E1087	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1087&versao=dub	leg=5:1087,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1087&versao=leg
+One Piece  S01E1088	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1088&versao=dub	leg=5:1088,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1088&versao=leg
 One Piece  S01E1089	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1089&versao=dub	leg=32:1089,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1089&versao=leg
 One Piece  S01E1090	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1090&versao=dub	leg=32:1090,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1090&versao=leg
 One Piece  S01E1091	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1091&versao=dub	leg=32:1091,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1091&versao=leg
@@ -448,7 +448,7 @@ One Piece  S01E1131	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=378
 One Piece  S01E1132	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1132&versao=dub	leg=32:1132,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1132&versao=leg
 One Piece  S01E1133	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1133&versao=dub	leg=32:1133,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1133&versao=leg
 One Piece  S01E1134	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1134&versao=dub	leg=32:1134,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1134&versao=leg
-One Piece  S01E1135	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1135&versao=dub	leg=23:120819,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1135&versao=leg
+One Piece  S01E1135	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1135&versao=dub	leg=14:120819,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1135&versao=leg
 One Piece  S01E1136	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1136&versao=dub	leg=32:1136,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1136&versao=leg
 One Piece  S01E1137	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1137&versao=dub	leg=32:1137,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1137&versao=leg
 One Piece  S01E1138	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1138&versao=dub	leg=32:1138,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1138&versao=leg
@@ -469,97 +469,97 @@ One Piece  S01E1152	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=378
 One Piece  S01E1153	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1153&versao=dub	leg=32:1153,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1153&versao=leg
 One Piece  S01E1154	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1154&versao=dub	leg=32:1154,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1154&versao=leg
 One Piece  S01E1155	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1155&versao=dub	leg=32:1155,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1155&versao=leg
-One Piece  S01E1156	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1156&versao=dub	leg=23:217857,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1156&versao=leg
-One Piece  S01E1157	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1157&versao=dub	leg=23:217858,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1157&versao=leg
-One Piece  S01E1158	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1158&versao=dub	leg=23:217934,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1158&versao=leg
-One Piece  S01E1159	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1159&versao=dub	leg=23:218033,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1159&versao=leg
-One Piece  S01E1160	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1160&versao=dub	leg=23:218150,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1160&versao=leg
-One Piece  S01E1161	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1161&versao=dub	leg=23:218260,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1161&versao=leg
-One Piece  S01E1162	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1162&versao=dub	leg=23:218371,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1162&versao=leg
-One Piece  S01E1163	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1163&versao=dub	leg=23:218497,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1163&versao=leg
-One Piece  S01E1164	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1164&versao=dub	leg=23:218602,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1164&versao=leg
-One Piece  S01E1165	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1165&versao=dub	leg=23:218720,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1165&versao=leg
-One Piece  S01E1166	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1166&versao=dub	leg=23:218803,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1166&versao=leg
-One Piece  S01E1167	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1167&versao=dub	leg=23:218912,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1167&versao=leg
-One Piece  S01E1168	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1168&versao=dub	leg=23:219005,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1168&versao=leg
-One Piece  S01E1169	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1169&versao=dub	leg=23:219225,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1169&versao=leg
-One Piece  S01E1170	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1170&versao=dub	leg=23:219363,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1170&versao=leg
-One Piece  S01E1171	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1171&versao=dub	leg=23:219486,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1171&versao=leg
-One Piece  S01E1172	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1172&versao=dub	leg=23:219636,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1172&versao=leg
-One Piece  S01E1173	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1173&versao=dub	leg=23:219750,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1173&versao=leg
-One Piece  S01E1174	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1174&versao=dub	leg=23:219898,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1174&versao=leg
-One Piece  S01E1175	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1175&versao=dub	leg=23:220012,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1175&versao=leg
-One Piece  S01E1176	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1176&versao=dub	leg=23:220146,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1176&versao=leg
-One Piece  S01E1177	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1177&versao=dub	leg=23:220277,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1177&versao=leg
-One Piece  S01E1178	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1178&versao=dub	leg=23:220411,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1178&versao=leg
-One Piece  S01E1179	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1179&versao=dub	leg=23:220531,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1179&versao=leg
-One Piece  S01E1180	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1180&versao=dub	leg=23:220617,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1180&versao=leg
-One Piece  S21E1000	leg=4:1000
-One Piece  S21E1001	leg=4:1001
-One Piece  S21E1002	leg=4:1002
-One Piece  S21E1003	leg=4:1003
-One Piece  S21E1004	leg=4:1004
-One Piece  S21E1005	leg=4:1005
-One Piece  S21E1006	leg=4:1006
-One Piece  S21E1007	leg=4:1007
-One Piece  S21E1008	leg=4:1008
-One Piece  S21E1009	leg=4:1009
-One Piece  S21E1010	leg=4:1010
-One Piece  S21E1011	leg=4:1011
-One Piece  S21E1012	leg=4:1012
-One Piece  S21E1013	leg=4:1013
-One Piece  S21E1014	leg=4:1014
-One Piece  S21E1015	leg=4:1015
-One Piece  S21E1016	leg=4:1016
-One Piece  S21E1017	leg=4:1017
-One Piece  S21E1018	leg=4:1018
-One Piece  S21E1019	leg=4:1019
-One Piece  S21E1020	leg=4:1020
-One Piece  S21E1021	leg=4:1021
-One Piece  S21E1022	leg=4:1022
-One Piece  S21E1023	leg=4:1023
-One Piece  S21E1024	leg=4:1024
-One Piece  S21E1025	leg=4:1025
-One Piece  S21E1026	leg=4:1026
-One Piece  S21E1027	leg=4:1027
-One Piece  S21E1028	leg=4:1028
-One Piece  S21E1029	leg=4:1029
-One Piece  S21E1030	leg=4:1030
-One Piece  S21E1031	leg=4:1031
-One Piece  S21E1032	leg=4:1032
-One Piece  S21E1033	leg=4:1033
-One Piece  S21E1034	leg=4:1034
-One Piece  S21E1035	leg=4:1035
-One Piece  S21E1036	leg=4:1036
-One Piece  S21E1037	leg=4:1037
-One Piece  S21E1038	leg=4:1038
-One Piece  S21E1039	leg=4:1039
-One Piece  S21E1040	leg=4:1040
-One Piece  S21E1041	leg=4:1041
-One Piece  S21E1042	leg=4:1042
-One Piece  S21E1043	leg=4:1043
-One Piece  S21E1044	leg=4:1044
-One Piece  S21E1045	leg=4:1045
-One Piece  S21E1046	leg=4:1046
-One Piece  S21E1047	leg=4:1047
-One Piece  S21E1048	leg=4:1048
-One Piece  S21E1049	leg=4:1049
-One Piece  S21E1050	leg=4:1050
-One Piece  S21E1051	leg=4:1051
-One Piece  S21E1052	leg=4:1052
-One Piece  S21E1053	leg=4:1053
-One Piece  S21E1054	leg=4:1054
-One Piece  S21E1055	leg=4:1055
-One Piece  S21E1056	leg=4:1056
-One Piece  S21E1057	leg=4:1057
-One Piece  S21E1058	leg=4:1058
-One Piece  S21E1059	leg=4:1059
-One Piece  S21E1060	leg=4:1060
-One Piece  S21E1061	leg=4:1061
-One Piece  S21E1062	leg=4:1062
-One Piece  S21E1063	leg=4:1063
-One Piece  S21E1064	leg=4:1064
-One Piece  S21E1065	leg=4:1065
+One Piece  S01E1156	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1156&versao=dub	leg=14:217857,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1156&versao=leg
+One Piece  S01E1157	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1157&versao=dub	leg=14:217858,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1157&versao=leg
+One Piece  S01E1158	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1158&versao=dub	leg=14:217934,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1158&versao=leg
+One Piece  S01E1159	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1159&versao=dub	leg=14:218033,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1159&versao=leg
+One Piece  S01E1160	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1160&versao=dub	leg=14:218150,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1160&versao=leg
+One Piece  S01E1161	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1161&versao=dub	leg=14:218260,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1161&versao=leg
+One Piece  S01E1162	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1162&versao=dub	leg=14:218371,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1162&versao=leg
+One Piece  S01E1163	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1163&versao=dub	leg=14:218497,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1163&versao=leg
+One Piece  S01E1164	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1164&versao=dub	leg=14:218602,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1164&versao=leg
+One Piece  S01E1165	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1165&versao=dub	leg=14:218720,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1165&versao=leg
+One Piece  S01E1166	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1166&versao=dub	leg=14:218803,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1166&versao=leg
+One Piece  S01E1167	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1167&versao=dub	leg=14:218912,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1167&versao=leg
+One Piece  S01E1168	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1168&versao=dub	leg=14:219005,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1168&versao=leg
+One Piece  S01E1169	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1169&versao=dub	leg=14:219225,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1169&versao=leg
+One Piece  S01E1170	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1170&versao=dub	leg=14:219363,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1170&versao=leg
+One Piece  S01E1171	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1171&versao=dub	leg=14:219486,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1171&versao=leg
+One Piece  S01E1172	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1172&versao=dub	leg=14:219636,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1172&versao=leg
+One Piece  S01E1173	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1173&versao=dub	leg=14:219750,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1173&versao=leg
+One Piece  S01E1174	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1174&versao=dub	leg=14:219898,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1174&versao=leg
+One Piece  S01E1175	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1175&versao=dub	leg=14:220012,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1175&versao=leg
+One Piece  S01E1176	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1176&versao=dub	leg=14:220146,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1176&versao=leg
+One Piece  S01E1177	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1177&versao=dub	leg=14:220277,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1177&versao=leg
+One Piece  S01E1178	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1178&versao=dub	leg=14:220411,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1178&versao=leg
+One Piece  S01E1179	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1179&versao=dub	leg=14:220531,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1179&versao=leg
+One Piece  S01E1180	dub=https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1180&versao=dub	leg=14:220617,https://saimo-tv.pages.dev/api/stream?tipo=series&id=37854&s=1&e=1180&versao=leg
+One Piece  S21E1000	leg=5:1000
+One Piece  S21E1001	leg=5:1001
+One Piece  S21E1002	leg=5:1002
+One Piece  S21E1003	leg=5:1003
+One Piece  S21E1004	leg=5:1004
+One Piece  S21E1005	leg=5:1005
+One Piece  S21E1006	leg=5:1006
+One Piece  S21E1007	leg=5:1007
+One Piece  S21E1008	leg=5:1008
+One Piece  S21E1009	leg=5:1009
+One Piece  S21E1010	leg=5:1010
+One Piece  S21E1011	leg=5:1011
+One Piece  S21E1012	leg=5:1012
+One Piece  S21E1013	leg=5:1013
+One Piece  S21E1014	leg=5:1014
+One Piece  S21E1015	leg=5:1015
+One Piece  S21E1016	leg=5:1016
+One Piece  S21E1017	leg=5:1017
+One Piece  S21E1018	leg=5:1018
+One Piece  S21E1019	leg=5:1019
+One Piece  S21E1020	leg=5:1020
+One Piece  S21E1021	leg=5:1021
+One Piece  S21E1022	leg=5:1022
+One Piece  S21E1023	leg=5:1023
+One Piece  S21E1024	leg=5:1024
+One Piece  S21E1025	leg=5:1025
+One Piece  S21E1026	leg=5:1026
+One Piece  S21E1027	leg=5:1027
+One Piece  S21E1028	leg=5:1028
+One Piece  S21E1029	leg=5:1029
+One Piece  S21E1030	leg=5:1030
+One Piece  S21E1031	leg=5:1031
+One Piece  S21E1032	leg=5:1032
+One Piece  S21E1033	leg=5:1033
+One Piece  S21E1034	leg=5:1034
+One Piece  S21E1035	leg=5:1035
+One Piece  S21E1036	leg=5:1036
+One Piece  S21E1037	leg=5:1037
+One Piece  S21E1038	leg=5:1038
+One Piece  S21E1039	leg=5:1039
+One Piece  S21E1040	leg=5:1040
+One Piece  S21E1041	leg=5:1041
+One Piece  S21E1042	leg=5:1042
+One Piece  S21E1043	leg=5:1043
+One Piece  S21E1044	leg=5:1044
+One Piece  S21E1045	leg=5:1045
+One Piece  S21E1046	leg=5:1046
+One Piece  S21E1047	leg=5:1047
+One Piece  S21E1048	leg=5:1048
+One Piece  S21E1049	leg=5:1049
+One Piece  S21E1050	leg=5:1050
+One Piece  S21E1051	leg=5:1051
+One Piece  S21E1052	leg=5:1052
+One Piece  S21E1053	leg=5:1053
+One Piece  S21E1054	leg=5:1054
+One Piece  S21E1055	leg=5:1055
+One Piece  S21E1056	leg=5:1056
+One Piece  S21E1057	leg=5:1057
+One Piece  S21E1058	leg=5:1058
+One Piece  S21E1059	leg=5:1059
+One Piece  S21E1060	leg=5:1060
+One Piece  S21E1061	leg=5:1061
+One Piece  S21E1062	leg=5:1062
+One Piece  S21E1063	leg=5:1063
+One Piece  S21E1064	leg=5:1064
+One Piece  S21E1065	leg=5:1065
 One Piece: Stampede	dub=0:10574,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=568012&versao=dub	leg=0:84752,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=568012&versao=leg
 One Piece: Strong World	dub=2:1857539,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41498&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41498&versao=leg
 One Piece: The Giant Mechanical Soldier of Karakuri Castle	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=44730&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=44730&versao=leg
@@ -696,7 +696,7 @@ Orwell: 2+2=5	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1098534&ve
 OS BROTHERS DA MINHA EX	leg=0:303033
 OS CINCO TESOUROS DO GERVASIO	leg=0:302891
 os Filhos Esquecidos (2015)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=361705&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=361705&versao=leg
-os Guerreiros do Futuro	dub=2:1880894,https://embedplayer2.xyz/cdn/hls/b98ae0ff4fc26ba698d83f2bd6387767/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=39324&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=39324&versao=leg
+os Guerreiros do Futuro	dub=https://embedplayer2.xyz/cdn/hls/b98ae0ff4fc26ba698d83f2bd6387767/master.txt,2:1880894,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=39324&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=39324&versao=leg
 OS HERDEIROS DO CEO A FUGA DA ESPOSA	dub=0:303001
 OS IRMAOS QUE ME PEDIRAM PERDAO	leg=0:302705
 os Meus e os Nossos (2005)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13499&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13499&versao=leg
@@ -762,7 +762,7 @@ Outlander: Guerreiro vs Predador	dub=0:6458,https://saimo-tv.pages.dev/api/strea
 Outono em Nova York	dub=0:98905,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10641&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10641&versao=leg
 Outra Chance para o Amor	dub=0:42547,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1029330&versao=dub	leg=0:85579,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1029330&versao=leg
 OUTRA CHANCE VOLTEI PARA (2002)	dub=0:301765,0:301767
-Outra Mamãe (2026)	dub=https://mgeb.space/cache/hls/e480574fc2dedc1a394958c1002a404c.m3u8,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F12%2Fff16d86ffe81cfaa7f6e627ed1679c1b%2Fmaster.txt%3Fs%3D1%26id%3D41841%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DVN5OYL48&seg=direct,https://saimo-tv.pages.dev/api/proxy?url=http%3A%2F%2Ffenixflix.fenixhub.online%2Fr%2FALIXQJoHtdAQgH2L05zftenRaPNLaspJgov4UMdqUthxgXzMSjbvtpilrR6w5LX9dWAfUdD7Gy-NoG-CAQX5QfWcNnp_vfrhanY,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1400837&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1400837&versao=leg
+Outra Mamãe (2026)	dub=https://mgeb.space/cache/hls/e480574fc2dedc1a394958c1002a404c.m3u8,https://saimo-tv.pages.dev/api/proxy?url=http%3A%2F%2Ffenixflix.fenixhub.online%2Fr%2FALIXQJoHtdAQgH2L05zftenRaPNLaspJgov4UMdqUthxgXzMSjbvtpilrR6w5LX9dWAfUdD7Gy-NoG-CAQX5QfWcNnp_vfrhanY,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F12%2Fff16d86ffe81cfaa7f6e627ed1679c1b%2Fmaster.txt%3Fs%3D1%26id%3D41841%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DVN5OYL48&seg=direct,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1400837&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1400837&versao=leg
 Outras Versões do Amor	dub=0:42548,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=514975&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=514975&versao=leg
 Outro Amor Fora do Tempo	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1429520&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1429520&versao=leg
 Outro Amor Fora do Tempo (2025)	dub=https://embedplayer2.xyz/cdn/hls/0d0b61f79e7fa3f76a0fd944721f2dc9/master.txt,0:313324,0:313327,0:989,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1429520&versao=dub	leg=0:85569,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1429520&versao=leg

@@ -1,9 +1,11 @@
 Death Note		0	37
 Demon Slayer Kimetsu no Yaiba		0	63
 Dexter: Ressurreição		0	23
+Diários de uma Apotecária		0	80
 Dragon Ball Daima		0	20
 Dragon Ball GT		0	64
 Dragon Ball Super		0	131
 Dragon Ball Super: Beerus		0	6
 Dragon Ball Z		0	405
 Dragon Ball Z Kai		0	247
+The Daily Life of a Part Time Torturer		0	7

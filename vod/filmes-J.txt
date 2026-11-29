@@ -112,7 +112,7 @@ Jeca Contra o Capeta (1976)	dub=2:1871031,https://saimo-tv.pages.dev/api/stream?
 Jeca e Seu Filho Preto	dub=0:38380,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=144050&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=144050&versao=leg
 Jéca Tatu (1959)	dub=2:1811185,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=120753&versao=dub
 Jecão... Um Fofoqueiro no Céu (1977)	dub=0:16462,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=232474&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=232474&versao=leg
-Jeff Buckley	dub=2:1888854,0:99782,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1400381&versao=dub	leg=0:99540,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1400381&versao=leg
+Jeff Buckley	dub=0:99782,2:1888854,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1400381&versao=dub	leg=0:99540,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1400381&versao=leg
 Jenifer – Instinto Assassino (2005)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=299438&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=299438&versao=leg
 Jennifer 8 - A Próxima Vítima	dub=0:21474,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10424&versao=dub	leg=0:75752,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10424&versao=leg
 Jennifer Lopez: Halftime (2022)	dub=2:1887390,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=962192&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=962192&versao=leg

@@ -18,7 +18,7 @@ Kakegurui (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=564251&
 Kalashnikov	dub=https://embedplayer2.xyz/cdn/hls/155f9edb8af96fb01b7d9685e323168b/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=399621&versao=dub	leg=0:76226,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=399621&versao=leg
 Kali Anjo Vingador	dub=0:56533,0:4475,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1108354&versao=dub	leg=0:76237,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1108354&versao=leg
 Kalifornia Uma Viagem ao Inferno	dub=0:44766,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10909&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10909&versao=leg
-Kalinda	dub=2:1875208,0:27186,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=859468&versao=dub	leg=0:76231,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=859468&versao=leg
+Kalinda	dub=0:27186,2:1875208,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=859468&versao=dub	leg=0:76231,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=859468&versao=leg
 Kalki 2898 A.D. (Hindi) (2024)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=801688&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=801688&versao=leg
 Kally&#039;s Mashup! Um Aniversário Muito Kally! (2021)	dub=0:310658,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=788647&versao=dub
 Kally's Mashup! Um Aniversário Muito Kally!	dub=0:310658,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=788647&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=788647&versao=leg

@@ -47,7 +47,7 @@ O Ultimo Sacrifício (2025)	dub=https://embedplayer2.xyz/cdn/hls/fa67239f294be93
 O Ultimo Samurai	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=616&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=616&versao=leg
 O Ultimo Sol (2021)	dub=0:30045,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=838910&versao=dub	leg=0:84477,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=838910&versao=leg
 O Ultimo Vagao (2023)	dub=0:57779,0:30052,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1121316&versao=dub	leg=0:84478,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1121316&versao=leg
-O Unicórnio	dub=2:1824340,0:10534,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10150&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=739547&versao=dub	leg=0:84236,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10150&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=739547&versao=leg
+O Unicórnio	dub=0:10534,2:1824340,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10150&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=739547&versao=dub	leg=0:84236,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10150&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=739547&versao=leg
 O Unicórnio Assassino	dub=0:50951,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=511827&versao=dub	leg=0:84243,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=511827&versao=leg
 O Universo de Oliver	dub=0:29955,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=817951&versao=dub	leg=0:84247,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=817951&versao=leg
 O Universo - Imagens Reais de Outros Mundos (2013)	dub=0:314131,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=237277&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=237277&versao=leg
@@ -109,7 +109,7 @@ Um Acampamento do Barulho (2017)	dub=2:1863645,https://saimo-tv.pages.dev/api/st
 Um Acordo de Natal: Salvando o Starlight	dub=0:53286,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=746045&versao=dub	leg=0:93144,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=746045&versao=leg
 Um Agente Fora de Série	dub=0:7808,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=315669&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=315669&versao=leg
 Um Agente na Corda Bamba	dub=0:7810,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11707&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11707&versao=leg
-um Agente Nada Discreto	dub=2:1881985,0:20166,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=816&versao=dub	leg=0:93160,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=816&versao=leg
+um Agente Nada Discreto	dub=0:20166,2:1881985,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=816&versao=dub	leg=0:93160,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=816&versao=leg
 Um Alegre Natal (2017)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=483551&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=483551&versao=leg
 Um Álibi	dub=https://embedplayer2.xyz/cdn/hls/b91b0a11d16208d43a4660b1d9a145d2/master.txt,0:94080,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=935412&versao=dub	leg=0:94100,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=935412&versao=leg
 Um Álibi Perfeito	dub=0:46365,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=240916&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=240916&versao=leg
@@ -260,7 +260,7 @@ Um Criminoso em Fuga (2019)	dub=https://embedplayer2.xyz/cdn/hls/f56f71204faf692
 Um Crush para o Natal	dub=0:40345,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=810873&versao=dub	leg=0:93311,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=810873&versao=leg
 Um Culto das Trevas	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1096022&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1096022&versao=leg
 Um Culto das Trevas (2022)	dub=https://embedplayer2.xyz/cdn/hls/14bfec7e2c4631cd7c121ac0195370d1/master.txt,0:52388,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1096022&versao=dub	leg=0:93316,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1096022&versao=leg
-Um Desejo	dub=2:1817558,0:1219,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1522377&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=450870&versao=dub	leg=0:93323,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1522377&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=450870&versao=leg
+Um Desejo	dub=0:1219,2:1817558,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1522377&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=450870&versao=dub	leg=0:93323,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1522377&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=450870&versao=leg
 Um Destino (2012)	dub=2:1813557,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=183538&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=183538&versao=leg
 Um Detetive em Chinatown	dub=0:20235,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=505513&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=505513&versao=leg
 Um Detetive Vidente	dub=0:20236,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=55492&versao=dub	leg=0:93329,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=55492&versao=leg
@@ -371,7 +371,7 @@ Um Golpe à Italiana	dub=0:7845,https://saimo-tv.pages.dev/api/stream?tipo=movie
 Um Golpe de Rei	dub=0:46288,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=558589&versao=dub	leg=0:93484,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=558589&versao=leg
 Um Golpe Quase Perfeito	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=353576&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=353576&versao=leg
 Um Golpe Quase Perfeito (2018)	dub=0:300946,0:20284,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=353576&versao=dub	leg=0:99156,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=353576&versao=leg
-Um Grande Garoto	dub=2:1807716,0:20292,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8669&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=245&versao=dub	leg=0:96837,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8669&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=245&versao=leg
+Um Grande Garoto	dub=0:20292,2:1807716,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8669&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=245&versao=dub	leg=0:96837,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8669&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=245&versao=leg
 Um Grande Garoto (2002)	dub=https://embedplayer2.xyz/cdn/hls/771144649188b63d48a5bf85e1d4ed2e/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=245&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=245&versao=leg
 Um Grande Garoto (2008)	dub=https://embedplayer2.xyz/cdn/hls/771144649188b63d48a5bf85e1d4ed2e/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8669&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8669&versao=leg
 Um Grito de Socorro	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9759&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9759&versao=leg
@@ -381,7 +381,7 @@ Um Guarda-Florestal	dub=0:97696,0:97501,https://saimo-tv.pages.dev/api/stream?ti
 UM HERDEIRO PARA O BILIONÁRIO	dub=0:301580
 Um Heroi de Brinquedo	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9279&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9279&versao=leg
 Um Heroi de Brinquedo (1996)	dub=https://embedplayer2.xyz/cdn/hls/7d64696821588d8ee7c725da6a6c26c0/master.txt,0:20289,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9279&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9279&versao=leg
-Um Herói em Ação	dub=2:1857917,0:7833,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=825657&versao=dub	leg=0:93489,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=825657&versao=leg
+Um Herói em Ação	dub=0:7833,2:1857917,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=825657&versao=dub	leg=0:93489,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=825657&versao=leg
 Um História de Amor no Campo (2023)	dub=https://embedplayer2.xyz/cdn/hls/87ca54c3664545339e4bcb214dad6bae/master.txt,0:43181,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1215717&versao=dub	leg=0:93505,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1215717&versao=leg
 Um Homem Abandonado	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1495723&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1495723&versao=leg
 Um Homem Abandonado (2025)	dub=https://embedplayer2.xyz/cdn/hls/593ba2a6d1b93bd36379a042c6a36625/master.txt,0:32514,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1495723&versao=dub	leg=0:93500,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1495723&versao=leg
@@ -694,7 +694,7 @@ Um Sonho em Pedaços (2021)	dub=https://embedplayer2.xyz/cdn/hls/d648e6a4418476d
 Um Sonho Possivel	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22881&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22881&versao=leg
 Um Sonho Possivel (2009)	dub=https://embedplayer2.xyz/cdn/hls/88d368120e62dbf77b2f7534b8e5b1c9/master.txt,0:32685,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22881&versao=dub	leg=0:301275,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22881&versao=leg
 Um Sonho Sem Limites	dub=0:32700,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=577&versao=dub	leg=0:94016,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=577&versao=leg
-Um Sopro Musical	dub=2:2069197,0:253721,0:254849,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1068036&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1068036&versao=leg
+Um Sopro Musical	dub=0:253721,0:254849,2:2069197,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1068036&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1068036&versao=leg
 Um Sósia Inusitado	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1151423&versao=dub	leg=0:94005,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1151423&versao=leg
 Um Stalker Apaixonado	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1013482&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1013482&versao=leg
 Um Stalker Apaixonado (2025)	dub=https://embedplayer2.xyz/cdn/hls/132bd5214f49a522ad6788252965eda7/master.txt,0:253666,0:254845,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1013482&versao=dub	leg=0:253385,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1013482&versao=leg
@@ -930,7 +930,7 @@ Uma Linda Vida	dub=0:59136,0:32828,https://saimo-tv.pages.dev/api/stream?tipo=mo
 Uma Livraria em Paris	dub=0:32837,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=654344&versao=dub	leg=0:94427,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=654344&versao=leg
 Uma Loira de Verdade	dub=0:253292,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=29825&versao=dub	leg=0:253310,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=29825&versao=leg
 Uma Loira Em Apuros (1994)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24405&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24405&versao=leg
-Uma Loja Muito Louca	dub=2:1887620,0:20590,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13531&versao=dub	leg=0:94442,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13531&versao=leg
+Uma Loja Muito Louca	dub=0:20590,2:1887620,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13531&versao=dub	leg=0:94442,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13531&versao=leg
 Uma Longa Jornada	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=228205&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=228205&versao=leg
 Uma Longa Jornada (2015)	dub=https://embedplayer2.xyz/cdn/hls/032e514834287a16d71c27ff3aa90757/master.txt,0:32848,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=228205&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=228205&versao=leg
 Uma Longa Queda (2014)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=141043&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=141043&versao=leg
@@ -1027,7 +1027,7 @@ Uma Nova Tocaia	dub=0:53705,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=
 Uma Nuvem no Ceu	dub=0:52516
 Uma Obsessão Desconhecida	dub=0:59140,0:36670,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=901385&versao=dub	leg=0:94606,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=901385&versao=leg
 Uma Onda no Ar	dub=0:32892,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70748&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70748&versao=leg
-Uma Paixão	dub=2:1875466,0:43287,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=248934&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11036&versao=dub	leg=0:94617,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=248934&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11036&versao=leg
+Uma Paixão	dub=0:43287,2:1875466,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=248934&versao=dub,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11036&versao=dub	leg=0:94617,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=248934&versao=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11036&versao=leg
 Uma Paixão Ardente (2022)	dub=https://embedplayer2.xyz/cdn/hls/7f1e734fc9f9d709860cfd04fe5486d3/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1006973&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1006973&versao=leg
 Uma Paixão em Seoul	dub=0:20666,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=478274&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=478274&versao=leg
 Uma Paixão Escondida	dub=2:1810360,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=690846&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=690846&versao=leg

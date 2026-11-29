@@ -48,7 +48,7 @@ A Batida Perfeita (2020)	dub=2:1888642,https://saimo-tv.pages.dev/api/stream?tip
 A Beautiful Day In The Neighborhood	dub=https://embedplayer2.xyz/cdn/hls/578ede3a611d792bc704617dc451b5c3/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=501907&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/578ede3a611d792bc704617dc451b5c3/master.txt,0:60168,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=501907&versao=leg
 A Bela Adormecida (1959)	dub=https://embedplayer2.xyz/cdn/hls/fc5186f24243a678684b9a185e7cde7b/master.txt,0:37244,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10882&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10882&versao=leg
 A Bela Adormecida - No Reino da Magia (2014)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=272119&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=272119&versao=leg
-A Bela e a Fera	dub=2:1855719,0:33357,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10020&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10020&versao=leg
+A Bela e a Fera	dub=0:33357,2:1855719,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10020&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10020&versao=leg
 A Bela e a Fera (1991)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10020&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10020&versao=leg
 A Bela e a Fera (2017)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=321612&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=321612&versao=leg
 A Bela e a Fera: O Natal Encantado	dub=2:1857600,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13313&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13313&versao=leg
@@ -84,7 +84,7 @@ A Bruxa dos Mortos: Baghead	dub=0:53919,0:46645,https://saimo-tv.pages.dev/api/s
 A BRUXA LIBERTADA	dub=0:301503
 A Bruxa - Parte 1: A Subversão	dub=0:35385,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=530254&versao=dub	leg=0:60201,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=530254&versao=leg
 A Bruxa - Parte 2: A Colisão	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615173&versao=dub	leg=2:1883480,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615173&versao=leg
-A Bruxinha	dub=2:1856014,0:97910,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9259&versao=dub	leg=0:97937,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9259&versao=leg
+A Bruxinha	dub=0:97910,2:1856014,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9259&versao=dub	leg=0:97937,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9259&versao=leg
 A Bruxinha 2 - O Segredo Das Corujas Azuis	dub=0:97905,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40975&versao=dub	leg=0:97931,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40975&versao=leg
 A Bruxinha 2 - O Segredo Das Corujas Azuis (2004)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40975&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40975&versao=leg
 A Bruxinha e o Dragão	dub=0:33374,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=30144&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=30144&versao=leg
@@ -141,7 +141,7 @@ Back to Black	dub=0:54796,0:24125,https://saimo-tv.pages.dev/api/stream?tipo=mov
 Back to the Beginning	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=369662&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=369662&versao=leg
 Backbeat - Os Cinco Rapazes de Liverpool	dub=0:250818,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12635&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12635&versao=leg
 Backrooms: Um Não-Lugar	dub=0:309060,0:309055,0:309056,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1083381&versao=dub	leg=0:309048,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1083381&versao=leg
-Backrooms: Um Não-Lugar (2026)	dub=https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F12%2F628a5609738c5431003e28cd9b913a62%2Fmaster.txt%3Fs%3D1%26id%3D39391%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DGJ9KA01D&seg=direct,https://saimo-tv.pages.dev/api/proxy?url=http%3A%2F%2Ffenixflix.fenixhub.online%2Fr%2FfpAOkQvG_p31nLuIAypCwvAq0LHS-VG00sU2-LgTVRNHY4jezW1kow7P2DEUKxBHq6hR8fMSqrxGZlDYcTdBogjP-4kMVZTMOr4,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1083381&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1083381&versao=leg
+Backrooms: Um Não-Lugar (2026)	dub=https://saimo-tv.pages.dev/api/proxy?url=http%3A%2F%2Ffenixflix.fenixhub.online%2Fr%2FfpAOkQvG_p31nLuIAypCwvAq0LHS-VG00sU2-LgTVRNHY4jezW1kow7P2DEUKxBHq6hR8fMSqrxGZlDYcTdBogjP-4kMVZTMOr4,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F12%2F628a5609738c5431003e28cd9b913a62%2Fmaster.txt%3Fs%3D1%26id%3D39391%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DGJ9KA01D&seg=direct,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1083381&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1083381&versao=leg
 Bacurau	dub=0:24134,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=446159&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=446159&versao=leg
 Bacurau on the Map (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=681616&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=681616&versao=leg
 Bad Ass 3: Dois Durões em Bayou	dub=0:2311,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=309887&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=309887&versao=leg
@@ -502,7 +502,7 @@ Belfast	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=777270&versao=du
 Belfast (2021)	dub=https://embedplayer2.xyz/cdn/hls/4fd6691fc1f71edbe9173f57ad688425/master.txt,0:24215,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=777270&versao=dub	leg=0:66026,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=777270&versao=leg
 Believer	dub=0:310016,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=807172&versao=dub	leg=0:310025,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=807172&versao=leg
 Believer 2	dub=0:312528,0:21197,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=958263&versao=dub	leg=0:66006,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=958263&versao=leg
-Belinda	dub=2:1855529,0:24218,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=994751&versao=dub	leg=0:66011,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=994751&versao=leg
+Belinda	dub=0:24218,2:1855529,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=994751&versao=dub	leg=0:66011,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=994751&versao=leg
 Bellatrix	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=614595&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=614595&versao=leg
 Belle	dub=0:8939,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1130863&versao=dub	leg=0:66016,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1130863&versao=leg
 Belle e Sebástian: A Aventura Continua (2015)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=334304&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=334304&versao=leg
@@ -543,7 +543,7 @@ Ben 10 e Mutante Rex: Heróis Unidos (2011)	dub=2:1822274,https://saimo-tv.pages
 Ben 10: Extinção Alien X (2021)	dub=2:2068389,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=882878&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=882878&versao=leg
 Ben 10: Invasão Alienígena	dub=0:2421,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25642&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25642&versao=leg
 Ben Collins: Stunt Driver	dub=0:255422,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=364832&versao=dub	leg=0:255445,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=364832&versao=leg
-Ben-Hur	dub=2:1876005,0:2415,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665&versao=leg
+Ben-Hur	dub=0:2415,2:1876005,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665&versao=leg
 Ben-Hur (1959)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665&versao=leg
 Ben Is Back Legendado	leg=0:66061
 BENCAO DE CINCO MAE FORTE PAI DESCONHECIDO	leg=0:302423,0:302426
@@ -585,7 +585,7 @@ Best Sellers	dub=0:13522,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=669
 Best Sellers: A Última Turnê	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=669659&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=669659&versao=leg
 Betânia	dub=https://embedplayer2.xyz/cdn/hls/0c9a3092e64d7e41666a82cf4fa9b3da/master.txt,0:37792,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1217804&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1217804&versao=leg
 Betão Ronca Ferro (1970)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=224967&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=224967&versao=leg
-Beth Cooper	dub=2:1818153,0:13539,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19840&versao=dub	leg=0:66134,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19840&versao=leg
+Beth Cooper	dub=0:13539,2:1818153,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19840&versao=dub	leg=0:66134,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19840&versao=leg
 Bethany	dub=0:47975,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=444109&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=444109&versao=leg
 Bethany - A Amiga Imaginária (2017)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=444109&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=444109&versao=leg
 Betibú	dub=0:2437,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=262492&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=262492&versao=leg
@@ -611,7 +611,7 @@ Big Bad	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45186&versao=dub
 Big Bad (2016)	dub=0:35586,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=392050&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=392050&versao=leg
 Big Bang	dub=0:8372,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=278154&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=278154&versao=leg
 Big Bang (2022)	dub=0:24251,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=998938&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=998938&versao=leg
-Big Dreams	dub=2:1886762,0:8973,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850818&versao=dub	leg=0:66239,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850818&versao=leg
+Big Dreams	dub=0:8973,2:1886762,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850818&versao=dub	leg=0:66239,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850818&versao=leg
 Big Família	dub=2:1863827,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=56049&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=56049&versao=leg
 Big Filho 2	dub=0:8976,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=702525&versao=dub	leg=0:66149,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=702525&versao=leg
 Big Gold Brick	dub=0:13528,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=624798&versao=dub	leg=0:66194,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=624798&versao=leg
@@ -906,11 +906,11 @@ Boys State	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=653723&versao
 BR 716	dub=0:301297,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=414175&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=414175&versao=leg
 Braço De Ouro	dub=0:15388,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=609181&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=609181&versao=leg
 Braddock 2 O Início da Missão	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12764&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12764&versao=leg
-Braddock 2: O Início da Missão	dub=http://corruptx.org:80/movie/3llohwk4g9/kwf099q30o/2453489.avi,0:2524,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12764&versao=dub	leg=0:308357,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12764&versao=leg
+Braddock 2: O Início da Missão	dub=0:2524,http://corruptx.org:80/movie/3llohwk4g9/kwf099q30o/2453489.avi,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12764&versao=dub	leg=0:308357,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12764&versao=leg
 Braddock 3 O Resgate	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27352&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27352&versao=leg
-Braddock 3: O Resgate	dub=http://corruptx.org:80/movie/3llohwk4g9/kwf099q30o/2455327.avi,0:2528,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27352&versao=dub	leg=0:308359,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27352&versao=leg
+Braddock 3: O Resgate	dub=0:2528,http://corruptx.org:80/movie/3llohwk4g9/kwf099q30o/2455327.avi,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27352&versao=dub	leg=0:308359,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27352&versao=leg
 Braddock O Super Comando	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15379&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15379&versao=leg
-Braddock: O Super Comando	dub=http://corruptx.org:80/movie/3llohwk4g9/kwf099q30o/2454213.avi,0:2532,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15379&versao=dub	leg=0:308358,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15379&versao=leg
+Braddock: O Super Comando	dub=0:2532,http://corruptx.org:80/movie/3llohwk4g9/kwf099q30o/2454213.avi,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15379&versao=dub	leg=0:308358,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15379&versao=leg
 Brahms: Boneco do Mal II	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555974&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555974&versao=leg
 Brahms: Boneco do Mal II (2020)	dub=https://embedplayer2.xyz/cdn/hls/b5a83eef4bd5653dddbca77b00fe08b8/master.txt,0:55003,0:48018,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555974&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555974&versao=leg
 Brahms The Boy II	dub=https://embedplayer2.xyz/cdn/hls/b5a83eef4bd5653dddbca77b00fe08b8/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555974&versao=dub	leg=0:66572,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555974&versao=leg
@@ -955,7 +955,7 @@ Breakthrough Legendado	leg=0:66619
 Breakup Season	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1248779&versao=dub	leg=0:66630,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1248779&versao=leg
 Breeder	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=718135&versao=dub	leg=2:1872823,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=718135&versao=leg
 Brené Brown: The Call to Courage (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=596204&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=596204&versao=leg
-Bressan	dub=2:2053462,0:250640,0:254713,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=698942&versao=dub	leg=0:250629,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=698942&versao=leg
+Bressan	dub=0:250640,0:254713,2:2053462,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=698942&versao=dub	leg=0:250629,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=698942&versao=leg
 Breve Miragem de Sol (2020)	dub=https://embedplayer2.xyz/cdn/hls/5b891eb8cac861752d6477d68a4d4769/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=627077&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=627077&versao=leg
 Brexit	dub=0:24370,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=536176&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=536176&versao=leg
 Brexit: The Uncivil War Legendado	leg=0:66624

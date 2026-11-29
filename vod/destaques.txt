@@ -1,12 +1,14 @@
 capa: https://image.tmdb.org/t/p/w342
 fila	Em Alta
+f	Na Zona Cinzenta (2026)	N	2026	/h1eUeDH35Tdvsfu7Ouefa7CPwLa.jpg
 f	Obsessão	O		/wUc6IDf5ChjM1UyQye21qFBeJY0.jpg
 f	A Odisseia	O		/muMwJAiMtReEHLKpKMWt2rMkYF7.jpg
+f	Três Horas Para Viver (2026)	T	2026	/vzb3bKOFtciIVSEIsLOZH4uJfxN.jpg
+f	Da Magia à Sedução: Feitiço de Amor (2026)	D	2026	/6xb6fv7MluhncJkNU6VtUWCBz3S.jpg
 f	Razão e Sensibilidade	R		/orYPEKHsB734AFFINcCbjT57Ifa.jpg
 f	Razão e Sensibilidade (2026)	R	2026	/kuSSXcjitZy1LLGGoB9XqLBPCYl.jpg
-f	Sacrifício (2016)	S	2016	/gMXvBWlDqJZ0Gow7KAc96fChrzD.jpg
-f	Sacrifício (2026)	S	2026	/gMXvBWlDqJZ0Gow7KAc96fChrzD.jpg
 f	Breeder	B		/kUBdezb7neVwRH0PBYbZVllvNfV.jpg
+f	Na Zona Cinzenta	N		/h1eUeDH35Tdvsfu7Ouefa7CPwLa.jpg
 f	Obsessao	O		/wUc6IDf5ChjM1UyQye21qFBeJY0.jpg
 fila	Lançamentos 2026
 f	Maldicao da Mumia (2026)	M	2026	/fI6XBw8k5CWNwxLEYZwpjA89TPg.jpg
@@ -37,27 +39,27 @@ fila	Séries em Destaque
 s	Os Simpsons	S		/1jGPgDDcmg3Xgs3WO8sfYfbnFoA.jpg
 s	JoJo's Bizarre Adventure	J		/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg
 s	South Park	S		/ojwZ7dO7CUVUjbUDW81XaBjqy6h.jpg
+s	Ranma1/2	R		/2xhhNHGVeNzUSqHU8etqTsu30Fg.jpg
+s	A Nobreza do Amor	N		/eKWeDBBVlFTeBjCJKr9Dc7A1OGz.jpg
+s	Miraculous: As Aventuras de Ladybug	M		/24wf3O8SJeUSJJvDowQR5FDgHGO.jpg
 s	Quem Ama Cuida	Q		/p97unAJ9n9gpNrICCwEKuZdrb1t.jpg
-s	O Rastreador	R		/xvtWn3DfjiN6fBfOZmpJYfFNufr.jpg
-s	Origem	O		/eK9ZDIq7gPFRJ0GGaWvgrXLZgXX.jpg
+s	Diários de uma Apotecária	D		/t8fC3K3XnwE6Iso6b1bi5Fdo93n.jpg
+s	Stranger Things	S		/twfKp60THrcOIep9sjHODOOfO8d.jpg
+s	You and I Are Polar Opposites	Y		/lLjcMT7fwuO5fgswb2drlbFwoTJ.jpg
+s	Blue Box	B		/shXf4cTKUbMpx5AVBKi4V0dMwY3.jpg
 s	The Chosen: Os Escolhidos	C		/9lL4etMuaZnqlSzkf0zEm3gbvlR.jpg
+s	Origem	O		/eK9ZDIq7gPFRJ0GGaWvgrXLZgXX.jpg
+s	Cyberpunk: Mercenários	C		/nWvAY8yHE873adMws83XqBPf7W2.jpg
 s	Tulsa King	T		/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg
 s	Yellowjackets	Y		/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg
-s	A Casa do Dragão	C		/oKJDm4QCKbp6mR4FnxXrFlPJP8Y.jpg
+s	Lupin	L		/sOUWRai0215iUSMackrZx3Y1j05.jpg
 s	Scrubs	S		/76dabsXy5SpOXDm7a5m8zdprD8Q.jpg
 s	Dexter: Ressurreição	D		/wnQ99OpwyVUxRZbfeqhNE1aab6h.jpg
-s	Lupin	L		/sOUWRai0215iUSMackrZx3Y1j05.jpg
-s	Overgeared	O		/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg
-s	O Senhor dos Anéis: Os Anéis de Poder	S		/b5pl6GmQmTCHmZKEBhXPN0gmoAq.jpg
-s	Percy Jackson e os Olimpianos	P		/4sLiVmCiRiX9abW4niJyNZx15bK.jpg
 s	Parede de Gelo	P		/d03KBIFklbUjz3aHP77dqo9iagN.jpg
-s	Rivais	R		/7WfpVftZuo9eSGcPdXEYhnMERRf.jpg
-s	Avatar: Os Sete Refúgios	A		/l8qbsNAr1CZK2tZ60l5lrJdT5mW.jpg
 s	Marshals: Uma História de Yellowstone	M		/kqzWUZKQYomcJhXA5mDcaZFTWiG.jpg
-s	A Imperatriz	I		/7TAbbWAbuqz66a8jYR5BajHDKlf.jpg
-s	CIA	C		/8XbgWv137Umc8resTDeWh9ff7Y0.jpg
-s	Aprendendo a Licao	A		/oXjXhXUzwlRevYcFapt1Q2R9WRF.jpg
-s	O Segredo de Widow's Bay	S		/hazWZ75ml5Er3MQsFetIzoeWs99.jpg
+s	Outlander: Blood of My Blood	O		/1pGBdq4ssO2p5H2WFMlADH6pwZ6.jpg
+s	Terra da Máfia	T		/jM7bH9b9QT22PtkTyHzxbXx4lDI.jpg
+s	Overgeared	O		/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg
 fila	Ação
 f	Supergirl (2026)	S	2026	/lzth7xKSu8Sr9Bys6xo1ajqwgiO.jpg
 f	Jack Ryan de Tom Clancy: Guerra Fantasma (2026)	J	2026	/bPue4NKPiGNrIbZFeOsZfnovFAM.jpg

@@ -1,3 +1,4 @@
-Lanternas		0	5
+A Leste do Éden		0	7
+Lanternas		0	8
 LEGO ONE PIECE: A Série		0	2
-Lupin		0	17
+Lupin		0	25

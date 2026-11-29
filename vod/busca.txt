@@ -4160,6 +4160,7 @@ The Burnt Orange Heresy	f	B
 The Butcher (2009)	f	B	2009
 Black Clover	s	B	
 Bleach	s	B	
+Blue Box	s	B	
 Boruto: Naruto Next Generations	s	B	
 A Cabana	f	C	
 A Cabana da Morte	f	C	
@@ -6616,11 +6617,12 @@ The Curse of La Llorona Legendado	f	C
 The Curse of the Necklace	f	C	
 The Cursed	f	C	
 The Cycle (2026)	f	C	2026
-A Casa do Dragão	s	C	
+Campus Drivers	s	C	
 Carrie, a Estranha	s	C	
 Casadas e Cacadoras	s	C	
 Chainsaw Man	s	C	
 CIA	s	C	
+Cyberpunk: Mercenários	s	C	
 O Cavaleiro dos Sete Reinos	s	C	
 The Chosen: Os Escolhidos	s	C	
 A Dália Negra (2006)	f	D	2006
@@ -8283,12 +8285,14 @@ The Dutchman	f	D
 Death Note	s	D	
 Demon Slayer Kimetsu no Yaiba	s	D	
 Dexter: Ressurreição	s	D	
+Diários de uma Apotecária	s	D	
 Dragon Ball Daima	s	D	
 Dragon Ball GT	s	D	
 Dragon Ball Super	s	D	
 Dragon Ball Super: Beerus	s	D	
 Dragon Ball Z	s	D	
 Dragon Ball Z Kai	s	D	
+The Daily Life of a Part Time Torturer	s	D	
 A Edição do Nordeste (2023)	f	E	2023
 A Elefanta do Mágico	f	E	
 A Empregada	f	E	
@@ -13109,7 +13113,8 @@ The Invisible Man	f	I
 The Invite (2021)	f	I	2021
 The Island (2023)	f	I	2023
 The Isolate Thief	f	I	
-A Imperatriz	s	I	
+A Imperatriz Se Casou Novamente	s	I	
+O Instituto	s	I	
 A Janela Secreta	f	J	
 A Jangada	f	J	
 A Jangada (2020)	f	J	2020
@@ -14888,6 +14893,7 @@ The Loud House: O Filme	f	L
 The Loud House: Um Natal Muito Loud	f	L	
 The Loud House: Uma Verdadeira Família Assombrada	f	L	
 The Loud House: Uma Verdadeira Família Assombrada (2023)	f	L	2023
+A Leste do Éden	s	L	
 Lanternas	s	L	
 LEGO ONE PIECE: A Série	s	L	
 Lupin	s	L	
@@ -17313,7 +17319,9 @@ The Munsters	f	M
 The Mustang (2019)	f	M	2019
 The Mustang Legendado	f	M	
 The Mustangs	f	M	
+A Mentira Perfeita	s	M	
 Marshals: Uma História de Yellowstone	s	M	
+Miraculous: As Aventuras de Ladybug	s	M	
 Monstro: A História de Lizzie Borden	s	M	
 Mugyutto! Black Clover	s	M	
 A Namorada do Meu Irmão	f	N	
@@ -18290,6 +18298,7 @@ The Night Clerk	f	N
 The Night They Knocked	f	N	
 The Nightingale Legendado	f	N	
 The Non-Actor	f	N	
+A Nobreza do Amor	s	N	
 Naruto	s	N	
 Naruto Shippuden	s	N	
 Neagley: Detetive Particular	s	N	
@@ -22503,10 +22512,8 @@ The Royal Hotel	f	R
 The Royal Hotel (2023)	f	R	2023
 The Rule of Jenny Pen	f	R	
 The Runaways - Garotas do Rock	f	R	
-O Rastreador	s	R	
-R.J. Decker: Investigador Privado	s	R	
 Rancho Dutton	s	R	
-Rivais	s	R	
+Ranma1/2	s	R	
 A Sabiá Sabiazinha	f	S	
 A Sacada	f	S	
 A Sacrifice (2024)	f	S	2024
@@ -24549,7 +24556,7 @@ Solo Leveling	s	S
 South Park	s	S	
 Spider-Noir	s	S	
 SPY x FAMILY	s	S	
-Stick	s	S	
+Stranger Things	s	S	
 Super Dragon Ball Heroes	s	S	
 Sweetpea	s	S	
 A Tabacaria (2018)	f	T	2018
@@ -27079,6 +27086,7 @@ Utopia Distopia	f	U
 Utopia Muda	f	U	
 Utopia Tropical	f	U	
 Uýra - A Retomada da Floresta	f	U	
+Um Trabalho do Inferno	s	U	
 A Vastidão da Noite	f	V	
 A Velha Com a Faca	f	V	
 A Venezuela em Solo Brasileiro	f	V	
@@ -28008,6 +28016,7 @@ Vulcao Whakaari: Resgate na Nova Zelandia (2022)	f	V	2022
 Vulcões: A Tragédia de Katia e Maurice Krafft	f	V	
 Vulcões e Tubarões: Havaí	f	V	
 Verdade Oculta	s	V	
+VisionQuest	s	V	
 A Wedding for Belle (2025)	f	W	2025
 A Weekend to Forget	f	W	
 As We Speak: Rap Music on Trial (2024)	f	W	2024
@@ -28277,6 +28286,7 @@ Yummy	f	Y
 Yuri Marçal: Ledo Engano	f	Y	
 Yves Saint Laurent	f	Y	
 Yellowjackets	s	Y	
+You and I Are Polar Opposites	s	Y	
 O Zelador	f	Z	
 O Zelador (2018)	f	Z	2018
 O Zelador Animal	f	Z	
