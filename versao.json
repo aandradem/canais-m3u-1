@@ -1,14 +1,14 @@
 {
-  "tag": "v4.1.8",
-  "versao": "4.1.8",
-  "codigo": 40108,
+  "tag": "v4.1.9",
+  "versao": "4.1.9",
+  "codigo": 40109,
   "data": "2026-11-29",
-  "notas": "TV & Filmes v4.1.8: Priorização automática e obrigatória de servidores HD, UHD e 4K no topo da lista (Fonte 1); estabilidade reforçada para iniciar sempre pelo link de maior qualidade; mensagem precisa na tela diferenciando reconexão de troca de servidor.",
+  "notas": "TV & Filmes v4.1.9: Aumento significativo do cache e buffer de vídeo (6s para início, até 3min de pré-carregamento e 160MB de memória) para eliminar travamentos; canais oficiais alinhados aos servidores estáveis do Saimo e preservação integral dos canais da lista com seus servidores.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4040575,
-      "sha256": "68471a0c7a8dceacbb3c04131012c3302e205adb81c610c5349ace6b903e587f"
+      "bytes": 4040568,
+      "sha256": "59f545727ddfd5db4bc4b5592b91a7e726ec820317150926e95f8ba53bbb4433"
     }
   }
 }
