@@ -1,11 +1,594 @@
-Death Note		0	37
-Demon Slayer Kimetsu no Yaiba		0	63
-Dexter: Ressurreição		0	23
-Diários de uma Apotecária		0	80
-Dragon Ball Daima		0	20
-Dragon Ball GT		0	64
-Dragon Ball Super		0	131
-Dragon Ball Super: Beerus		0	6
-Dragon Ball Z		0	405
-Dragon Ball Z Kai		0	247
-The Daily Life of a Part Time Torturer		0	7
+D C Reino E Império		0	12
+D.B. Cooper: Desaparecimento no Ar		0	8
+D.P Dog Day		0	24
+D.P.A. - Detetives do Prédio Azul		0	952
+D1AR10S		0	58
+D4DJ		0	26
+DAN DA DAN	2024	0	72
+DARK MACHINE THE ANIMATION		0	12
+DARLING in the FRANXX	2018	0	48
+DAVE		0	40
+DC Super Hero Girls		0	156
+DC's Legends Of Tomorrow	2016	0	109
+DEMON LORD	2099	0	12
+DH Divisao de Homicidios		0	46
+DI Ray		0	4
+DMZ		0	8
+DNA DO CRIME	2023	0	16
+DOC – Uma Nova Vida	2020	0	48
+DON'T TOY WITH ME, MISS NAGATORO		0	48
+DORA		0	350
+DOTA Dragon’s Blood		0	24
+DOTA: Dragon's Blood	2021	0	24
+DRUCK		0	10
+DTF St. Louis	2026	0	7
+Da Cor do Pecado		0	370
+Da Decoração ao Makeover		0	24
+Da Ponte pra Lá	2024	0	7
+Da Terra à Lua		0	24
+Da Vinci Demons	2013	0	28
+Da Vinci's Demons	2013	0	28
+Da África aos EUA: Uma Jornada Gastronômica		0	4
+Dad is a Hero Mom is a Spirit Im a Reincarnator		0	2
+Dadivas de Campanella		0	13
+Dads		0	18
+Daemons do Reino das Sombras	2026	0	24
+Daha 17		0	4
+Dahab Ghali		0	24
+Dahlia in Bloom Crafting a Fresh Start with Magical Tools		0	14
+Dahmer: Um Canibal Americano	2022	0	18
+Daily Lives of High School Boys		0	38
+Daisy Jones & the Six		0	10
+Dalgliesh		0	8
+Dali and the Cocky Prince		0	32
+Dallas		0	444
+Damages		0	118
+Damas da TV		0	46
+Dame x Prince Anime Caravan	2018	0	12
+Damien		0	20
+Damnation		0	20
+DanMachi: É Errado Tentar Pegar Garotas em uma Masmorra?	2015	0	74
+Danca no Gelo Rumo ao Ouro		0	6
+Dance 100		0	12
+Dance Brothers		0	20
+Dance Dance Dance		0	159
+Dance Dance Danseur		0	22
+Dance with Devils		0	24
+Danchigai		0	2
+Dancin' Days		0	174
+Dando um Tempo com Bert Kreischer		0	10
+Dang!	2026	0	8
+Danger & Eggs	2017	0	13
+Dani Who?		0	20
+Dani-se		0	40
+Daniel Tigre		0	130
+Daniel, o Caçador de Magia	2022	0	20
+Danny Phantom	2004	0	55
+Dara-san of the Reiwa Era	2026	0	14
+Darby and Joan		0	9
+Dare To Love		0	16
+Dark	2017	0	26
+Dark Moon The Blood Altar		0	24
+Dark Winds	2022	0	34
+Darkwing Duck	1991	0	104
+Darmaduman		0	9
+Darwin's Game		0	22
+Das Boot - O Barco Inferno No Mar		0	52
+Das cinzas ao Trono		0	48
+Dash & Lily		0	16
+Date A Live		0	81
+Dated and Related		0	20
+Dating Naked UK		0	40
+David Blaine Magia Inesperada		0	12
+Dawson's Creek		0	256
+Day One	2024	0	6
+Day of the Dead		0	20
+Daybreak		0	20
+Days with My Stepsister		0	2
+De Ator a Cantor		0	16
+De Belfast ao Paraíso	2026	0	8
+De Bilionário a Presidiário		0	3
+De Brutas, Nada		0	19
+De Caipira a Mestre Espadachim	2025	0	24
+De Casa Nova		0	150
+De Casa Nova Oficina do Ben		0	18
+De Casa Nova: Cidade Renovada		0	12
+De Criança Para Criança		0	68
+De Ferias com Travis Japan		0	18
+De Ferias com o Ex Brasil - A Treta nao Tira Ferias		0	42
+De Ferias com o Ex VIPS		0	54
+De Férias Com O Ex Brasil		0	80
+De Férias com o Ex Caribe	2022	0	51
+De Férias com o Ex Diretoria	2024	0	26
+De Férias com o Ex: A Ressaca	2023	0	5
+De Férias com o Ex: América Latina		0	116
+De Férias com o Ex: EUA		0	154
+De Férias com o Ex: UK		0	54
+De Geracao Em Geracao		0	37
+De La Calle		0	16
+De Polo a Polo com Will Smith		0	14
+De Quem Estamos Fugindo?		0	14
+De Rainha do Veganismo a Foragida		0	2
+De Repente Humana		0	24
+Delicious Party Pretty Cure		0	45
+Doce Reencarnação		0	12
+De Repente Pais		1	208
+De Volta Aos Anos 70		1	400
+De Volta Aos Rafters		1	6
+De Volta a Grande Festa		1	8
+De Volta ao Mundo Amish		1	108
+De Volta aos 15	2022	1	18
+De Volta para o Jogo		1	16
+De Volta pra Pista		1	26
+De Volta à Terra		1	16
+De Volta às Raízes	2023	1	16
+De volta para você		1	6
+Dead Account		1	24
+Dead Like Me A Morte Lhe Cai Bem		1	58
+Dead Lucky		1	4
+Dead Mount Death Play		1	33
+Dead Pixels		1	6
+Dead Still		1	6
+Dead of Summer		1	26
+Deadbeat		1	46
+Deadhouse Dark		1	6
+Deadloch	2023	1	8
+Deadly Class		1	20
+Deadwater Fell		1	4
+Deadwind		1	56
+Deadwood	2004	1	36
+Dealing with Mikadono Sisters Is a Breeze		1	11
+Dear Doctor		1	10
+Dear Hyeri		1	12
+Dear Killer Nannies Criado por Assassinos		1	16
+Dear My Secretary		1	16
+Death & Robots	2019	1	45
+Death Inc.		1	52
+Death Note	2006	1	74
+Death Note Dublado		1	37
+Death of the Pastor's Wife		1	6
+Debaixo da Ponte		1	16
+Debris		1	26
+Decameron		1	16
+Deceit		1	8
+Decifrando seu Sorriso		1	34
+Decodificando Desastres		1	4
+Decoração Vintage com Lara Spencer		1	24
+Deep In		1	11
+Deep Revenge		1	41
+Deep Water		1	6
+Deepa e Anoop		1	36
+Deer Squad		1	78
+Defensores da Luz Maskman		1	9
+Defiance		1	76
+Deha: Entre o Bem e o Mal		1	193
+Deixa Ela Entrar		1	20
+Deixa Rolar		1	82
+Deixando Neverland		1	4
+Deixe a vida seguir seu curso - Gelsin Hayat		1	33
+Deixe me Apresenta la		1	80
+Dele & Dela	2026	1	6
+Dele e Dela		1	12
+Delegacia de Mulheres		1	34
+Delegado		1	4
+Delete		1	16
+Delicias da Miss Brown		1	116
+Delicious		1	10
+Delightfully Deceitful		1	32
+Delirio		1	16
+Deltora Quest		1	130
+Delusional Monthly Magazine		1	12
+Demolidor	2015	1	39
+Demolidor: Renascido	2025	1	17
+Demon Slayer Kimetsu no Yaiba	2019	1	126
+Den som dræber		1	8
+Denki Gai no Honya san		1	24
+Dennis, o Pimentinha		1	89
+Dente-de-Leão	2026	1	7
+Dentro do Círculo		1	16
+Departamento de Conspirações	2021	1	26
+Departure: A Investigação	2019	1	24
+Depende de nós - Darısı Başımıza		1	5
+Depois Daquele Ano	2026	1	8
+Depois da Cabana	2023	1	6
+Depois da Chuva		1	12
+Depois da Festa		1	36
+Depois de Chernobyl		1	8
+Depois do Acidente	2024	1	10
+Depois do Adeus		1	16
+Depois do Julgamento		1	12
+Depois do Terremoto		1	4
+Dept Q	2025	1	9
+Deputy: O Novo Xerife		1	26
+Der Pass	2019	1	38
+Derek		1	13
+Derretendo Pouco a Pouco		1	32
+Derry Girls		1	14
+Des		1	3
+Desafio Selvagem 100 Dias no Alasca		1	16
+Desafio Sob Fogo America Latina		1	32
+Desafio dos Cookies de Escoteiras		1	2
+Desafio dos Corretores		1	12
+Desafio em Dose Dupla		1	18
+Desafio em Dose Dupla Brasil		1	12
+Desafio em Dose Dupla Mexico		1	12
+Desafio em Dose Dupla: Colômbia		1	24
+Desafios Culinários Julia Child		1	6
+Desajustados		1	22
+Desalma		1	40
+Desaparecida	2026	1	6
+Desaparecidas Caca ao Assassino de Long Island		1	6
+Desaparecido para Sempre		1	10
+Desaparecidos	2018	1	160
+Desaparecimento na Noruega		1	10
+Desapegue Se For Capaz		1	40
+Desastre Total Storm Area 51		1	4
+Descendentes do Sol		1	38
+Descendentes: Mundo de Vilões		1	14
+Descobrindo a Europa		1	50
+Descobrindo o Egito		1	4
+Desculpas Pelo Incômodo		1	24
+Desejo Ardente		1	16
+Desejo Fatal	2023	1	35
+Desejo Obsessivo		1	8
+Desejo Sombrio		2	66
+Desejo de Vingança		2	16
+Desejos S.A.	2024	2	6
+Desejos SA	2024	2	6
+Desenhos Biblicos		2	36
+Deserto Selvagem	2023	2	8
+Desgraça ao seu Dispor	2021	2	16
+Design Fora da Curva com Lil Jon		2	22
+Designated Survivor		2	106
+Designers do Brasil		2	40
+Designers, Só Que Não!		2	30
+Designing Women		2	39
+Desjuntados		2	14
+Deslocados: A Série		2	16
+Deslumbrada	2024	2	4
+Deslumbrante		2	30
+Desmascarado		2	24
+Desmascarando um Monstro: Aileen Wuornos		2	6
+Desnatural		2	10
+Desobedientes	2025	2	8
+Desordem Pública	2025	2	6
+Desordenado - Darmaduman		2	9
+Despachos de Outro Lugar		2	20
+Despedaçado	2017	2	6
+Despedida de Casado		2	8
+Despedida de Solteiro		2	413
+Desperate Housewives		2	360
+Despercebida		2	24
+Despertar Mortal		2	2
+Desplugados		2	30
+Desprazer em te Conhecer		2	32
+Desserviço ao Consumidor		2	8
+Destiladores		2	413
+Destiladores - Mestre Destilador		2	88
+Destiladores: Clássicos Americanos		2	10
+Destilando Amor		2	340
+Destino - Saygı		2	8
+Destino - Yazgı		2	74
+Destino Cruzado - Çarpışma		2	24
+Destino Final Palm Glade		2	98
+Destino Paranormal Top 10		2	16
+Destino Paranormal: Chamados do Lar		2	8
+Destino e Salvacao		2	40
+Destino: La Templanza		2	10
+Destinos Inesperados		2	12
+Destinos dos Amaldiçoados com Zak Bagans	2024	2	8
+Destrancados: Um Experimento na Prisão	2024	2	8
+Desvelar Vento de Jade		2	31
+Desvendando Segredos da Bíblia com Albert Lin		2	4
+Desvendando o Passado		2	16
+Desvendando os Oceanos com Jeremy Wade		2	36
+Desventuras de Amor em Paris		2	12
+Desventuras em Série	2017	2	25
+Detective Conan		2	2
+Detective Forst	2024	2	6
+Detectives in Trouble		2	16
+Detetive Alex Cross	2024	2	16
+Detetive Americano com Joe Kenda		2	94
+Detetive Belascoaran		2	6
+Detetive Conan: Hanzawa, o Culpado		2	12
+Detetive Forst	2024	2	6
+Detetive da Mesa de Jantar		2	24
+Detox		2	12
+Deu a Louca no Tempo		2	10
+Deus Me Adicionou		2	84
+Deus Salve o Rei		2	348
+Deusa dos Golpes		2	6
+Deuses Americanos	2017	2	26
+Deuses Egipcios		2	6
+Devil May Cry	2025	2	32
+Devil Survivor 2 The Animation		2	26
+Devil in Disguise: John Wayne Gacy	2025	2	8
+Devils		2	36
+Devils&#039; Crest		2	4
+Devious Maids		2	2
+Devolva-me a Vida		2	60
+Devs		2	16
+Dexter	2006	2	96
+Dexter: New Blood		2	20
+Dexter: Pecado Original	2024	2	10
+Dexter: Ressurreição	2025	2	23
+Dexter: Sangue Novo		2	20
+Dez Anos Amando em Silencio		2	24
+Dia Zero	2025	2	6
+Diablero		2	28
+Diablo Guardián		2	10
+Diabolik Lovers		2	24
+Diamantes Brutos		2	16
+Diamond no Ace	2013	2	140
+Diario de Um Confinado		2	12
+Diario de um Jovem Medico		2	14
+Diarra de Detroit		2	32
+Dias Melhores		2	20
+Dias Perfeitos		2	16
+Dias de Golfe		2	32
+Dickinson		2	60
+Dicky e Dawn		2	164
+Die Hart		2	10
+Dies Irae		2	34
+Dietland		2	10
+Digimon	1999	2	356
+Digimon Adventure		2	108
+Digimon Adventure: 20 Shuunen Memorial Story		2	99
+Digimon Beatbreak	2025	2	91
+Digimon Data Squad	2006	2	96
+Digimon Digital Monsters	1999	2	356
+Digimon Frontier	2002	2	92
+Digimon Savers	2006	2	96
+Digimon Tamers	2001	2	102
+Digimon Xros Wars		2	108
+Digimon Zero Two	1999	2	356
+Digman!		2	16
+Dignidade		3	16
+Dignity		3	7
+Dilema		3	20
+Dimension 404		3	6
+Dinamite o Bionicao		3	16
+Dinastia		3	216
+Dinastia A Familia Murdoch		3	8
+Dinastia de Jade	2022	3	27
+Dinastias		3	10
+Dinheiro Fácil: A Série		3	24
+Dinheiro Sujo		3	8
+Dinheiro Sujo e Amor		3	218
+Dinheiro Sujo e Amor - Kara Para Ask		3	218
+Dino Girl Gauko		3	78
+Dino Ranch		3	156
+Dino the Dinosaur		3	38
+Dinoarmaduras	2025	3	13
+Dinossauro Rei		3	158
+Dinoster: Os Heróis Quânticos		3	26
+Dinotopia A Terra dos Dinossauros		3	6
+Diogo Na Cozinha		3	36
+Direito de Amar		3	346
+Direto pro Inferno		3	18
+Dirk Gently's Holistic Detective Agency		3	36
+Dirty John: O Golpe do Amor		3	32
+Dirty Talk A Era Dourada Dos Talk Shows		3	4
+Disclaimer	2024	3	7
+Disjointed		3	40
+Disney Entre Laços		3	34
+Disney Gallery / Star Wars: The Mandalorian		3	8
+Disney Jovens Construtores		3	16
+Disney Junior Ariel		3	60
+Disney Junior Ariel, A Pequena Sereia: As Canções da Caverna de Cristal	2025	3	10
+Disney Twisted Wonderland A Serie		3	16
+Disparue		3	8
+Disque Amiga para Matar		3	50
+Disque Prazer		3	12
+Dissociacao		3	16
+Distanciamento Social		3	16
+Distrito Selvagem		3	40
+Diva a Deriva		3	24
+Dive Club		3	24
+Diversao Animal		3	4
+Divida de Vida - Can Borcu		3	28
+Divina Christina		3	8
+Divisão Palermo		3	28
+Divorce		3	48
+Divorciados		3	50
+Dix pour cent		3	18
+Diz-Me Quem Sou		3	9
+Diário De Uma Futura Presidente		3	20
+Diário das Fadas	2023	3	28
+Diário de Horrores		3	46
+Diário de Pilar		3	52
+Diário de um Gigolô		3	20
+Diário de uma Garota que Coleciona Foras		3	7
+Diários de Andy Warhol		3	12
+Diários de Armário: Descendentes		3	20
+Diários de Armário: Zombies		3	10
+Diários de Guerra		3	10
+Diários de Quarto: Lentes Que Revelam		3	12
+Diários de um Robô-Assassino	2025	3	10
+Diários de um Vampiro	2009	3	171
+Diários de uma Apotecária	2023	3	84
+Do Alto Do Seu Conhecimento		3	16
+Do Amor e de Luta		3	8
+Do Caos ao Sonho com a Família Holmes		3	42
+Do Dia Para a Noite	2024	3	16
+Do Esboço à Realidade		3	12
+Do Escandalo a Paixao		3	12
+Do Jeito Delas		3	20
+Do Nada Gravida		3	24
+Do Pelo ao Cabelo Autoestima por um Fio		3	12
+Do Que Riem?		3	14
+Do Rio ao Mar		3	2
+Do Velho Ao Novo		3	149
+Do Velho ao Novo O Hotel		3	12
+Do You Love Your Mom and Her TwoHit MultiTarget Attacks		3	2
+Do reparo ao par		3	21
+Doc		3	124
+Doc Investigacao		3	38
+Doce Engano		3	32
+Doce Mistério	2023	3	8
+Doce Veneno - Genecin Ucunda		3	82
+Doce Veneno - No Fim da Noite - Gecenin Ucunda - Poison Ivy		3	26
+Doce Vingança		3	41
+Doces Magnólias	2020	3	50
+Docinho		3	12
+Doctor Foster		3	10
+Doctor John		3	16
+Doctor Odyssey	2024	3	18
+Doctor Prisoner		3	32
+Doctor Who	2024	3	175
+Doctor Who	2024	3	175
+Doctor Who	2005	3	175
+Doctor X: A Máfia do Jaleco Branco		3	24
+Doenças Misteriosas		3	16
+Dog Days		3	26
+Dog the Bounty Hunter		3	3
+Dogeza de Tanondemita	2020	3	2
+Dois Homens e Meio	2003	3	261
+Dois Irmaos		3	20
+Dois Tempos		3	16
+Dois Verões		3	12
+Dois em Cena: Encontro de Gerações		3	10
+Dokidoki! Precure		3	49
+Dollar		3	30
+Dollface		3	30
+Dolly Parton - Tocando o Coração		3	8
+Dolunay		3	162
+Dom		4	21
+Dom Pixote		4	114
+Dom de Iludir		4	10
+Domenica Montero		4	100
+Domenica Montero - Domenica Montero		4	100
+Domestic Girlfriend		4	2
+Domina	2021	4	18
+Dominando Manhattan	2024	4	8
+Dominion		4	42
+Dominion and Devotion		4	24
+Don't F**k with Cats: Uma Caçada Online		4	3
+Don't Look Deeper		4	14
+Dona Beija		4	156
+Dona Beja		4	80
+Dona Xepa		4	91
+Dona das Finanças		4	7
+Dona de Mim		4	437
+Dongjae Entre o Bem e o Mal		4	20
+Donzelas Intankaveis		4	13
+Doogie Kamealoha: Doutora Precoce		4	40
+Doona!		4	9
+Dope	2025	4	8
+Dope Girls		4	12
+Dopesick		4	16
+Dor		4	8
+Dor de Cabeca - Problema - Trouble Maker - Bas Belasi		4	13
+Dora a Aventureira		4	350
+Dora e Seus Amigos Na Cidade		4	40
+Dorei-ku The Animation		4	24
+Dorohedoro	2020	4	47
+Dororo	2019	4	48
+Dossiê Chapecó: O Jogo por Trás da Tragédia		4	4
+Dot		4	104
+Double Cross		4	7
+Double Helix		4	13
+Doubt		4	13
+Doug	1991	4	90
+Doug O Robo Curioso		4	52
+Dough: O Ganha-Pão		4	16
+Douluo Continent		4	80
+Doutor Advogado		4	32
+Doutor Castor		4	8
+Doutor Clímax	2024	4	8
+Doutor Shin		4	2
+Doutor a Beira do Amor		4	24
+Doutor da Vila		4	28
+Doutora Brinquedos		4	272
+Downton Abbey		4	114
+Doze	2019	4	18
+Doze Anos Para Sempre	2019	4	25
+Doze Jurados	2019	4	18
+Dr Brain		4	12
+Dr Now Diarios de Peso		4	20
+Dr. Death	2021	4	27
+Dr. Death The Undoctored Story		4	8
+Dr. Delirium e os Experimentos em Edgewood		4	1
+Dr. House	2004	4	177
+Dr. Romântico		4	53
+Dr. Stone	2019	4	188
+Dra Cathy		4	16
+Dra Colon A Rainha dos Estalos		4	6
+Dra Emma: Uma Questão de Pele		4	73
+Dra Joya Dermatologista Animal		4	16
+Dra K: Animais Exóticos		4	128
+Dra Mercy Alem da Pele		4	12
+Dra. Cha	2023	4	16
+Dra. Sandra Lee: A Rainha dos Cravos		4	158
+Drag Race Brasil		4	24
+Drag Race Espanha		4	32
+Drag Race Mexico		4	24
+Dragoes de Wonderhatch	2023	4	16
+Dragon Age: Absolvição	2022	4	12
+Dragon Ball	1986	4	558
+Dragon Ball Clássico		4	306
+Dragon Ball Daima	2024	4	40
+Dragon Ball GT	1996	4	128
+Dragon Ball Super	2015	4	375
+Dragon Ball Super: Beerus	2026	4	9
+Dragon Ball Z	1989	4	558
+Dragon Ball Z Kai	2009	4	312
+Dragon Drive		4	76
+Dragon Striker	2026	4	11
+Dragon's Dogma		4	14
+Dragonar Academy		4	2
+Dragons of Wonderhatch	2023	4	16
+Dragões Equipe de Resgate ‑ Heróis do Céu		4	24
+Dragões: A Série	2012	4	40
+Dragões: Corrida até o Limite		4	156
+Dragões: Os Nove Reinos	2021	4	52
+Drake & Josh	2004	4	60
+Drake e Josh / Drake & Josh	2004	4	13
+Drama Total: A Vingança da Ilha		4	16
+Draw This, Then Die!	2026	4	13
+Dreamland		4	12
+Dreamland (2026)		4	12
+Drink Masters		4	20
+Drinques Pelo Mundo		4	94
+Drogas: Oferta e Demanda		4	12
+Drop Dead Diva Sob Medida		4	78
+Drug Store in Another World The Slow Life of a Cheat Pharmacist		4	24
+Drunk History A Historia Bebada		4	16
+Drácula		4	10
+Du, Dudu e Edu	1999	4	90
+Duang com Você		4	12
+Duas Caras		4	420
+Duas Covas		4	6
+Duas Mulheres Duas Vidas		4	510
+Duas Semanas		4	16
+Duas Sonatas		4	24
+Dubai Ostentacao Milionarios Indianos		4	14
+Dubai Ostentação		4	25
+Dublin Murders		4	16
+Duck Dodgers	2003	4	55
+DuckTales: Os Caçadores de Aventuras	1987	4	127
+DuckTales: Os Caçadores de Aventuras	1987	5	127
+DuckTales: Os Caçadores de Aventuras	2017	5	127
+Dude, o Cãopanheiro		5	8
+Duelo Xiaolin		5	28
+Duelo de Restaurantes: Irvine vs. Taffer		5	6
+Dummy		5	10
+Duna	2024	5	6
+Duna: A Profecia	2024	5	6
+Duncanville	2020	5	39
+Dungeon Meshi	2024	5	48
+Dupla Identidade		5	26
+Dupla Magnifica - Muhtesem Ikili		5	12
+Dupla do Barulho		5	400
+Dupla do Barulho ao Resgate		5	41
+Duran		5	56
+Durarara!!		5	52
+Durians Affair		5	16
+Duster	2025	5	8
+Duvida		5	20
+DÓ, RÉ & MI		5	16
+Dá Cá		5	182
+Dúvida Razoável: Uma História de Dois Sequestros		5	20
+da Marvel		5	66
+de Ricky Gervais	2026	5	6
+dr4g0n	2024	5	8

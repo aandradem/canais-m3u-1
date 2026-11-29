@@ -1,87 +1,47 @@
-base: 0 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
-base: 1 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/
-base: 2 http://aponteiecair.lat:80/movie/65689527/29278256/
-base: 3 http://64.31.23.207:80/series/96795792/50165825/
-base: 4 https://nsrv.classotaku.app/file/classgg/750/
-base: 5 https://nsrv.classotaku.app/file/classgg/2722/
-base: 6 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
-base: 7 https://nsrv.classotaku.app/file/classgg/1169/
-base: 8 https://nsrv.classotaku.app/file/classgg/2772/
-base: 9 https://nsrv.classotaku.app/file/classgg/3079/
-base: 10 https://nsrv.classotaku.app/file/classgg/2720/
-base: 11 https://nsrv.classotaku.app/file/classgg/1165/
-base: 12 https://nsrv.classotaku.app/file/classgg/6805/
-base: 13 https://nsrv.classotaku.app/file/classgg/1171/
-base: 14 https://nsrv.classotaku.app/file/classtaku/00_lanc/
-base: 15 https://nsrv.classotaku.app/file/classgg/1170/
-base: 16 https://nsrv.classotaku.app/file/classgg/1173/
-base: 17 https://nsrv.classotaku.app/file/classgg/2719/
-base: 18 https://nsrv.classotaku.app/file/classgg/1162/
-base: 19 https://nsrv.classotaku.app/file/classgg/1172/
-base: 20 https://nsrv.classotaku.app/file/classgg/2183/
-base: 21 https://nsrv.classotaku.app/file/classgg/291/
-base: 22 https://nsrv.classotaku.app/file/classgg/1166/
-base: 23 https://nsrv.classotaku.app/file/classgg/6843/
-base: 24 https://nsrv.classotaku.app/file/classgg/2868/
-base: 25 https://nsrv.classotaku.app/file/classgg/2184/
-base: 26 https://nsrv.classotaku.app/file/classgg/1160/
-base: 27 https://nsrv.classotaku.app/file/classgg/2867/
-base: 28 https://nsrv.classotaku.app/file/classgg/6974/
-base: 29 https://nsrv.classotaku.app/file/classgg/1164/
-base: 30 https://nsrv.classotaku.app/file/classgg/2764/
-base: 31 https://nsrv.classotaku.app/file/classgg/1163/
-base: 32 https://nsrv.classotaku.app/file/classgg/2723/
-base: 33 https://nsrv.classotaku.app/file/classgg/4240/
-base: 34 https://nsrv.classotaku.app/file/classgg/6918/
-base: 35 https://nsrv.classotaku.app/file/classgg/2758/
-base: 36 https://nsrv.classotaku.app/file/classgg/2767/
-base: 37 https://nsrv.classotaku.app/file/classgg/6920/
-base: 38 https://nsrv.classotaku.app/file/classgg/6862/
-base: 39 https://nsrv.classotaku.app/file/classgg/1157/
-base: 40 https://nsrv.classotaku.app/file/classgg/7010/
-base: 41 https://nsrv.classotaku.app/file/classgg/7006/
-base: 42 https://nsrv.classotaku.app/file/classgg/1167/
-base: 43 https://nsrv.classotaku.app/file/classgg/4241/
-base: 44 https://nsrv.classotaku.app/file/classgg/2834/
-base: 45 https://nsrv.classotaku.app/file/classgg/2835/
-base: 46 https://nsrv.classotaku.app/file/classgg/2836/
-base: 47 https://nsrv.classotaku.app/file/classgg/2837/
-base: 48 https://nsrv.classotaku.app/file/classgg/2864/
-base: 49 https://nsrv.classotaku.app/file/classgg/2804/
-base: 50 https://nsrv.classotaku.app/file/classgg/2805/
-base: 51 https://nsrv.classotaku.app/file/classgg/2839/
-base: 52 https://nsrv.classotaku.app/file/classgg/2841/
-base: 53 https://nsrv.classotaku.app/file/classgg/2762/
-base: 54 https://nsrv.classotaku.app/file/classgg/2766/
-base: 55 https://nsrv.classotaku.app/file/classgg/1843/
-base: 56 https://nsrv.classotaku.app/file/classgg/2865/
-base: 57 https://nsrv.classotaku.app/file/classgg/2840/
-base: 58 https://nsrv.classotaku.app/file/classgg/2842/
-base: 59 https://nsrv.classotaku.app/file/classgg/2522/
-#	739	0	0
-A	2173	3	0
-B	1245	4	0
-C	2455	8	0
-D	1657	11	0
-E	1437	1	0
-F	1104	1	0
-G	814	0	0
-H	797	1	0
-I	665	2	0
-J	602	2	0
-K	220	0	0
-L	954	4	0
-M	2422	5	0
-N	974	4	0
-O	798	5	0
-P	1884	2	0
-Q	397	1	0
-R	1123	2	0
-S	2034	11	0
-T	1277	2	0
-U	1248	1	0
-V	928	2	0
-W	182	0	0
-X	41	0	0
-Y	45	2	0
-Z	110	0	0
+base: 0 http://desativado.invalid/up.kiwi/movie/351921603109/34939156/
+base: 1 http://desativado.invalid/up.kiwi/series/351921603109/34939156/
+base: 2 http://tjtor8411.com:80/movie/Osiel123/Felicidade321/
+base: 3 http://tjtor8411.com:80/series/Osiel123/Felicidade321/
+base: 4 http://desativado.invalid/hubby.cx/movie/Pdsrv-vods/726216683528qroqv/
+base: 5 http://desativado.invalid/hubby.cx/series/Pdsrv-vods/726216683528qroqv/
+base: 6 http://proxy.nr3.xyz:80/movie/daniellytvc/danielly2396/
+base: 7 http://proxy.nr3.xyz:80/series/daniellytvc/danielly2396/
+base: 8 http://tvonhdbr.com:80/movie/493754/NqCxf1/
+base: 9 http://tvonhdbr.com:80/series/493754/NqCxf1/
+base: 10 http://corruptx.org:80/movie/3llohwk4g9/kwf099q30o/
+base: 11 http://corruptx.org:80/series/3llohwk4g9/kwf099q30o/
+base: 12 http://vaiagora.vip:80/movie/5q8VUj/5BeUd8/
+base: 13 http://vaiagora.vip:80/series/5q8VUj/5BeUd8/
+base: 14 http://vivlar.me:80/movie/497238/KK8Kdy/
+base: 15 http://vivlar.me:80/series/497238/KK8Kdy/
+base: 16 http://corruptx.org:80/movie/hfp5ejnrey/zq0u3kzads/
+base: 17 http://corruptx.org:80/series/hfp5ejnrey/zq0u3kzads/
+base: 18 https://nixplay.lat/movie/saimo-vods/221097/
+base: 19 https://nixplay.lat/series/saimo-vods/221097/
+#	395	126	0
+A	4575	1504	0
+B	1026	524	0
+C	1916	806	0
+D	1405	594	0
+E	1180	378	0
+F	793	328	0
+G	553	303	0
+H	557	315	0
+I	517	265	0
+J	517	177	0
+K	232	190	0
+L	754	362	0
+M	1854	844	0
+N	837	306	0
+O	3962	1031	0
+P	1399	527	0
+Q	306	106	0
+R	808	381	0
+S	1676	876	0
+T	1535	883	0
+U	1203	219	0
+V	621	237	0
+W	169	131	0
+X	40	14	0
+Y	42	80	0
+Z	104	38	0

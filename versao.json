@@ -1,14 +1,14 @@
 {
-  "tag": "v4.1.9",
-  "versao": "4.1.9",
-  "codigo": 40109,
+  "tag": "v4.2.0",
+  "versao": "4.2.0",
+  "codigo": 40200,
   "data": "2026-11-29",
-  "notas": "TV & Filmes v4.1.9: Aumento significativo do cache e buffer de vídeo (6s para início, até 3min de pré-carregamento e 160MB de memória) para eliminar travamentos; canais oficiais alinhados aos servidores estáveis do Saimo e preservação integral dos canais da lista com seus servidores.",
+  "notas": "TV & Filmes v4.2.0: Restauração da estabilidade de reprodução da v4.1.4/Saimo v3.5.2 (fim dos travamentos em canais e filmes), guia EPG leve pré-compilado (95 KB), liberação imediata de memória RAM ao abrir filmes e sincronização do catálogo VOD com CDN oficial NixPlay em 1º lugar.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4040568,
-      "sha256": "59f545727ddfd5db4bc4b5592b91a7e726ec820317150926e95f8ba53bbb4433"
+      "bytes": 4039284,
+      "sha256": "aed98cc68a4183c8126be770ee8fdc71f8a0522f7f52ac68c281983f44fd032d"
     }
   }
 }

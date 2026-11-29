@@ -148,7 +148,81 @@ def compactar_url(url: str, mapa_bases: dict[str, int]) -> str:
     return url
 
 
+def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
+    """Sincroniza o catálogo VOD oficial fatiado de https://filmes-saimo.pages.dev/ (com CDN nixplay.lat em 1º lugar)."""
+    base_url = "https://filmes-saimo.pages.dev/"
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+
+    def _fetch(fname: str) -> bytes:
+        url = base_url + urllib.parse.quote(fname)
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return r.read()
+
+    try:
+        indice_bytes = _fetch("indice.txt")
+        indice_txt = indice_bytes.decode("utf-8", errors="ignore")
+        if "base:" not in indice_txt:
+            return False
+    except Exception as e:
+        print(f"Aviso ao consultar {base_url}indice.txt: {e}")
+        return False
+
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "indice.txt"), "wb") as f:
+        f.write(indice_bytes)
+
+    arquivos_base = ["destaques.txt", "fichas.txt", "busca.txt"]
+    series_indices = []
+    for line in indice_txt.splitlines():
+        line = line.strip()
+        if not line or line.startswith("base:"):
+            continue
+        parts = line.split("\t")
+        if len(parts) >= 3:
+            letra = parts[0]
+            if int(parts[1]) > 0:
+                arquivos_base.append(f"filmes-{letra}.txt")
+            if int(parts[2]) > 0:
+                series_indices.append(f"series-{letra}.txt")
+
+    def _baixar_salvar(fname: str) -> bool:
+        try:
+            dados = _fetch(fname)
+            with open(os.path.join(out_dir, fname), "wb") as f:
+                f.write(dados)
+            return True
+        except Exception:
+            return False
+
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        list(pool.map(_baixar_salvar, arquivos_base + series_indices))
+
+    pedacos_series = []
+    for s_idx in series_indices:
+        caminho_s = os.path.join(out_dir, s_idx)
+        if not os.path.exists(caminho_s):
+            continue
+        letra = s_idx.split("-")[1].split(".")[0]
+        chunks = set()
+        with open(caminho_s, "r", encoding="utf-8", errors="ignore") as f:
+            for l in f:
+                cols = l.rstrip("\r\n").split("\t")
+                if len(cols) >= 3 and cols[2].isdigit():
+                    chunks.add(int(cols[2]))
+        for c in sorted(chunks):
+            pedacos_series.append(f"series-{letra}-{c}.txt")
+
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        list(pool.map(_baixar_salvar, pedacos_series))
+
+    print(f"Catálogo VOD oficial sincronizado com sucesso ({1 + len(arquivos_base) + len(series_indices) + len(pedacos_series)} arquivos).")
+    return True
+
+
 def gerar_vod_fatiado(m3u_path: str = VOD_M3U, out_dir: str = VOD_DIR, testar_velocidade: bool = True):
+    if sincronizar_vod_oficial(out_dir):
+        return
     if not os.path.exists(m3u_path):
         print(f"Aviso: {m3u_path} não encontrado; pulando geração VOD fatiado.")
         return

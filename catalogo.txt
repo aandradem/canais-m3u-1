@@ -143,13 +143,13 @@ fonte: https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://grupoa.satlabscloud.com.br/GLOBO_RIO/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 qualidade: HD
-fonte: https://net11.sattvgo.com.br/GLOBO_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/98c87ea4902bddbfb4bb0a1463494967/error.txt
 qualidade: HD · 1280x720
 fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globorj/index.m3u8
 qualidade: FHD
 referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+fonte: https://net11.sattvgo.com.br/GLOBO_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: Globo RS
 categoria: TV Aberta
@@ -186,11 +186,11 @@ agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, lik
 canal: Record DF
 categoria: TV Aberta
 logo: https://1.embedcanaisdetv.com/images/record.png
-fonte: https://net11.sattvgo.com.br/RECORD_DF/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recorddf/index.m3u8
 qualidade: FHD
 referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+fonte: https://net11.sattvgo.com.br/RECORD_DF/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: Record
 categoria: TV Aberta
@@ -4323,13 +4323,13 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hbo2.png
 fonte: https://live.lixe.net/hls/g2/HBO%202%20UHD%20TV/index.m3u8
 qualidade: HD
-fonte: https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/1d5cf33563a059b25768c3c11a3fc865/error.txt
 qualidade: HD · 1280x720
 fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo2/index.m3u8
 qualidade: FHD
 referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+fonte: https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: HBO Family
 categoria: Filmes e Séries
@@ -4363,13 +4363,13 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hboplus.png
 fonte: https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8
 qualidade: HD
-fonte: https://grupoa.satlabscloud.com.br/HBO_PLUS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/4a96f06f03f892cfee5c6b1b9fc171dd/error.txt
 qualidade: HD · 1280x720
 fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hboplus/index.m3u8
 qualidade: FHD
 referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+fonte: https://grupoa.satlabscloud.com.br/HBO_PLUS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: HBO Pop
 categoria: Filmes e Séries
@@ -4391,11 +4391,11 @@ fonte: https://grupoa.satlabscloud.com.br/HBO_SIGNATURE/index.m3u8?token=WdS7zWq
 qualidade: HD
 fonte: https://eitvplay.appmembers.com.br/event91/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
-fonte: https://net11.sattvgo.com.br/HBO_SIGNATURE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbosignature/index.m3u8
 qualidade: FHD
 referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+fonte: https://net11.sattvgo.com.br/HBO_SIGNATURE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: HBO Xtreme
 categoria: Filmes e Séries
@@ -4414,13 +4414,13 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/tnt.png
 fonte: https://grupoa.satlabscloud.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 qualidade: HD
-fonte: https://net11.sattvgo.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/1bd64a03523a13739e81abf074e30eb7/error.txt
 qualidade: HD · 1280x720
 fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tnt/index.m3u8
 qualidade: FHD
 referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+fonte: https://net11.sattvgo.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: TNT Séries
 categoria: Filmes e Séries
@@ -4533,7 +4533,7 @@ referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: Paramount + 4
-categoria: Filmes e Séries
+categoria: Variedades
 logo: https://vipcanais.net/images/paramountplus.png
 fonte: https://live.lixe.net/hls/g1/Paramount%2B%204%20TV/index.m3u8
 qualidade: HD
@@ -4808,13 +4808,13 @@ categoria: Filmes e Séries
 logo: http://4t75eg.cloud/static/logos/canais/hbo2.png
 fonte: https://live.lixe.net/hls/g2/HBO%202%20UHD%20TV/index.m3u8
 qualidade: HD
-fonte: https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/1d5cf33563a059b25768c3c11a3fc865/error.txt
 qualidade: HD · 1280x720
 fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo2/index.m3u8
 qualidade: FHD
 referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+fonte: https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: Max 1 FHD
 categoria: Filmes e Séries
@@ -5630,18 +5630,30 @@ fonte: https://live.lixe.net/hls/g8/Amazon%20Prime%20Video%20TV/index.m3u8
 qualidade: HD
 fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/e742bae5e218ccfac46ca9c73371a226/error.txt
 qualidade: HD · 1280x720
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amazonprimevideo/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: Amazon Prime Video 02
 categoria: Esportes
 logo: https://pub.itheone.org/epg-logos/2026-10-20-v2/amazon-prime-video-2.png
 fonte: https://live.lixe.net/hls/g2/Amazon%20Prime%20Video%202%20TV/index.m3u8
 qualidade: HD
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amazonprimevideo02/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: Amazon Prime Video 03
 categoria: Esportes
 logo: https://pub.itheone.org/epg-logos/2026-10-20-v2/amazon-prime-video-3.png
 fonte: https://live.lixe.net/hls/g8/Amazon%20Prime%20Video%203%20TV/index.m3u8
 qualidade: HD
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amazonprimevideo03/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: Canal GOAT
 categoria: Esportes
@@ -6806,7 +6818,7 @@ fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/318084.ts
 agente: Mozilla/5.0
 
 canal: Combate
-categoria: PPV
+categoria: Esportes
 logo: https://img.faz-o-eli.online/combate.png
 fonte: https://live.lixe.net/hls/g7/COMBATE%20HD%20TV/index.m3u8
 qualidade: HD
@@ -12669,9 +12681,9 @@ agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/135499.ts
 agente: Mozilla/5.0
 
-canal: [24H] Pica Pau
+canal: 24H Pica Pau
 categoria: 24 Horas
-logo: http://24horas.cc:80/images/f79bcb884e527ee6b4fec8e12ffab733.jpg
+logo: https://img.faz-o-eli.online/24h.png
 fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/719483174af707586faf052ab9334402/error.txt
 qualidade: HD · 1280x720
 
@@ -18028,7 +18040,7 @@ qualidade: SD
 agente: Mozilla/5.0
 
 canal: Canção Nova
-categoria: Religiosos
+categoria: TV Aberta
 logo: https://img.faz-o-eli.online/cancaonova.png
 fonte: https://live.lixe.net/hls/g8/Cancao%20Nova%20TV/index.m3u8
 qualidade: HD
@@ -18038,7 +18050,7 @@ referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: TV Aparecida
-categoria: Religiosos
+categoria: TV Aberta
 logo: https://mondrian.claro.com.br/channels/inverse/tv-aparecida.png
 fonte: https://live.lixe.net/hls/g3/TV%20Aparecida%20HD%20TV/index.m3u8
 qualidade: HD
@@ -18050,7 +18062,7 @@ referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: Rede Vida
-categoria: Religiosos
+categoria: TV Aberta
 logo: https://img.faz-o-eli.online/redevida.png
 fonte: http://186.219.52.187/rede_vida/index.m3u8
 qualidade: SD · 720x576
@@ -18062,7 +18074,7 @@ referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: TV Pai Eterno
-categoria: Religiosos
+categoria: Variedades
 logo: https://img.faz-o-eli.online/tvpaieterno.png
 fonte: https://live.lixe.net/hls/g5/TV%20Pai%20Eterno%20TV/index.m3u8
 qualidade: HD
@@ -18076,7 +18088,7 @@ referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: Rede Gospel
-categoria: Religiosos
+categoria: Variedades
 logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rede-gospel-br.png
 fonte: https://live.lixe.net/hls/g7/TV%20Rede%20Gospel%20TV/index.m3u8
 qualidade: HD
@@ -18086,7 +18098,7 @@ referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: TV Evangelizar
-categoria: Religiosos
+categoria: Variedades
 logo: https://i.imgur.com/IrYR7Kp.png
 fonte: https://live.lixe.net/hls/g6/TV%20EVANGELIZAR%20TV/index.m3u8
 qualidade: HD
@@ -18098,7 +18110,7 @@ referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: TV Novo Tempo
-categoria: Religiosos
+categoria: Variedades
 logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/novo-tempo-br.png
 fonte: https://live.lixe.net/hls/g8/Novo%20Tempo%20TV/index.m3u8
 qualidade: HD
@@ -18106,7 +18118,7 @@ fonte: https://eitvplay.appmembers.com.br/event74/index.m3u8?token=jzFQQe9OVYP1y
 qualidade: HD
 
 canal: RIT
-categoria: Religiosos
+categoria: Variedades
 logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rit-br.png
 fonte: https://eitvplay.appmembers.com.br/event139/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
@@ -18177,7 +18189,7 @@ qualidade: SD
 agente: Mozilla/5.0
 
 canal: Multishow
-categoria: Músicas
+categoria: Variedades
 logo: https://img.faz-o-eli.online/multishow.png
 fonte: https://live.lixe.net/hls/g2/MULTISHOW%20HD%20TV/index.m3u8
 qualidade: HD
@@ -18189,7 +18201,7 @@ referer: https://playerembedcanais.site/
 agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 
 canal: BIS
-categoria: Músicas
+categoria: Variedades
 logo: http://www.fontedecanais.me/logos/canais/bis.png
 fonte: https://live.lixe.net/hls/g6/BIS%20HD%20TV/index.m3u8
 qualidade: HD
@@ -18714,3 +18726,272 @@ fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/192627.ts
 qualidade: SD
 agente: Mozilla/5.0
 
+canal: History 2
+categoria: Documentários
+logo: https://img.faz-o-eli.online/history2.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/72066bae3f2fde27405d8bdef8553e38/error.txt
+qualidade: HD · 1280x720
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/history2/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: HBO
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hbo.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/d05fb7e78de6999ac83cc65c11e5ca71/error.txt
+qualidade: HD · 1280x720
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Blits TV
+categoria: Variedades
+logo: https://i.imgur.com/FO4QTRf.jpeg
+fonte: https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
+qualidade: FHD · 1920x1080
+
+canal: Paramount+ (Jogo 1)
+categoria: Esportes
+logo: https://img.faz-o-eli.online/paramountplus.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/434cf3ed46d499fb9531ae60508b0ced/error.txt
+qualidade: HD · 1280x720
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Record MG
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/record.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/bf98b8ab35d7eb8faf85dbb8e4ee515e/error.txt
+qualidade: HD · 1280x720
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordmg/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Record RJ
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/record.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/922af99f26ea0ae88e5801c9dbf826a1/error.txt
+qualidade: HD · 1280x720
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordrj/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: AMC Séries
+categoria: Filmes e Séries
+logo: https://vipcanais.net/images/amcseries.png
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amcseries/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Record ES
+categoria: TV Aberta
+logo: https://1.embedcanaisdetv.com/images/record.png
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordes/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: 24H Chaves
+categoria: 24 Horas
+logo: https://img.faz-o-eli.online/24h.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/28102ff6a03fbb850fd54870b222f9ad/error.txt
+qualidade: HD · 1280x720
+
+canal: 24H Dragon Ball Z
+categoria: 24 Horas
+logo: https://img.faz-o-eli.online/24h.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/2d4a402638d01994c784a59eb0a56e59/error.txt
+qualidade: HD · 1280x720
+
+canal: 24H Friends
+categoria: 24 Horas
+logo: https://img.faz-o-eli.online/24h.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/5cc4350d46c3d5bf006e59e81438a38c/error.txt
+qualidade: HD · 1280x720
+
+canal: 24H Naruto Clássico
+categoria: 24 Horas
+logo: https://img.faz-o-eli.online/24h.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/d940bb3ed5d44b8917035b646b5b57a5/error.txt
+qualidade: HD · 1280x720
+
+canal: 24H Os Simpsons
+categoria: 24 Horas
+logo: https://img.faz-o-eli.online/24h.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/7d2a8d0fcf8e59d4c9901f73f7b0e950/error.txt
+qualidade: HD · 1280x720
+
+canal: 24H Todo Mundo Odeia o Cris
+categoria: 24 Horas
+logo: https://img.faz-o-eli.online/24h.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/f5b9d3bd6f6fc4758c5501d145b3da06/error.txt
+qualidade: HD · 1280x720
+
+canal: A Fazenda 18 1
+categoria: PPV
+logo: https://img.faz-o-eli.online/afazenda2.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/c873fa89f3f86c52164d70e88ecf55b4/error.txt
+qualidade: HD · 1280x720
+
+canal: A Fazenda 18 2
+categoria: PPV
+logo: https://img.faz-o-eli.online/afazenda2.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/e16a38a37d75c848977150652df958e6/error.txt
+qualidade: HD · 1280x720
+
+canal: A Fazenda 18 3
+categoria: PPV
+logo: https://img.faz-o-eli.online/afazenda2.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/8e574c320443132d3118cc999e6c653c/error.txt
+qualidade: HD · 1280x720
+
+canal: A Fazenda 18 4
+categoria: PPV
+logo: https://img.faz-o-eli.online/afazenda2.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/5b75534f965e8312b5c21c6c7ae06749/error.txt
+qualidade: HD · 1280x720
+
+canal: A Fazenda 18 5
+categoria: PPV
+logo: https://img.faz-o-eli.online/afazenda2.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/2ba5bca9ef1231d45a64521833f46e65/error.txt
+qualidade: HD · 1280x720
+
+canal: Canal OFF
+categoria: Esportes
+logo: https://img.faz-o-eli.online/off.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/80da473d2480b6c8e46576b816031934/error.txt
+qualidade: HD · 1280x720
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/canaloff/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Discovery ID
+categoria: Documentários
+logo: https://mondrian.claro.com.br/channels/inverse/investigacao-discovery.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/94b084447e767975a3ce7acdf0c6a418/error.txt
+qualidade: HD · 1280x720
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryid/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Disney+ 01
+categoria: Esportes
+logo: http://www.fontedecanais.me/logos/canais/disneyplus.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/041a63746facb01c95667ceab741dce3/error.txt
+qualidade: HD · 1280x720
+
+canal: GE TV
+categoria: Esportes
+logo: https://mondrian.claro.com.br/channels/inverse/ge-tv.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/d79ef92a7a8676e2caf043ad6c1337b1/error.txt
+qualidade: HD · 1280x720
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/getv/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Globo AM
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/globosp.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/f1dddc08c20f831dbbd47850b76b3ccb/error.txt
+qualidade: HD · 1280x720
+
+canal: Globo CE
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/globosp.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/b91aa5b1bf6a7e8cfd688acf92aec4e9/error.txt
+qualidade: HD · 1280x720
+
+canal: Globo ES
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/globosp.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/d09fae6296868788419eb8dfbbe57dfb/error.txt
+qualidade: HD · 1280x720
+
+canal: Globo GO
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/globosp.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/b04a0ab8cbf97a405054b549f2bdd810/error.txt
+qualidade: HD · 1280x720
+
+canal: Globo PB
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/globosp.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/25c40764198f1b37124584291b804a7d/error.txt
+qualidade: HD · 1280x720
+
+canal: Globo PE
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/globosp.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/54cbb94a8dd7b9bf3e4c9e7d0787ee80/error.txt
+qualidade: HD · 1280x720
+
+canal: MAX 01
+categoria: Filmes e Séries
+logo: http://www.fontedecanais.gs/logos/canais/max.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/7d3f6c8598f3a16e0d7b8cfe900596e8/error.txt
+qualidade: HD · 1280x720
+
+canal: MAX 02
+categoria: Filmes e Séries
+logo: http://www.fontedecanais.gs/logos/canais/max.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/10540d79abec1c207659e283f8d6b0f4/error.txt
+qualidade: HD · 1280x720
+
+canal: MAX 03
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/max.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/48502b427b144ba20c164fd95a1f886e/error.txt
+qualidade: HD · 1280x720
+
+canal: Paramount+ (Jogo 2)
+categoria: Esportes
+logo: https://www.fontedecanais.gs/logos/canais/paramountplus.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/2fab7ab82989735b4b5e6d24a0434ead/error.txt
+qualidade: HD · 1280x720
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus02/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Record GO
+categoria: TV Aberta
+logo: https://img.faz-o-eli.online/record.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/731d46deda0e67839196c3c487ef08b0/error.txt
+qualidade: HD · 1280x720
+
+canal: Warner
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/warnerchannel.png
+fonte: https://e209b026374bc08bb5bbd2bd3453e759.sv-nl-04-cloudfront-net.lat/stream/4d67da27d9e3958c9178185b0ed7aa7e/error.txt
+qualidade: HD · 1280x720
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/warner/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: CazeTV 5
+categoria: Esportes
+logo: https://vipcanais.net/images/cazetv.png
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv5/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+
+canal: Paramount+ 03
+categoria: Esportes
+logo: https://vipcanais.net/images/paramountplus.png
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus03/index.m3u8
+qualidade: FHD
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36

@@ -1,182 +1,169 @@
-A Wedding for Belle (2025)	dub=https://embedplayer2.xyz/cdn/hls/0b585d48f27981304cfc757bdf57f021/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1501192&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/423358260e83239d6c23f29af7842227/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1501192&versao=leg
-A Weekend to Forget	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1174928&versao=dub	leg=0:62725,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1174928&versao=leg
-As We Speak: Rap Music on Trial (2024)	dub=https://embedplayer2.xyz/cdn/hls/7202f0166bc517fd0a5f480a2df6d6a1/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1214516&versao=dub	leg=0:65047,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1214516&versao=leg
-The Wandering Earth	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1231322&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1231322&versao=leg
-The War With Grandpa	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=425001&versao=dub	leg=0:14837,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=425001&versao=leg
-The Wave	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=619263&versao=dub	leg=0:92061,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=619263&versao=leg
-The Way Back	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49009&versao=dub	leg=0:24458,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49009&versao=leg
-The Wedding Guest Legendado	leg=0:92057
-The Wedding Trip (2021)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=886806&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=886806&versao=leg
-The Weekend	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=188962&versao=dub	leg=0:308659,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=188962&versao=leg
-The Weekly Special Edition Framing Britney Spears	leg=0:92071
-The Weight (2026)	dub=6:6386304,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1433583&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1433583&versao=leg
-The Welcome Table	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1699970&versao=dub	leg=0:307312,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1699970&versao=leg
-The Wheel (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=630737&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=630737&versao=leg
-The Whistleblower	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65760&versao=dub	leg=0:12524,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65760&versao=leg
-The White Storm 2 Drug Lords	dub=0:32159,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=512731&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=512731&versao=leg
-The Wild Goose Lake	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=848784&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=848784&versao=leg
-The Witcher: Lenda do Lobo	dub=0:7545,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=666243&versao=dub	leg=0:92081,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=666243&versao=leg
-The Witcher: Sereias das Profundezas	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1203329&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1203329&versao=leg
-The Witcher: Sereias das Profundezas (2025)	dub=https://embedplayer2.xyz/cdn/hls/17b6cc757a4324188fb3ecf2bd52ba4d/master.txt,0:11502,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1203329&versao=dub	leg=0:92092,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1203329&versao=leg
-The Witches	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10166&versao=dub	leg=0:2947,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10166&versao=leg
-The Wolf of Snow Hollow	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=652004&versao=dub	leg=2:1874534,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=652004&versao=leg
-The Wonderful: Stories from the Space Station	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=840346&versao=dub	leg=0:92107,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=840346&versao=leg
-The Wonders: O Sonho Não Acabou	dub=0:19877,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9591&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9591&versao=leg
-The World Will Tremble	dub=https://embedplayer2.xyz/cdn/hls/fe234f404144bad54e876f39a929949a/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1419826&versao=dub	leg=0:92109,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1419826&versao=leg
-The Wretched	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=605804&versao=dub	leg=0:46621,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=605804&versao=leg
-Waiting For Anya	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=525428&versao=dub	leg=0:29299,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=525428&versao=leg
-Waiting For The Barbarians	dub=https://embedplayer2.xyz/cdn/hls/d510229c174a82ba92eabd9aa0520403/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=505707&versao=dub	leg=0:95888,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=505707&versao=leg
-WALL-E	dub=0:11782,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10681&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10681&versao=leg
-Wall Street: O Dinheiro Nunca Dorme	dub=2:1880215,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=33909&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=33909&versao=leg
-Wall Street: Poder e Cobiça	dub=0:33233,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10673&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10673&versao=leg
-Wallace &amp; Gromit: A Batalha dos Vegetais (2005)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=533&versao=dub
-Wallace &amp; Gromit: As Calças Erradas (1993)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=531&versao=dub
-Wallace &amp; Gromit - Avengança (2024)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=929204&versao=dub
-Wallace &amp; Gromit: Tosa Completa (1996)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=532&versao=dub
-Wallace & Gromit: A Batalha dos Vegetais	dub=0:11787,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=533&versao=dub	leg=0:308839,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=533&versao=leg
-Wallace & Gromit - Avengança (2024)	dub=https://embedplayer2.xyz/cdn/hls/6c8ec97c53d2d7becefe2751c8071b4f/master.txt,0:11791,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=929204&versao=dub	leg=0:95894,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=929204&versao=leg
-Wallbanger	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1217048&versao=dub	leg=0:95899,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1217048&versao=leg
-WALLE (2008)	dub=https://embedplayer2.xyz/cdn/hls/aa414130bd4216ccfc38d8d2ce70b85d/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10681&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10681&versao=leg
-Walt Antes do Mickey	dub=0:33243,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=278247&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=278247&versao=leg
-Walt nos Bastidores de Mary Poppins	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=140823&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=140823&versao=leg
-Walt nos Bastidores de Mary Poppins (2013)	dub=0:300949,0:20946,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=140823&versao=dub	leg=0:254280,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=140823&versao=leg
-Waltzing with Brando	dub=https://embedplayer2.xyz/cdn/hls/223b571870cf117a9ce2fcf0941d8536/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=574452&versao=dub	leg=0:95910,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=574452&versao=leg
-Wander	dub=0:46470,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=540023&versao=dub	leg=0:95905,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=540023&versao=leg
-Wander Darkly: Sem Rumo	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=540023&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=540023&versao=leg
-Wander to Wonder	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1156605&versao=dub	leg=0:95915,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1156605&versao=leg
-Wanted Man (2024)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1550004&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1550004&versao=leg
-Wanted Man: Marcado Para Morrer	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=666035&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=666035&versao=leg
-Wanted Man: Marcado Para Morrer (2024)	dub=https://embedplayer2.xyz/cdn/hls/d0d2c6383c1da9ce58bd7df4805e829f/master.txt,0:59301,0:8164,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=666035&versao=dub	leg=0:95920,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=666035&versao=leg
-Wanted: O Procurado (1967)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=112570&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=112570&versao=leg
-War (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=585268&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=585268&versao=leg
-War in the USA	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1465609&versao=dub	leg=0:95931,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1465609&versao=leg
-Warcraft O Primeiro Encontro de Dois Mundos	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=68735&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=68735&versao=leg
-Warcraft O Primeiro Encontro de Dois Mundos (2016)	dub=https://embedplayer2.xyz/cdn/hls/1b137b249a8a07fa9a635ffb15ba1add/master.txt,0:8172,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=68735&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=68735&versao=leg
-Warfighter	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=486606&versao=dub	leg=0:95926,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=486606&versao=leg
-Warlock 2: O Armageddon (1993)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24126&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24126&versao=leg
-Warlock 3: O Fim da Inocência (1999)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26042&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26042&versao=leg
-Warning	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=583081&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=583081&versao=leg
-Warning (2021)	dub=https://embedplayer2.xyz/cdn/hls/c1a0fdf37fe64251fc4abde090e61a35/master.txt,0:36714,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=583081&versao=dub	leg=0:95937,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=583081&versao=leg
-Warpath	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=170492&versao=dub	leg=0:95940,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=170492&versao=leg
-Warren Jeffs: Profeta da Lei (2014)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=279171&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=279171&versao=leg
-Warriors - Os Selvagens da Noite	dub=0:8168,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11474&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11474&versao=leg
-Wasabi	dub=0:8176,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2110&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2110&versao=leg
-Wasp Network	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=451184&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=451184&versao=leg
-Wasp Network: Rede de Espiões	dub=0:33238,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=451184&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=451184&versao=leg
-Wastelander - Guerreiros do Deserto	dub=0:36726,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=497985&versao=dub	leg=0:95960,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=497985&versao=leg
-Wasteman	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1307373&versao=dub	leg=0:314606,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1307373&versao=leg
-Watchmen: Capítulo 1	dub=0:59306,0:11795,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1155058&versao=dub	leg=0:95949,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1155058&versao=leg
-Watchmen: Capítulo 2	dub=https://embedplayer2.xyz/cdn/hls/1fcde96318b3eb936009bde84147128a/master.txt,0:59307,0:11799,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1299652&versao=dub	leg=0:95954,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1299652&versao=leg
-Watchmen: Capitulo II (2024)	dub=https://embedplayer2.xyz/cdn/hls/1fcde96318b3eb936009bde84147128a/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1299652&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1299652&versao=leg
-Watchmen O Filme	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13183&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13183&versao=leg
-Watchmen: O Filme	dub=0:36723,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13183&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13183&versao=leg
-Waterworld: O Segredo das Águas	dub=https://embedplayer2.xyz/cdn/hls/e61d5c753efb875c4524de2e126f9747/master.txt,0:36729,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9804&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9804&versao=leg
-Waves	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=533444&versao=dub	leg=0:24007,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=533444&versao=leg
-Way Down	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=630004&versao=dub	leg=0:2155,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=630004&versao=leg
-WCW Greed (2001)	dub=0:15438,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227138&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227138&versao=leg
-We Bury the Dead	dub=https://embedplayer2.xyz/cdn/hls/010dbf9ed83b3250492886483de72e8e/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1198984&versao=dub	leg=0:96950,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1198984&versao=leg
-We Still Steal the Old Way	dub=0:306334,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=351281&versao=dub	leg=0:306414,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=351281&versao=leg
-We Summon the Darkness (2020)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=546724&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/8b3bd3bcd794412fac1efef2877ca0d5/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=546724&versao=leg
-We Take the Low Road (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=506410&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=506410&versao=leg
-We Will Dance Again	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1254258&versao=dub	leg=0:98381,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1254258&versao=leg
-Weak Layers	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1187718&versao=dub	leg=0:95977,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1187718&versao=leg
-Wendell &amp; Wild (2022)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=511817&versao=dub
-Wendell & Wild	dub=0:11803,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=511817&versao=dub	leg=0:95973,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=511817&versao=leg
-Wendy	dub=https://embedplayer2.xyz/cdn/hls/e5e130f435ea1ebd866e2ee3041e57b0/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=39345&versao=dub	leg=0:95988,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=39345&versao=leg
-Wendy Wu: A Garota Kung-Fu	dub=0:20941,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=61717&versao=dub	leg=0:95983,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=61717&versao=leg
-Went Up the Hill (2025)	dub=https://embedplayer2.xyz/cdn/hls/bf377073e285524306882c4058488f2c/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1037352&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1037352&versao=leg
-Were Broke My Lord	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1126444&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1126444&versao=leg
-Werewolves	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=970450&versao=dub	leg=0:95994,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=970450&versao=leg
-Westworld - Onde Ninguém Tem Alma	dub=0:36733,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2362&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2362&versao=leg
-Wet Season	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=258579&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=258579&versao=leg
-WHAM!: Last Christmas - Uma Canção de Natal	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1398264&versao=dub	leg=0:96006,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1398264&versao=leg
-What Lies Below	dub=0:52724,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=716703&versao=dub	leg=0:96004,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=716703&versao=leg
-What Men Want Legendado	leg=0:96012
-What You Wish For	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1126934&versao=dub	leg=2:1868811,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1126934&versao=leg
-Wheelman (2017)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471014&versao=dub
-Wheelman: Motorista de Fuga (2017)	dub=https://embedplayer2.xyz/cdn/hls/d04bfe9ee05fa497fb3e96ec193aca39/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471014&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471014&versao=leg
-Wheely - Velozes e Divertidos	dub=0:11807,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=488397&versao=dub	leg=0:96024,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=488397&versao=leg
-When Love Springs	dub=0:53394,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1067821&versao=dub	leg=0:96018,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1067821&versao=leg
-When Love Strikes	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1355945&versao=dub	leg=0:96029,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1355945&versao=leg
-Which Brings Me to You	dub=0:59312,0:43392,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=975043&versao=dub	leg=0:96042,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=975043&versao=leg
-Whindersson Nunes: Adulto (2019)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=623392&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=623392&versao=leg
-Whindersson Nunes: É de Mim Mesmo	dub=0:39624,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=934861&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=934861&versao=leg
-Whindersson Nunes: Isso não é um culto (2023)	dub=2:1864827,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1086351&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1086351&versao=leg
-Whiplash Em Busca da Perfeicao	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244786&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244786&versao=leg
-Whiplash: Em Busca da Perfeicao (2014)	dub=https://embedplayer2.xyz/cdn/hls/9fddc40c346c170fea386cc5d856603f/master.txt,0:33245,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244786&versao=dub	leg=0:250506,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244786&versao=leg
-Whiplash: Em Busca da Perfeição (2014)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244786&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244786&versao=leg
-White Boy Rick	dub=0:59315,0:33248,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438808&versao=dub	leg=0:311900,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438808&versao=leg
-White Lie	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1651644&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1651644&versao=leg
-Whitney	dub=0:46466,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=507256&versao=dub	leg=0:96036,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=507256&versao=leg
-Who Are You Charlie Brown	dub=https://embedplayer2.xyz/cdn/hls/105080c9a62e61589af2b06026380a83/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=836919&versao=dub	leg=0:96047,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=836919&versao=leg
-Why	dub=0:11816,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1522689&versao=dub	leg=0:96053,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1522689&versao=leg
-Wicked	dub=https://comprarebom.xyz/cdn/down/3967ec1fd747373c3a1f67b5/index.m3u8,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=402431&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=402431&versao=leg
-Wicked (2024)	dub=https://embedplayer2.xyz/cdn/hls/d2f93c93a207b0a1e0edc4a91726847d/master.txt,0:40620,0:34841,https://comprarebom.xyz/cdn/down/3967ec1fd747373c3a1f67b5/index.m3u8,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=402431&versao=dub	leg=0:40625,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=402431&versao=leg
-Wicked Parte 2 (2025)	dub=https://embedplayer2.xyz/cdn/hls/55e41eaf36dd498a31a3a3ee6e1d86e7/master.txt,https://comprarebom.xyz/cdn/down/5b89d38d44b2378a03a416e3/index.m3u8,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967941&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967941&versao=leg
-Wicked: Parte II	dub=https://embedplayer2.xyz/cdn/hls/55e41eaf36dd498a31a3a3ee6e1d86e7/master.txt,0:59318,0:1323,https://comprarebom.xyz/cdn/down/5b89d38d44b2378a03a416e3/index.m3u8,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967941&versao=dub	leg=0:96058,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967941&versao=leg
-WiFi Ralph: Quebrando a Internet	dub=0:59323,0:11813,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=404368&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=404368&versao=leg
-Wild Bill	dub=0:35340,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65796&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65796&versao=leg
-Wild Bill - Uma Lenda No Oeste (1995)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65796&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65796&versao=leg
-Wild Card - A Queda de um Falastrão do Rádio	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=746764&versao=dub	leg=2:2343472,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=746764&versao=leg
-Wild Girl (2021)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=809708&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=809708&versao=leg
-Wildcat	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1448560&versao=dub	leg=0:96068,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1448560&versao=leg
-Wildcat - Prisioneira de Guerra	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=762735&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=762735&versao=leg
-Wildcat - Prisioneira de Guerra (2021)	dub=https://embedplayer2.xyz/cdn/hls/5a8b2bd7108641477c4261714804205c/master.txt,0:37220,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=762735&versao=dub	leg=0:96063,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=762735&versao=leg
-Wildling: Criaturas Noturnas	dub=0:99233,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=362826&versao=dub	leg=0:99176,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=362826&versao=leg
-Will &amp; Harper (2024)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1214506&versao=dub
-Will: Em Busca do Sonho (2011)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=91979&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=91979&versao=leg
-Will & Harper	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1214506&versao=dub	leg=0:96073,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1214506&versao=leg
-William Tell	dub=0:308096,0:308169,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1195631&versao=dub	leg=0:308138,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1195631&versao=leg
-William Tell O Guerreiro (2025)	dub=https://embedplayer2.xyz/cdn/hls/92ef10b355da79733a3c4b1b1cf2911c/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1195631&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1195631&versao=leg
-Willow - Na Terra da Magia (1988)	dub=2:1855945,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=847&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=847&versao=leg
-Willow: Nos Bastidores da Magia	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1076366&versao=dub	leg=0:96090,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1076366&versao=leg
-Willy&#039;s Wonderland: Parque Maldito (2021)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=643586&versao=dub
-Willy's Wonderland: Parque Maldito	dub=0:52729,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=643586&versao=dub	leg=0:96079,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=643586&versao=leg
-Willys Wonderland	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=643586&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=643586&versao=leg
-Wimbledon - O Jogo do Amor	dub=0:43401,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11823&versao=dub	leg=0:96095,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11823&versao=leg
-Winchester &#039;73 (1967)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=320919&versao=dub
-Winchester 73	dub=0:35344,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14551&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14551&versao=leg
-Wind & Fire (To Be Celestial vs. That's the Weight of the World)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1361071&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1361071&versao=leg
-Wings Over Everest (1934)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=233669&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=233669&versao=leg
-Winner	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40346&versao=dub	leg=0:96100,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40346&versao=leg
-Winter on Fire: Ukraine&#039;s Fight for Freedom (2015)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=355020&versao=dub
-Winter on Fire: Ukraine's Fight for Freedom	dub=2:1864428,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=355020&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=355020&versao=leg
-Winter Thaw	dub=0:314463,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=428471&versao=dub	leg=0:314127,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=428471&versao=leg
-Wintertide (2023)	dub=https://embedplayer2.xyz/cdn/hls/7187a1677eb90ca7e223d22bda496d40/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1095025&versao=dub	leg=0:96122,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1095025&versao=leg
-Wish: O Poder dos Desejos	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1022796&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1022796&versao=leg
-Wish: O Poder dos Desejos (2023)	dub=https://embedplayer2.xyz/cdn/hls/db9229e827166394422a5fb1a4e2e226/master.txt,0:59328,0:11811,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1022796&versao=dub	leg=0:96105,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1022796&versao=leg
-Wish You Were Here	dub=https://embedplayer2.xyz/cdn/hls/1e344d0d8a67bbb1c5b05976e2bd50eb/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46976&versao=dub	leg=0:96110,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46976&versao=leg
-Witch (2024)	dub=https://embedplayer2.xyz/cdn/hls/612aa2ad12307d7f02d5e368bda3a1b2/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=310131&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/001c2f53b90e4145b2dc4d1a0cfbd954/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=310131&versao=leg
-Witchblade - O Filme (2000)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=174797&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=174797&versao=leg
-Witchboard (2025)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1107325&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/6618c0b3ee6c0cb2a05e27ba655c0006/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1107325&versao=leg
-Witches in the Woods (2019)	dub=https://embedplayer2.xyz/cdn/hls/54bdaa73dbbcd682edd246cba3923233/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=614204&versao=dub	leg=0:96112,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=614204&versao=leg
-Witness Unprotected (2018)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=513180&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=513180&versao=leg
-Wizkid De Lagos Para o Mundo (2025)	dub=https://embedplayer2.xyz/cdn/hls/91e8729421980845168fdbd3525228ee/master.txt,0:53493,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1465743&versao=dub	leg=0:96117,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1465743&versao=leg
-Wolf	dub=0:46480,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=106646&versao=dub	leg=0:96144,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=106646&versao=leg
-Wolf Creek: Viagem ao Inferno (2005)	dub=2:1870668,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9885&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9885&versao=leg
-Wolf King (2021)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=844596&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=844596&versao=leg
-Wolf Pack: Unidade de Combate	dub=0:8180,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=662894&versao=dub	leg=0:96139,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=662894&versao=leg
-Wolfgang: O Chef Celebridade (2021)	dub=2:1865177,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=674419&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=674419&versao=leg
-Wolfwalkers	dub=0:8184,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=441130&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=441130&versao=leg
-Wolverine Imortal	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=76170&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=76170&versao=leg
-Wolverine: Imortal	dub=0:59333,0:8188,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=76170&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=76170&versao=leg
-Wolves	dub=0:33253,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1527451&versao=dub	leg=0:96128,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1527451&versao=leg
-Woman at War Legendado	leg=0:96133
-Woman in the Maze (2023)	dub=https://embedplayer2.xyz/cdn/hls/8fb2854018b1f7029247f1af28226176/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1145028&versao=dub	leg=0:96160,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1145028&versao=leg
-Women Is Losers	dub=0:33258,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=623273&versao=dub	leg=0:96149,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=623273&versao=leg
-Women & the Wind	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1500112&versao=dub	leg=2:2329323,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1500112&versao=leg
-Wonder Woman (1984)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=297762&versao=dub	leg=0:57107,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=297762&versao=leg
-Wonderland	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1318621&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1318621&versao=leg
-Wonderland (2024)	dub=0:36738,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=635996&versao=dub	leg=0:96162,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=635996&versao=leg
-Wonka	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=787699&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=787699&versao=leg
-Wonka (2023)	dub=https://embedplayer2.xyz/cdn/hls/484e4769e3190e2326f136e9103d4463/master.txt,0:59338,0:20948,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=787699&versao=dub	leg=0:96167,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=787699&versao=leg
-Working Girls	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=264757&versao=dub	leg=0:96200,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=264757&versao=leg
-Wormtown	dub=https://embedplayer2.xyz/cdn/hls/41ea51d4fcdc3100cdb68402bd75ea55/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1235192&versao=dub	leg=0:253598,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1235192&versao=leg
-Would You Rather	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=97051&versao=dub	leg=0:96173,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=97051&versao=leg
-Wrath of Man	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=637649&versao=dub	leg=0:56320,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=637649&versao=leg
-Wrong Numbers	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1113224&versao=dub	leg=0:96186,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1113224&versao=leg
-Wrong Turn	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9902&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9902&versao=leg
-Wrongful Death (2023)	dub=https://embedplayer2.xyz/cdn/hls/be86ffc201dbc1b8bb3de4a4b981a506/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1183563&versao=dub	leg=https://embedplayer2.xyz/cdn/hls/308422a10757040f4567fdaf6c8391c4/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1183563&versao=leg
-Wu Kong Contra a Ira dos Deuses (2017)	dub=https://embedplayer2.xyz/cdn/hls/1400ebe783ec7542c88205cd32d3c862/master.txt,0:300852,0:8197,0:306292,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=452910&versao=dub	leg=0:256228,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=452910&versao=leg
-WWE Wrestlepalooza	dub=0:8193,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1533300&versao=dub	leg=0:96195,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1533300&versao=leg
-Wyatt Earp	dub=0:35349,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12160&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12160&versao=leg
+WALL-E	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11782.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10681&versao=leg
+WALLE (2008)	dub=18:10681,https://embedplayer2.xyz/cdn/hls/aa414130bd4216ccfc38d8d2ce70b85d/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10681&versao=leg
+WCCW Christmas Star Wars '85	dub=18:778832	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=778832&versao=leg
+WCW Greed	dub=18:227138	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227138&versao=leg
+WHAM! Last Christmas - Uma Canção de Natal	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96006.mp4
+WWE Wrestlepalooza	dub=18:1533300,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8193.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96195.mp4
+Waiting For Anya	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95883.mp4
+Waiting For The Barbarians	dub=https://embedplayer2.xyz/cdn/hls/d510229c174a82ba92eabd9aa0520403/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95888.mp4
+Waktu Maghrib (2023)	dub=18:1064312	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1064312&versao=leg
+Wall Street Poder e Cobiça	dub=18:10673,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33233.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10673&versao=leg
+Wallace & Gromit - Avengança (2024)	dub=18:929204,https://embedplayer2.xyz/cdn/hls/6c8ec97c53d2d7becefe2751c8071b4f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11791.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95894.mp4
+Wallace & Gromit A Batalha dos Vegetais	dub=18:533,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11787.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308839.mp4
+Wallace & Gromit: As Calças Erradas	dub=18:531	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=531&versao=leg
+Wallace & Gromit: Tosa Completa	dub=18:532	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=532&versao=leg
+Wallbanger	dub=18:1217048	leg=18:1217048.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95899.mp4
+Walt Antes do Mickey	dub=18:278247,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33243.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=278247&versao=leg
+Walt nos Bastidores de Mary Poppins (2013)	dub=18:140823,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300949.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20946.mp4	leg=18:140823.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254280.mp4
+Waltzing with Brando	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95910.mp4
+Wanda Sykes: Meu Negócio É Entreter	dub=18:1118425	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1118425&versao=leg
+Wander	dub=18:840892,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46470.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95905.mp4
+Wander to Wonder	dub=18:1156605	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95915.mp4
+Wanted Man	dub=18:1550004	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1550004&versao=leg
+Wanted Man: Marcado Para Morrer (2024)	dub=18:666035,https://embedplayer2.xyz/cdn/hls/d0d2c6383c1da9ce58bd7df4805e829f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59301.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8164.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95920.mp4
+Wanted: O Procurado	dub=18:112570	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=112570&versao=leg
+War	dub=18:585268	leg=18:585268.mp4?lang=leg
+War in the USA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95931.mp4
+WarHunt	dub=18:697799	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=697799&versao=leg
+Warcraft O Primeiro Encontro de Dois Mundos (2016)	dub=18:68735,https://embedplayer2.xyz/cdn/hls/1b137b249a8a07fa9a635ffb15ba1add/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8172.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=68735&versao=leg
+Warden	dub=18:1441567	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1441567&versao=leg
+Warfighter	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95926.mp4
+Warlock 2: O Armageddon	dub=18:24126	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24126&versao=leg
+Warlock 3: O Fim da Inocência	dub=18:26042	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26042&versao=leg
+Warlock: O Demônio	dub=18:11342	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11342&versao=leg
+Warning (2021)	dub=18:583081,https://embedplayer2.xyz/cdn/hls/c1a0fdf37fe64251fc4abde090e61a35/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36714.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95937.mp4
+Warpath	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95940.mp4
+Warren Jeffs: Profeta da Lei	dub=18:279171	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=279171&versao=leg
+Warriors - Os Selvagens da Noite	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8168.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11474&versao=leg
+Wasabi	dub=18:2110,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8176.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2110&versao=leg
+Wasp Network	dub=18:451184	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95943.mp4
+Wasp Network Rede de Espiões	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33238.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=451184&versao=leg
+Wastelander - Guerreiros do Deserto	dub=18:497985,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36726.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95960.mp4
+Wasteman	dub=18:1307373	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314606.mp4
+Watchmen Capítulo 1	dub=18:1155058,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59306.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11795.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95949.mp4
+Watchmen Capítulo 2	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59307.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11799.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95954.mp4
+Watchmen O Filme	dub=18:13183,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36723.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13183&versao=leg
+Watchmen: Capitulo II (2024)	dub=18:1299652,https://embedplayer2.xyz/cdn/hls/1fcde96318b3eb936009bde84147128a/master.txt	leg=18:1299652.mp4?lang=leg
+Waterloo	dub=18:33157	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=33157&versao=leg
+Waterworld O Segredo das Águas	dub=18:9804,https://embedplayer2.xyz/cdn/hls/e61d5c753efb875c4524de2e126f9747/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36729.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9804&versao=leg
+Waves	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95965.mp4
+Way Down	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95970.mp4
+Wayward	dub=18:987434	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=987434&versao=leg
+We Bury the Dead	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96950.mp4
+We Still Steal the Old Way	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306334.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306414.mp4
+We Summon the Darkness (2020)	dub=18:546724	leg=https://embedplayer2.xyz/cdn/hls/8b3bd3bcd794412fac1efef2877ca0d5/master.txt
+We Take the Low Road	dub=18:506410	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=506410&versao=leg
+We Will Dance Again	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98381.mp4
+We Will Rock You	dub=18:19352	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19352&versao=leg
+We the Power	dub=18:819122	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=819122&versao=leg
+Weak Layers	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95977.mp4
+Wedlock	dub=18:419581
+Weird: The Al Yankovic Story	dub=18:928344	leg=18:928344.mp4?lang=leg
+Wendell & Wild	dub=18:511817,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11803.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95973.mp4
+Wendy	dub=18:39345,18:399363	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95988.mp4
+Wendy Wu A Garota Kung-Fu	dub=18:61717,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20941.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95983.mp4
+Went Up the Hill (2025)	dub=18:1037352,https://embedplayer2.xyz/cdn/hls/bf377073e285524306882c4058488f2c/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1037352&versao=leg
+Were Broke My Lord	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95989.mp4
+Werewolves	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95994.mp4
+Wesley Safadão - WS em casa	dub=18:421799	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=421799&versao=leg
+Westlife: The Greatest Hits Tour	dub=18:131261	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=131261&versao=leg
+Westworld - Onde Ninguém Tem Alma	dub=18:2362,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36733.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2362&versao=leg
+Wet Season	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96000.mp4
+What Happened, Miss Simone? (2015)	dub=18:318044	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=318044&versao=leg
+What Lies Below	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52724.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96004.mp4
+What Men Want Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96012.mp4
+What The Nanny Saw	dub=18:925857	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=925857&versao=leg
+What You Wish For	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96017.mp4
+What a Nightmare, Charlie Brown!	dub=18:55444	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=55444&versao=leg
+What's a Nice Girl Like You...?	dub=18:252890	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=252890&versao=leg
+Wheelman: Motorista de Fuga (2017)	dub=18:471014,https://embedplayer2.xyz/cdn/hls/d04bfe9ee05fa497fb3e96ec193aca39/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471014&versao=leg
+Wheely - Velozes e Divertidos	dub=18:488397,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11807.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96024.mp4
+When Love Springs	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53394.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96018.mp4
+When Love Strikes	dub=18:1355945	leg=18:1355945.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96029.mp4
+When a Witness Recants	leg=18:1596270.mp4?lang=leg
+Where the Heck Is My Period?	leg=18:1306973.mp4?lang=leg
+Which Brings Me to You	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59312.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43392.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96042.mp4
+Which Way Is The Front Line From Here? The Life and Time of Tim Hetherington	dub=18:159166	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=159166&versao=leg
+Whindersson Nunes É de Mim Mesmo	dub=18:934861,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39624.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=934861&versao=leg
+Whindersson Nunes: Adulto (2019)	dub=18:623392	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=623392&versao=leg
+Whindersson Nunes: Isso nao e um culto (2023)	dub=18:1086351	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1086351&versao=leg
+Whindersson Nunes: Proparoxítona	dub=18:495026	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=495026&versao=leg
+Whiplash: Em Busca da Perfeicao (2014)	dub=18:244786,https://embedplayer2.xyz/cdn/hls/9fddc40c346c170fea386cc5d856603f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33245.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250506.mp4
+White Boy Rick	dub=18:438808,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59315.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33248.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311900.mp4
+White Lie	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96031.mp4
+Whitney	dub=18:507256,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46466.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96036.mp4
+Whitney Brown	dub=18:73563
+Who Are You Charlie Brown	dub=https://embedplayer2.xyz/cdn/hls/105080c9a62e61589af2b06026380a83/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96047.mp4
+Why	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11816.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96053.mp4
+WiFi Ralph: Quebrando a Internet (2018)	dub=18:404368,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59323.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11813.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=404368&versao=leg
+Wicked (2024)	dub=18:402431,https://embedplayer2.xyz/cdn/hls/d2f93c93a207b0a1e0edc4a91726847d/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40620.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34841.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40625.mp4
+Wicked Parte 2 (2025)	dub=18:967941,https://embedplayer2.xyz/cdn/hls/55e41eaf36dd498a31a3a3ee6e1d86e7/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967941&versao=leg
+Wicked Parte II	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59318.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1323.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96058.mp4
+Wicked Witches	dub=18:618620
+Wig (2019)	dub=18:596670	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=701691&versao=leg
+Wild Bill	dub=18:86593,18:65796,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35340.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65796&versao=leg
+Wild Card - A Queda de um Falastrão do Rádio	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310705.mp4
+Wild Dog	leg=18:802068.mp4?lang=leg
+Wild Girl	dub=18:809708	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=809708&versao=leg
+Wild Hawaii	dub=18:1051626
+Wildcat	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96068.mp4
+Wildcat (2025)	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251449.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1448560&versao=leg
+Wildcat - Prisioneira de Guerra (2021)	dub=18:762735,https://embedplayer2.xyz/cdn/hls/5a8b2bd7108641477c4261714804205c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37220.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96063.mp4
+Wildling: Criaturas Noturnas (2018)	dub=18:362826,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99233.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99176.mp4
+Will & Harper	dub=18:1214506	leg=18:1214506.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96073.mp4
+Will: Em Busca do Sonho (2011)	dub=18:91979	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=91979&versao=leg
+William Tell	dub=18:1195631,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308096.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308169.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308138.mp4
+Willow - Na Terra da Magia (1988)	dub=18:847	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=847&versao=leg
+Willow Nos Bastidores da Magia	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96090.mp4
+Willy's Wonderland Parque Maldito	dub=18:643586,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52729.mp4	leg=18:643586.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96079.mp4
+Willys Wonderland	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96085.mp4
+Wimbledon - O Jogo do Amor	dub=18:11823,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43401.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96095.mp4
+Winchester 73	dub=18:320919,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35344.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14551&versao=leg
+Wind & Fire (To Be Celestial vs. That's the Weight of the World)	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308137.mp4
+Wing Chun - Uma Luta Milenar	dub=18:25645
+Wings Over Everest	dub=18:233669	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=233669&versao=leg
+Winner (2024)	dub=18:1039659	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96100.mp4
+Winter Thaw	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314463.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314127.mp4
+Winter on Fire: Ukraine's Fight for Freedom	dub=18:355020	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=355020&versao=leg
+Winter, o Golfinho 2 (2014)	dub=18:227735,https://embedplayer2.xyz/cdn/hls/11fda433e8bb3859b054001093512e80/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227735&versao=leg
+Wintertide	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96122.mp4
+Wish You Were Here	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96110.mp4
+Wish: O Poder dos Desejos (2023)	dub=18:1022796,https://embedplayer2.xyz/cdn/hls/db9229e827166394422a5fb1a4e2e226/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59328.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11811.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96105.mp4
+Wishcraft - Feitiço Macabro	dub=18:24649
+Witch (2024)	dub=18:978040,https://embedplayer2.xyz/cdn/hls/612aa2ad12307d7f02d5e368bda3a1b2/master.txt	leg=https://embedplayer2.xyz/cdn/hls/001c2f53b90e4145b2dc4d1a0cfbd954/master.txt
+Witchblade - O Filme	dub=18:174797	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=174797&versao=leg
+Witchboard (2025)	dub=18:1107325	leg=https://embedplayer2.xyz/cdn/hls/6618c0b3ee6c0cb2a05e27ba655c0006/master.txt
+Witches in the Woods (2019)	dub=https://embedplayer2.xyz/cdn/hls/54bdaa73dbbcd682edd246cba3923233/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96112.mp4
+With Difficulty Comes Ease	leg=18:1323763.mp4?lang=leg
+Witness Unprotected	dub=18:513180	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=513180&versao=leg
+Wizkid De Lagos Para o Mundo (2025)	dub=18:1465743,https://embedplayer2.xyz/cdn/hls/91e8729421980845168fdbd3525228ee/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53493.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96117.mp4
+Wolf	dub=18:549773,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46480.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96144.mp4
+Wolf Creek: Viagem ao Inferno	dub=18:9885	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9885&versao=leg
+Wolf Hound	dub=18:542196	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=542196&versao=leg
+Wolf King	dub=18:844596	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=844596&versao=leg
+Wolf Pack Unidade de Combate	dub=18:662894,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8180.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96139.mp4
+Wolfgang: O Chef Celebridade	dub=18:674419	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=674419&versao=leg
+Wolfwalkers	dub=18:441130,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8184.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=441130&versao=leg
+Wolverine Imortal	dub=18:76170,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59333.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8188.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=76170&versao=leg
+Wolves	dub=18:1527451,18:345909,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33253.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96128.mp4
+Wolves of War	dub=18:843399	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=843399&versao=leg
+Woman at War Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96133.mp4
+Woman in Car	dub=18:811894	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=811894&versao=leg
+Woman in the Maze (2023)	dub=18:1145028,https://embedplayer2.xyz/cdn/hls/8fb2854018b1f7029247f1af28226176/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96160.mp4
+Woman in the Woods	dub=18:770262	leg=18:770262.mp4?lang=leg
+Women & the Wind	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301284.mp4
+Women Is Losers	dub=18:623273,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33258.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96149.mp4
+Wonder Woman (1984)	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96154.mp4
+Wonderland (2024)	dub=18:1273277,18:635996,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36738.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96162.mp4
+Wonka (2023)	dub=18:787699,https://embedplayer2.xyz/cdn/hls/484e4769e3190e2326f136e9103d4463/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59338.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20948.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96167.mp4
+Working Girls	dub=18:39271	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96200.mp4
+Wormtown	dub=18:1235192,https://embedplayer2.xyz/cdn/hls/41ea51d4fcdc3100cdb68402bd75ea55/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253598.mp4
+Would You Rather	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96173.mp4
+Wrath of Man	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96183.mp4
+Wrong Numbers	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96186.mp4
+Wrong Turn	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96191.mp4
+Wrongful Death (2023)	dub=18:1183563,https://embedplayer2.xyz/cdn/hls/be86ffc201dbc1b8bb3de4a4b981a506/master.txt	leg=https://embedplayer2.xyz/cdn/hls/308422a10757040f4567fdaf6c8391c4/master.txt
+Wskrzeszenie	dub=18:1000842	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1000842&versao=leg
+Wu Kong Contra a Ira dos Deuses (2017)	dub=18:452910,https://embedplayer2.xyz/cdn/hls/1400ebe783ec7542c88205cd32d3c862/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300852.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8197.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306292.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256228.mp4
+Wyatt Earp	dub=18:12160,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35349.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12160&versao=leg
+Wynonna Earp: Vengeance	dub=18:1242765	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1242765&versao=leg

@@ -1,41 +1,40 @@
-O X do Natal	dub=0:10539,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=656561&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=656561&versao=leg
-O Xangô de Baker Street	dub=0:310715,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=63712&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=63712&versao=leg
-O Xeque Mate	dub=0:59379,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=32665&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=32665&versao=leg
-O Xerife Pistoleiro (2017)	dub=2:1890833,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=455675&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=455675&versao=leg
-Os X-Mercenários (2014)	dub=0:302586,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=272251&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=272251&versao=leg
-X: A Marca da Morte	dub=0:59349,0:52734,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=760104&versao=dub	leg=0:96208,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=760104&versao=leg
-X-Men 2	dub=0:59344,0:8201,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36658&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36658&versao=leg
-X-Men: Apocalipse	dub=0:59354,0:8218,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=246655&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=246655&versao=leg
-X-Men: Dias de um Futuro Esquecido	dub=0:59358,0:8209,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=127585&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=127585&versao=leg
-X-Men: Fênix Negra	dub=0:59341,0:59363,0:8205,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=320288&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=320288&versao=leg
-X-Men: O Confronto Final	dub=0:59367,0:8213,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36668&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36668&versao=leg
-X-Men: O Filme	dub=0:59369,0:8219,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36657&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36657&versao=leg
-X-Men Origens: Wolverine	dub=0:8222,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2080&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2080&versao=leg
-X-Men: Primeira Classe	dub=0:59374,0:8226,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49538&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49538&versao=leg
-Xama O Exorcista Pagao (2025)	dub=https://embedplayer2.xyz/cdn/hls/7e85cf09d3c1bac2d6cb3b04fbc4cea2/master.txt,0:1326,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1339166&versao=dub	leg=0:96236,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1339166&versao=leg
-Xanadu (1980)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15668&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15668&versao=leg
-XENO Amizade do Além (2025)	dub=https://embedplayer2.xyz/cdn/hls/6ad1d933a18a52d1bb9964ec78e034cc/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119377&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119377&versao=leg
-Xenophobia (2019)	dub=2:1881403,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=620014&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=620014&versao=leg
-Xeque Mate	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=186&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=186&versao=leg
-Xeque-Mate	dub=0:59379,0:8235,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=186&versao=dub	leg=0:96214,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=186&versao=leg
-Xeque Mate (2024)	dub=https://embedplayer2.xyz/cdn/hls/0d7e7f555a23a173d8b040cc17bdfbd8/master.txt,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1433824&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1433824&versao=leg
-Xeque-Mate: O Jogo da Vida	dub=2:2383754,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1175075&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1175075&versao=leg
-Xerife do Oeste	dub=2:1890473,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=30708&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=30708&versao=leg
-Xica da Silva (1976)	dub=2:1876455,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=238334&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=238334&versao=leg
-Xing He Ru Meng	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1359005&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1359005&versao=leg
-Xingu	dub=0:39628,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=107203&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=107203&versao=leg
-XOXO A Vida e Uma Festa	dub=0:33257,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=352492&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=352492&versao=leg
-Xtremo	dub=0:59386,0:8230,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726429&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726429&versao=leg
-Xuxa e o Tesouro da Cidade Perdida	dub=0:310717,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=298298&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=298298&versao=leg
-Xuxa e os Duendes 2: No Caminho das Fadas (2002)	dub=2:1863676,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84756&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84756&versao=leg
-Xuxa e os Duendes (2001)	dub=2:1827681,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84751&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84751&versao=leg
-Xuxa em Abracadabra (2003)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84761&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84761&versao=leg
-Xuxa em: O Mistério de Feiurinha (2009)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50642&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50642&versao=leg
-Xuxa Gêmeas (2006)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=268702&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=268702&versao=leg
-Xuxa Popstar (2000)	dub=2:1863944,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84748&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84748&versao=leg
-Xuxa Requebra	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84746&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84746&versao=leg
-Xuxinha e Guto Contra os Monstros do Espaço (2005)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=71685&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=71685&versao=leg
-XXX	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=47971&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=47971&versao=leg
-xXx 2: Estado de Emergência	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11679&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11679&versao=leg
-xXx Reativado	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=47971&versao=dub	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=47971&versao=leg
-xXx Reativado (2017)	dub=https://embedplayer2.xyz/cdn/hls/3c97a5470a961f22f95c68e37c496c5e/master.txt,0:8231,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=47971&versao=dub	leg=0:308399,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=47971&versao=leg
+X A Marca da Morte	dub=18:760104,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59349.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52734.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96208.mp4
+X-Men 2	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59344.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8201.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36658&versao=leg
+X-Men Apocalipse	dub=18:246655,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59354.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8218.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=246655&versao=leg
+X-Men Dias de um Futuro Esquecido	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59358.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8209.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=127585&versao=leg
+X-Men Fênix Negra	dub=18:320288,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59341.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59363.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8205.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=320288&versao=leg
+X-Men O Confronto Final	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59367.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8213.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36668&versao=leg
+X-Men O Filme	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59369.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8219.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36657&versao=leg
+X-Men Origens Wolverine	dub=18:2080,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8222.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2080&versao=leg
+X-Men Primeira Classe	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59374.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8226.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49538&versao=leg
+XENO Amizade do Além (2025)	dub=https://embedplayer2.xyz/cdn/hls/6ad1d933a18a52d1bb9964ec78e034cc/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119377&versao=leg
+XMen 2 (2003)	dub=18:36658	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36658&versao=leg
+XMen Dias de um Futuro Esquecido (2014)	dub=18:127585	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=127585&versao=leg
+XMen O Confronto Final (2006)	dub=18:36668	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36668&versao=leg
+XMen O Filme (2000)	dub=18:36657	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36657&versao=leg
+XMen Primeira Classe (2011)	dub=18:49538	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49538&versao=leg
+XMen Wolverine (2013)	dub=18:219225	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=219225&versao=leg
+XOXO: A Vida é Uma Festa (2016)	dub=18:352492,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33257.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=352492&versao=leg
+Xama O Exorcista Pagao (2025)	dub=18:1339166,https://embedplayer2.xyz/cdn/hls/7e85cf09d3c1bac2d6cb3b04fbc4cea2/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1326.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96236.mp4
+Xanadu	dub=18:15668	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15668&versao=leg
+Xenophobia	dub=18:620014	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=620014&versao=leg
+Xeque Mate	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59379.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8235.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96214.mp4
+Xeque Mate (2024)	dub=18:711819,18:1217409,https://embedplayer2.xyz/cdn/hls/0d7e7f555a23a173d8b040cc17bdfbd8/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1433824&versao=leg
+Xeque-Mate (2006)	dub=18:186	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=186&versao=leg
+Xerife do Oeste	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35356.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=30708&versao=leg
+Xica da Silva	dub=18:238334	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=238334&versao=leg
+Xing He Ru Meng	dub=18:1359005	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307315.mp4
+Xingu	dub=18:107203,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39628.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=107203&versao=leg
+Xtremo	dub=18:726429,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59386.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8230.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726429&versao=leg
+Xuxa Festa	dub=18:362526
+Xuxa Gêmeas	dub=18:268702	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=268702&versao=leg
+Xuxa Popstar (2000)	dub=18:84748	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84748&versao=leg
+Xuxa Requebra	dub=18:84746,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310718.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84746&versao=leg
+Xuxa e o Tesouro da Cidade Perdida	dub=18:298298,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310717.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=298298&versao=leg
+Xuxa e os Duendes	dub=18:84751	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84751&versao=leg
+Xuxa e os Duendes 2 No Caminho das Fadas (2002)	dub=18:84756	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84756&versao=leg
+Xuxa em Abracadabra	dub=18:84761	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84761&versao=leg
+Xuxa em Sonho de Menina	dub=18:354305
+Xuxa em: O Mistério de Feiurinha	dub=18:50642	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50642&versao=leg
+Xuxinha e Guto Contra os Monstros do Espaço	dub=18:71685	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=71685&versao=leg
+xXx Reativado (2017)	dub=18:47971,https://embedplayer2.xyz/cdn/hls/3c97a5470a961f22f95c68e37c496c5e/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8231.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308399.mp4

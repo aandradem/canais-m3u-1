@@ -980,18 +980,23 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
 
                         if norm in mapa_canais:
                             ch_alvo = mapa_canais[norm]
-                            urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
-                            if url_canal.lower().strip() not in urls_existentes:
-                                ch_alvo["fontes"].append({
-                                    "url": url_canal,
-                                    "referer": ref_atual,
-                                    "agente": ua_atual,
-                                    "qualidade": qual_detectada,
-                                    "nome_original": nome_canal
-                                })
-                                total_fundidos += 1
+                            # Se o canal já existe no catálogo oficial do Saimo, mantém apenas os servidores oficiais limpos do Saimo
+                            if ch_alvo.get("origem_saimo"):
                                 if not ch_alvo.get("logo") and logo_canal:
                                     ch_alvo["logo"] = logo_canal
+                            else:
+                                urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
+                                if url_canal.lower().strip() not in urls_existentes:
+                                    ch_alvo["fontes"].append({
+                                        "url": url_canal,
+                                        "referer": ref_atual,
+                                        "agente": ua_atual,
+                                        "qualidade": qual_detectada,
+                                        "nome_original": nome_canal
+                                    })
+                                    total_fundidos += 1
+                                    if not ch_alvo.get("logo") and logo_canal:
+                                        ch_alvo["logo"] = logo_canal
                         else:
                             novo_ch = {
                                 "nome": nome_canal,
@@ -1050,7 +1055,8 @@ def processar_canais():
             "categoria": cat_final,
             "logo": logo_atual,
             "fontes": fontes_validas,
-            "ordem": ordem_global
+            "ordem": ordem_global,
+            "origem_saimo": True
         }
         ordem_global += 1
         if is_adult:
