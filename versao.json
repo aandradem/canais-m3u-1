@@ -1,14 +1,14 @@
 {
-  "tag": "v4.1.7",
-  "versao": "4.1.7",
-  "codigo": 40107,
-  "data": "2026-11-28",
-  "notas": "TV & Filmes v4.1.7: Estabilidade máxima de servidor; eliminação de trocas prematuras de fonte durante oscilações momentâneas de rede; tolerância aumentada para 45s; insistência estrita de até 5 tentativas consecutivas na mesma fonte antes de alternar de servidor.",
+  "tag": "v4.1.8",
+  "versao": "4.1.8",
+  "codigo": 40108,
+  "data": "2026-11-29",
+  "notas": "TV & Filmes v4.1.8: Priorização automática e obrigatória de servidores HD, UHD e 4K no topo da lista (Fonte 1); estabilidade reforçada para iniciar sempre pelo link de maior qualidade; mensagem precisa na tela diferenciando reconexão de troca de servidor.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4039618,
-      "sha256": "a68aab37da9dfd593dc1ead64b974cfda2be22c3eba4a9be7b29314ce17b4702"
+      "bytes": 4040575,
+      "sha256": "68471a0c7a8dceacbb3c04131012c3302e205adb81c610c5349ace6b903e587f"
     }
   }
 }

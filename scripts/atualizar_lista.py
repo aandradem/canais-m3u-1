@@ -1679,15 +1679,15 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             def sort_key(f):
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
-                # 1o: Ativo (0 se vivo/respondendo, 1 se fora do ar)
-                ativo_rank = 0 if res[0] else 1
-                # 2o: Idioma (0 se Português/Dublado, 1 se [LEG]/Inglês)
-                leg_rank = 1 if f.get("legendado") else 0
-                # 3o: Resolução (0 = HD/FHD/4K primeiro; 1 = Padrão; 2 = SD após HD)
+                # 1o: Resolução (0 = HD/FHD/4K/UHD SEMPRE no topo absoluto; 1 = Padrão; 2 = SD após HD)
                 res_tier = tier_qualidade(f)
+                # 2o: Ativo no teste recente do robô (0 se vivo/respondendo, 1 se fora do ar)
+                ativo_rank = 0 if res[0] else 1
+                # 3o: Idioma (0 se Português/Dublado, 1 se [LEG]/Inglês)
+                leg_rank = 1 if f.get("legendado") else 0
                 # 4o: Latência / Velocidade em ms (menor tempo de resposta primeiro dentro de cada tier)
                 latencia = res[1]
-                return (ativo_rank, leg_rank, res_tier, latencia)
+                return (res_tier, ativo_rank, leg_rank, latencia)
 
             ch["fontes"].sort(key=sort_key)
 
