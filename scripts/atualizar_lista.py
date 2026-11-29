@@ -335,6 +335,48 @@ def normalizar_nome_canal(nome):
 
     return n
 
+def detectar_qualidade(texto_nome, url=""):
+    """
+    Detecta a qualidade do canal (4K, FHD, HD, SD) a partir do nome ou URL.
+    Retorna a sigla padronizada: '4K', 'FHD', 'HD', 'SD', ou '' se não identificada.
+    """
+    t = f"{texto_nome} {url}".lower()
+
+    # 4K / UHD
+    if re.search(r"\b(?:4k|uhd|2160p?)\b", t):
+        return "4K"
+    # Full HD (FHD / 1080p / 1080i)
+    if re.search(r"\b(?:fhd|full\s*hd|1080p?|1080i)\b", t):
+        return "FHD"
+    # HD (720p)
+    if re.search(r"\b(?:hd|720p?)\b", t):
+        return "HD"
+    # SD (480p / 360p / 576p / LQ)
+    if re.search(r"\b(?:sd|480p?|360p?|576p?|576i|lq|low)\b", t):
+        return "SD"
+
+    return ""
+
+def tier_qualidade(f):
+    """
+    Classifica a fonte em tiers de qualidade para ordenação:
+      Tier 0: HD / FHD / 4K (Alta Definição - prioridade máxima)
+      Tier 1: Padrão / Não informada (caso não haja menção explícita)
+      Tier 2: SD / Baixa Definição (fica após os links em HD)
+    """
+    q = (f.get("qualidade") or "").upper().strip()
+    if not q:
+        q = detectar_qualidade(f.get("nome_original", ""), f.get("url", ""))
+        if q:
+            f["qualidade"] = q
+
+    if any(k in q for k in ["4K", "2160", "UHD", "FHD", "1080", "HD", "720"]):
+        return 0
+    elif any(k in q for k in ["SD", "480", "360", "576", "LQ", "LOW"]):
+        return 2
+    else:
+        return 1
+
 def eh_conteudo_adulto(nome, categoria=""):
     """
     Detecta se um canal ou conteúdo é adulto (+18).
@@ -755,6 +797,7 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
 
                     # Identificar se é canal adulto (+18)
                     is_adult = (cat_id == "12") or ("adult" in cat_bruta.lower()) or eh_conteudo_adulto(nome_canal, cat_bruta)
+                    qual_detectada = detectar_qualidade(nome_canal, url_canal)
 
                     if is_adult:
                         # Exclui completamente conteúdos gay e trans da lista adulta
@@ -769,7 +812,8 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "url": url_canal,
                                     "referer": "",
                                     "agente": "Mozilla/5.0",
-                                    "qualidade": ""
+                                    "qualidade": qual_detectada,
+                                    "nome_original": nome_canal
                                 })
                                 if not ch_alvo.get("logo") and logo_canal:
                                     ch_alvo["logo"] = logo_canal
@@ -782,7 +826,8 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "url": url_canal,
                                     "referer": "",
                                     "agente": "Mozilla/5.0",
-                                    "qualidade": ""
+                                    "qualidade": qual_detectada,
+                                    "nome_original": nome_canal
                                 }],
                                 "ordem": ordem_global_adulto
                             }
@@ -806,8 +851,9 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                 "url": url_canal,
                                 "referer": "",
                                 "agente": "Mozilla/5.0",
-                                "qualidade": "",
-                                "legendado": is_leg
+                                "qualidade": qual_detectada,
+                                "legendado": is_leg,
+                                "nome_original": nome_canal
                             })
                             total_fundidos += 1
                             if not ch_alvo.get("logo") and logo_canal:
@@ -821,8 +867,9 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                 "url": url_canal,
                                 "referer": "",
                                 "agente": "Mozilla/5.0",
-                                "qualidade": "",
-                                "legendado": is_leg
+                                "qualidade": qual_detectada,
+                                "legendado": is_leg,
+                                "nome_original": nome_canal
                             }],
                             "ordem": ordem_global
                         }
@@ -888,6 +935,7 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                     logo_canal = (m_logo.group(1).strip() if m_logo else "")
 
                     is_adult = ("adult" in cat_canal.lower()) or eh_conteudo_adulto(nome_canal, cat_canal)
+                    qual_detectada = detectar_qualidade(nome_canal, url_canal)
 
                     if is_adult:
                         # Exclui completamente conteúdos gay e trans da lista adulta
@@ -902,7 +950,8 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "url": url_canal,
                                     "referer": ref_atual,
                                     "agente": ua_atual,
-                                    "qualidade": ""
+                                    "qualidade": qual_detectada,
+                                    "nome_original": nome_canal
                                 })
                                 if not ch_alvo.get("logo") and logo_canal:
                                     ch_alvo["logo"] = logo_canal
@@ -915,7 +964,8 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "url": url_canal,
                                     "referer": ref_atual,
                                     "agente": ua_atual,
-                                    "qualidade": ""
+                                    "qualidade": qual_detectada,
+                                    "nome_original": nome_canal
                                 }],
                                 "ordem": ordem_global_adulto
                             }
@@ -936,7 +986,8 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "url": url_canal,
                                     "referer": ref_atual,
                                     "agente": ua_atual,
-                                    "qualidade": ""
+                                    "qualidade": qual_detectada,
+                                    "nome_original": nome_canal
                                 })
                                 total_fundidos += 1
                                 if not ch_alvo.get("logo") and logo_canal:
@@ -950,7 +1001,8 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "url": url_canal,
                                     "referer": ref_atual,
                                     "agente": ua_atual,
-                                    "qualidade": ""
+                                    "qualidade": qual_detectada,
+                                    "nome_original": nome_canal
                                 }],
                                 "ordem": ordem_global
                             }
@@ -1029,14 +1081,16 @@ def processar_canais():
         elif chave == "logo":
             logo_atual = valor
         elif chave == "fonte":
-            fonte_atual = {"url": valor, "referer": "", "agente": "", "qualidade": ""}
+            qual_detectada = detectar_qualidade(canal_atual, valor)
+            fonte_atual = {"url": valor, "referer": "", "agente": "", "qualidade": qual_detectada, "nome_original": canal_atual}
             fontes.append(fonte_atual)
         elif chave == "referer" and fonte_atual:
             fonte_atual["referer"] = valor
         elif chave == "agente" and fonte_atual:
             fonte_atual["agente"] = valor
         elif chave == "qualidade" and fonte_atual:
-            fonte_atual["qualidade"] = valor
+            if valor.strip():
+                fonte_atual["qualidade"] = valor.strip()
 
     salvar_canal()
     canais_por_cat, canais_adultos = carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos)
@@ -1625,8 +1679,15 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             def sort_key(f):
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
-                # 1o: ativo; 2o: audio Portugues/Dublado antes de [LEG]/Ingles; 3o: menor latencia (ms)
-                return (0 if res[0] else 1, 1 if f.get("legendado") else 0, res[1])
+                # 1o: Ativo (0 se vivo/respondendo, 1 se fora do ar)
+                ativo_rank = 0 if res[0] else 1
+                # 2o: Idioma (0 se Português/Dublado, 1 se [LEG]/Inglês)
+                leg_rank = 1 if f.get("legendado") else 0
+                # 3o: Resolução (0 = HD/FHD/4K primeiro; 1 = Padrão; 2 = SD após HD)
+                res_tier = tier_qualidade(f)
+                # 4o: Latência / Velocidade em ms (menor tempo de resposta primeiro dentro de cada tier)
+                latencia = res[1]
+                return (ativo_rank, leg_rank, res_tier, latencia)
 
             ch["fontes"].sort(key=sort_key)
 
@@ -1635,6 +1696,10 @@ def validar_canais(canais_por_cat, canais_adultos=None):
                 res = resultado.get(chave, (False, 99999.0))
                 f["ativo"] = res[0]
                 f["latencia_ms"] = round(res[1], 1)
+                if not f.get("qualidade"):
+                    q = detectar_qualidade(f.get("nome_original", ""), f.get("url", ""))
+                    if q:
+                        f["qualidade"] = q
 
             if vivos > 0:
                 ativas = [f for f in ch["fontes"] if f.get("ativo")]
