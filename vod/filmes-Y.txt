@@ -1,42 +1,48 @@
-Y2K (2024)	dub=18:1094274,https://embedplayer2.xyz/cdn/hls/d8622f05b9e1eb0a76dc65e844c00e78/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96219.mp4
-Y2K O Bug do Milênio	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20956.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96225.mp4
-Y2K: Bomba-Relógio (2023)	dub=18:1088233,https://embedplayer2.xyz/cdn/hls/7fb75098a132e4a1dfdd60fc9831cacc/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96230.mp4
-YOLO O Destino de Le Ying	dub=18:1229349,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33262.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96270.mp4
-Ya no quedan junglas	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307237.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307360.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307316.mp4
-Yaksha: Operação Implacável (2022)	dub=18:606402,https://embedplayer2.xyz/cdn/hls/102761ac73d74aa0adcfbcb3d8b396d4/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8243.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96242.mp4
-Yannick	dub=18:1110358	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96243.mp4
-Yara (2021)	dub=18:747688,https://embedplayer2.xyz/cdn/hls/fe9f25cbe0266d9862d80c7d0d116379/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33267.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96248.mp4
-Yaõkwa - Imagem e Memória	dub=18:768220	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=768220&versao=leg
+Y2K (2024)	dub=18:1094274,20:305587,21:305587,https://embedplayer2.xyz/cdn/hls/d8622f05b9e1eb0a76dc65e844c00e78/master.txt	leg=22:96219
+Y2K: Bomba-Relógio (2023)	dub=18:1088233,20:246972,21:246972,https://embedplayer2.xyz/cdn/hls/7fb75098a132e4a1dfdd60fc9831cacc/master.txt	leg=22:96230
+Y2K O Bug do Milênio	dub=20:320777,20:320776,21:320777,21:320776,https://embedplayer2.xyz/cdn/hls/d8622f05b9e1eb0a76dc65e844c00e78/master.txt,22:20956	leg=22:96225
+Y2K: O Bug do Milênio 4K (2024)	dub=20:401314,21:401314
+Ya no quedan junglas	dub=22:307237,22:307360	leg=22:307316
+Yaksha: Operação Implacável (2022)	dub=18:606402,20:157430,20:157424,21:157430,21:157424,https://embedplayer2.xyz/cdn/hls/102761ac73d74aa0adcfbcb3d8b396d4/master.txt,22:8243	leg=22:96242
+Yannick	dub=18:1110358,20:256858,21:256858	leg=22:96243
+Yaõkwa - Imagem e Memória	dub=18:768220,20:281523,21:281523,23:1866162	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=768220&versao=leg
+Yara (2021)	dub=18:747688,20:136800,20:136773,21:136800,21:136773,https://embedplayer2.xyz/cdn/hls/fe9f25cbe0266d9862d80c7d0d116379/master.txt,22:33267	leg=22:96248
 Year 10	dub=18:1312841	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1312841&versao=leg
 Yellow Cat	dub=18:728145	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=728145&versao=leg
-Yellow Mirror	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313704.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313748.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313728.mp4
+Yellow Mirror	dub=20:394261,20:394260,21:394261,21:394260,22:313704,22:313748	leg=22:313728
 Yellow Mirror A Realidade Paralela de Homer (2026)	dub=18:1729723	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1729723&versao=leg
 Yellowbird O Pequeno Herói (2014)	dub=18:292795	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=292795&versao=leg
-Yes Mr Knight	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302990.mp4
-Yesterday	dub=18:515195,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20951.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=515195&versao=leg
-Yesterday Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96264.mp4
-Yiya Murano Muerte a la hora del té	dub=18:1661439,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253398.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254856.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253689.mp4
-Yo Yo Honey Singh Famous	dub=18:1252467	leg=18:1252467.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96253.mp4
+Yes Mr Knight	leg=22:302990
+Yesterday	dub=18:515195,20:30528,21:30528,22:20951	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=515195&versao=leg
+Yesterday Legendado	leg=20:29642,21:29642,22:96264
+YET LOVED BY HIM	leg=22:302151
+Yiya Murano: Morte na Hora do Chá (2026)	dub=23:2360832
+Yiya Murano Muerte a la hora del té	dub=18:1661439,20:375719,20:375718,21:375719,21:375718,22:253398,22:254856	leg=22:253689
+Yo Yo Honey Singh Famous	dub=18:1252467,20:300144,21:300144	leg=18:1252467.mp4?lang=leg,22:96253
 Yoga Teacher Killer: The Kaitlin Armstrong Story (2024)	dub=18:1300110,https://embedplayer2.xyz/cdn/hls/06bd9d9977277464f9c6479c9c580c6a/master.txt	leg=https://embedplayer2.xyz/cdn/hls/b542d473ddadc7a3409cc532a1f2ac45/master.txt
 Yoko	dub=18:129357
-Yonlu	dub=18:480252,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39633.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=480252&versao=leg
-Yorimatã	dub=18:392657,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250511.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=392657&versao=leg
-You Hurt My Feelings	dub=https://embedplayer2.xyz/cdn/hls/99fac680e8e64ca078a9f04d348d0dc6/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96259.mp4
-You Should Have Left	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96275.mp4
-You Tubers (2020)	dub=18:738739,https://embedplayer2.xyz/cdn/hls/94f84b472427e0e45533d815b6d0c5f7/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=738739&versao=leg
-You'll Never Find Me (2023)	dub=18:1117321	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96281.mp4
-You're a Good Sport, Charlie Brown	dub=18:40483	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40483&versao=leg
-Youngblood	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255470.mp4
-Your Lucky Day	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96297.mp4
-Your Mother Your Mother Your Mother	leg=18:1437396.mp4?lang=leg
+YOLO O Destino de Le Ying	dub=18:1229349,20:284055,20:284054,21:284055,21:284054,22:33262	leg=22:96270
+Yonlu	dub=18:480252,20:22112,21:22112,22:39633	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=480252&versao=leg
+Yorimatã	dub=18:392657,20:371964,21:371964,22:250511	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=392657&versao=leg
+Yoroï (2025)	dub=20:402257,21:402257
+You, Always (2026)	dub=20:391150,21:391150
+You Can't Escape Me (2023)	dub=20:194207,21:194207
+You Hurt My Feelings	dub=20:202575,21:202575,https://embedplayer2.xyz/cdn/hls/99fac680e8e64ca078a9f04d348d0dc6/master.txt	leg=22:96259
+You'll Never Find Me (2023)	dub=18:1117321,20:255027,21:255027,https://embedplayer2.xyz/cdn/hls/e721cb7cf69f851e30cdf5d97a98fa02/master.txt	leg=22:96281
+You're a Good Sport, Charlie Brown	dub=18:40483,20:324021,20:324020,21:324021,21:324020	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40483&versao=leg
+You Should Have Left	dub=20:48234,21:48234	leg=22:96275,22:52688
+You Tubers (2020)	dub=18:738739,20:353687,21:353687,https://embedplayer2.xyz/cdn/hls/94f84b472427e0e45533d815b6d0c5f7/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=738739&versao=leg
+Youngblood	dub=20:378250,21:378250	leg=24:4428903,22:255470
+Your Lucky Day	dub=20:246965,21:246965,https://embedplayer2.xyz/cdn/hls/caf31470d484bc7ec830989130412f46/master.txt	leg=22:96297
+Your Mother Your Mother Your Mother	dub=20:402814,21:402814	leg=18:1437396.mp4?lang=leg
 Your Name (2016)	dub=18:372058,https://embedplayer2.xyz/cdn/hls/40356c7004dec9597eb6c47b0ca00cf9/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=372058&versao=leg
-Your Name Engraved Herein	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96286.mp4
-Youth	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310633.mp4
-Yu Yu Hakusho: Invasores do Inferno (1994)	dub=18:45279,https://embedplayer2.xyz/cdn/hls/449c8690f4e664a45c53a0fdecddac5a/master.txt	leg=https://embedplayer2.xyz/cdn/hls/468d27954cd8f688dcb1a62980bfce93/master.txt
-Yu-Gi-Oh! O Filme: Piramide de Luz (2004)	dub=18:11052,https://embedplayer2.xyz/cdn/hls/04d62f1312ce08f0043f4e82adf358dc/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253329.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11052&versao=leg
+Your Name Engraved Herein	dub=20:90758,21:90758	leg=22:96286
+Youth	dub=20:389681,21:389681	leg=22:310633
+Yu-Gi-Oh! O Filme: Piramide de Luz (2004)	dub=18:11052,20:375064,21:375064,https://embedplayer2.xyz/cdn/hls/04d62f1312ce08f0043f4e82adf358dc/master.txt,22:253329	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11052&versao=leg
 Yu-Gi-Oh! O Lado Negro das Dimensões (2016)	dub=18:366170	leg=https://embedplayer2.xyz/cdn/hls/7a52357c8a9818964bc392b9d0e44696/master.txt
 Yu-Gi-Oh! Vínculos Além do Tempo (2010)	dub=18:72013,https://embedplayer2.xyz/cdn/hls/2329cb3bb1254fc5a84628e3ed8401ef/master.txt	leg=https://embedplayer2.xyz/cdn/hls/c107b5f972f23f4ea7878662a51e7e59/master.txt
-Yucatán	dub=18:517324,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20957.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=517324&versao=leg
-Yummy	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96292.mp4
-Yuri Marçal Ledo Engano	dub=18:979522,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20961.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=979522&versao=leg
-Yves Saint Laurent	dub=18:245775	leg=18:245775.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96303.mp4
+Yu Yu Hakusho: Invasores do Inferno (1994)	dub=18:45279,https://embedplayer2.xyz/cdn/hls/449c8690f4e664a45c53a0fdecddac5a/master.txt	leg=https://embedplayer2.xyz/cdn/hls/468d27954cd8f688dcb1a62980bfce93/master.txt
+Yucatán	dub=18:517324,20:76921,21:76921,22:20957	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=517324&versao=leg
+Yummy	dub=20:68473,21:68473	leg=22:96292
+Yuri Marçal Ledo Engano	dub=18:979522,20:161982,21:161982,22:20961	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=979522&versao=leg
+Yves Saint Laurent	dub=18:245775,20:285096,21:285096	leg=18:245775.mp4?lang=leg,22:96303

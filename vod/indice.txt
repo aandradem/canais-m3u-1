@@ -18,30 +18,35 @@ base: 16 http://corruptx.org:80/movie/hfp5ejnrey/zq0u3kzads/
 base: 17 http://corruptx.org:80/series/hfp5ejnrey/zq0u3kzads/
 base: 18 https://nixplay.lat/movie/saimo-vods/221097/
 base: 19 https://nixplay.lat/series/saimo-vods/221097/
-#	395	126	0
-A	4575	1504	0
-B	1026	524	0
-C	1916	806	0
-D	1405	594	0
-E	1180	378	0
-F	793	328	0
-G	553	303	0
-H	557	315	0
-I	517	265	0
-J	517	177	0
-K	232	190	0
-L	754	362	0
-M	1854	844	0
-N	837	306	0
-O	3962	1031	0
-P	1399	527	0
-Q	306	106	0
-R	808	381	0
-S	1676	876	0
-T	1535	883	0
-U	1203	219	0
-V	621	237	0
-W	169	131	0
-X	40	14	0
-Y	42	80	0
-Z	104	38	0
+base: 20 http://4t75eg.cloud/movie/frc-561250/Yrwa1z/
+base: 21 http://4t75eg.cloud/movie/fernando935/mcPT62/
+base: 22 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
+base: 23 http://aponteiecair.lat:80/movie/65689527/29278256/
+base: 24 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
+#	463	126	0
+A	4804	1504	0
+B	1258	524	0
+C	2175	806	0
+D	1583	594	0
+E	1356	378	0
+F	1046	328	0
+G	634	303	0
+H	657	315	0
+I	598	265	0
+J	588	177	0
+K	256	190	0
+L	863	362	0
+M	2140	844	0
+N	951	306	0
+O	4020	1031	0
+P	1588	527	0
+Q	356	106	0
+R	947	381	0
+S	1887	876	0
+T	1681	883	0
+U	1387	219	0
+V	705	237	0
+W	197	131	0
+X	52	14	0
+Y	48	80	0
+Z	114	38	0

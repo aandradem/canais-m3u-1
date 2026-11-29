@@ -17,6 +17,5 @@
 # - Arquivo local dentro do repositório: data/minha_lista.m3u
 # =====================================================================
 
-http://4t75eg.cloud/get.php?username=hZ9He8&password=1Uf2Uw&type=m3u_plus
 http://4t75eg.cloud/get.php?username=frc-561250&password=Yrwa1z&type=m3u_plus&output=ts
 http://4t75eg.cloud/get.php?username=fernando935&password=mcPT62&type=m3u_plus&output=ts

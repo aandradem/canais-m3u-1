@@ -1,621 +1,705 @@
-V de Vingança (2006)	dub=18:752,https://embedplayer2.xyz/cdn/hls/843d0d87e9c5d336599f73ac2b2cd3f2/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7935.mp4	leg=18:752.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95047.mp4
-V para Vinganca (2022)	dub=18:982543,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52554.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95058.mp4
+A Vastidão da Noite 4K (2019)	dub=20:281755,21:281755
+A Vespa 4K (2024)	dub=20:297829,21:297829
+A Vida de Chuck 4K (2025)	dub=20:404165,21:404165
+A Vida Em Um Ano 4K	dub=20:94231.mkv,21:94231.mkv
+A Vida Invisivel 4K	dub=20:98388,21:98388
+A Vinganca Alem Do Tumulo	dub=20:389486,21:389486
+A Vingança da Pantera Cor-de-Rosa (1978)	dub=23:1886647
+A Vingança de Jennifer: Deja Vu (2019)	dub=https://embedplayer2.xyz/cdn/hls/4811517216d95533329b9e7ec266d659/master.txt
+A Virgem E O Milionario Parte 1	dub=20:389488,21:389488
+A Virgem E O Milionario Parte 3	dub=20:389489,21:389489
+A Virgem Vermelha 4K (2024)	dub=20:400981,20:297405,21:400981,21:297405
+A Visão (2024)	dub=22:58506
+A Volta dos Bravos (2006)	dub=20:399620,20:399619,21:399620,21:399619
+a Voz da Bossa Nova	dub=23:1888295,https://embedplayer2.xyz/cdn/hls/0a0694e14e6a519d10ba3397d145b7af/master.txt
+As Viuvas 4K	dub=20:21474,21:21474
+O Valente 4K (2025)	dub=20:347685,21:347685
+O Vigarista do Ano (2006)	dub=22:74521
+o Vilão (1979)	dub=23:1890631
+O Vingador da Iugoslávia 2 4K (2024)	dub=20:287016,21:287016
+O Viúvo: Até Que a Morte nos Separe (2026)	dub=24:6250054
+O Viúvo: Até Que a Morte nos Separe 4K (2026)	dub=20:399319,21:399319
+Os Vigaristas (2003)	dub=20:403874,20:403873,21:403874,21:403873
+V de Vingança (2006)	dub=18:752,20:340447,20:340446,20:20272,21:340447,21:340446,21:20272,https://embedplayer2.xyz/cdn/hls/843d0d87e9c5d336599f73ac2b2cd3f2/master.txt,22:7935	leg=18:752.mp4?lang=leg,22:95047
 V/H/S/2	dub=18:159117	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=159117&versao=leg
+V/H/S/85 (2023)	dub=20:349013,20:349012,21:349013,21:349012
 V/H/S/94 (2021)	dub=https://embedplayer2.xyz/cdn/hls/46ed68abf52320141299d2aa70f8f3f8/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=753453&versao=leg
-V/H/S/Mixtape	leg=18:1742441.mp4?lang=leg
-VALORIZADA PELO MEU IRMAO ALFA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302360.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302365.mp4
-VAMOS NOS CASAR, MEU BILIONARIO.	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302814.mp4
-VAMOS ROCK! A BANDA BELEZA CAMUFLADA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302161.mp4
-VEM PARA MEU ABRACO	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301827.mp4
-VENDIDA AO CHEFE DA MAFIA POSSESSIVO - SOLD TO THE POSSESSIVE MAFIA BOSS	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302359.mp4
-VENDIDO COMO O REI ALFA CRIADOR	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303022.mp4
-VERDADEIRA HERDEIRA NAO SE DEIXA ENVERGONHAR	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301743.mp4
-VERDADEIRA HERDEIRA NAO SE DEIXE ENVERGONHAR	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301825.mp4
-VHS Beyond (2024)	dub=18:1190868,https://embedplayer2.xyz/cdn/hls/d24f5d5e26e999484a7706fa1e5399a4/master.txt	leg=18:1190868.mp4?lang=leg
-VHS85	dub=18:1032948,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52625.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95261.mp4
-VHSBeyond	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1300.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95266.mp4
-VHSHALLOWEEN	dub=18:1373445,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52632.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95272.mp4
-VICIADO EM MIMAR SUA ESPOSA RECEM-CASADA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302823.mp4
-VICIADO NELA A MENINA MIMADA DO DR. VASCONCELOS	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301749.mp4
-VICIADO SO EM VOCE	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302826.mp4
-VICIO DE AMAR VOCE	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302640.mp4
-VIDAS DESENCONTRADAS	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302633.mp4
-VINGANCA ALEM DO TUMULO - REVENGE BEYOND THE GRAVE	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302361.mp4
-VINGANCA APOS A MORTE O DESPERTAR DE UMA ESPOSA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302363.mp4
-VINGANCA DA EMPREGADA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302356.mp4
-VINGANCA DA HERDEIRA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302979.mp4
-VINGANCA E AMOR	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302367.mp4
-VINGANCA SILENCIOSA - DIANTE DA ROSA SILENCIOSA	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301526.mp4
-VINGANCA VESTIDA DE BRANCO	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302629.mp4
-VINGAR-SE O MANUAL DO PRODIGIO SECRETO - GETTING EVEN THE SECRET PRODIGY'S PLAYBOOK	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302357.mp4
-VIPs (2011)	dub=18:70666,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33114.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70666&versao=leg
-VIPs: Histórias Reais de um Mentiroso	dub=18:74141	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=74141&versao=leg
-VIRUNGA (2014)	dub=18:263614,https://embedplayer2.xyz/cdn/hls/a84eb672f6144832eb99b340219a5529/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=263614&versao=leg
-VIVENDO SECRETAMENTE COM MEU CHEFE	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302366.mp4
-VOCE E A JOIA DA MINHA PALMA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302648.mp4
-VOCE E IRRESISTIVEL	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301826.mp4
-VOCE E MINHA LUA ETERNA	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301507.mp4
-VOCE E MINHA UNICA CERTEZA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302364.mp4
-VOCE ESTA BLOQUEADO, MEU MARIDO CEO	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302815.mp4
-VOCE ESTA DEMITIDO, SR MVP DO FUTEBOL	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301630.mp4
-VOCE ME TOCAVA PENSANDO EM QUEM	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301637.mp4
-VOCE PERTENCE A MIM	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301733.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=803923&versao=leg
-VOCE SERA MEU AMOR NOVAMENTE	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302258.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302735.mp4
-VOCES CHORAM	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302655.mp4
-VOLTA AO MEU CORACAO	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301633.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1175697&versao=leg
-VOTOS MORTAIS (2017)	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301823.mp4
-VOTOS SURPRESA MEU MARIDO E CEO!	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301822.mp4
-VOU SER A PRINCESA IMPERIAL	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302639.mp4
-Vagabundo Imortal: Não Teste Meu Poder!	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97789.mp4
-Vagas para Moças de Fino Trato	dub=18:233812,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255478.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=233812&versao=leg
-Vagão nº 6	dub=18:588182,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/32972.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95063.mp4
-Vai Corinthians	dub=18:1077760	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95067.mp4
-Vai Dar Nada	dub=18:890342,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7939.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=890342&versao=leg
-Vai Que Cola O Filme	dub=18:303982,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39566.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=303982&versao=leg
-Vai Que Dá Certo	dub=18:180371,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20736.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=180371&versao=leg
-Vai Que Dá Certo 2	dub=18:337708,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39556.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=337708&versao=leg
-Vai Ter Troco (2023)	dub=18:1135409,https://embedplayer2.xyz/cdn/hls/13b6e2fcb6499be483916835751ee81c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20745.mp4	leg=18:1135409.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95070.mp4
-Vai Trabalhar Vagabundo II: A Volta	dub=18:398199	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=398199&versao=leg
-Vai Trabalhar Vagabundo!	dub=18:319990	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=319990&versao=leg
+V/H/S/Beyond (2024)	dub=20:354184,20:354183,20:291269,21:354184,21:354183,21:291269
+V/H/S/HALLOWEEN (2025)	dub=20:349015,20:349014,20:347361,21:349015,21:349014,21:347361
+V/H/S/Mixtape	dub=20:400328,21:400328	leg=18:1742441.mp4?lang=leg
+V para Vinganca (2022)	dub=18:982543,20:211628,20:211627,21:211628,21:211627,22:52554	leg=22:95058
+Vá e Veja	dub=18:25237,20:320247,21:320247	leg=18:25237.mp4?lang=leg,22:95828
+Vagabundo Imortal: Não Teste Meu Poder!	dub=22:97789
+Vagão nº 6	dub=18:588182,20:189339,20:189337,21:189339,21:189337,22:32972	leg=22:95063
+Vagas para Moças de Fino Trato	dub=18:233812,20:378709,21:378709,22:255478	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=233812&versao=leg
+Vai Corinthians	dub=18:1077760,20:320760,20:320759,21:320760,21:320759	leg=22:95067
+Vai Dar Nada	dub=18:890342,20:160446,21:160446,22:7939	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=890342&versao=leg
 Vai que Cola 2 (2019)	dub=18:615275,https://embedplayer2.xyz/cdn/hls/3e5295dba2387e6481892d5b62fc728a/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615275&versao=leg
-Vai que Cola 2 O Começo	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20732.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615275&versao=leg
-Valan Vale dos Anjos	dub=18:650264,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7983.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95073.mp4
-Valatty Jornada de Amor e Amizade	dub=18:1071249,https://embedplayer2.xyz/cdn/hls/09da754cbd3531e39cf91735e31149fa/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98586.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98700.mp4
-Vale Maligno	dub=18:1155095,https://embedplayer2.xyz/cdn/hls/efb31ef900dff37d8caa26cd57110b88/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52566.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95109.mp4
-Vale Night (2022)	dub=18:884569,https://embedplayer2.xyz/cdn/hls/334b54fc14f916eb57f472c7bc2cdb80/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=884569&versao=leg
+Vai que Cola 2 O Começo	dub=20:42931,21:42931,https://embedplayer2.xyz/cdn/hls/3e5295dba2387e6481892d5b62fc728a/master.txt,22:20732	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615275&versao=leg
+Vai Que Cola O Filme	dub=18:303982,20:128637,21:128637,22:39566	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=303982&versao=leg
+Vai Que Dá Certo	dub=18:180371,20:105433,21:105433,22:20736	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=180371&versao=leg
+Vai Que Dá Certo 2	dub=18:337708,20:317062,21:317062,22:39556	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=337708&versao=leg
+Vai Ter Troco (2023)	dub=18:1135409,20:312367,20:312366,21:312367,21:312366,https://embedplayer2.xyz/cdn/hls/13b6e2fcb6499be483916835751ee81c/master.txt,22:20745	leg=18:1135409.mp4?lang=leg,22:95070
+Vai Trabalhar Vagabundo!	dub=18:319990	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=319990&versao=leg
+Vai Trabalhar Vagabundo II: A Volta	dub=18:398199	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=398199&versao=leg
+Valan Vale dos Anjos	dub=18:650264,20:185177,20:185175,20:100987,21:185177,21:185175,21:100987,22:7983	leg=22:95073
+Valatty Jornada de Amor e Amizade	dub=18:1071249,20:367842,20:367841,21:367842,21:367841,https://embedplayer2.xyz/cdn/hls/09da754cbd3531e39cf91735e31149fa/master.txt,22:98586	leg=22:98700
 Vale da Luta	dub=18:385383	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=385383&versao=leg
-Vale da Morte	dub=18:892113,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52565.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95084.mp4
-Vale das Sombras (2024)	dub=18:1145857,https://embedplayer2.xyz/cdn/hls/6def454127dd4cd4ff8a1d8fe1868197/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46386.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95081.mp4
-Vale do Medo	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52561.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95078.mp4
+Vale da Morte	dub=18:892113,20:349017,20:349016,21:349017,21:349016,22:52565	leg=22:95084
+Vale das Sombras (2024)	dub=18:1145857,20:332857,20:332856,21:332857,21:332856,https://embedplayer2.xyz/cdn/hls/6def454127dd4cd4ff8a1d8fe1868197/master.txt,22:46386	leg=22:95081
+Vale do Medo	dub=20:185185,20:185184,21:185185,21:185184,22:52561	leg=22:95078
 Vale dos Cangurus (2022)	dub=18:1050167	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1050167&versao=leg
-Vale dos Deuses	dub=18:331044,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/32986.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95096.mp4
+Vale dos Deuses	dub=18:331044,20:178571,20:178568,21:178571,21:178568,22:32986	leg=22:95096
 Vale dos Isolados O Assassinato de Bruno e Dom (2023)	dub=18:1135203	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1135203&versao=leg
-Vale dos Vermes do Rei Xian e Lâmpada Fantasma	dub=18:1172261,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253656.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254850.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253358.mp4
-Valente	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11726.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95097.mp4
-Valente (2007)	dub=18:4413,https://embedplayer2.xyz/cdn/hls/b59e1b992959e23fc091403d2b5c5558/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4413&versao=leg
-Valente (2012)	dub=18:62177,https://embedplayer2.xyz/cdn/hls/149b2d96405baea2ce3cc437798e42db/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301280.mp4
-Valentes (2022)	dub=18:1014566,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59184.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33001.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95091.mp4
-Valentina (2020)	dub=18:644444,18:796130,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33006.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=644444&versao=leg
-Valentina Despertando Para Os Sonhos	dub=18:800817,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11730.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95102.mp4
+Vale dos Reis: Os Segredos do Egito (2021)	dub=20:155751,21:155751
+Vale dos Vermes do Rei Xian e Lâmpada Fantasma	dub=18:1172261,20:375235,20:375234,21:375235,21:375234,22:253656,22:254850	leg=22:253358
+Vale Maligno	dub=18:1155095,20:350393,20:350392,21:350393,21:350392,https://embedplayer2.xyz/cdn/hls/efb31ef900dff37d8caa26cd57110b88/master.txt,22:52566	leg=22:95109
+Vale Night (2022)	dub=18:884569,https://embedplayer2.xyz/cdn/hls/334b54fc14f916eb57f472c7bc2cdb80/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=884569&versao=leg
+Valente	dub=22:11726	leg=22:95097
+Valente (2007)	dub=18:4413,20:370940,20:370939,21:370940,21:370939,https://embedplayer2.xyz/cdn/hls/b59e1b992959e23fc091403d2b5c5558/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4413&versao=leg
+Valente (2012)	dub=18:62177,20:333307,20:333306,21:333307,21:333306,https://embedplayer2.xyz/cdn/hls/149b2d96405baea2ce3cc437798e42db/master.txt	leg=22:301280
+Valentes (2022)	dub=18:1014566,20:187887,20:187886,21:187887,21:187886,22:59184,22:33001	leg=22:95091
+Valentes 4K (2022)	dub=20:187885,21:187885
+Valentina (2020)	dub=18:644444,18:796130,20:133960,21:133960,22:33006	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=644444&versao=leg
+Valentina Despertando Para Os Sonhos	dub=18:800817,20:233503,20:233501,21:233503,21:233501,22:11730	leg=22:95102
 Valentine Road: O Assassinato de Lawrence King	dub=18:159015
-Valerian e a Cidade dos Mil Planetas (2017)	dub=18:339964,https://embedplayer2.xyz/cdn/hls/fd8dd864a81e159de4db4ed1a8dd0e8f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59180.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59189.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34821.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=339964&versao=leg
-Valhalla: A Lenda de Thor (2019)	dub=18:571655,https://embedplayer2.xyz/cdn/hls/46984daf63d83026f2236bf3f3aea3dc/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34818.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=571655&versao=leg
-Valiant: Um Herói que Vale a Pena	dub=18:14175	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14175&versao=leg
-Valley Girl	dub=18:19053	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95107.mp4
-Valor Sentimental	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95118.mp4
-Valsa com Bashir	dub=18:8885,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33010.mp4	leg=18:8885.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95113.mp4
-Valsa de Natal	dub=18:733032,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40486.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95126.mp4
+Valentino, Pode Ser Seu Próprio Herói Ou Vilão (2022)	dub=20:173305,20:173304,21:173305,21:173304
+Valerian e a Cidade dos Mil Planetas (2017)	dub=18:339964,20:21372,21:21372,https://embedplayer2.xyz/cdn/hls/fd8dd864a81e159de4db4ed1a8dd0e8f/master.txt,22:59180,22:59189,22:34821	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=339964&versao=leg
+Valerian E A Cidade Dos Mil Planetas 4K	dub=20:34767,20:34753,21:34767,21:34753
+Valhalla: A Lenda de Thor (2019)	dub=18:571655,20:67480,21:67480,https://embedplayer2.xyz/cdn/hls/46984daf63d83026f2236bf3f3aea3dc/master.txt,22:34818	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=571655&versao=leg
+Valiant: Um Herói que Vale a Pena	dub=18:14175,23:1890355	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14175&versao=leg
+Valley Girl	dub=18:19053,20:46159,21:46159	leg=22:95107
+Valor Sentimental	dub=20:356880,21:356880,https://embedplayer2.xyz/cdn/hls/3544cd9fd5e3b53026e6a683638527cb/master.txt	leg=22:95118
+VALORIZADA PELO MEU IRMAO ALFA	leg=22:302360,22:302365
+Valsa com Bashir	dub=18:8885,20:313310,20:313309,21:313310,21:313309,22:33010	leg=18:8885.mp4?lang=leg,22:95113
+Valsa de Natal	dub=18:733032,20:141486,20:141485,21:141486,21:141485,22:40486	leg=22:95126
 Valsas de Viena	dub=18:52907	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=52907&versao=leg
-Vamos Assustar a Julie (2020)	dub=18:537736,https://embedplayer2.xyz/cdn/hls/d05d5c28a5ba887c700af59680cfb058/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52571.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95124.mp4
+Vamos Assustar a Julie (2020)	dub=18:537736,20:301082,20:301081,21:301082,21:301081,https://embedplayer2.xyz/cdn/hls/d05d5c28a5ba887c700af59680cfb058/master.txt,22:52571	leg=22:95124
 Vamos Falar de Menopausa	dub=18:1376618
-Vamos Nessa (1999)	dub=18:9430,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20741.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9430&versao=leg
-Vamos Time (2026)	dub=18:1558568	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1558568&versao=leg
-Vamp - A Noite dos Vampiros (1986)	dub=18:34223,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20763.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=34223&versao=leg
-Vampira Humanista Procura Suicida Voluntário	dub=18:988402,https://embedplayer2.xyz/cdn/hls/4f0caa9291d373131e670538342e7ae9/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1294.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95128.mp4
-Vampiras (2012)	dub=18:73935,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20759.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73935&versao=leg
-Vampiras The Brides	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52575.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95142.mp4
+Vamos Nessa (1999)	dub=18:9430,20:125883,21:125883,22:20741	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9430&versao=leg
+VAMOS NOS CASAR, MEU BILIONARIO.	leg=22:302814
+VAMOS ROCK! A BANDA BELEZA CAMUFLADA	leg=22:302161
+Vamos Time (2026)	dub=18:1558568,20:396007,20:396006,21:396007,21:396006	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1558568&versao=leg
+Vamos, Time! 4K (2026)	dub=20:396021,21:396021
+Vamp - A Noite dos Vampiros (1986)	dub=18:34223,20:75057,21:75057,22:20763	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=34223&versao=leg
+Vampira Humanista Procura Suicida Voluntário	dub=18:988402,20:352971,20:352970,21:352971,21:352970,https://embedplayer2.xyz/cdn/hls/4f0caa9291d373131e670538342e7ae9/master.txt,22:1294	leg=22:95128
+Vampiras (2012)	dub=18:73935,20:112463,21:112463,22:20759	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73935&versao=leg
 Vampiras: As Noivas de Drácula (2024)	dub=18:1034751,https://embedplayer2.xyz/cdn/hls/a76be6db899dd5436f625c8d0488210d/master.txt	leg=https://embedplayer2.xyz/cdn/hls/2fadb269443d764879e677ea461d7e78/master.txt
-Vampire Hunter D Bloodlust	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98039.mp4
-Vampire humaniste cherche suicidaire consentant	dub=https://embedplayer2.xyz/cdn/hls/4f0caa9291d373131e670538342e7ae9/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95131.mp4
-Vampiro 40º	dub=18:402616,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52577.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=402616&versao=leg
-Vampiros A Conversão	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255360.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255397.mp4
-Vampiros Os Mortos (2002)	dub=18:10605	leg=18:10605.mp4?lang=leg
-Vampiros X The Bronx (2020)	dub=18:567971,https://embedplayer2.xyz/cdn/hls/361245a1aa38c8c8bb25d8108839500c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20754.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=567971&versao=leg
+Vampiras The Brides	dub=20:265326,20:265325,21:265326,21:265325,22:52575	leg=22:95142
+Vampire humaniste cherche suicidaire consentant	dub=20:282084,21:282084,https://embedplayer2.xyz/cdn/hls/4f0caa9291d373131e670538342e7ae9/master.txt	leg=22:95131
+Vampire Hunter D Bloodlust	dub=20:367064,21:367064	leg=22:98039
+Vampiro 40º	dub=18:402616,20:340475,21:340475,22:52577	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=402616&versao=leg
+Vampiros A Conversão	dub=20:378072,20:378071,21:378072,21:378071,22:255360	leg=22:255397
 Vampiros de Almas	dub=18:11549	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11549&versao=leg
-Vampiros de John Carpenter (1998)	dub=18:9945,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7943.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95137.mp4
+Vampiros de John Carpenter (1998)	dub=18:9945,20:310579,20:310578,21:310579,21:310578,22:7943	leg=22:95137
+Vampiros Os Mortos (2002)	dub=18:10605	leg=18:10605.mp4?lang=leg
+Vampiros X The Bronx (2020)	dub=18:567971,20:75058,21:75058,https://embedplayer2.xyz/cdn/hls/361245a1aa38c8c8bb25d8108839500c/master.txt,22:20754	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=567971&versao=leg
 Vamps A Morte Não Existe para o Amor (2017)	dub=18:430988	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=430988&versao=leg
-Van Gogh	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99456.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4734&versao=leg
-Van Helsing O Caçador De Monstros (2004)	dub=18:7131,https://embedplayer2.xyz/cdn/hls/e27a003440967e9ad75bbf118a01646f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52588.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52592.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95147.mp4
-Van Helsing de Bram Stoker	dub=18:789413,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52582.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95153.mp4
-Van Wilder	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255742.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19824&versao=leg
-Vanilla Sky	dub=18:1903,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43344.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1903&versao=leg
-Vanquish	dub=18:804435,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7948.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=804435&versao=leg
-Vares X	dub=18:1275108,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307375.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307434.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307418.mp4
-Varig: A Caixa-Preta do Brasil	dub=18:1058955	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1058955&versao=leg
+Van Gogh	dub=23:1876725,22:99456	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4734&versao=leg
+Van Helsing de Bram Stoker	dub=18:789413,20:198718,20:198717,21:198718,21:198717,22:52582	leg=22:95153
+Van Helsing O Caçador De Monstros (2004)	dub=18:7131,20:321286,20:321285,20:21857,21:321286,21:321285,21:21857,https://embedplayer2.xyz/cdn/hls/e27a003440967e9ad75bbf118a01646f/master.txt,22:52588,22:52592	leg=22:95147
+Van Wilder	dub=20:128839,21:128839,24:4425196,22:255742	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19824&versao=leg
+Vanilla Sky	dub=18:1903,20:99902,21:99902,22:43344	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1903&versao=leg
+Vanquish	dub=18:804435,20:104375,21:104375,22:7948,22:311003	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=804435&versao=leg
+Vares X	dub=18:1275108,20:384557,20:384556,21:384557,21:384556,22:307375,22:307434	leg=22:307418
+Varig: A Caixa-Preta do Brasil	dub=18:1058955,20:182648,21:182648,23:1864244	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1058955&versao=leg
 Vasco: Campeão da Copa do Brasil 2011	dub=18:80392	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=80392&versao=leg
-Vash Nível 2	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314601.mp4
-Vazante (2017)	dub=18:436355,18:513396,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39571.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=436355&versao=leg
-Vazio Coração	dub=18:227953,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39576.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227953&versao=leg
-Veia de Campeão	dub=18:17465,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33015.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17465&versao=leg
+Vash Nível 2	dub=20:394917,21:394917	leg=22:314601
+Vazante (2017)	dub=18:436355,18:513396,20:374326,20:22591,21:374326,21:22591,22:39571	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=436355&versao=leg
+Vazio Coração	dub=18:227953,20:108139,21:108139,22:39576	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227953&versao=leg
+Veia de Campeão	dub=18:17465,20:175808,21:175808,22:33015	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17465&versao=leg
 Veia de Lutador	dub=18:17336	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17336&versao=leg
-Veja Como Eles Correm	dub=18:766475,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59194.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20750.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95158.mp4
-Veja por Mim	dub=18:825808,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46390.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95163.mp4
-Velha Louca	dub=18:1255674	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1255674&versao=leg
-Velhas Chamas Nunca Morrem (2022)	dub=18:937654,https://embedplayer2.xyz/cdn/hls/e96ae0449748e022df4261bcfbb4623d/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46395.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=937654&versao=leg
-Velho Henry	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7958.mp4
-Velhos	dub=18:994128,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52583.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95179.mp4
-Velhos Bandidos (2026)	dub=18:1362786,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289529.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289953.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289972.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289951.mp4
+Veículo 19	dub=18:180948,20:133075,21:133075,22:46423	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=180948&versao=leg
+Veja Como Eles Correm	dub=18:766475,20:178846,20:178816,21:178846,21:178816,22:59194,22:20750	leg=22:95158
+Veja Como Eles Correm 4K (2022)	dub=20:179796,21:179796
+Veja por Mim	dub=18:825808,20:171931,20:171924,21:171931,21:171924,22:46390	leg=22:95163
+Velha Louca	dub=18:1255674,20:399391,20:399390,21:399391,21:399390,24:6250044	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1255674&versao=leg
+Velhas Chamas Nunca Morrem (2022)	dub=18:937654,20:255997,21:255997,https://embedplayer2.xyz/cdn/hls/e96ae0449748e022df4261bcfbb4623d/master.txt,22:46395	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=937654&versao=leg
+Velho Henry	dub=20:151992,21:151992,22:7958
+Velhos	dub=18:994128,20:349704,20:349703,21:349704,21:349703,22:52583	leg=22:95179
+Velhos Bandidos (2026)	dub=18:1362786,20:380287,20:380286,21:380287,21:380286,22:289529,22:289953,22:289972	leg=22:289951
 Velhos Tempos (2016)	dub=18:368596	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=368596&versao=leg
-Velocidade Maxima (1994)	dub=18:1637,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7970.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1637&versao=leg
-Velocidade Mortal	dub=18:466411,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7962.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=466411&versao=leg
-Velocidade Máxima 2 (1997)	dub=18:1639,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7966.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1639&versao=leg
-Velocidade Total (2024)	dub=18:1369679,https://embedplayer2.xyz/cdn/hls/f473e179bb4fabb199134f60c3a032b0/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7991.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95169.mp4
-Velocidade e Paixão (2026)	dub=18:1596275	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1596275&versao=leg
-Velocidade sem Limites	dub=18:16392,https://embedplayer2.xyz/cdn/hls/2f01b77f205d3678daafee29fd366f93/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7974.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95185.mp4
-Veloz Como o Vento (2016)	dub=18:375572,https://embedplayer2.xyz/cdn/hls/8e1fad6d39fd393ff470bb700647706c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33024.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=375572&versao=leg
+Velocidade e Paixão (2026)	dub=18:1596275,20:401618,20:401617,21:401618,21:401617	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1596275&versao=leg
+Velocidade e Paixão 4K (2026)	dub=20:401929,21:401929
+Velocidade Furiosa	dub=20:389674,21:389674
+Velocidade Maxima (1994)	dub=18:1637,20:112987,21:112987,22:7970	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1637&versao=leg
+Velocidade Máxima 2 (1997)	dub=18:1639,20:212939,21:212939,22:7966	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1639&versao=leg
+Velocidade Mortal	dub=18:466411,20:400083,20:400082,20:109040,20:22107,21:400083,21:400082,21:109040,21:22107,22:7962	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=466411&versao=leg
+Velocidade sem Limites	dub=18:16392,20:354289,20:354288,20:301837,21:354289,21:354288,21:301837,https://embedplayer2.xyz/cdn/hls/2f01b77f205d3678daafee29fd366f93/master.txt,22:7974	leg=22:95185
+Velocidade Total (2024)	dub=18:1369679,20:341775,20:341774,21:341775,21:341774,https://embedplayer2.xyz/cdn/hls/f473e179bb4fabb199134f60c3a032b0/master.txt,22:7991	leg=22:95169
+Veloz Como o Vento (2016)	dub=18:375572,20:33417,21:33417,https://embedplayer2.xyz/cdn/hls/8e1fad6d39fd393ff470bb700647706c/master.txt,22:33024	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=375572&versao=leg
 Veloz,Furioso e Apaixonado	dub=18:889741	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=889741&versao=leg
-Velozes & Furiosos 10	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59199.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59205.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7978.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95174.mp4
-Velozes & Furiosos 6	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308337.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308398.mp4
-Velozes & Furiosos 7	dub=https://embedplayer2.xyz/cdn/hls/99045611cc81854cf670770fde4b7b5f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7987.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=168259&versao=leg
-Velozes & Furiosos 8 (2017)	dub=18:337339,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7995.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=337339&versao=leg
-Velozes & Furiosos 9 (2021)	dub=18:385128,https://embedplayer2.xyz/cdn/hls/c38767cc2cb205eef1deaf4f734b15dd/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59210.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7999.mp4	leg=18:385128.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95190.mp4
-Velozes & Furiosos Hobbs & Shaw	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59215.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59216.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=384018&versao=leg
-Velozes e Furiosos (2001)	dub=18:9799,18:20174,https://embedplayer2.xyz/cdn/hls/a1b30ad2677bf7046a1a142bdb23b18a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8003.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9799&versao=leg
+Velozes &amp; Furiosos 6 (2013)	dub=24:5970546
 Velozes e Furiosos 10 (2023)	dub=18:385687,https://embedplayer2.xyz/cdn/hls/70d04ea32052083d985a05c5e4cc74ab/master.txt	leg=18:385687.mp4?lang=leg
-Velozes e Furiosos 4 (2009)	dub=18:13804,https://embedplayer2.xyz/cdn/hls/e21478fcd78d4d00a2252554e1260780/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8008.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13804&versao=leg
-Velozes e Furiosos 5: Operacao Rio (2011)	dub=18:51497,https://embedplayer2.xyz/cdn/hls/379aeb3f38a62c83855a797466e6940b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8012.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=51497&versao=leg
-Velozes e Furiosos 6 (2013)	dub=18:82992,https://embedplayer2.xyz/cdn/hls/d60ef12192f89e7b5a9137b8b9ed68e4/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8016.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=82992&versao=leg
-Velozes e Furiosos 7 (2015)	dub=18:168259	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=168259&versao=leg
-Velozes e Furiosos: Desafio em Toquio (2006)	dub=18:9615,https://embedplayer2.xyz/cdn/hls/5b9906d04febd66fdd24339f528993dc/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8020.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9615&versao=leg
-Velozes e Furiosos: Hobbs & Shaw (2019)	dub=18:384018,https://embedplayer2.xyz/cdn/hls/f6bc7600ca1ef7098c58a16830502eb9/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8025.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95208.mp4
-Velozes e Mortais	dub=18:29979,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8033.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=29979&versao=leg
-Veludo Azul	dub=18:793,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46402.mp4	leg=18:793.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95193.mp4
-Velvet Lounge: Noites de Caça	dub=18:1217931	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1217931&versao=leg
-Vem Brincar	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52597.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95197.mp4
-Vem Dançar	dub=18:12763,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20782.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12763&versao=leg
-Vem com o Papai	dub=18:586592,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20768.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=586592&versao=leg
-Vencendo Sem Parar	dub=18:1043870,https://embedplayer2.xyz/cdn/hls/347ac75feb4ecf17d76b6f618ca88daf/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96827.mp4
-Vencer ou Morrer	dub=https://embedplayer2.xyz/cdn/hls/3c1f7f7dd978f7407200113f805d7f26/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8029.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95199.mp4
-Vencer ou Morrer (1993)	dub=18:10413	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10413&versao=leg
-Vencer ou Morrer (2023)	dub=18:950792	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=950792&versao=leg
-Vende-se Esta Casa	dub=18:485774,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46399.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=485774&versao=leg
-Vende-se Imóvel (2019)	dub=18:607183,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52606.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=607183&versao=leg
-Vendetta	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307236.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307314.mp4
+Velozes e Furiosos 2 (2003)	dub=https://embedplayer2.xyz/cdn/hls/4b67117e5b9c5b2ad3eb8cde33669703/master.txt
+Velozes e Furiosos (2001)	dub=18:9799,18:20174,20:99806,21:99806,https://embedplayer2.xyz/cdn/hls/a1b30ad2677bf7046a1a142bdb23b18a/master.txt,22:8003	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9799&versao=leg
+Velozes e Furiosos 4 (2009)	dub=18:13804,20:99809,21:99809,https://embedplayer2.xyz/cdn/hls/e21478fcd78d4d00a2252554e1260780/master.txt,22:8008	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13804&versao=leg
+Velozes e Furiosos 5: Operacao Rio (2011)	dub=18:51497,20:99810,21:99810,https://embedplayer2.xyz/cdn/hls/379aeb3f38a62c83855a797466e6940b/master.txt,22:8012	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=51497&versao=leg
+Velozes e Furiosos 6 (2013)	dub=18:82992,20:99811,21:99811,https://embedplayer2.xyz/cdn/hls/d60ef12192f89e7b5a9137b8b9ed68e4/master.txt,22:8016	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=82992&versao=leg
+Velozes e Furiosos 7 (2015)	dub=18:168259,https://embedplayer2.xyz/cdn/hls/99045611cc81854cf670770fde4b7b5f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=168259&versao=leg
+Velozes e Furiosos 9 (2021)	dub=https://embedplayer2.xyz/cdn/hls/c38767cc2cb205eef1deaf4f734b15dd/master.txt
+Velozes e Furiosos: Desafio em Toquio (2006)	dub=18:9615,20:99808,21:99808,https://embedplayer2.xyz/cdn/hls/5b9906d04febd66fdd24339f528993dc/master.txt,22:8020	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9615&versao=leg
+Velozes e Furiosos: Hobbs & Shaw (2019)	dub=18:384018,20:99814,20:30392,21:99814,21:30392,https://embedplayer2.xyz/cdn/hls/f6bc7600ca1ef7098c58a16830502eb9/master.txt,22:8025	leg=22:95208
+Velozes e Mortais	dub=18:29979,20:77833,21:77833,22:8033	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=29979&versao=leg
+Velozes & Furiosos 10	dub=20:199756,20:197645,21:199756,21:197645,https://embedplayer2.xyz/cdn/hls/70d04ea32052083d985a05c5e4cc74ab/master.txt,22:59199,22:59205,22:7978	leg=22:95174
+Velozes & Furiosos 10 4K (2023)	dub=20:199873,20:199757,21:199873,21:199757
+Velozes & Furiosos 6	dub=20:386356,20:386355,21:386356,21:386355,22:308337	leg=22:308398
+Velozes & Furiosos 7	dub=20:99812,21:99812,https://embedplayer2.xyz/cdn/hls/99045611cc81854cf670770fde4b7b5f/master.txt,22:7987	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=168259&versao=leg
+Velozes & Furiosos 8 (2017)	dub=18:337339,20:99813,21:99813,22:7995	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=337339&versao=leg
+Velozes & Furiosos 9 (2021)	dub=18:385128,20:119650,20:115493,21:119650,21:115493,https://embedplayer2.xyz/cdn/hls/c38767cc2cb205eef1deaf4f734b15dd/master.txt,22:59210,22:7999	leg=18:385128.mp4?lang=leg,22:95190
+Velozes & Furiosos 9 4K (2021)	dub=20:119633,21:119633
+Velozes & Furiosos Hobbs & Shaw	dub=https://embedplayer2.xyz/cdn/hls/f6bc7600ca1ef7098c58a16830502eb9/master.txt,22:59215,22:59216	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=384018&versao=leg
+Velozes & Furiosos: Hobbs & Shaw 4K	dub=20:30589,20:30588,21:30589,21:30588
+Veludo Azul	dub=18:793,20:354291,20:354290,21:354291,21:354290,22:46402	leg=18:793.mp4?lang=leg,22:95193
+Velvet Lounge: Noites de Caça	dub=18:1217931,20:400503,20:400502,21:400503,21:400502	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1217931&versao=leg
+Velvet Lounge: Noites de Caça 4K (2026)	dub=20:403965,21:403965
+Vem Brincar	dub=20:120711,20:120706,21:120711,21:120706,22:52597	leg=22:95197
+Vem com o Papai	dub=18:586592,20:72648,21:72648,22:20768	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=586592&versao=leg
+Vem Dançar	dub=18:12763,20:180700,21:180700,22:20782	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12763&versao=leg
+VEM PARA MEU ABRACO	dub=22:301827
+Vencendo Sem Parar	dub=18:1043870,20:365032,21:365032,https://embedplayer2.xyz/cdn/hls/347ac75feb4ecf17d76b6f618ca88daf/master.txt	leg=22:96827
+Vencer ou Morrer	dub=https://embedplayer2.xyz/cdn/hls/3c1f7f7dd978f7407200113f805d7f26/master.txt,22:8029	leg=22:95199
+Vencer ou Morrer (1993)	dub=18:10413,20:265153,21:265153,https://embedplayer2.xyz/cdn/hls/3c1f7f7dd978f7407200113f805d7f26/master.txt,22:8029	leg=22:95199,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10413&versao=leg
+Vencer ou Morrer (2023)	dub=18:950792,20:336001,20:336000,21:336001,21:336000	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=950792&versao=leg
+Vende-se Esta Casa	dub=18:485774,20:21671,21:21671,22:46399	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=485774&versao=leg
+Vende-se Imóvel (2019)	dub=18:607183,20:23943,21:23943,22:52606	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=607183&versao=leg
+Vendetta	dub=20:384257,20:384256,21:384257,21:384256,22:307236	leg=22:307314
 Vendetta: Escravos do Ódio	dub=18:105462
-Vendi Minha Virgindade ao Sr. Delaney	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301433.mp4
-Vendida	dub=18:112755,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314643.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314602.mp4
-Vendo ou Alugo	dub=18:213131	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=213131&versao=leg
-Veneno	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/290809.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11852&versao=leg
+Vendi Minha Virgindade ao Sr. Delaney	leg=22:301433
+Vendida	dub=18:112755,20:395097,20:395096,21:395097,21:395096,22:314643	leg=22:314602
+VENDIDA AO CHEFE DA MAFIA POSSESSIVO - SOLD TO THE POSSESSIVE MAFIA BOSS	leg=22:302359
+Vendida Ao Chefe Possessivo Da Mafia	dub=20:389675,21:389675
+VENDIDO COMO O REI ALFA CRIADOR	leg=22:303022
+Vendo ou Alugo	dub=18:213131,23:1811270	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=213131&versao=leg
+Veneno	dub=20:380596,21:380596,22:290809,22:15343	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11852&versao=leg
 Veneno de Cobra	dub=18:5996	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=5996&versao=leg
-Veneza (2021)	dub=18:514801,https://embedplayer2.xyz/cdn/hls/937f1ad47323662c9ee92ce0f82cb122/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33019.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=514801&versao=leg
-Venganza	dub=18:1613798,https://embedplayer2.xyz/cdn/hls/7f4d4063fdf3b09a04f38ac8e4eb7e23/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253622.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254852.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253643.mp4
-Venom (2018)	dub=18:335983,18:7182,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59221.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52602.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=335983&versao=leg
-Venom: A Ultima Rodada (2024)	dub=18:912649,https://embedplayer2.xyz/cdn/hls/53d40d155cf6f941aa3e027e16a30c31/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59225.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36674.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95204.mp4
-Venom: Tempo de Carnificina (2021)	dub=18:580489,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59227.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36684.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95210.mp4
-Vento Seco	dub=18:665783,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33029.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665783&versao=leg
-Vento Selvagem (2022)	dub=18:1033107,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22020.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95220.mp4
-Ventos Que Sopram - Pará	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310050.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=741233&versao=leg
-Ventos Que Sopram Maranhão	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253351.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=841986&versao=leg
-Ventos da Liberdade (2018)	dub=18:483983,18:1116,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46405.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=483983&versao=leg
-Ventos do Mar	dub=18:1179283	leg=18:1179283.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95216.mp4
-Venus (2022)	dub=18:931954,18:726366,18:1063489,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52611.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95224.mp4
+Veneza (2021)	dub=18:514801,20:133981,21:133981,https://embedplayer2.xyz/cdn/hls/937f1ad47323662c9ee92ce0f82cb122/master.txt,22:33019	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=514801&versao=leg
+Venganza	dub=18:1613798,20:374635,20:374634,21:374635,21:374634,https://embedplayer2.xyz/cdn/hls/7f4d4063fdf3b09a04f38ac8e4eb7e23/master.txt,22:253622,22:254852	leg=22:253643
+Venom (2018)	dub=18:335983,18:7182,20:21858,21:21858,22:59221,22:52602	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=335983&versao=leg
+Venom 4K	dub=20:21505,21:21505
+Venom: A Ultima Rodada (2024)	dub=18:912649,20:297778,20:297777,21:297778,21:297777,https://embedplayer2.xyz/cdn/hls/53d40d155cf6f941aa3e027e16a30c31/master.txt,22:59225,22:36674	leg=22:95204
+Venom: A Última Rodada 4K (2024)	dub=20:297780,21:297780
+Venom: Tempo de Carnificina (2021)	dub=18:580489,20:140500,20:140498,21:140500,21:140498,22:59227,22:36684	leg=22:95210
+Venom: Tempo de Carnificina 4K (2021)	dub=20:140710,21:140710
+Vento Seco	dub=18:665783,20:107004,21:107004,22:33029	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665783&versao=leg
+Vento Selvagem (2022)	dub=18:1033107,20:178815,20:178802,21:178815,21:178802,22:22020	leg=22:95220
+Ventos da Liberdade (2018)	dub=18:483983,18:1116,20:79319,21:79319,24:4431978,22:46405	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=483983&versao=leg
+Ventos do Mar	dub=18:1179283,20:299627,21:299627	leg=18:1179283.mp4?lang=leg,22:95216
+Ventos Que Sopram Maranhão	dub=20:375059,21:375059,22:253351	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=841986&versao=leg
+Ventos Que Sopram - Pará	dub=20:388720,21:388720,22:310050	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=741233&versao=leg
+Venus (2022)	dub=18:931954,18:726366,18:1063489,20:202603,20:202602,21:202603,21:202602,22:52611	leg=22:95224
 Venus as a Boy (2021)	dub=18:825810,https://embedplayer2.xyz/cdn/hls/40c1d41b2631fdf3929a04b68e4f1a3f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=825810&versao=leg
+Vênus Negra	dub=20:229161,21:229161	leg=22:95835
 Vera - Cores do Inverno	dub=18:644297	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=644297&versao=leg
+Vera Cruz	dub=18:12766,20:128586,21:128586,22:35318	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12766&versao=leg
 Vera - Dia da Amizade	dub=18:736517	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=736517&versao=leg
-Vera - Dia dos Fofizovos	dub=18:790765	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=790765&versao=leg
-Vera - Resgate Arco-íris	dub=18:711700	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=711700&versao=leg
-Vera - Sonhos de Inverno	dub=18:651249,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11743.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=651249&versao=leg
-Vera Cruz	dub=18:12766,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35318.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12766&versao=leg
 Vera Dia do Coração	dub=18:579473	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=579473&versao=leg
-Vera e o Prazer dos Outros	dub=18:1086548,https://embedplayer2.xyz/cdn/hls/7950ccd8fbec1a1e87814cb678a0cf74/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33033.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95214.mp4
-Verao (2003)	dub=18:501630,https://embedplayer2.xyz/cdn/hls/3b276aa3bd616bb6b0ff3777fa92ab85/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20772.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4291&versao=leg
-Verao de 85 (2020)	dub=18:659959,https://embedplayer2.xyz/cdn/hls/658ac2e7935777844688e8cb6c7db3e7/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33050.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95256.mp4
-Verdade Nua	dub=18:9729
-Verdade Oculta	dub=18:101651,18:457314,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99213.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99165.mp4
+Vera - Dia dos Fofizovos	dub=18:790765	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=790765&versao=leg
+Vera e o Prazer dos Outros	dub=18:1086548,20:334867,20:334866,21:334867,21:334866,https://embedplayer2.xyz/cdn/hls/7950ccd8fbec1a1e87814cb678a0cf74/master.txt,22:33033	leg=22:95214
+Vera - Resgate Arco-íris	dub=18:711700	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=711700&versao=leg
+Vera - Sonhos de Inverno	dub=18:651249,20:31439,21:31439,22:11743	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=651249&versao=leg
+Verano en rojo (2023)	dub=20:401627,20:401626,21:401627,21:401626
+Verao (2003)	dub=18:501630,20:30584,21:30584,https://embedplayer2.xyz/cdn/hls/3b276aa3bd616bb6b0ff3777fa92ab85/master.txt,22:20772	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4291&versao=leg
+Verão 2003 (2018)	dub=22:53981
+Verão A Summer Romance	dub=18:612315,20:198182,20:198181,21:198182,21:198181,22:43349	leg=22:95245
+Verão da Lata	dub=20:368270,21:368270,22:99181	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1587351&versao=leg
+Verão de 84	dub=18:470229,20:110260,21:110260,22:46418	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=470229&versao=leg
+Verao de 85 (2020)	dub=18:659959,20:134073,20:134064,21:134073,21:134064,https://embedplayer2.xyz/cdn/hls/658ac2e7935777844688e8cb6c7db3e7/master.txt,22:33050	leg=22:95256
+Verão em Staten Island	dub=18:343934	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=343934&versao=leg
+Verão Fantasma	dub=18:919670,20:194337,21:194337,22:52615	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=919670&versao=leg
+Verão Monstruoso	dub=20:302747,21:302747,https://embedplayer2.xyz/cdn/hls/f7559d9fcc08a287d0ed1895563705f6/master.txt	leg=22:95250
+Verão Vermelho de Sangue	dub=18:1143291
 Verdade e Honra (2019)	dub=18:442065	leg=https://embedplayer2.xyz/cdn/hls/09eb132452878a7b69cb0f9afa454cd5/master.txt
-Verdade e Justiça	dub=18:583841,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33036.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95230.mp4
+Verdade e Justiça	dub=18:583841,20:244664,20:244663,20:88672,21:244664,21:244663,21:88672,22:33036	leg=22:95230
+Verdade E Redencao	dub=20:389676,21:389676
 Verdade e Traição (2025)	dub=18:1443940,https://embedplayer2.xyz/cdn/hls/cd9859ea4a8f0e920ba343a8dbdfd347/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1443940&versao=leg
+Verdade Nua	dub=18:9729
+Verdade Oculta	dub=18:101651,18:457314,20:368272,20:368271,21:368272,21:368271,22:99213	leg=22:99165
 Verdade ou Consequência	dub=18:46665
-Verdade ou Desafio	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46409.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95226.mp4
-Verdade ou Desafio (2017)	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301281.mp4
-Verdade ou Desafio (2018)	dub=18:460019	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=460019&versao=leg
-Verdades Dolorosas (2023)	dub=18:890215,https://embedplayer2.xyz/cdn/hls/99fac680e8e64ca078a9f04d348d0dc6/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20777.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95238.mp4
-Verde-Esperanza Aborto Legal na América Latina	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311907.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1150453&versao=leg
-Verity (2026)	dub=18:1283515	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1283515&versao=leg
-Vermelha	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301341.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=614479&versao=leg
-Vermelho Monet	dub=18:945813,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39580.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=945813&versao=leg
-Vermelho Sol (2018)	dub=18:539685	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=539685&versao=leg
-Vermiglio	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95243.mp4
-Vermiglio A Noiva da Montanha	dub=18:1151244,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309202.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309213.mp4	leg=18:1151244.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309205.mp4
-Vermin	dub=18:1247242,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20786.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95233.mp4
-Verona, Amores e Jogos de Verão	dub=18:1440654
+Verdade ou Desafio	dub=22:46409	leg=22:95226
+Verdade ou Desafio (2017)	dub=20:348823,20:348822,21:348823,21:348822	leg=23:1855605,22:301281
+Verdade ou Desafio (2018)	dub=18:460019,20:348825,20:348824,21:348825,21:348824	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=460019&versao=leg
+VERDADEIRA HERDEIRA NAO SE DEIXA ENVERGONHAR	leg=22:301743
+VERDADEIRA HERDEIRA NAO SE DEIXE ENVERGONHAR	dub=22:301825
+Verdades Dolorosas (2023)	dub=18:890215,20:330521,20:330520,20:225421,20:225414,21:330521,21:330520,21:225421,21:225414,https://embedplayer2.xyz/cdn/hls/99fac680e8e64ca078a9f04d348d0dc6/master.txt,22:20777	leg=22:95238
+Verde-Esperanza Aborto Legal na América Latina	dub=20:391924,21:391924,22:311907	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1150453&versao=leg
+Verity (2026)	dub=18:1283515,20:401595,20:401594,21:401595,21:401594,24:6387708	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1283515&versao=leg
+Vermelha	dub=20:383017,21:383017,22:301341,22:58560	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=614479&versao=leg
+Vermelho, Branco e Sangue Azul (2023)	dub=20:393725,20:208344,20:208343,21:393725,21:208344,21:208343
+Vermelho Monet	dub=18:945813,20:343225,21:343225,22:39580	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=945813&versao=leg
+Vermelho Sol (2018)	dub=18:539685,23:1884593	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=539685&versao=leg
+Vermiglio	dub=20:306878,21:306878	leg=https://embedplayer2.xyz/cdn/hls/a05fc0004d5f8e37b4271a6892c3ae0c/master.txt,22:95243
+Vermiglio A Noiva da Montanha	dub=18:1151244,20:387542,20:387541,21:387542,21:387541,22:309202,22:309213	leg=18:1151244.mp4?lang=leg,22:309205
+Vermin	dub=18:1247242,20:287384,20:287383,21:287384,21:287383,22:20786	leg=22:95233
+Verona, Amores e Jogos de Verão	dub=18:1440654,20:403312,20:403311,21:403312,21:403311
+Verônica	dub=18:46648,18:441701,20:371959,20:329703,21:371959,21:329703,23:1814916,22:33046	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=441701&versao=leg
+Verônica: Jogo Sobrenatural (2017)	dub=24:4428910
 Veronica Mars	dub=18:177494	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=177494&versao=leg
 Versa	dub=18:1500099	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1500099&versao=leg
-Versoes de um Crime (2016)	dub=18:331583,https://embedplayer2.xyz/cdn/hls/7244a549e4baa4da7e7993e1325a7ce8/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33041.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=331583&versao=leg
+Versoes de um Crime (2016)	dub=18:331583,20:46160,20:42516,21:46160,21:42516,https://embedplayer2.xyz/cdn/hls/7244a549e4baa4da7e7993e1325a7ce8/master.txt,22:33041	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=331583&versao=leg
 Versos de um Crime (2013)	dub=18:157370	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=157370&versao=leg
-Vertigem	dub=18:785358,18:30974,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96671.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96821.mp4
-Verão A Summer Romance	dub=18:612315,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43349.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95245.mp4
-Verão Fantasma	dub=18:919670,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52615.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=919670&versao=leg
-Verão Monstruoso	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95250.mp4
-Verão Vermelho de Sangue	dub=18:1143291
-Verão da Lata	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99181.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1587351&versao=leg
-Verão de 84	dub=18:470229,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46418.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=470229&versao=leg
-Verão em Staten Island	dub=18:343934	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=343934&versao=leg
-Verônica	dub=18:46648,18:441701,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33046.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=441701&versao=leg
+Vertigem	dub=18:785358,18:30974,20:401543,20:401542,20:365294,20:365293,21:401543,21:401542,21:365294,21:365293,22:96671	leg=22:96821
 Vespas Gigantes	dub=18:254472
 Vesper (2022)	dub=18:976720	leg=18:976720.mp4?lang=leg
-Vestibular para a Vida	dub=18:1064356	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95255.mp4
-Vestida para Casar (2008)	dub=18:792269,18:6557,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43353.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6557&versao=leg
-Vestida para Matar (1980)	dub=18:11033,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46414.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11033&versao=leg
-Vestido Maldito	dub=18:475220,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52620.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=475220&versao=leg
-Vestido Pra Casar	dub=18:270525	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=270525&versao=leg
-Veteranos de Guerra (2019)	dub=18:624779,https://embedplayer2.xyz/cdn/hls/6df91bef0a66c16d8cfca11a8917b703/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251448.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249849.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249893.mp4
-Veículo 19	dub=18:180948,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46423.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=180948&versao=leg
-Viagem 2: A Ilha Misteriosa (2012)	dub=18:72545,https://embedplayer2.xyz/cdn/hls/7a60485d31dc6dafdcf2ffd28adefafe/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8041.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=72545&versao=leg
-Viagem Ao Centro do Terra	dub=https://embedplayer2.xyz/cdn/hls/222dd1452689efde70e78b829ebdd0f8/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8037.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134902&versao=leg
-Viagem Clandestina (1985)	dub=18:35144,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33094.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=35144&versao=leg
-Viagem Entre Estranhos	dub=18:797245,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20795.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95304.mp4
-Viagem Gelada: O Resgate do Urso Polar (2022)	dub=18:573171,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307244.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=573171&versao=leg
-Viagem Insólita (1987)	dub=18:2614,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8049.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2614&versao=leg
-Viagem Macabra	dub=18:55939
-Viagem Maldita	dub=18:9792	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9792&versao=leg
-Viagem Maldita 2: O Retorno dos Malditos (2007)	dub=18:9793	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9793&versao=leg
-Viagem Para o Inferno (2018)	dub=18:516604	leg=18:516604.mp4?lang=leg
-Viagem Sem Destino	dub=18:20312,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20804.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20312&versao=leg
-Viagem Sem Volta (2013)	dub=18:139519,18:14549,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46428.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=139519&versao=leg
-Viagem Sombria (2023)	dub=18:1127175,https://embedplayer2.xyz/cdn/hls/3b8f6ddc0532ed8f6c9ad9216fd04e3b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52637.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95299.mp4
-Viagem a Lua de Jupiter	dub=18:174772,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34834.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=174772&versao=leg
-Viagem ao Centro da Terra: O Filme (2008)	dub=18:88751,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36679.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=88751&versao=leg
-Viagem ao Fundo do Mar	dub=18:2160,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33055.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95277.mp4
+Vestibular para a Vida	dub=18:1064356,20:363490,21:363490	leg=22:95255
+Vestida para Casar (2008)	dub=18:792269,18:6557,20:316422,21:316422,22:43353	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6557&versao=leg
+Vestida para Matar (1980)	dub=18:11033,20:99903,21:99903,22:46414	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11033&versao=leg
+Vestido Maldito	dub=18:475220,20:75059,21:75059,22:52620	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=475220&versao=leg
+Vestido Pra Casar	dub=18:270525,23:1811538	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=270525&versao=leg
+Veteranos de Guerra (2019)	dub=18:624779,20:370942,20:370941,21:370942,21:370941,https://embedplayer2.xyz/cdn/hls/6df91bef0a66c16d8cfca11a8917b703/master.txt,22:251448,22:249849	leg=22:249893
+Véu, Sangue e Grinalda (2022)	dub=20:362272,21:362272
+VHS Beyond (2024)	dub=18:1190868,https://embedplayer2.xyz/cdn/hls/d24f5d5e26e999484a7706fa1e5399a4/master.txt	leg=18:1190868.mp4?lang=leg
+VHS85	dub=18:1032948,22:52625	leg=22:95261
+VHSBeyond	dub=22:1300	leg=22:95266
+VHSHALLOWEEN	dub=18:1373445,22:52632	leg=22:95272
+Viagem 2: A Ilha Misteriosa (2012)	dub=18:72545,20:94742,21:94742,https://embedplayer2.xyz/cdn/hls/7a60485d31dc6dafdcf2ffd28adefafe/master.txt,22:8041	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=72545&versao=leg
+Viagem a Lua de Jupiter	dub=18:174772,20:94743,21:94743,22:34834	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=174772&versao=leg
+Viagem ao Centro da Terra (1959)	dub=20:403879,21:403879
+Viagem ao Centro da Terra: O Filme (2008)	dub=18:88751,20:112390,21:112390,https://embedplayer2.xyz/cdn/hls/222dd1452689efde70e78b829ebdd0f8/master.txt,22:36679	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=88751&versao=leg
+Viagem Ao Centro do Terra	dub=20:20283,21:20283,https://embedplayer2.xyz/cdn/hls/222dd1452689efde70e78b829ebdd0f8/master.txt,22:8037	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134902&versao=leg
+Viagem ao Fundo do Mar	dub=18:2160,20:345512,20:345511,20:185269,21:345512,21:345511,21:185269,22:33055	leg=22:95277
 Viagem ao Mundo dos Sonhos	dub=18:9872	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9872&versao=leg
 Viagem ao Sobrenatural	dub=18:138469
-Viagem ao Topo da Terra	dub=18:712454,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11735.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95282.mp4
-Viagem das Garotas	dub=18:417870,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20800.mp4	leg=18:417870.mp4?lang=leg
-Viagem das Loucas (2017)	dub=18:373569,https://embedplayer2.xyz/cdn/hls/70ec5b116b0c76d9246baf24c6c76315/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8045.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=373569&versao=leg
-Viagem de Formatura: Mallorca (2025)	dub=18:1245165,https://embedplayer2.xyz/cdn/hls/c87544ba9a094188183b00c38220c39f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59231.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20791.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95293.mp4
-Viagem de Volta à Vida	dub=18:555261,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33067.mp4	leg=18:555261.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95287.mp4
+Viagem ao Topo da Terra	dub=18:712454,20:141513,20:141507,21:141513,21:141507,22:11735	leg=22:95282
+Viagem Clandestina (1985)	dub=18:35144,20:99819,21:99819,22:33094	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=35144&versao=leg
+Viagem das Garotas	dub=18:417870,20:164031,21:164031,22:20800	leg=18:417870.mp4?lang=leg
+Viagem das Loucas (2017)	dub=18:373569,20:42067,21:42067,https://embedplayer2.xyz/cdn/hls/70ec5b116b0c76d9246baf24c6c76315/master.txt,22:8045	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=373569&versao=leg
+Viagem de Formatura: Mallorca (2025)	dub=18:1245165,20:324466,20:324465,21:324466,21:324465,https://embedplayer2.xyz/cdn/hls/c87544ba9a094188183b00c38220c39f/master.txt,22:59231,22:20791	leg=22:95293
+Viagem de Formatura: Mallorca 4K (2025)	dub=20:324553,21:324553
+Viagem de Risco	dub=22:15210
+Viagem de Volta à Vida	dub=18:555261,20:322031,20:322030,21:322031,21:322030,22:33067	leg=18:555261.mp4?lang=leg,22:95287
 Viagem do Medo	dub=18:33107
-Viagem para Agartha (2011)	dub=18:79707,https://embedplayer2.xyz/cdn/hls/8d1ddc48e12bab8d9ac4c540f021756c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1308.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95296.mp4
+Viagem Entre Estranhos	dub=18:797245,20:182288,20:182272,21:182288,21:182272,22:20795	leg=22:95304
+Viagem Gelada: O Resgate do Urso Polar (2022)	dub=18:573171,20:384258,21:384258,22:307244	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=573171&versao=leg
+Viagem Insólita (1987)	dub=18:2614,20:20284,21:20284,22:8049	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2614&versao=leg
+Viagem Macabra	dub=18:55939
+Viagem Maldita	dub=18:9792,23:1871081	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9792&versao=leg
+Viagem Maldita 2: O Retorno dos Malditos (2007)	dub=18:9793	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9793&versao=leg
+Viagem para Agartha (2011)	dub=18:79707,20:357791,20:357614,20:357613,21:357791,21:357614,21:357613,https://embedplayer2.xyz/cdn/hls/8d1ddc48e12bab8d9ac4c540f021756c/master.txt,22:1308	leg=22:95296
+Viagem Para o Inferno (2018)	dub=18:516604	leg=18:516604.mp4?lang=leg
+Viagem Sem Destino	dub=18:20312,20:320926,21:320926,22:20804	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20312&versao=leg
+Viagem Sem Volta (2013)	dub=18:139519,18:14549,20:107785,21:107785,22:46428	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=139519&versao=leg
+Viagem Sombria (2023)	dub=18:1127175,20:253600,20:253599,21:253600,21:253599,https://embedplayer2.xyz/cdn/hls/3b8f6ddc0532ed8f6c9ad9216fd04e3b/master.txt,22:52637	leg=22:95299
 Viagens Alucinantes	dub=18:11542	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11542&versao=leg
-Viajando com a Vovó	dub=18:1173490
-Viajantes - Instinto e Desejo	dub=18:597890,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59235.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36694.mp4	leg=18:597890.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95307.mp4
-Viajantes Destemidos	dub=18:986843,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20813.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95311.mp4
-Viajantes Perdidos No Tempo	dub=18:1001875,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20809.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95315.mp4
-Viajar é Preciso	dub=18:50647,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20818.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50647&versao=leg
+Viajando com a Vovó	dub=18:1173490,20:401722,20:401721,21:401722,21:401721
+Viajantes Destemidos	dub=18:986843,20:335420,20:335419,21:335420,21:335419,22:20813	leg=22:95311
+Viajantes - Instinto e Desejo	dub=18:597890,20:124499,20:124497,21:124499,21:124497,22:59235,22:36694	leg=18:597890.mp4?lang=leg,22:95307
+Viajantes - Instinto e Desejo 4K (2021)	dub=20:282130,21:282130
+Viajantes Perdidos No Tempo	dub=18:1001875,20:169169,20:169168,21:169169,21:169168,22:20809	leg=22:95315
+Viajar é Preciso	dub=18:50647,20:28688,21:28688,22:20818	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50647&versao=leg
 Viaje al cuarto de una madre	dub=18:533989	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=533989&versao=leg
 Viajo Porque Preciso,Volto Porque Te Amo	dub=18:87199	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=87199&versao=leg
-Vibes Boas Vibrações	dub=18:21185,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43358.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95337.mp4
-Vic o Viking e a Espada Mágica	dub=18:648572,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11752.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=648572&versao=leg
-Vice	dub=18:542591,18:429197,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33060.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=429197&versao=leg
-Vice Is Broke	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95321.mp4
+Vibes Boas Vibrações	dub=18:21185,20:354293,20:354292,21:354293,21:354292,22:43358	leg=22:95337
+Vic o Viking e a Espada Mágica	dub=18:648572,20:230293,21:230293,22:11752	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=648572&versao=leg
+Vice	dub=18:542591,18:429197,20:22108,21:22108,22:33060	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=429197&versao=leg
+Vice Is Broke	dub=20:341096,21:341096	leg=22:95321
 Vice-Versa	dub=18:732310	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=732310&versao=leg
-Vicentina Pede Desculpas	dub=18:1307474
-Viciada Em Namorado de Aluguel	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303347.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303348.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303350.mp4
-Viciadas em Dinheiro	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8053.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306410.mp4
+Vicentina Pede Desculpas	dub=18:1307474,20:405293,20:405292,21:405293,21:405292
+Vicentina Pede Desculpas 4K (2026)	dub=20:405370,21:405370
+Viciada Em Namorado de Aluguel	leg=22:303347,22:303348,22:303350
+Viciadas em Dinheiro	dub=22:8053	leg=22:306410
+VICIADO EM MIMAR SUA ESPOSA RECEM-CASADA	leg=22:302823
 Viciado em Sexo	dub=18:61185	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=61185&versao=leg
-Viciados em Amor	dub=18:503417,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43363.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95332.mp4
-Vicky Cristina Barcelona	dub=18:5038,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43367.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=5038&versao=leg
-Victoria e Mistério (2021)	dub=18:754067,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33065.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95326.mp4
-Victories of the Third Reich	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95345.mp4
-Vida	dub=18:1165568,18:395992,18:876140,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36689.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9487&versao=leg
-Vida Adulta (2025)	dub=18:1083420,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59247.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20822.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95339.mp4
-Vida Após Beth	dub=18:244566	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244566&versao=leg
+VICIADO NELA A MENINA MIMADA DO DR. VASCONCELOS	leg=22:301749
+VICIADO SO EM VOCE	leg=22:302826
+Viciados em Amor	dub=18:503417,20:252076,20:247963,21:252076,21:247963,22:43363	leg=22:95332
+VICIO DE AMAR VOCE	leg=22:302640
+Vício Frenético (2009)	dub=18:11699,20:112985,21:112985,22:33183	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11699&versao=leg
+Vício Inerente (2014)	dub=18:171274,20:122867,21:122867,https://embedplayer2.xyz/cdn/hls/0ceac6ae8deb93b800bbcdd8b7f83ae7/master.txt,22:20936	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=171274&versao=leg
+Vício Perfeito (2023)	dub=18:845659,20:189915,20:189888,21:189915,21:189888,22:59292,22:33194	leg=22:95847
+Vício Perfeito 4K (2023)	dub=20:189895,21:189895
+Vicky Cristina Barcelona	dub=18:5038,20:401545,20:401544,20:165022,21:401545,21:401544,21:165022,22:43367	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=5038&versao=leg
+Victoria e Mistério (2021)	dub=18:754067,20:144382,20:144377,21:144382,21:144377,22:33065	leg=22:95326
+Victories of the Third Reich	dub=20:318460,21:318460	leg=22:95345
+Vida	dub=18:1165568,18:395992,18:876140,20:23936,20:21195,21:23936,21:21195,23:1854833,22:36689	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9487&versao=leg
+Vida Adulta (2025)	dub=18:1083420,20:349690,20:349689,21:349690,21:349689,22:59247,22:20822	leg=22:95339
+Vida Adulta 4K (2025)	dub=20:349751,21:349751
 Vida Após a Luta	dub=18:1289601
-Vida Após a Vida (2020)	dub=18:422709,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36698.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95349.mp4
-Vida Bandida	dub=18:3172,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20827.mp4	leg=18:3172.mp4?lang=leg
-Vida Dupla	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46437.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95355.mp4
-Vida Dupla (2016)	dub=18:345918,https://embedplayer2.xyz/cdn/hls/1f04c2a8ed6ca8f2c632cebe4ad4f0c4/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=345918&versao=leg
-Vida Dupla (2023)	dub=18:1036347,18:543490	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1036347&versao=leg
-Vida Eterna	dub=18:942027,https://embedplayer2.xyz/cdn/hls/5764c557ba1d907dc40afef33b47316e/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36701.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95365.mp4
-Vida Na Natureza	dub=18:510041	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=510041&versao=leg
-Vida Nova em Mitford	dub=18:469777
-Vida Privada (2025)	dub=18:1290432,https://embedplayer2.xyz/cdn/hls/0ef7e66ad8977b3b698c4239f3e24f92/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311749.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311753.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311747.mp4
-Vida Real	dub=18:416987	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=416987&versao=leg
-Vida Selvagem	dub=18:417812,https://embedplayer2.xyz/cdn/hls/4c3ba5ee433a95ade06c300117308b62/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33083.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95380.mp4
+Vida Após a Vida (2020)	dub=18:422709,20:301674,20:301673,21:301674,21:301673,22:36698	leg=22:95349
+Vida Após Beth	dub=18:244566	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244566&versao=leg
+Vida Bandida	dub=18:3172,20:104517,21:104517,22:20827	leg=18:3172.mp4?lang=leg
 Vida de Adulto	dub=18:143049
-Vida de Cabra	dub=18:472221	leg=18:472221.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95351.mp4
-Vida de Cachorro	dub=18:36208,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20831.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36208&versao=leg
-Vida de Campeã	dub=18:702654	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=702654&versao=leg
+Vida de Cabra	dub=18:472221,20:282131,21:282131	leg=18:472221.mp4?lang=leg,22:95351
+Vida de Cachorro	dub=18:36208,20:128566,21:128566,22:20831	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36208&versao=leg
+Vida de Campeã	dub=18:702654,23:1815859	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=702654&versao=leg
 Vida de Casado	dub=18:8060	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8060&versao=leg
-Vida de Cidade	dub=18:1772,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33079.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95358.mp4
-Vida de Inseto (1998)	dub=18:9487,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11748.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307419.mp4
+Vida de Cidade	dub=18:1772,20:343063,20:343062,21:343063,21:343062,22:33079	leg=22:95358
+Vida de Inseto (1998)	dub=18:9487,20:384721,20:384720,20:20474,21:384721,21:384720,21:20474,22:11748	leg=22:307419
 Vida de Solteiro	dub=18:11068	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11068&versao=leg
-Vida em Jogo (2019)	dub=18:365958,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33070.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95361.mp4
-Vida em Silêncio	dub=18:678496,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33074.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=678496&versao=leg
-Vidas Cruzadas (2019)	dub=18:632937,18:70423,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33084.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95369.mp4
-Vidas Cruzadas A Vida Íntima de Pippa Lee	dub=18:4475,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20840.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95374.mp4
-Vidas Duplas	dub=18:471856,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20849.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471856&versao=leg
-Vidas Emaranhadas	dub=18:508687,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33089.mp4	leg=18:508687.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95401.mp4
-Vidas Entrelacadas (2026)	dub=18:586037,18:1390382,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33100.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301419.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95396.mp4
-Vidas Importam	dub=18:652385,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8065.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95390.mp4
-Vidas Inventadas	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/312549.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1395777&versao=leg
-Vidas Negras Importam	dub=18:757821,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33123.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95407.mp4
-Vidas Paralelas	dub=18:1091923,https://embedplayer2.xyz/cdn/hls/5de3361ecc8021ab7182b3a3df6dbc96/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36704.mp4	leg=18:1091923.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95412.mp4
-Vidas Partidas	dub=18:379315,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33104.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=379315&versao=leg
-Vidas Passadas (2023)	dub=18:666277,18:27528,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43372.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95417.mp4
-Vidas Que Se Cruzam	dub=18:12165	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12165&versao=leg
-Vidas Sem Rumo (1983)	dub=18:227	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227&versao=leg
+Vida Dupla	dub=22:46437	leg=22:95355
+Vida Dupla (2016)	dub=18:345918,https://embedplayer2.xyz/cdn/hls/1f04c2a8ed6ca8f2c632cebe4ad4f0c4/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=345918&versao=leg
+Vida Dupla (2023)	dub=18:1036347,18:543490,20:224987,20:224984,21:224987,21:224984	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1036347&versao=leg
+Vida em Jogo (2019)	dub=18:365958,20:391970,20:391969,20:145370,20:145350,21:391970,21:391969,21:145370,21:145350,22:33070	leg=22:95361
+Vida em Silêncio	dub=18:678496,20:162370,20:162369,21:162370,21:162369,22:33074	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=678496&versao=leg
+Vida Eterna	dub=18:942027,20:305646,20:305645,21:305646,21:305645,https://embedplayer2.xyz/cdn/hls/5764c557ba1d907dc40afef33b47316e/master.txt,22:36701	leg=22:95365
+Vida Na Natureza	dub=18:510041,22:77253	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=510041&versao=leg
+Vida Nova em Mitford	dub=18:469777
+Vida Privada (2025)	dub=18:1290432,20:391615,20:391614,21:391615,21:391614,https://embedplayer2.xyz/cdn/hls/0ef7e66ad8977b3b698c4239f3e24f92/master.txt,22:311749,22:311753	leg=22:311747
+Vida Real	dub=18:416987	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=416987&versao=leg
+Vida Selvagem	dub=18:417812,20:345514,20:345513,21:345514,21:345513,https://embedplayer2.xyz/cdn/hls/4c3ba5ee433a95ade06c300117308b62/master.txt,22:33083	leg=22:95380
+Vida Sem Roteiro	dub=22:43315
+Vidas à Deriva (2018)	dub=18:429300,18:1030564,20:374623,20:374622,20:336834,20:336833,21:374623,21:374622,21:336834,21:336833,22:8057,22:254853	leg=22:301282,22:95438
 Vidas ao Vento (2013)	dub=18:149870,https://embedplayer2.xyz/cdn/hls/17180f03ededae24c07da7795dcdaa7f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=149870&versao=leg
+Vidas Cruzadas (2019)	dub=18:632937,18:70423,20:186795,20:186794,21:186795,21:186794,22:33084	leg=22:95369
+Vidas Cruzadas A Vida Íntima de Pippa Lee	dub=18:4475,20:309730,20:309729,21:309730,21:309729,22:20840	leg=22:95374
 Vidas de Ponta-Cabeça	dub=18:1008651	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1008651&versao=leg
-Vidas em Jogo (2022)	dub=18:2649,18:925471,https://embedplayer2.xyz/cdn/hls/83fba50fbfbee9c2a11168f55b4a6a2f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46432.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95385.mp4
-Vidas que se Encontram	dub=18:652009,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33119.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95422.mp4
-Vidas à Deriva (2018)	dub=18:429300,18:1030564,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8057.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254853.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301282.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95438.mp4
-Vidente Por Acidente (2024)	dub=18:1239083,https://embedplayer2.xyz/cdn/hls/015cb5bcf50a3a2044376bb740fd5192/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59252.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39585.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1239083&versao=leg
+VIDAS DESENCONTRADAS	leg=22:302633
+Vidas Duplas	dub=18:471856,20:239597,20:48217,21:239597,21:48217,22:20849	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471856&versao=leg
+Vidas em Jogo (2022)	dub=18:2649,18:925471,20:218870,20:218869,21:218870,21:218869,https://embedplayer2.xyz/cdn/hls/83fba50fbfbee9c2a11168f55b4a6a2f/master.txt,22:46432	leg=22:95385
+Vidas Emaranhadas	dub=18:508687,20:211924,20:211922,21:211924,21:211922,22:33089	leg=18:508687.mp4?lang=leg,22:95401
+Vidas Entrelacadas (2026)	dub=18:586037,18:1390382,20:381384,20:381383,20:321288,20:321287,21:381384,21:381383,21:321288,21:321287,22:33100,22:301419	leg=22:95396
+Vidas Importam	dub=18:652385,20:265328,20:265327,21:265328,21:265327,22:8065	leg=22:95390
+Vidas Inventadas	dub=20:392814,21:392814,22:312549	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1395777&versao=leg
+Vidas Negras Importam	dub=18:757821,20:341078,20:341077,21:341078,21:341077,22:33123	leg=22:95407
+Vidas Paralelas	dub=18:1091923,20:310406,20:310405,21:310406,21:310405,https://embedplayer2.xyz/cdn/hls/5de3361ecc8021ab7182b3a3df6dbc96/master.txt,22:36704	leg=18:1091923.mp4?lang=leg,22:95412
+Vidas Partidas	dub=18:379315,20:347131,21:347131,22:33104	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=379315&versao=leg
+Vidas Passadas (2023)	dub=18:666277,18:27528,20:369454,20:252504,20:252503,21:369454,21:252504,21:252503,https://embedplayer2.xyz/cdn/hls/1b1cee0f1a77f139776442919e4167ac/master.txt,22:43372	leg=22:95417
+Vidas Que Se Cruzam	dub=18:12165	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12165&versao=leg
+Vidas que se Encontram	dub=18:652009,20:247295,20:247294,21:247295,21:247294,22:33119	leg=22:95422
+Vidas Sem Rumo (1983)	dub=18:227,23:1878067	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227&versao=leg
+Vidente Por Acidente (2024)	dub=18:1239083,20:276012,21:276012,https://embedplayer2.xyz/cdn/hls/015cb5bcf50a3a2044376bb740fd5192/master.txt,22:59252,22:39585	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1239083&versao=leg
+Vidente Por Acidente 4K (2024)	dub=20:276013,21:276013
 Video Games: O Filme (2014)	dub=18:269100,https://embedplayer2.xyz/cdn/hls/a7ba8e6833ec48bc1e463e5a901aa30a/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=269100&versao=leg
-Videomannen	dub=18:414181,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46442.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95433.mp4
-Vidro	dub=18:450465,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46447.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95428.mp4
-Vidro Fumê	dub=18:541557,https://embedplayer2.xyz/cdn/hls/1eb0c302bdb4c73e5b0a69141c6351a3/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39590.mp4	leg=18:541557.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95443.mp4
-Vie privée	dub=https://embedplayer2.xyz/cdn/hls/0ef7e66ad8977b3b698c4239f3e24f92/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309053.mp4
-Vietnã	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52888.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95448.mp4
-Vigaristas	dub=18:21755	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=21755&versao=leg
-Vigaristas em Hollywood	dub=18:650783,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20836.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95456.mp4
-Vigia Noturno O Legado	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255484.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255495.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255469.mp4
-Vigiados	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52652.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256498.mp4
-Vigilantes da Guerra	dub=18:256969	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=256969&versao=leg
-Vigilantes do Tempo	dub=18:913740,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306291.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306411.mp4
-Viking (2016)	dub=18:911345,18:369698,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8061.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/312031.mp4
-Viking Destiny	dub=18:537347
-Viking Siege	dub=18:496311	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=496311&versao=leg
+Videomannen	dub=18:414181,20:194849,20:194848,21:194849,21:194848,22:46442	leg=22:95433
+Vidro	dub=18:450465,20:323705,20:323704,20:21468,21:323705,21:323704,21:21468,22:46447	leg=22:95428
+Vidro Fumê	dub=18:541557,20:316765,20:316764,21:316765,21:316764,https://embedplayer2.xyz/cdn/hls/1eb0c302bdb4c73e5b0a69141c6351a3/master.txt,22:39590	leg=18:541557.mp4?lang=leg,22:95443
+Vie privée	dub=20:387365,21:387365,https://embedplayer2.xyz/cdn/hls/0ef7e66ad8977b3b698c4239f3e24f92/master.txt	leg=22:309053
+Vietnã	dub=23:1889487,22:52888	leg=22:95448
+Vigaristas	dub=18:21755,23:1827539	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=21755&versao=leg
+Vigaristas em Hollywood	dub=18:650783,20:148646,20:148629,21:148646,21:148629,22:20836	leg=22:95456
+Vigia Noturno O Legado	dub=20:378243,20:378242,21:378243,21:378242,https://embedplayer2.xyz/cdn/hls/c71e5165d1b907b3b3b98fb40dbbb7c9/master.txt,22:255484,22:255495	leg=22:255469
+Vigiados	dub=20:379498,20:379497,20:75060,21:379498,21:379497,21:75060,22:52652	leg=22:256498
+Vigilante (2026)	dub=20:399584,21:399584
+Vigilantes da Guerra	dub=18:256969,23:1890224	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=256969&versao=leg
+Vigilantes do Tempo	dub=18:913740,20:383383,20:383382,21:383383,21:383382,22:306291	leg=22:306411
+Viking (2016)	dub=18:911345,18:369698,20:392631,20:392630,20:103150,21:392631,21:392630,21:103150,22:8061	leg=22:312031
 Viking de Mentira (2022)	dub=18:776717,https://embedplayer2.xyz/cdn/hls/1f2ecb79e40fc63b35fba66e2649ab08/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=776717&versao=leg
+Viking Destiny	dub=18:537347
 Viking – Os Pergaminhos Sagrados	dub=18:416777	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=416777&versao=leg
+Viking Siege	dub=18:496311	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=496311&versao=leg
 Vikings, Os Conquistadores (1958)	dub=18:42661	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42661&versao=leg
 Vila do Medo (2022)	dub=18:854006	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=854006&versao=leg
-Villa-Lobos Uma Vida de Paixão	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301340.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=250224&versao=leg
-Villain (2020)	dub=18:660549	leg=18:660549.mp4?lang=leg,18:1078665.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95459.mp4
-Villains	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95469.mp4
-Vilões (2019)	dub=18:510388,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52638.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95453.mp4
+Villa-Lobos Uma Vida de Paixão	dub=20:382678,21:382678,22:301340	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=250224&versao=leg
+Villain (2020)	dub=18:660549,20:73295,21:73295	leg=18:660549.mp4?lang=leg,18:1078665.mp4?lang=leg,22:95459
+Villains	dub=20:33418,21:33418	leg=22:95469
+Vilões (2019)	dub=18:510388,20:120714,20:120705,21:120714,21:120705,22:52638	leg=22:95453
+Vincent doit mourir	dub=20:311825,21:311825	leg=23:1857637,22:95464
 Vincent Tem de Morrer	dub=18:965890
-Vincent doit mourir	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95464.mp4
-Vingador	dub=18:38166	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38166&versao=leg
-Vingadora (2026)	dub=18:1383731,https://embedplayer2.xyz/cdn/hls/512077c7628347d93aa9161caaefb373/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255361.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255421.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253702.mp4
-Vingadores Era de Ultron	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8074.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95484.mp4
-Vingadores Ultimato	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59243.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59257.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36709.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95474.mp4
+Vingador	dub=18:38166,22:6128	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38166&versao=leg
+Vingadora (2026)	dub=18:1383731,20:378219,20:378218,20:376054,21:378219,21:378218,21:376054,https://embedplayer2.xyz/cdn/hls/512077c7628347d93aa9161caaefb373/master.txt,22:255361,22:255421	leg=22:253702
 Vingadores do Passado	dub=18:323660	leg=18:323660.mp4?lang=leg
-Vingadores: Guerra Infinita (2018)	dub=18:299536,https://embedplayer2.xyz/cdn/hls/02ff8d26b88da15d6f0b122e1d9a3f06/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59238.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8078.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=299536&versao=leg
+Vingadores Era de Ultron	dub=20:391926,20:391925,20:340477,20:340476,20:98655,21:391926,21:391925,21:340477,21:340476,21:98655,https://embedplayer2.xyz/cdn/hls/f0d7daadef1d208d838562cba7c99e82/master.txt,22:8074	leg=22:95484
+Vingadores: Guerra Infinita (2018)	dub=18:299536,20:98662,21:98662,https://embedplayer2.xyz/cdn/hls/02ff8d26b88da15d6f0b122e1d9a3f06/master.txt,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F26%2F0919fe8239ba5be746ae7a1d44f50a7f%2Fmaster.txt%3Fs%3D1%26id%3D29635%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DJQ53HB98&seg=direct,22:59238,22:8078	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=299536&versao=leg
+Vingadores - Guerra Infinita 4K	dub=20:21506,21:21506
+Vingadores Ultimato	dub=20:404766,20:318449,20:318448,21:404766,21:318449,21:318448,https://embedplayer2.xyz/cdn/hls/1e3dbf9066f6766f3708d675ec8a7dd6/master.txt,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F26%2F967f6256e28b8b65c2afb0d0532a311b%2Fmaster.txt%3Fs%3D1%26id%3D28072%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DLJ6B8OH3&seg=direct,22:59243,22:59257,22:36709	leg=22:95474
+Vingadores Ultimato 4K	dub=20:26683,20:26682,21:26683,21:26682
+Vingadores: Ultimato Encore	dub=18:29953400,20:404767,21:404767
 Vingadores: Ultimato / Vingadores: Ultimato Encore	dub=18:299534
-Vingadores: Ultimato Encore	dub=18:29953400
-Vinganca	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59261.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8070.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39595.mp4
-Vinganca Cega (1994)	dub=18:45188	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45188&versao=leg
-Vinganca a Sangue Frio (2019)	dub=18:595985,18:438650,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8086.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438650&versao=leg
-Vinganca da Empregada do Bilionario	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303169.mp4
-Vinganca da Esposa XXL	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303146.mp4
-Vinganca da Rosa (1978)	dub=18:6081	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303353.mp4
-Vingança & Castigo (2021)	dub=18:618162,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35325.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95480.mp4
-Vingança (2016)	dub=18:89451	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=89451&versao=leg
-Vingança (2017)	dub=18:365003,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8082.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=365003&versao=leg
+Vinganca	dub=20:354295,20:354294,20:20286,21:354295,21:354294,21:20286,22:59261,22:8070	leg=22:39595
+Vingança (2016)	dub=18:89451,20:398988,20:398987,21:398988,21:398987	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=89451&versao=leg
+Vingança (2017)	dub=18:365003,20:375061,20:375060,21:375061,21:375060,https://embedplayer2.xyz/cdn/hls/d14f74c9c5d9323a234e6502f1b99c08/master.txt,22:8082	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=365003&versao=leg
 Vingança (2018)	dub=18:467938,18:623150,18:683340,18:14249,18:399173,https://embedplayer2.xyz/cdn/hls/d14f74c9c5d9323a234e6502f1b99c08/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=467938&versao=leg
-Vingança (2022)	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301283.mp4
-Vingança - O Último Desejo	dub=18:32812	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=32812&versao=leg
-Vingança Acima da Lei	dub=18:1195585,https://embedplayer2.xyz/cdn/hls/9b96a49d10706fc8a73183d01346c618/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8090.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95489.mp4
-Vingança Ancestral	dub=18:1114743,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52642.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95494.mp4
-Vingança Brutal (2025)	dub=18:1195518,https://embedplayer2.xyz/cdn/hls/d830998eeee7ecc4193ad91496104930/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253325.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253326.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97033.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97111.mp4
-Vingança Entre Assassinos	dub=18:24056,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8103.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24056&versao=leg
-Vingança FM	dub=18:577889,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52647.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=577889&versao=leg
-Vingança Fatal	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8114.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95501.mp4
-Vingança Fatal (2014)	dub=18:270938,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8110.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=270938&versao=leg
-Vingança Fatal (2022)	dub=18:894169,https://embedplayer2.xyz/cdn/hls/df853c9eb8f9400b4f9aabf3ea57963c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300850.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=894169&versao=leg
-Vingança Final	dub=18:3515,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8118.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95518.mp4
+Vingança (2022)	dub=20:186466,20:186465,21:186466,21:186465	leg=https://embedplayer2.xyz/cdn/hls/d14f74c9c5d9323a234e6502f1b99c08/master.txt,22:301283
+Vingança 4K (2022)	dub=20:186464,21:186464
+Vingança à Queima-Roupa	dub=18:56125,20:129569,21:129569,22:8122	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=56125&versao=leg
+Vinganca a Sangue Frio (2019)	dub=18:595985,18:438650,20:32249,20:21469,21:32249,21:21469,22:8086	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438650&versao=leg
+Vingança Acima da Lei	dub=18:1195585,20:318634,20:318633,21:318634,21:318633,https://embedplayer2.xyz/cdn/hls/9b96a49d10706fc8a73183d01346c618/master.txt,22:8090	leg=22:95489
+VINGANCA ALEM DO TUMULO - REVENGE BEYOND THE GRAVE	leg=22:302361
+Vingança Ancestral	dub=18:1114743,20:350368,20:350367,21:350368,21:350367,22:52642	leg=22:95494
+Vingança ao Anoitecer (2014)	dub=18:297596,https://embedplayer2.xyz/cdn/hls/c0ade385e0081a4526d1f62cd4f2079f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=297596&versao=leg
+VINGANCA APOS A MORTE O DESPERTAR DE UMA ESPOSA	leg=22:302363
+Vingança Brutal (2025)	dub=18:1195518,20:365874,20:365873,21:365874,21:365873,https://embedplayer2.xyz/cdn/hls/d830998eeee7ecc4193ad91496104930/master.txt,22:253325,22:253326,22:97033	leg=22:97111
+Vingança Brutal 4K (2026)	dub=20:375103,20:375102,21:375103,21:375102
+Vingança & Castigo (2021)	dub=18:618162,20:136796,20:136776,21:136796,21:136776,22:35325	leg=22:95480
+Vinganca Cega (1994)	dub=18:45188,22:34935	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45188&versao=leg
+VINGANCA DA EMPREGADA	leg=22:302356
+Vinganca da Empregada do Bilionario	leg=22:303169
+Vinganca da Esposa XXL	leg=22:303146
+VINGANCA DA HERDEIRA	leg=22:302979
+Vinganca da Rosa (1978)	dub=18:6081	leg=23:1886647,22:303353
+Vingança de Família	dub=18:624481,23:1880111	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=624481&versao=leg
+Vingança de um Assassino	dub=18:316053	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=316053&versao=leg
+VINGANCA E AMOR	leg=22:302367
+Vingança e Redenção (2022)	dub=18:843633,20:374328,20:374327,20:173299,20:173286,21:374328,21:374327,21:173299,21:173286,https://embedplayer2.xyz/cdn/hls/181ce7a0efeaf83f50dcc94d4f4c5ba4/master.txt,22:300849,22:8095	leg=22:95508
+Vingança e Traição	dub=18:650906,20:142414,21:142414,22:33099	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=650906&versao=leg
+Vingança em Bangkok	dub=18:128185	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=128185&versao=leg
+Vingança em Cold Cross (2023)	dub=18:1022712,20:337223,20:337222,21:337223,21:337222,https://embedplayer2.xyz/cdn/hls/21ee0aefe3f58bff95692668ced5c645/master.txt,22:35329	leg=https://embedplayer2.xyz/cdn/hls/f27bfb73368ebb70c149b465f98e974c/master.txt,22:95513
+Vingança em Dobro (2021)	dub=18:604782,20:196294,20:196291,21:196294,21:196291,22:22025	leg=22:95507
+Vingança em Duas Rodas	dub=18:847738,20:221006,20:221005,21:221006,21:221005,22:8099	leg=22:95496
+VINGANCA EM JOGO	dub=22:301979
+Vingança Entre Assassinos	dub=18:24056,20:104518,21:104518,22:8103	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24056&versao=leg
+Vingança Fatal	dub=22:8114	leg=22:95501
+Vingança Fatal (2014)	dub=18:270938,20:317720,20:317719,21:317720,21:317719,22:8110	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=270938&versao=leg
+Vingança Fatal (2022)	dub=18:894169,20:164202,20:164200,21:164202,21:164200,https://embedplayer2.xyz/cdn/hls/df853c9eb8f9400b4f9aabf3ea57963c/master.txt,22:300850	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=894169&versao=leg
+Vingança Final	dub=18:3515,20:307951,20:307950,21:307951,21:307950,22:8118	leg=22:95518
+Vingança FM	dub=18:577889,20:39592,21:39592,22:52647	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=577889&versao=leg
 Vingança Implacável	dub=18:46103	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46103&versao=leg
 Vingança Infernal	dub=18:123770	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=123770&versao=leg
 Vingança Mesmo Que Tardia	dub=18:356849	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=356849&versao=leg
+Vingança no Deserto	dub=18:1292906,20:359084,20:359083,21:359084,21:359083,https://embedplayer2.xyz/cdn/hls/5c490d08e01c98690ee0d4f06312bb8c/master.txt,22:1311	leg=22:95529
+Vingança no Oeste	dub=18:540977,20:320928,20:320927,21:320928,21:320927,22:35334	leg=22:95534
+Vingança - O Último Desejo	dub=18:32812	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=32812&versao=leg
 Vingança Obsessiva	dub=18:137420	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=137420&versao=leg
-Vingança Pelo Passado	dub=18:633374,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46451.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95545.mp4
+Vingança Pelo Passado	dub=18:633374,20:208620,20:208619,21:208620,21:208619,22:46451	leg=22:95545
 Vingança Sem Limites	dub=18:80973	leg=18:80973.mp4?lang=leg
-Vingança Solitária (2020)	dub=18:768939,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300851.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8130.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95524.mp4
-Vingança Violenta	dub=18:42566	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42566&versao=leg
-Vingança ao Anoitecer (2014)	dub=18:297596,https://embedplayer2.xyz/cdn/hls/c0ade385e0081a4526d1f62cd4f2079f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=297596&versao=leg
-Vingança de Família	dub=18:624481	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=624481&versao=leg
-Vingança de um Assassino	dub=18:316053	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=316053&versao=leg
-Vingança e Redenção (2022)	dub=18:843633,https://embedplayer2.xyz/cdn/hls/181ce7a0efeaf83f50dcc94d4f4c5ba4/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300849.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8095.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95508.mp4
-Vingança e Traição	dub=18:650906,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33099.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=650906&versao=leg
-Vingança em Bangkok	dub=18:128185	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=128185&versao=leg
-Vingança em Cold Cross (2023)	dub=18:1022712,https://embedplayer2.xyz/cdn/hls/21ee0aefe3f58bff95692668ced5c645/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35329.mp4	leg=https://embedplayer2.xyz/cdn/hls/f27bfb73368ebb70c149b465f98e974c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95513.mp4
-Vingança em Dobro (2021)	dub=18:604782,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22025.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95507.mp4
-Vingança em Duas Rodas	dub=18:847738,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8099.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95496.mp4
-Vingança no Deserto	dub=18:1292906,https://embedplayer2.xyz/cdn/hls/5c490d08e01c98690ee0d4f06312bb8c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1311.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95529.mp4
-Vingança no Oeste	dub=18:540977,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35334.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95534.mp4
-Vingança à Queima-Roupa	dub=18:56125,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8122.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=56125&versao=leg
-Vingt Dieux	leg=18:1079310.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95539.mp4
+VINGANCA SILENCIOSA - DIANTE DA ROSA SILENCIOSA	dub=22:301526
+Vingança Solitária (2020)	dub=18:768939,20:369456,20:369455,21:369456,21:369455,22:300851,22:8130	leg=22:95524
+VINGANCA VESTIDA DE BRANCO	dub=22:302629
+Vingança Violenta	dub=18:42566,22:97349	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42566&versao=leg
+VINGAR-SE O MANUAL DO PRODIGIO SECRETO - GETTING EVEN THE SECRET PRODIGY'S PLAYBOOK	leg=22:302357
+Vingt Dieux	dub=20:347176,21:347176	leg=18:1079310.mp4?lang=leg,22:95539
 Vinho De Verão	dub=18:357110	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=357110&versao=leg
-Vini	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59269.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95561.mp4
-Vinicius	dub=18:74482	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=74482&versao=leg
-Vinski - O Herói Invisível	dub=18:661707,https://embedplayer2.xyz/cdn/hls/f5049369a014ee6cbc81fda7962844ef/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1319.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95550.mp4
-Violação de Conduta	dub=18:10782,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8126.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95555.mp4
-Violação de Privacidade (2004)	dub=18:11099,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33109.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11099&versao=leg
-Violent Ends	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313734.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313747.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313727.mp4
-Violet	dub=18:665901	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665901&versao=leg
-Violet Evergarden Gaiden Eternidade e a Boneca de Automemória	dub=18:610892,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11756.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95566.mp4
-Violet Evergarden Gaiden: Eternidade e a Boneca de Automemória	dub=18:610892,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11756.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95566.mp4
-Violet Evergarden O Filme	dub=18:533514,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33128.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95573.mp4
-Violet Evergarden: Memórias	dub=18:1052946	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1052946&versao=leg
-Violet Evergarden: O Filme	dub=18:533514,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33128.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95573.mp4
-Violet no Mundo da Fantasia	dub=18:456483,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34826.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95568.mp4
-Violeta	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95574.mp4
+Vini	dub=22:59269	leg=22:95561
+Vinicius	dub=18:74482,20:133023,21:133023,23:1888061	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=74482&versao=leg
+Vinski - O Herói Invisível	dub=18:661707,20:352668,20:352667,21:352668,21:352667,https://embedplayer2.xyz/cdn/hls/f5049369a014ee6cbc81fda7962844ef/master.txt,22:1319	leg=22:95550
+Violação de Conduta	dub=18:10782,20:336687,20:336686,21:336687,21:336686,22:8126	leg=22:95555
+Violação de Privacidade (2004)	dub=18:11099,20:101671,21:101671,22:33109	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11099&versao=leg
 Violência Aleatória	dub=18:582049
-Violência Explícita	dub=18:562566,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52659.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95579.mp4
-Violência Gratuita	dub=18:10234,18:8461,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52656.mp4	leg=18:10234.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95584.mp4
-Viper - Desafiando o Terror	dub=18:152969	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=152969&versao=leg
-Vira Lata (2007)	dub=18:6589	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6589&versao=leg
-Viral (2016)	dub=18:336455,https://embedplayer2.xyz/cdn/hls/df96f696738387d5a46697e17952d56f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33131.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=336455&versao=leg
-Viralize ou Morra (2022)	dub=18:969160,https://embedplayer2.xyz/cdn/hls/52942376c6e7625bc9f12e620239602a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52667.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95590.mp4
-Virando a Mesa	dub=18:678957,18:15936,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8134.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=678957&versao=leg
-Virando a Mesa do Poder	dub=18:565312	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=565312&versao=leg
-Virando a Pagina (2014)	dub=18:289727	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=289727&versao=leg
-Virando o Jogo (2021)	dub=18:10393,18:813858,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33164.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95595.mp4
-Virei Um Peixe!	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96989.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12609&versao=leg
-Virei um Gato	dub=18:322240,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20859.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=322240&versao=leg
-Virei uma Garota!	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20845.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=605367&versao=leg
-Virgem Maria	dub=18:1243381,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33134.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95599.mp4
-Virgem em Apuros (2009)	dub=18:23568	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=23568&versao=leg
+Violência Explícita	dub=18:562566,20:255020,20:255019,21:255020,21:255019,22:52659	leg=22:95579
+Violência Gratuita	dub=18:10234,18:8461,20:330500,20:330499,21:330500,21:330499,22:52656	leg=18:10234.mp4?lang=leg,22:95584
+Violent Ends	dub=20:394309,20:394308,21:394309,21:394308,22:313734,22:313747	leg=22:313727
+Violet	dub=18:665901,23:1868924	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=665901&versao=leg
+Violet Evergarden Gaiden Eternidade e a Boneca de Automemória	dub=18:610892,20:261660,20:261659,21:261660,21:261659,22:11756	leg=22:95566
+Violet Evergarden Gaiden: Eternidade e a Boneca de Automemória	dub=18:610892,22:11756	leg=22:95566
+Violet Evergarden: Memórias	dub=18:1052946	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1052946&versao=leg
+Violet Evergarden O Filme	dub=18:533514,20:133777,20:133773,21:133777,21:133773,22:33128	leg=22:95573
+Violet Evergarden: O Filme	dub=18:533514,22:33128	leg=22:95573
+Violet no Mundo da Fantasia	dub=18:456483,20:301676,20:301675,21:301676,21:301675,22:34826	leg=22:95568
+Violeta	leg=22:95574
+Violeta Rauch (2026)	dub=20:400183,21:400183
+Viper - Desafiando o Terror	dub=18:152969,22:53408	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=152969&versao=leg
+VIPs (2011)	dub=18:70666,20:21196,21:21196,22:33114	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70666&versao=leg
+VIPs: Histórias Reais de um Mentiroso	dub=18:74141	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=74141&versao=leg
+Vira Lata (2007)	dub=18:6589,22:23567	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6589&versao=leg
+Viral (2016)	dub=18:336455,20:42912,21:42912,https://embedplayer2.xyz/cdn/hls/df96f696738387d5a46697e17952d56f/master.txt,22:33131	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=336455&versao=leg
+Viralize ou Morra (2022)	dub=18:969160,20:265330,20:265329,21:265330,21:265329,https://embedplayer2.xyz/cdn/hls/52942376c6e7625bc9f12e620239602a/master.txt,22:52667	leg=22:95590
+Virando a Mesa	dub=18:678957,18:15936,20:146754,21:146754,22:8134	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=678957&versao=leg
+Virando a Mesa do Poder	dub=18:565312,20:22120,21:22120,23:1865816	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=565312&versao=leg
+Virando a Pagina (2014)	dub=18:289727,20:405851,20:405850,21:405851,21:405850	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=289727&versao=leg
+Virando o Jogo (2021)	dub=18:10393,18:813858,20:218852,20:218848,21:218852,21:218848,22:33164	leg=22:95595
+Virei um Gato	dub=18:322240,20:150727,21:150727,22:20859	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=322240&versao=leg
+Virei Um Peixe!	dub=23:1862141,22:96989	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12609&versao=leg
+Virei uma Garota!	dub=https://embedplayer2.xyz/cdn/hls/68718041e03e07c7a1e90fbd21bfad01/master.txt,23:1856966,22:20845,22:19526	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=605367&versao=leg
+Virgem em Apuros (2009)	dub=18:23568,20:400038,20:400037,21:400038,21:400037,24:6251397	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=23568&versao=leg
+Virgem Maria	dub=18:1243381,20:297490,20:297489,21:297490,21:297489,22:33134	leg=22:95599
 Virgin Forest	dub=18:985932	leg=18:985932.mp4?lang=leg
-Virgínia e Adelaide	dub=18:1212113,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39599.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95601.mp4
+Virgínia e Adelaide	dub=18:1212113,20:347363,20:347362,21:347363,21:347362,22:39599	leg=22:95601
 Viriato	dub=18:631739
-Virus (1996)	dub=18:119292	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=119292&versao=leg
+VIRUNGA (2014)	dub=18:263614,https://embedplayer2.xyz/cdn/hls/a84eb672f6144832eb99b340219a5529/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=263614&versao=leg
+Vírus	dub=20:41847,21:41847,https://embedplayer2.xyz/cdn/hls/98e0189dce4c3420fa7eb9bbb1ba23ef/master.txt,22:33210	leg=22:306412
+Virus (1996)	dub=18:119292,20:383385,20:383384,21:383385,21:383384	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=119292&versao=leg
+Vírus (2009)	dub=18:9423,18:915311,18:25769,https://embedplayer2.xyz/cdn/hls/98e0189dce4c3420fa7eb9bbb1ba23ef/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9423&versao=leg
 Virus X	dub=18:55662	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=55662&versao=leg
-Visita ao Inferno	dub=18:360029	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=360029&versao=leg
-Visitantes Alienígenas	dub=18:1099656	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95612.mp4
-Visitas Extraterrestres	dub=18:978406	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=978406&versao=leg
-Visitas Noturnas	dub=18:473009	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=473009&versao=leg
-Visoes (2023)	dub=18:818721,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46461.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95613.mp4
-Vista Perigosa (2021)	dub=18:691417,https://embedplayer2.xyz/cdn/hls/afd61f05b99307ac29e4ecd3140c0bdf/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33154.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95607.mp4
-Visão Estendida	dub=18:835459,https://embedplayer2.xyz/cdn/hls/d943d052b9cdc420bccdc8ed12a5a950/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36719.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95621.mp4
 Visão do Crime	dub=18:77874	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=77874&versao=leg
-Visões - Você Pode Me Ajudar	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251255.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251247.mp4
+Visão Estendida	dub=18:835459,20:288526,20:288525,21:288526,21:288525,https://embedplayer2.xyz/cdn/hls/d943d052b9cdc420bccdc8ed12a5a950/master.txt,22:36719	leg=22:95621
+Visita ao Inferno	dub=18:360029,23:1866791	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=360029&versao=leg
+Visitantes Alienígenas	dub=18:1099656,20:328481,20:328480,21:328481,21:328480	leg=22:95612
+Visitas Extraterrestres	dub=18:978406,20:181156,21:181156,23:1866546	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=978406&versao=leg
+Visitas Noturnas	dub=18:473009	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=473009&versao=leg
 Visões 2: A Vingança dos Fantasmas	dub=18:33723	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=33723&versao=leg
-Visões Mortais	dub=18:1031516,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52673.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95628.mp4
-Visões da Mente	dub=18:820748,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52668.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95624.mp4
-Visões de um Amor (2026)	dub=18:1550338,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313901.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1550338&versao=leg
-Visões de um Crime (2011)	dub=18:70577,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46456.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70577&versao=leg
-Visões do Império	dub=18:833986	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=833986&versao=leg
-Visões do Passado (2015)	dub=18:332704,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52662.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=332704&versao=leg
-Vita & Virginia Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95619.mp4
+Visoes (2023)	dub=18:818721,20:261348,20:261347,21:261348,21:261347,22:46461	leg=22:95613
+Visões da Mente	dub=18:820748,20:320696,20:320695,21:320696,21:320695,22:52668	leg=22:95624
+Visões de Ramsés (2023)	dub=20:401043,21:401043
+Visões de um Amor (2026)	dub=18:1550338,22:313901	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1550338&versao=leg
+Visões de um Amor 4K (2026)	dub=20:394607,21:394607
+Visões de um Crime (2011)	dub=18:70577,20:98393,21:98393,22:46456	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70577&versao=leg
+Visões do Império	dub=18:833986,23:1865458	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=833986&versao=leg
+Visões do Passado (2015)	dub=18:332704,20:21859,21:21859,22:52662	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=332704&versao=leg
+Visões Mortais	dub=18:1031516,20:239841,20:239837,21:239841,21:239837,22:52673	leg=22:95628
+Visões - Você Pode Me Ajudar	dub=20:372798,20:372797,21:372798,21:372797,22:251255	leg=22:251247
+Vista Perigosa (2021)	dub=18:691417,20:223882,20:223880,21:223882,21:223880,https://embedplayer2.xyz/cdn/hls/afd61f05b99307ac29e4ecd3140c0bdf/master.txt,22:33154	leg=22:95607
+Vita & Virginia Legendado	leg=20:30555,21:30555,22:95619
 Vitalina Varela	dub=18:468592	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=468592&versao=leg
-Vitoria (2025)	dub=18:1043808,https://embedplayer2.xyz/cdn/hls/94e2a8537dee4b6bad893701db6d33d4/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39614.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95631.mp4
-Vittoria	leg=18:1295517.mp4?lang=leg
+Vítima 3/19	dub=18:828264,20:223411,20:223410,21:223411,21:223410	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=828264&versao=leg
+Vítima 319	dub=22:33200	leg=22:95855
+Vítima X Suspeita	dub=18:1058671,20:196321,20:196319,21:196321,21:196319	leg=22:95866
+Vítimas da Inocência	dub=18:736263,20:211624,20:211623,21:211624,21:211623,22:33219	leg=22:95861
+Vítimas Da Noite	dub=18:162336
+Vítimas de Uma Paixão	dub=18:12150	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12150&versao=leg
+Vítimas do Dia (2025)	dub=18:1270339,20:302752,20:302750,21:302752,21:302750,https://embedplayer2.xyz/cdn/hls/13e978e3bad5ac05f26af8b2c9234693/master.txt,22:59298,22:39619	leg=22:95877
+Vítimas do Dia 4K (2025)	dub=20:302751,21:302751
+Vítimas do Silêncio	dub=18:834347,20:256953,20:256952,21:256953,21:256952,22:52717	leg=22:95872
+Vitoria (2025)	dub=18:1043808,20:329424,20:329423,21:329424,21:329423,https://embedplayer2.xyz/cdn/hls/94e2a8537dee4b6bad893701db6d33d4/master.txt,22:39614	leg=22:95631
+Vittoria	dub=20:405088,21:405088	leg=18:1295517.mp4?lang=leg
 Vittra	dub=18:134812
-Viuva Negra (2021)	dub=18:497698,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59295.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8143.mp4	leg=18:497698.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95688.mp4
+Viuva Negra (2021)	dub=18:497698,20:113011,20:112993,21:113011,21:112993,22:59295,22:8143	leg=18:497698.mp4?lang=leg,22:95688
+Viuva Negra 4K (2021)	dub=20:112999,21:112999
 Viva	dub=18:359108	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=359108&versao=leg
-Viva - A Vida e uma Festa (2017)	dub=18:354912,https://embedplayer2.xyz/cdn/hls/a89b0f0f46b1561ddbd23923107c18b4/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11761.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=354912&versao=leg
-Viva Django (1968)	dub=18:46443,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35335.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46443&versao=leg
+Viva! A Babá Morreu (2024)	dub=18:1251687,18:15413,20:291279,20:291277,21:291279,21:291277,22:59279,22:20854	leg=22:95649
+Viva! A Babá Morreu 4K (2024)	dub=20:291278,21:291278
 Viva a França!	dub=18:351192	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=351192&versao=leg
-Viva a Liberdade	dub=18:167221,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20864.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95638.mp4
-Viva a Vida (2025)	dub=18:1186940,https://embedplayer2.xyz/cdn/hls/7f23a5dd83475c468a8cbb6c45e2e037/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39605.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95635.mp4
-Viva o Mexico (2023)	dub=18:868985,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33144.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95642.mp4
-Viva os Noivos! (2025)	dub=18:1201012,https://embedplayer2.xyz/cdn/hls/ea6987aeeb47cf8a1200ccc786b133b4/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8138.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95644.mp4
-Viva! A Babá Morreu (2024)	dub=18:1251687,18:15413,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59279.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20854.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95649.mp4
-Vivarium	dub=18:458305	leg=18:1295338.mp4?lang=leg,18:458305.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95650.mp4
-Viveiro	dub=18:636971,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/290744.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/290792.mp4
+Viva a Liberdade	dub=18:167221,20:345142,20:345141,21:345142,21:345141,22:20864	leg=22:95638
+Viva a Vida (2025)	dub=18:1186940,20:328114,20:328113,21:328114,21:328113,https://embedplayer2.xyz/cdn/hls/7f23a5dd83475c468a8cbb6c45e2e037/master.txt,22:39605	leg=22:95635
+Viva - A Vida e uma Festa (2017)	dub=18:354912,20:20475,21:20475,https://embedplayer2.xyz/cdn/hls/a89b0f0f46b1561ddbd23923107c18b4/master.txt,22:11761	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=354912&versao=leg
+Viva Django (1968)	dub=18:46443,20:106464,21:106464,22:35335	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46443&versao=leg
+¡Viva Maestro!	dub=20:213964,21:213964	leg=22:96408
+Viva o Mexico (2023)	dub=18:868985,20:194853,20:194852,21:194853,21:194852,22:33144	leg=22:95642
+Viva os Noivos! (2025)	dub=18:1201012,20:311108,20:311107,21:311108,21:311107,https://embedplayer2.xyz/cdn/hls/ea6987aeeb47cf8a1200ccc786b133b4/master.txt,22:8138	leg=22:95644
+Vivarium	dub=18:458305,20:42913,21:42913	leg=18:1295338.mp4?lang=leg,18:458305.mp4?lang=leg,22:95650
+Viveiro	dub=18:636971,20:380598,20:380597,20:48218,21:380598,21:380597,21:48218,22:290744	leg=22:290792
 Vivendo e Morrendo	dub=18:17954	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17954&versao=leg
-Vivendo na Eternidade	dub=18:13768,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313348.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313394.mp4
-Vivendo no Limite	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20877.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95655.mp4
+Vivendo na Eternidade	dub=18:13768,20:393721,20:393720,21:393721,21:393720,22:313348	leg=22:313394
+Vivendo no Limite	dub=22:20877	leg=22:95655
 Vivendo no Limite (1999)	dub=18:8649	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8649&versao=leg
-Vivendo no Limite (2019)	dub=18:617302,18:53100	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=617302&versao=leg
-Vivendo no Vermelho	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95667.mp4
+Vivendo no Limite (2019)	dub=18:617302,18:53100,20:187839,20:187834,21:187839,21:187834	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=617302&versao=leg
+Vivendo no Vermelho	dub=20:275529,21:275529	leg=22:95667
 Vivendo o Agora	dub=18:414993
-Viver (2022)	dub=18:3782,18:760099,https://embedplayer2.xyz/cdn/hls/eff1e3bb1939cfe0a3f6b49f5a57aaba/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33140.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95672.mp4
-Viver Duas Vezes	dub=18:613090,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20869.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=613090&versao=leg
+VIVENDO SECRETAMENTE COM MEU CHEFE	leg=22:302366
+Viver (2022)	dub=18:3782,18:760099,20:210982,20:210976,21:210982,21:210976,https://embedplayer2.xyz/cdn/hls/eff1e3bb1939cfe0a3f6b49f5a57aaba/master.txt,24:6251343,22:33140	leg=22:95672
+Viver, Amar e Aprender (2021)	dub=20:295737,20:295736,21:295737,21:295736
+Viver Duas Vezes	dub=18:613090,20:33419,21:33419,22:20869	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=613090&versao=leg
 Viver ou Morrer	dub=18:511436	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=511436&versao=leg
-Vivo	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95661.mp4
-Vivo ou Morto (2023)	dub=18:1221936,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20868.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1221936&versao=leg
-Vivo ou Morto Um Misterio Knives Out (2025)	dub=18:812583,https://embedplayer2.xyz/cdn/hls/5de6c674320d192fe4ebcc923b4fceed/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59274.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1315.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95677.mp4
+Vivo	dub=20:189941,20:189937,21:189941,21:189937	leg=22:95661,22:12551
+Vivo ou Morto (2023)	dub=18:1221936,20:236318,21:236318,23:1877650,22:20868	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1221936&versao=leg
+Vivo ou Morto Um Misterio Knives Out (2025)	dub=18:812583,20:357128,20:357127,21:357128,21:357127,https://embedplayer2.xyz/cdn/hls/5de6c674320d192fe4ebcc923b4fceed/master.txt,22:59274,22:1315	leg=22:95677
+Vivo ou Morto: Um Mistério Knives Out 4K (2025)	dub=20:358168,21:358168
 Vivo ou Preferivelmente Morto	dub=18:102949	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=102949&versao=leg
-Vivos	dub=18:7305,18:653614,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33149.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=7305&versao=leg
-Vixen: O Filme (2017)	dub=18:457249,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11774.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=457249&versao=leg
-Vizinhança do Barulho (1996)	dub=18:10607,https://embedplayer2.xyz/cdn/hls/d5edcaab0ffba1663b58da368cb3d96a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20885.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308838.mp4
+Vivos	dub=18:7305,18:653614,20:48233,21:48233,22:33149	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=7305&versao=leg
+Vixen: O Filme (2017)	dub=18:457249,20:120677,21:120677,22:11774	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=457249&versao=leg
+Vizinhança do Barulho (1996)	dub=18:10607,20:387094,20:387093,20:42949,21:387094,21:387093,21:42949,https://embedplayer2.xyz/cdn/hls/d5edcaab0ffba1663b58da368cb3d96a/master.txt,22:20885	leg=22:308838
 Vizinho Sinistro	dub=18:270367
-Vizinhos (2014)	dub=18:818502,18:195589,https://embedplayer2.xyz/cdn/hls/ca346e482c151d33f402b0efabc8500f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59284.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20873.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=195589&versao=leg
-Vizinhos 2	dub=18:325133,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20895.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=325133&versao=leg
-Vizinhos Bárbaros (2024)	dub=18:1001736,https://embedplayer2.xyz/cdn/hls/e9c7ab8751638880c74e2ae4b80ee0a6/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97380.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97359.mp4
-Vizinhos Imediatos de 3º Grau (2012)	dub=18:80035,https://embedplayer2.xyz/cdn/hls/bf6cb8d3be56909cc9e87f1a997b1f5b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20881.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=80035&versao=leg
-Vizinhos Nada Secretos	dub=18:331313,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20890.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=331313&versao=leg
-Vizinhos vs. Monstros (2025)	dub=18:1481603	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1481603&versao=leg
-Vjeran Tomic O Homem-Aranha de Paris	dub=18:1183166,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310331.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307700.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307697.mp4
-Vlavianos, o Impulso e a Razão	dub=https://embedplayer2.xyz/cdn/hls/f8af1915311ac0e218f8f3bfd85ad33e/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1588155&versao=leg
-Voando Alto (2016)	dub=18:522887,18:319888,18:11523,https://embedplayer2.xyz/cdn/hls/e0330b607b6512c434f466dc20bb0665/master.txt,https://embedplayer2.xyz/cdn/hls/57d0c6a4ad77d0599b06d369682ec760/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11765.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=319888&versao=leg
-Voando Para Casa (2014)	dub=18:261375	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=261375&versao=leg
-Voando para Casa	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43375.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11076&versao=leg
+Vizinhos 2	dub=18:325133,20:20875,21:20875,22:20895	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=325133&versao=leg
+Vizinhos (2014)	dub=18:818502,18:195589,20:171350,20:20877,21:171350,21:20877,https://embedplayer2.xyz/cdn/hls/ca346e482c151d33f402b0efabc8500f/master.txt,22:59284,22:20873	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=195589&versao=leg
+Vizinhos 4K (2022)	dub=20:186743,21:186743
+Vizinhos Bárbaros (2024)	dub=18:1001736,20:366728,20:366727,21:366728,21:366727,https://embedplayer2.xyz/cdn/hls/e9c7ab8751638880c74e2ae4b80ee0a6/master.txt,22:97380	leg=22:97359
+Vizinhos Imediatos de 3º Grau (2012)	dub=18:80035,20:307064,21:307064,https://embedplayer2.xyz/cdn/hls/bf6cb8d3be56909cc9e87f1a997b1f5b/master.txt,22:20881	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=80035&versao=leg
+Vizinhos Nada Secretos	dub=18:331313,20:20876,21:20876,22:20890	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=331313&versao=leg
+Vizinhos vs. Monstros (2025)	dub=18:1481603,20:403319,20:403318,21:403319,21:403318	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1481603&versao=leg
+Vjeran Tomic O Homem-Aranha de Paris	dub=18:1183166,20:385514,20:385513,21:385514,21:385513,22:310331,22:307700	leg=22:307697
+Vjeran Tomic: O Homem-Aranha de Paris 4K (2023)	dub=20:389189,21:389189
+Vlavianos, o Impulso e a Razão	dub=20:373398,21:373398,https://embedplayer2.xyz/cdn/hls/f8af1915311ac0e218f8f3bfd85ad33e/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1588155&versao=leg
+Voando Alto (2016)	dub=18:522887,18:319888,18:11523,20:31441,20:31440,21:31441,21:31440,https://embedplayer2.xyz/cdn/hls/e0330b607b6512c434f466dc20bb0665/master.txt,https://embedplayer2.xyz/cdn/hls/57d0c6a4ad77d0599b06d369682ec760/master.txt,22:11765	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=319888&versao=leg
+Voando para Casa	dub=20:21594,21:21594,22:43375	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11076&versao=leg
 Voando para Casa (1996)	dub=18:11076	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11076&versao=leg
-Voando para o Amor (2013)	dub=18:175528,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303288.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306423.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306413.mp4
-Voce Acredita? (2015)	dub=18:309425,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41049.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=309425&versao=leg
-Voce Deveria Ter Partido	dub=18:514593,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52688.mp4	leg=18:514593.mp4?lang=leg
-Voce Ja Foi a Bahia? (1944)	dub=18:15947,https://embedplayer2.xyz/cdn/hls/762a84be5cdb34b2bee9b2d76bb361ba/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37459.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15947&versao=leg
-Voce Nao Pode Beijar a Noiva (2011)	dub=18:73500	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73500&versao=leg
-Voce Não Estara So (2022)	dub=18:883083,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52695.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95704.mp4
-Voce Sempre Esteve Ao Meu Lado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302809.mp4
-Voce Vai Morrer em 6 Horas (2024)	dub=18:1147266,https://embedplayer2.xyz/cdn/hls/1ad15032e6375c7c398513a1de21c8c3/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96608.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96810.mp4
-Voce Viu Andy? (2003)	dub=18:307248	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=307248&versao=leg
-Voce de Novo (2010)	dub=18:38303	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38303&versao=leg
-Voce e meu Tesouro (1967)	dub=18:47263	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302801.mp4
-Voce e o Proximo (2013)	dub=18:83899,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52678.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=83899&versao=leg
-Voce tem um Homem	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303161.mp4
-Você Dorme Comigo	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314394.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43382.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95683.mp4
-Você Está Aí	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52683.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95715.mp4
-Você Está Sendo Filmado	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39609.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=328263&versao=leg
-Você Me Deixa Louca	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314446.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314684.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314603.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314604.mp4
-Você Nem Imagina (2020)	dub=18:597219,https://embedplayer2.xyz/cdn/hls/92b79147ca129c356471dadfc1110dbe/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300948.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20899.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253644.mp4
-Você Nunca Esteve Realmente Aqui	dub=18:398181,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33168.mp4	leg=18:398181.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95693.mp4
-Você Nunca Me Encontrará	dub=https://embedplayer2.xyz/cdn/hls/e721cb7cf69f851e30cdf5d97a98fa02/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52692.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95722.mp4
+Voando Para Casa (2014)	dub=18:261375	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=261375&versao=leg
+Voando para o Amor (2013)	dub=18:175528,20:383387,20:383386,21:383387,21:383386,22:303288,22:306423	leg=22:306413
+Voce Acredita? (2015)	dub=18:309425,20:108305,21:108305,22:41049	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=309425&versao=leg
+Voce de Novo (2010)	dub=18:38303,22:42971	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38303&versao=leg
+Voce Deveria Ter Partido	dub=18:514593,20:100748,21:100748,22:52688	leg=18:514593.mp4?lang=leg
+Você Dorme Comigo	dub=23:1817356,22:314394,22:43382	leg=22:95683
+VOCE E A JOIA DA MINHA PALMA	leg=22:302648
+VOCE E IRRESISTIVEL	leg=22:301826
+Voce e meu Tesouro (1967)	dub=18:47263	leg=22:302801
+Você é Minha Casa	dub=18:750276,20:141512,21:141512,22:33173	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=750276&versao=leg
+VOCE E MINHA LUA ETERNA	dub=22:301507
+VOCE E MINHA UNICA CERTEZA	dub=20:389677,21:389677	leg=22:302364
+Você É O Maior, Charlie Brown	dub=18:52446,20:323998,20:323997,21:323998,21:323997	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=52446&versao=leg
+Voce e o Proximo (2013)	dub=18:83899,20:95928,21:95928,22:52678	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=83899&versao=leg
+Você é o Universo	dub=20:335685,21:335685	leg=22:95738
+Voce E Tudo Que Eu Quero	dub=20:389678,21:389678
+Você Está Aí	dub=22:52683	leg=22:95715
+Você Está Apaixonado, Charlie Brown (1967)	dub=20:324000,20:323999,21:324000,21:323999
+VOCE ESTA BLOQUEADO, MEU MARIDO CEO	leg=22:302815
+VOCE ESTA DEMITIDO, SR MVP DO FUTEBOL	dub=22:301630
+Você Está Sendo Filmado	dub=23:1807782,https://embedplayer2.xyz/cdn/hls/57e77d94cd2f4a1a1b4a25d8e00bdc9e/master.txt,22:39609	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=328263&versao=leg
+Você+Eu - Contra o Mundo	dub=18:1641629,20:397834,20:397833,21:397834,21:397833,24:6075536	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1641629&versao=leg
+Você+Eu - Contra o Mundo 4K (2026)	dub=20:397945,21:397945
+Você, Eu e Ele (2018)	dub=18:465026,20:370944,20:370943,21:370944,21:370943	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=465026&versao=leg
+Voce Ja Foi a Bahia? (1944)	dub=18:15947,20:33420,21:33420,https://embedplayer2.xyz/cdn/hls/762a84be5cdb34b2bee9b2d76bb361ba/master.txt,22:37459	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15947&versao=leg
+Você Me Deixa Louca	dub=20:395164,20:395163,21:395164,21:395163,22:314446,22:314684	leg=22:314603,22:314604
+VOCE ME TOCAVA PENSANDO EM QUEM	dub=22:301637
 Você Não Conhece o Jack	dub=18:36950	leg=18:36950.mp4?lang=leg
 Você Não Dormirá Esta Noite (2024)	dub=18:1265517,https://embedplayer2.xyz/cdn/hls/457e59488d04cd4e05d43580c1b9562e/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1265517&versao=leg
-Você Não Está Sozinha	dub=18:522655,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52703.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95699.mp4
-Você Não Está Sozinha: A Luta Contra La Manada (2024)	dub=18:1238400,https://embedplayer2.xyz/cdn/hls/aa31077789e7e6f74c8802d1e023449e/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1238400&versao=leg
-Você Não Está Sozinho (2022)	dub=18:1029369	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1029369&versao=leg
-Você Não Foi Eleito, Charlie Brown	dub=18:31732	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=31732&versao=leg
-Você Não Pode Chorar (2022)	dub=18:790690,https://embedplayer2.xyz/cdn/hls/48d8de45095f0c271fdc35e9e687ed0a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33157.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95716.mp4
-Você Não Pode Lutar no Natal	dub=18:488971
-Você Não Tá Convidada pro Meu Bat Mitzvá!	dub=18:999644,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59286.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20904.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95710.mp4
 Você Não é um Soldado (2021)	dub=18:824079,https://embedplayer2.xyz/cdn/hls/07be89203831a4abfd6b8dbc882b8f27/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=824079&versao=leg
-Você Pertence a Mim (2021)	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303112.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=803923&versao=leg
-Você Pode Me Ouvir	dub=18:809733,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43378.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95727.mp4
+Você Não Está Sozinha	dub=18:522655,20:219957,20:219956,21:219957,21:219956,22:52703	leg=22:95699
+Você Não Está Sozinha: A Luta Contra La Manada (2024)	dub=18:1238400,https://embedplayer2.xyz/cdn/hls/aa31077789e7e6f74c8802d1e023449e/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1238400&versao=leg
+Você Não Está Sozinho (2022)	dub=18:1029369,20:397955,20:397954,21:397955,21:397954,23:2367090	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1029369&versao=leg
+Voce Não Estara So (2022)	dub=18:883083,20:179790,20:179776,21:179790,21:179776,22:52695	leg=22:95704
+Você Não Foi Eleito, Charlie Brown	dub=18:31732,20:324031,20:324030,21:324031,21:324030	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=31732&versao=leg
+Voce Nao Pode Beijar a Noiva (2011)	dub=18:73500	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73500&versao=leg
+Você Não Pode Chorar (2022)	dub=18:790690,20:292317,20:292316,21:292317,21:292316,https://embedplayer2.xyz/cdn/hls/48d8de45095f0c271fdc35e9e687ed0a/master.txt,22:33157	leg=22:95716
+Você Não Pode Lutar no Natal	dub=18:488971
+Você Não Tá Convidada pro Meu Bat Mitzvá!	dub=18:999644,20:210986,20:210985,21:210986,21:210985,22:59286,22:20904	leg=22:95710
+Você Não Tá Convidada pro Meu Bat Mitzvá! 4K (2023)	dub=20:212681,21:212681
+Você Nem Imagina (2020)	dub=18:597219,20:375063,20:375062,20:44601,21:375063,21:375062,21:44601,https://embedplayer2.xyz/cdn/hls/92b79147ca129c356471dadfc1110dbe/master.txt,22:300948,22:20899	leg=22:253644
+Você Nunca Esteve Realmente Aqui	dub=18:398181,20:314685,20:314684,20:105434,21:314685,21:314684,21:105434,22:33168	leg=18:398181.mp4?lang=leg,22:95693
+Você Nunca Me Encontrará	dub=20:315540,20:315539,21:315540,21:315539,https://embedplayer2.xyz/cdn/hls/e721cb7cf69f851e30cdf5d97a98fa02/master.txt,22:52692	leg=22:95722
+Você ou eu	dub=18:1446616,20:373798,21:373798	leg=22:253597
+VOCE PERTENCE A MIM	dub=23:1884255,22:301733	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=803923&versao=leg
+Você Pertence a Mim (2021)	dub=23:1884255,22:303112	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=803923&versao=leg
+Você Pode Me Ouvir	dub=18:809733,20:338682,20:338681,21:338682,21:338681,22:43378	leg=22:95727
 Você Quer Saber um Segredo?	dub=18:117905
-Você Radical - Amnésia	dub=18:869589,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96676.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96816.mp4
+Você Radical - Amnésia	dub=18:869589,20:365130,20:365129,21:365130,21:365129,22:96676	leg=22:96816
 Você Radical com Ranveer Singh e Bear Grylls (2022)	dub=18:992328,https://embedplayer2.xyz/cdn/hls/1c5b3cb912607160f060ec5110e4dae5/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=992328&versao=leg
-Você Só Precisa Matar	dub=18:1432547	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1432547&versao=leg
-Você Só Precisa de Sangue (2023)	dub=18:1178329	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1178329&versao=leg
-Você Vai Lembrar Meu Nome	dub=18:633929,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33159.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95732.mp4
-Você ou eu	dub=18:1446616	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253597.mp4
+Voce Sempre Esteve Ao Meu Lado	leg=22:302809
+VOCE SERA MEU AMOR NOVAMENTE	dub=20:389679,21:389679,22:302258	leg=22:302735
+Você Só Precisa de Sangue (2023)	dub=18:1178329,22:53408	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1178329&versao=leg
+Você Só Precisa Matar	dub=18:1432547,20:400245,20:400206,20:400205,21:400245,21:400206,21:400205	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1432547&versao=leg
+Voce tem um Homem	dub=22:303161
 Você vai Conhecer o Homem dos seus Sonhos	dub=18:38031	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38031&versao=leg
-Você É O Maior, Charlie Brown	dub=18:52446	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=52446&versao=leg
-Você é Minha Casa	dub=18:750276,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33173.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=750276&versao=leg
-Você é o Universo	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95738.mp4
-Você+Eu - Contra o Mundo	dub=18:1641629	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1641629&versao=leg
-Você, Eu e Ele (2018)	dub=18:465026	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=465026&versao=leg
-Voe Comigo (2021)	dub=18:783558,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311835.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311899.mp4
-Voe com a Aguia (2021)	dub=18:830991,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20908.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95748.mp4
-Voice of Shadows	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53435.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95743.mp4
-Volcano	dub=18:1163439,18:145969,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34839.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10357&versao=leg
+Você Vai Lembrar Meu Nome	dub=18:633929,20:192501,20:192488,21:192501,21:192488,22:33159	leg=22:95732
+Voce Vai Morrer em 6 Horas (2024)	dub=18:1147266,20:365040,20:365039,21:365040,21:365039,https://embedplayer2.xyz/cdn/hls/1ad15032e6375c7c398513a1de21c8c3/master.txt,22:96608	leg=22:96810
+Voce Viu Andy? (2003)	dub=18:307248	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=307248&versao=leg
+VOCES CHORAM	leg=22:302655
+Voe com a Aguia (2021)	dub=18:830991,20:150140,20:150133,21:150140,21:150133,22:20908	leg=22:95748
+Voe Comigo (2021)	dub=18:783558,20:391928,20:391927,21:391928,21:391927,22:311835	leg=22:311899
+Voice of Shadows	dub=20:362274,20:362273,21:362274,21:362273,22:53435	leg=22:95743
+Volcano	dub=18:1163439,18:145969,20:21374,21:21374,22:34839	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10357&versao=leg
 Volcano - A Furia (1997)	dub=18:10357	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10357&versao=leg
-Voldemort a Origem do Herdeiro	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256198.mp4
-Volition	dub=18:600348	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95759.mp4
-Volkov - O Nome da Violência	dub=18:900410,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46462.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95754.mp4
-Vollúpya	dub=18:1253615,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99805.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1253615&versao=leg
-Volta Pra Mim (2022)	dub=18:680860,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59290.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98759.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43387.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95771.mp4
-Volta ao Mundo em 80 Dias Uma Aposta Muito Louca (2004)	dub=18:10204,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8147.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10204&versao=leg
+Voldemort a Origem do Herdeiro	dub=20:21273,21:21273,22:256198
+Volition	dub=18:600348,20:63098,21:63098	leg=22:95759
+Volja Sinovljeva (2024)	dub=20:406350,20:406349,21:406350,21:406349
+Volkov - O Nome da Violência	dub=18:900410,20:286370,20:286369,21:286370,21:286369,22:46462	leg=22:95754
+Vollúpya	dub=18:1253615,20:368830,21:368830,22:99805	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1253615&versao=leg
+VOLTA AO MEU CORACAO	dub=22:301633,22:254668	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1175697&versao=leg
+Volta ao Mundo em 80 Dias Uma Aposta Muito Louca (2004)	dub=18:10204,20:96877,21:96877,22:8147	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10204&versao=leg
+Volta Pra Mim (2022)	dub=18:680860,20:149593,20:149574,21:149593,21:149574,22:59290,22:98759,22:43387	leg=22:95771
+Volta Pra Mim 4K (2022)	dub=20:368132,20:155509,21:368132,21:155509
+Voltando à Ativa	dub=18:642700,20:284053,20:284052,21:284053,21:284052,22:8151	leg=22:95766
 Voltando a Viver (2002)	dub=18:13435	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13435&versao=leg
-Voltando a Viver - Antwone Fisher	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33177.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13435&versao=leg
-Voltando da Lua de Mel (2020)	dub=18:748890,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43397.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95765.mp4
-Voltando do Inferno	dub=18:336313,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11769.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=336313&versao=leg
-Voltando para Casa (2018)	dub=18:64523,18:525020,18:652316,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20909.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95777.mp4
-Voltando para Casa no Escuro	dub=18:711963,https://embedplayer2.xyz/cdn/hls/3e9db5ca22f6d8574a3b99ad04047535/master.txt	leg=18:711963.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95791.mp4
-Voltando à Ativa	dub=18:642700,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8151.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95766.mp4
-Voltando às Pistas	dub=18:1058100,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20917.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95788.mp4
-Voltando às Raízes	dub=18:1330078	leg=18:1330078.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95782.mp4
-Volte Sempre! (2023)	dub=18:1092193,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20914.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95799.mp4
-Volte para Casa	dub=18:1224327,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52698.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95794.mp4
-Voltei na Foto	dub=18:1517794,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313326.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313406.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313422.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313395.mp4
-Volume Morto	dub=18:604512,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33178.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=604512&versao=leg
-Vombate Ao Combate	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11778.mp4	leg=18:732721.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=732721&versao=leg
-Voo 7500	dub=18:82657,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99218.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99170.mp4
+Voltando a Viver - Antwone Fisher	dub=20:108693,21:108693,22:33177	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13435&versao=leg
+Voltando às Pistas	dub=18:1058100,20:295739,20:295738,21:295739,21:295738,22:20917	leg=22:95788
+Voltando às Raízes	dub=18:1330078,20:296091,21:296091	leg=18:1330078.mp4?lang=leg,22:95782
+Voltando da Lua de Mel (2020)	dub=18:748890,20:193059,20:193058,21:193059,21:193058,22:43397	leg=22:95765
+Voltando do Inferno	dub=18:336313,20:45113,21:45113,22:11769	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=336313&versao=leg
+Voltando para Casa (2018)	dub=18:64523,18:525020,18:652316,20:129553,20:129551,21:129553,21:129551,22:20909	leg=22:95777
+Voltando para Casa no Escuro	dub=18:711963,20:288357,21:288357,https://embedplayer2.xyz/cdn/hls/3e9db5ca22f6d8574a3b99ad04047535/master.txt	leg=18:711963.mp4?lang=leg,22:95791
+Volte para Casa	dub=18:1224327,20:345076,20:345075,21:345076,21:345075,22:52698	leg=22:95794
+Volte Sempre! (2023)	dub=18:1092193,20:188926,20:188924,21:188926,21:188924,22:20914	leg=22:95799
+Voltei na Foto	dub=18:1517794,20:393798,20:393797,21:393798,21:393797,22:313326,22:313406,22:313422	leg=22:313395
+Voltei na Foto 4K (2026)	dub=20:393873,21:393873
+Voltei No Tempo Para Ficar Contigo	dub=20:389680,21:389680
+Volume Morto	dub=18:604512,20:75689,21:75689,22:33178	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=604512&versao=leg
+Vombate Ao Combate	dub=20:89750,21:89750,22:11778	leg=18:732721.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=732721&versao=leg
+Voo 7500	dub=18:82657,20:368274,20:368273,21:368274,21:368273,22:99218	leg=22:99170
+Vôo 93	dub=18:10958,20:395727,20:395726,21:395727,21:395726,22:314462	leg=22:314605
+Vôo de Emergência	dub=18:380111,22:1920	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=380111&versao=leg
 Voo Explosivo	dub=18:17081
-Voo Mortal (2020)	dub=18:700179,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8156.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95806.mp4
+Voo Mortal (2020)	dub=18:700179,20:144073,20:144050,21:144073,21:144050,22:8156	leg=22:95806
 Voo Noturno (2005)	dub=18:12238,18:11460,https://embedplayer2.xyz/cdn/hls/42412d397c98c6ff85b0d197b8a1b0e8/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11460&versao=leg
-Voo United 93	dub=18:9829,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33229.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9829&versao=leg
+Vôo Sobre o Everest	dub=18:630094,23:1860857	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=630094&versao=leg
+Voo United 93	dub=18:9829,20:94744,21:94744,22:33229	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9829&versao=leg
 Vores mand i Amerika	dub=18:702557	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=702557&versao=leg
-Voto de Coragem	dub=18:724717,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8160.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95802.mp4
-Votos de Amor	dub=18:429284,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33187.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=429284&versao=leg
-Vou Morrer Amanha	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33205.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=664297&versao=leg
-Vou Nadar Até Você	dub=18:615228,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33192.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615228&versao=leg
-Vovo Zona	dub=18:9600,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20919.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9600&versao=leg
-Vovo Zona 2	dub=18:11565,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20923.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11565&versao=leg
-Vovo Zona 3	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20928.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38322&versao=leg
-Vovó Babá (2020)	dub=18:649755,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20938.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95817.mp4
-Vovó Ninja	dub=18:940148,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250106.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254855.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=940148&versao=leg
-Vovó Saiu Do Armário	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20932.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=587970&versao=leg
-Vovó... Zona 3: Tal Pai, Tal Filho	dub=18:38322	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38322&versao=leg
-Vox Lux O Preco da Fama	dub=18:429202,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33214.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310704.mp4
-Voyagers	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95812.mp4
-Voz Interior do Bebê: Agarra-se às Abas do Papai!	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98173.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302621.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302631.mp4
-Vozes (2020)	dub=18:726208,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52719.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726208&versao=leg
-Vozes da Escuridão	dub=18:409297,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52706.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=409297&versao=leg
-Vozes do Além	dub=18:11804	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11804&versao=leg
-Vozes do Passado (2020)	dub=18:719033,18:74027,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52708.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95823.mp4
-Vozes e Vultos	dub=18:631060,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33224.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=631060&versao=leg
-Vozes na Escuridão	dub=18:754983,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52713.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95830.mp4
-Vozes que Inspiram (2020)	dub=18:653747	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=653747&versao=leg
-Vuelve Sebastiana	dub=18:129131	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=129131&versao=leg
-Vulcao Whakaari: Resgate na Nova Zelandia (2022)	dub=18:1018645	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1018645&versao=leg
-Vulcoes e Tubaroes Havai (2023)	dub=18:1126543	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1126543&versao=leg
-Vulcão - O Apocalipse	dub=18:256284	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=256284&versao=leg
-Vulcão: Fogo debaixo da Terra	dub=18:1307384	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1307384&versao=leg
-Vulcões: A Tragédia de Katia e Maurice Krafft	dub=18:913823	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=913823&versao=leg
-Vyzov	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95844.mp4
-Vá e Veja	dub=18:25237	leg=18:25237.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95828.mp4
-Vênus Negra	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95835.mp4
-Vício Frenético (2009)	dub=18:11699,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33183.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11699&versao=leg
-Vício Inerente (2014)	dub=18:171274,https://embedplayer2.xyz/cdn/hls/0ceac6ae8deb93b800bbcdd8b7f83ae7/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20936.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=171274&versao=leg
-Vício Perfeito (2023)	dub=18:845659,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59292.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33194.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95847.mp4
-Vírus	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33210.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306412.mp4
-Vírus (2009)	dub=18:9423,18:915311,18:25769,https://embedplayer2.xyz/cdn/hls/98e0189dce4c3420fa7eb9bbb1ba23ef/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9423&versao=leg
-Vítima 3/19	dub=18:828264	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=828264&versao=leg
-Vítima 319	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33200.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95855.mp4
-Vítima X Suspeita	dub=18:1058671	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95866.mp4
-Vítimas Da Noite	dub=18:162336
-Vítimas da Inocência	dub=18:736263,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33219.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95861.mp4
-Vítimas de Uma Paixão	dub=18:12150	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12150&versao=leg
-Vítimas do Dia (2025)	dub=18:1270339,https://embedplayer2.xyz/cdn/hls/13e978e3bad5ac05f26af8b2c9234693/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59298.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39619.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95877.mp4
-Vítimas do Silêncio	dub=18:834347,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52717.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95872.mp4
 Vórtex	dub=18:807070	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=807070&versao=leg
-Vôo 93	dub=18:10958,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314462.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314605.mp4
-Vôo Sobre o Everest	dub=18:630094	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=630094&versao=leg
-Vôo de Emergência	dub=18:380111	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=380111&versao=leg
-¡Viva Maestro!	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96408.mp4
+Voto de Coragem	dub=18:724717,20:117381,20:117078,21:117381,21:117078,22:8160	leg=22:95802
+Votos de Amor	dub=18:429284,20:254063,21:254063,22:33187	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=429284&versao=leg
+VOTOS MORTAIS (2017)	leg=22:301823
+VOTOS SURPRESA MEU MARIDO E CEO!	dub=22:301822
+Vou Morrer Amanha	dub=20:108694,21:108694,https://embedplayer2.xyz/cdn/hls/9cc445454296310fc7f73f62c89ad9de/master.txt,22:33205	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=664297&versao=leg
+Vou Nadar Até Você	dub=18:615228,20:73296,21:73296,22:33192	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615228&versao=leg
+Vou Rifar Meu Coração (2012)	dub=20:378710,21:378710
+VOU SER A PRINCESA IMPERIAL	leg=22:302639
+Vovó Babá (2020)	dub=18:649755,20:125989,20:125987,21:125989,21:125987,22:20938	leg=22:95817
+Vovó Ninja	dub=18:940148,20:371516,21:371516,22:250106,22:254855	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=940148&versao=leg
+Vovó Saiu Do Armário	dub=20:93635,21:93635,22:20932	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=587970&versao=leg
+Vovo Zona	dub=18:9600,20:20880,21:20880,22:20919	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9600&versao=leg
+Vovo Zona 2	dub=18:11565,20:20878,21:20878,22:20923	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11565&versao=leg
+Vovo Zona 3	dub=20:20879,21:20879,22:20928	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38322&versao=leg
+Vovó... Zona 3: Tal Pai, Tal Filho	dub=18:38322	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38322&versao=leg
+Vox Lux O Preco da Fama	dub=18:429202,20:390292,20:390291,20:30462,21:390292,21:390291,21:30462,22:33214	leg=22:310704
+Voyagers	dub=20:104376,21:104376	leg=22:95812
+Voz Interior do Bebê: Agarra-se às Abas do Papai!	dub=22:98173,22:302621	leg=22:302631
+Vozes (2020)	dub=18:726208,20:89012,21:89012,22:52719,22:13332	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=726208&versao=leg
+Vozes da Escuridão	dub=18:409297,20:92614,21:92614,22:52706	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=409297&versao=leg
+Vozes do Além	dub=18:11804,23:1872717	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11804&versao=leg
+Vozes do Passado (2020)	dub=18:719033,18:74027,20:385047,20:385046,20:371961,20:371960,20:148620,20:148615,21:385047,21:385046,21:371961,21:371960,21:148620,21:148615,22:52708	leg=22:95823
+Vozes e Vultos	dub=18:631060,20:104135,21:104135,22:33224	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=631060&versao=leg
+Vozes na Escuridão	dub=18:754983,20:159822,20:159818,21:159822,21:159818,22:52713	leg=22:95830
+Vozes que Inspiram (2020)	dub=18:653747,20:89751,21:89751,23:1866670	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=653747&versao=leg
+Vuelve Sebastiana	dub=18:129131	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=129131&versao=leg
+Vulcão: Fogo debaixo da Terra	dub=18:1307384	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1307384&versao=leg
+Vulcão - O Apocalipse	dub=18:256284	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=256284&versao=leg
+Vulcao Whakaari: Resgate na Nova Zelandia (2022)	dub=18:1018645,20:182638,21:182638,23:1864452	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1018645&versao=leg
+Vulcões: A Tragédia de Katia e Maurice Krafft	dub=18:913823,20:179814,21:179814,23:1864421	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=913823&versao=leg
+Vulcoes e Tubaroes Havai (2023)	dub=18:1126543,20:207381,21:207381,23:1864400	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1126543&versao=leg
+Vyzov	dub=20:246985,21:246985	leg=22:95844

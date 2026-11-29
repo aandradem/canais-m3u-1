@@ -1,104 +1,114 @@
-Z	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96308.mp4
-Z-O-M-B-I-E-S	dub=18:483980,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20966.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96323.mp4
-Z-O-M-B-I-E-S 2	dub=18:599521,https://embedplayer2.xyz/cdn/hls/5901cd58a8ba3c6105c683e37e452610/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34844.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96314.mp4
-Z-O-M-B-I-E-S 3	dub=18:809107,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59391.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34854.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96333.mp4
-Z: A Cidade Perdida	dub=18:314095	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=314095&versao=leg
-ZOMBIES 4 A Era dos Vampiros	dub=https://embedplayer2.xyz/cdn/hls/fdbc67a9060c5563e6f7576889882c9c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59396.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20985.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96356.mp4
-ZUMBI-Tona com Os Vizinhos Green	dub=18:1030192	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1030192&versao=leg
-Zabumba, Orquestra Popular do Nordeste	dub=18:558070	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=558070&versao=leg
-Zack e Cody O Filme	dub=18:60803,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20964.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96319.mp4
+Z	leg=22:96308
+Z: A Cidade Perdida	dub=18:314095,23:1876562	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=314095&versao=leg
+Z-O-M-B-I-E-S	dub=18:483980,20:317462,20:317461,20:42517,21:317462,21:317461,21:42517,22:20966	leg=22:96323
+Z-O-M-B-I-E-S 2	dub=18:599521,20:317464,20:317463,20:42525,21:317464,21:317463,21:42525,https://embedplayer2.xyz/cdn/hls/5901cd58a8ba3c6105c683e37e452610/master.txt,22:34844	leg=22:96314
+Z-O-M-B-I-E-S 3	dub=18:809107,20:166232,20:166224,21:166232,21:166224,22:59391,22:34854	leg=22:96333
+Z-O-M-B-I-E-S 3 4K (2022)	dub=20:167512,21:167512
+Zabumba, Orquestra Popular do Nordeste	dub=18:558070,20:341808,21:341808	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=558070&versao=leg
+Zack e Cody O Filme	dub=18:60803,20:341810,20:341809,21:341810,21:341809,22:20964	leg=22:96319
 Zambezia	dub=18:133931	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=133931&versao=leg
 Zapped (2014)	dub=18:278774	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=278774&versao=leg
-Zara Larsson - Up Close	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289952.mp4
-Zarafa (2012)	dub=18:94196,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11820.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=94196&versao=leg
-Zarna Garg One in a Billion	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96326.mp4
-Zathura Uma Aventura Espacial	dub=18:6795,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36743.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6795&versao=leg
+Zara Larsson - Up Close	dub=20:380278,21:380278	leg=22:289952
+Zarafa (2012)	dub=18:94196,20:67505,21:67505,22:11820	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=94196&versao=leg
+Zarna Garg One in a Billion	dub=20:330423,21:330423	leg=22:96326
+Zathura Uma Aventura Espacial	dub=18:6795,20:198534,21:198534,22:36743	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6795&versao=leg
 Zatoichi	dub=18:246
-Zaytoun (2012)	dub=18:121640,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33272.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=121640&versao=leg
-Ze Colmeia : O Filme (2010)	dub=18:41515,https://embedplayer2.xyz/cdn/hls/d47fcfe6396d4ac77a4ca431806f4214/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37464.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41515&versao=leg
-Zebra Girl	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96329.mp4
+Zaytoun (2012)	dub=18:121640,20:45114,21:45114,22:33272	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=121640&versao=leg
+Zé	dub=18:1136607,20:375108,21:375108,22:253359,22:254857	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1136607&versao=leg
+Ze Colmeia : O Filme (2010)	dub=18:41515,20:27654,21:27654,https://embedplayer2.xyz/cdn/hls/d47fcfe6396d4ac77a4ca431806f4214/master.txt,22:37464	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41515&versao=leg
+Zé do Periquito	dub=18:232534,22:16557	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=232534&versao=leg
+Zebra Girl	dub=20:110784,21:110784	leg=23:1886441,22:96329
 Zeca Pagodinho - Ao Vivo	dub=18:158563
 Zeitgeist Addendum	dub=18:13180	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13180&versao=leg
 Zeitgeist: O Filme	dub=18:13016	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13016&versao=leg
-Zelador de Condomínio	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314447.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314607.mp4
+Zelador de Condomínio	dub=20:395099,20:395098,21:395099,21:395098,22:314447	leg=22:314607
+Zélia - Memórias de Amor (2017)	dub=20:336980,21:336980,23:1864200
 Zenon A Corrida para a Lua (2004)	dub=18:34765	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=34765&versao=leg
 Zenon A Garota do Seculo 21 (1999)	dub=18:34766	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=34766&versao=leg
 Zenon A Zequencia (2001)	dub=18:29742	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=29742&versao=leg
-Zerando a Vida (2016)	dub=18:389053,https://embedplayer2.xyz/cdn/hls/937a9fc6f1c4c74e39f871ed22fd1833/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20971.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=389053&versao=leg
-Zero (2025)	dub=18:891644,https://embedplayer2.xyz/cdn/hls/0a7dea15a7109fb3c65f3d188a0b9e54/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97557.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97600.mp4
+Zerando a Vida (2016)	dub=18:389053,20:20881,21:20881,https://embedplayer2.xyz/cdn/hls/937a9fc6f1c4c74e39f871ed22fd1833/master.txt,22:20971	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=389053&versao=leg
+Zero (2025)	dub=18:891644,20:366900,20:366899,21:366900,21:366899,https://embedplayer2.xyz/cdn/hls/0a7dea15a7109fb3c65f3d188a0b9e54/master.txt,22:97557	leg=22:97600
 Zero Avenue	dub=18:990266	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=990266&versao=leg
-Zero Contact	dub=18:872170	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=872170&versao=leg
+Zero Contact	dub=18:872170,23:1881604	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=872170&versao=leg
 Zero D.C.	dub=18:1408207	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1408207&versao=leg
-Zero e Uns	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8239.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96338.mp4
+Zero e Uns	dub=20:141484,20:141483,21:141484,21:141483,https://embedplayer2.xyz/cdn/hls/2f219098885d0ec34029f6731d2f3446/master.txt,22:8239	leg=22:96338
 Zeros e Uns (2021)	dub=18:762433,https://embedplayer2.xyz/cdn/hls/2f219098885d0ec34029f6731d2f3446/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=762433&versao=leg
-Zeroville	dub=18:291867,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20975.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=291867&versao=leg
-Zeus & Roxanne	dub=18:42424,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43407.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42424&versao=leg
-Zico	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301343.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84754&versao=leg
-Zico: O Samurai de Quintino (2026)	dub=18:1479498,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301342.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301421.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1479498&versao=leg
-Zinder	dub=18:814931	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=814931&versao=leg
+Zeroville	dub=18:291867,20:88692,21:88692,22:20975	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=291867&versao=leg
+Zeroville: A Vida em Hollywood	dub=22:20975
+Zeus & Roxanne	dub=18:42424,20:162317,21:162317,22:43407	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42424&versao=leg
+Zico	dub=20:382857,21:382857,22:301343	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84754&versao=leg
+Zico: O Samurai de Quintino (2026)	dub=18:1479498,20:392637,20:381991,21:392637,21:381991,22:301342,22:301421	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1479498&versao=leg
+Zinder	dub=18:814931,23:1867487	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=814931&versao=leg
 Zion	dub=18:507389	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=507389&versao=leg
-Ziraldo - Uma obra que pede socorro	dub=18:834075	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=834075&versao=leg
-Ziraldo Era Uma Vez Um Menino	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310051.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=882829&versao=leg
-Zoando na TV	dub=18:129679	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=129679&versao=leg
-Zodiaco (2007)	dub=18:1949,https://embedplayer2.xyz/cdn/hls/3b55f97c9388f8fb88cd56d0a0a7dcb6/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46475.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96362.mp4
-Zoe	dub=18:458005,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34850.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=458005&versao=leg
-Zoe e Raven: Os Doze Presentes de Natal (2018)	dub=18:567145,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40492.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=567145&versao=leg
+Ziraldo Era Uma Vez Um Menino	dub=20:388721,21:388721,22:310051	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=882829&versao=leg
+Ziraldo - Uma obra que pede socorro	dub=18:834075,23:1865298	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=834075&versao=leg
+Zoando na TV	dub=18:129679,20:401547,21:401547,24:6387409	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=129679&versao=leg
+Zodiaco (2007)	dub=18:1949,20:320592,20:320591,21:320592,21:320591,https://embedplayer2.xyz/cdn/hls/3b55f97c9388f8fb88cd56d0a0a7dcb6/master.txt,22:46475	leg=22:96362
+Zoe	dub=18:458005,20:41627,21:41627,22:34850	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=458005&versao=leg
+Zoe e Raven: Os Doze Presentes de Natal (2018)	dub=18:567145,20:20882,21:20882,22:40492	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=567145&versao=leg
 Zoe e Raven: Valentines Day (2019)	dub=18:579450	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=579450&versao=leg
-Zoe e Tempestade	dub=18:894246,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33274.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96340.mp4
-Zoey 102 O Casamento (2023)	dub=18:1073170,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43412.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96344.mp4
-Zog e os Doutores Voadores	dub=18:779611,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11822.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=779611&versao=leg
-Zohan - Um Agente Bom de Corte (2008)	dub=18:10661,https://embedplayer2.xyz/cdn/hls/c0eea519b85fd34cbf414252a4e00739/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20980.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10661&versao=leg
-Zola	dub=18:539565,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20990.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96350.mp4
+Zoe e Tempestade	dub=18:894246,20:211918,20:211917,21:211918,21:211917,22:33274	leg=22:96340
+Zoey 102 O Casamento (2023)	dub=18:1073170,20:208332,20:208331,21:208332,21:208331,22:43412	leg=22:96344
+Zog e os Doutores Voadores	dub=18:779611,20:140695,21:140695,22:11822	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=779611&versao=leg
+Zohan - Um Agente Bom de Corte (2008)	dub=18:10661,20:103983,20:76714,21:103983,21:76714,https://embedplayer2.xyz/cdn/hls/c0eea519b85fd34cbf414252a4e00739/master.txt,22:20980	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10661&versao=leg
+Zola	dub=18:539565,20:157987,20:157945,21:157987,21:157945,22:20990	leg=22:96350
 Zolang we nog kunnen	dub=18:1108700	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1108700&versao=leg
 Zoltan - O Cão Vampiro de Drácula	dub=18:26703
 Zombie Massacre	dub=18:153509	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=153509&versao=leg
 Zombie Repellent	dub=18:1405712	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1405712&versao=leg
-Zombieland Double Tap	dub=https://embedplayer2.xyz/cdn/hls/14e63599c887edcc122574db816aac8a/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96352.mp4
-Zombieland Saga Movie Yumeginga Paradise	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308731.mp4
-Zombies 4 (2025)	dub=18:1243341	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1243341&versao=leg
+Zombieland Double Tap	dub=20:33421,21:33421,https://embedplayer2.xyz/cdn/hls/14e63599c887edcc122574db816aac8a/master.txt	leg=22:96352
+Zombieland Saga Movie Yumeginga Paradise	dub=20:386862,21:386862	leg=22:308731
+Zombies 2 (2020)	dub=https://embedplayer2.xyz/cdn/hls/5901cd58a8ba3c6105c683e37e452610/master.txt
+Zombies 4 (2025)	dub=18:1243341,https://embedplayer2.xyz/cdn/hls/fdbc67a9060c5563e6f7576889882c9c/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1243341&versao=leg
+ZOMBIES 4 A Era dos Vampiros	dub=20:334616,20:334615,21:334616,21:334615,https://embedplayer2.xyz/cdn/hls/fdbc67a9060c5563e6f7576889882c9c/master.txt,22:59396,22:20985	leg=22:96356
+ZOMBIES 4: A Era dos Vampiros 4K (2025)	dub=20:334697,21:334697
 Zombies of the Third Reich	dub=18:1301310	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1301310&versao=leg
-Zombio 2 Chimarrão Zombies	dub=18:279969,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53379.mp4
+Zombio 2 Chimarrão Zombies	dub=18:279969,20:362621,21:362621,22:53379
+Zona Árida	dub=18:643762,20:404021,20:404020,21:404021,21:404020
+Zona de Caça	dub=20:365062,20:365061,21:365062,21:365061,https://embedplayer2.xyz/cdn/hls/02d6e6f8c32e4a4345833f9f1f345725/master.txt,22:96650	leg=22:96805
+Zona de Caça / Hunting Grounds	dub=18:1305717
+Zona de Combate (2021)	dub=18:775996,20:92567,21:92567,https://embedplayer2.xyz/cdn/hls/529baaf2f862dfdbaf3137d1a11a8f2e/master.txt,22:59411,22:256172	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=775996&versao=leg
+Zona de Combate 4K (2021)	dub=20:189890,21:189890
+Zona de Confronto	dub=18:711017,20:128547,20:128509,21:128547,21:128509,22:8248	leg=22:96365
 Zona De Desastre - Um Vulcão em Nova York	dub=18:47318	leg=18:47318.mp4?lang=leg
-Zona De Tubarões	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8265.mp4
-Zona Desmilitarizada (2018)	dub=18:557972,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8256.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=557972&versao=leg
-Zona Fria (2017)	dub=18:437463,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8260.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=437463&versao=leg
+Zona de Exclusão	dub=18:1121956,20:338557,20:338556,21:338557,21:338556,https://embedplayer2.xyz/cdn/hls/69e3fa61e10b08fbbbc377797576d640/master.txt,22:33280	leg=22:96369
+Zona de Interesse	dub=18:467244,20:255114,20:255112,20:252906,21:255114,21:255112,21:252906,22:59405,22:37224	leg=22:40523
+Zona de Interesse 4K (2023)	dub=20:255113,21:255113
+Zona de Perigo	dub=18:11074,20:388723,20:388722,20:104520,21:388723,21:388722,21:104520,22:8252	leg=22:310043
+Zona De Quarentena	dub=23:1883459
+Zona de Risco	dub=https://embedplayer2.xyz/cdn/hls/8dcb0edf2f539a09d8d8756dbae9b19f/master.txt,22:59416,22:37229	leg=22:96373
+Zona de Risco (2021)	dub=18:808969,20:259025,20:259024,21:259025,21:259024,22:251450	leg=22:301285
+Zona de Risco (2024)	dub=18:969492,20:249906,20:248850,21:249906,21:248850,https://embedplayer2.xyz/cdn/hls/8dcb0edf2f539a09d8d8756dbae9b19f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=969492&versao=leg
+Zona de Risco 4K (2024)	dub=20:256931,21:256931
+Zona de Silêncio	dub=18:543749,20:290781,20:290780,21:290781,21:290780,22:33277	leg=22:96376
+Zona De Tubarões	dub=20:133794,21:133794,22:8265
+Zona Desmilitarizada (2018)	dub=18:557972,20:129561,21:129561,22:8256	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=557972&versao=leg
+Zona Fria (2017)	dub=18:437463,20:22114,21:22114,22:8260	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=437463&versao=leg
 Zona Mortal	dub=18:436274,18:4954	leg=18:436274.mp4?lang=leg
 Zona Verde (2010)	dub=18:22972,https://embedplayer2.xyz/cdn/hls/a2fc6b8c4104bb9bcbabf364b2e262db/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22972&versao=leg
-Zona Z	dub=18:1301650,https://embedplayer2.xyz/cdn/hls/f9f3d274472ffc428eee4f10f0facff6/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53781.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96379.mp4
-Zona Zero (2026)	leg=18:1375646.mp4?lang=leg
-Zona de Caça	dub=https://embedplayer2.xyz/cdn/hls/02d6e6f8c32e4a4345833f9f1f345725/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96650.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96805.mp4
-Zona de Caça / Hunting Grounds	dub=18:1305717
-Zona de Combate (2021)	dub=18:775996,https://embedplayer2.xyz/cdn/hls/529baaf2f862dfdbaf3137d1a11a8f2e/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59411.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256172.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=775996&versao=leg
-Zona de Confronto	dub=18:711017,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8248.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96365.mp4
-Zona de Exclusão	dub=18:1121956,https://embedplayer2.xyz/cdn/hls/69e3fa61e10b08fbbbc377797576d640/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33280.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96369.mp4
-Zona de Interesse	dub=18:467244,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59405.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37224.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40523.mp4
-Zona de Perigo	dub=18:11074,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8252.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310043.mp4
-Zona de Risco	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59416.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37229.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96373.mp4
-Zona de Risco (2021)	dub=18:808969,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251450.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301285.mp4
-Zona de Risco (2024)	dub=18:969492,https://embedplayer2.xyz/cdn/hls/8dcb0edf2f539a09d8d8756dbae9b19f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=969492&versao=leg
-Zona de Silêncio	dub=18:543749,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33277.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96376.mp4
-Zona Árida	dub=18:643762
-Zone 414 (2021)	dub=18:675319,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36747.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96382.mp4
-Zoo - Uma Amizade Maior que a Vida	dub=18:472553,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11825.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=472553&versao=leg
-Zoolander	dub=18:9398,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20983.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9398&versao=leg
+Zona Z	dub=18:1301650,20:364800,20:364799,21:364800,21:364799,https://embedplayer2.xyz/cdn/hls/f9f3d274472ffc428eee4f10f0facff6/master.txt,22:53781	leg=22:96379
+Zona Zero (2026)	dub=20:399368,21:399368,24:6250050,https://embedplayer2.xyz/cdn/hls/0a7dea15a7109fb3c65f3d188a0b9e54/master.txt	leg=18:1375646.mp4?lang=leg
+Zone 414 (2021)	dub=18:675319,20:144903,20:144898,21:144903,21:144898,22:36747	leg=22:96382
+Zoo - Uma Amizade Maior que a Vida	dub=18:472553,20:21471,21:21471,23:1889083,22:11825	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=472553&versao=leg
+Zoolander	dub=18:9398,20:307065,21:307065,22:20983	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9398&versao=leg
 Zoolander 2	dub=18:329833	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=329833&versao=leg
-Zoolander Super Modelo	dub=18:458777,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11829.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96404.mp4
-Zoom (2015)	dub=18:351065,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20995.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=351065&versao=leg
-Zoom Academia de Super-Heróis	dub=18:14113,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21000.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14113&versao=leg
+Zoolander Super Modelo	dub=18:458777,20:340479,20:340478,21:340479,21:340478,22:11829	leg=22:96404
+Zoom (2015)	dub=18:351065,20:101192,21:101192,22:20995	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=351065&versao=leg
+Zoom Academia de Super-Heróis	dub=18:14113,20:97221,21:97221,22:21000	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14113&versao=leg
 Zoombies	dub=18:385320	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=385320&versao=leg
 Zoombies 2	dub=18:592485
-Zoopocalipse Uma Aventura Animal (2025)	dub=18:1205229,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1330.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96388.mp4
-Zootopia 2 (2025)	dub=18:1084242,https://embedplayer2.xyz/cdn/hls/59a70b9747b11631351a53c880dbff6e/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99877.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99817.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96799.mp4
-Zootopia: Essa Cidade e o Bicho (2016)	dub=18:269149,https://embedplayer2.xyz/cdn/hls/4f53cef1f16758544a82482b07e73466/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11833.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99860.mp4
-Zoya (2024)	dub=18:713115,18:1205430,18:1378884,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33283.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301286.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96399.mp4
+Zoopocalipse Uma Aventura Animal (2025)	dub=18:1205229,20:352714,20:352713,21:352714,21:352713,22:1330	leg=22:96388
+Zootopia 2 (2025)	dub=18:1084242,20:369999,20:369998,21:369999,21:369998,https://embedplayer2.xyz/cdn/hls/59a70b9747b11631351a53c880dbff6e/master.txt,22:99877,22:99817	leg=22:96799
+Zootopia: Essa Cidade e o Bicho (2016)	dub=18:269149,20:369997,20:369996,21:369997,21:369996,https://embedplayer2.xyz/cdn/hls/4f53cef1f16758544a82482b07e73466/master.txt,22:11833	leg=22:99860
+Zoya (2024)	dub=18:713115,18:1205430,18:1378884,20:342760,20:342759,20:180351,20:180349,21:342760,21:342759,21:180351,21:180349,22:33283	leg=22:301286,22:96399
 Zulu	dub=18:185567	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=185567&versao=leg
-Zumbilandia (2009)	dub=18:19908,https://embedplayer2.xyz/cdn/hls/372d434d88df5f0d95f2bdde036ee378/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52739.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19908&versao=leg
-Zumbilandia: Atire Duas Vezes (2019)	dub=18:338967,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59401.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59421.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52744.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308661.mp4
-Zumbilênio: O Parque dos Monstros (2017)	dub=18:454549,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11847.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=454549&versao=leg
+ZUMBI-Tona com Os Vizinhos Green	dub=18:1030192,23:1861942	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1030192&versao=leg
+Zumbilandia (2009)	dub=18:19908,20:21860,21:21860,https://embedplayer2.xyz/cdn/hls/372d434d88df5f0d95f2bdde036ee378/master.txt,https://embedplayer2.xyz/cdn/hls/14e63599c887edcc122574db816aac8a/master.txt,22:52739	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19908&versao=leg
+Zumbilandia: Atire Duas Vezes (2019)	dub=18:338967,20:386830,20:386829,20:33422,21:386830,21:386829,21:33422,https://embedplayer2.xyz/cdn/hls/14e63599c887edcc122574db816aac8a/master.txt,22:59401,22:59421,22:52744	leg=22:308661
+Zumbilandia Atire Duas Vezes 4K	dub=20:33424,20:33423,21:33424,21:33423
+Zumbilênio: O Parque dos Monstros (2017)	dub=18:454549,20:22113,21:22113,22:11847	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=454549&versao=leg
 Zumbiologia: Aproveite Essa Noite	dub=18:455650
-Zumbis e Robôs	dub=18:185471,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8269.mp4	leg=18:185471.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96423.mp4
+Zumbis e Robôs	dub=18:185471,20:312960,20:312959,21:312960,21:312959,22:8269	leg=18:185471.mp4?lang=leg,22:96423
 Zumbis na Neve 2	dub=18:241842	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=241842&versao=leg
-Zuzu Angel	dub=18:73169,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39638.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73169&versao=leg
-Zuzubalândia - O Filme	dub=18:1321476,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11836.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1321476&versao=leg
-Zé	dub=18:1136607,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253359.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254857.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1136607&versao=leg
-Zé do Periquito	dub=18:232534	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=232534&versao=leg
+Zuzu Angel	dub=18:73169,20:349061,21:349061,22:39638	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73169&versao=leg
+Zuzubalândia - O Filme	dub=18:1321476,20:295740,21:295740,22:11836	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1321476&versao=leg

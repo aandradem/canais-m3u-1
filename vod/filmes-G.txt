@@ -1,110 +1,116 @@
-G-Loc	leg=18:720124.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73323.mp4
-G.I. Joe A Origem de Cobra	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3841.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73318.mp4
-G.I. Joe Origens Snake Eyes	dub=18:568620,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56008.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3845.mp4	leg=18:568620.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73333.mp4
-G.I. Joe Retaliação	dub=18:72559,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3857.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73348.mp4
-G20 (2025)	dub=18:1045938,https://embedplayer2.xyz/cdn/hls/590f2dafb62ebb028718434040441c84/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56013.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3865.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73328.mp4
-GANTZ:O (2016)	dub=18:396263,https://embedplayer2.xyz/cdn/hls/b1e8602562f43f9c1137f2d8060ced5a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33907.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=396263&versao=leg
-GARCOM COM QUEM ME CASEI ERA UM FIGURAO	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302466.mp4
-GAROTA BILIONARIA DISFARCADA	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301671.mp4
-GAROTA DO INTERIOR VS DONO DO CRIME	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303057.mp4
-GEMEAS FOFAS E SEU PAPAI CEO	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302471.mp4
-GEMEOS TRAZEM AMOR PARA CASA - TWIN KIDS BRING LOVE HOME	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301953.mp4
-GENERAL VOCE ERROU	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301668.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301974.mp4
-GENIO 2.0 LACOS FAMILIARES ROMPIDOS - O GENIO INDEPENDENTE	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301970.mp4
-GENIO MEDICA, NAO E ALGUEM PARA MEXER	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302481.mp4
-GENTILEZA OU AMOR	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301973.mp4
-GI Joe A Origem de Cobra (2009)	dub=18:14869	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14869&versao=leg
-GIMS: Ícone do Rap	dub=18:739246	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=739246&versao=leg
-GOAT (2025)	dub=18:986097,18:894723,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48994.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73662.mp4
-GONE, YET LOVED BY HIM	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302151.mp4
-GPK: The Kill Room	dub=18:1418450	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1418450&versao=leg
-GRAVIDA DO MEU RIGIDO CEO PAI	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302193.mp4
-GRAVIDA E CASADA COM UMA ESTRELA DE CINEMA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302679.mp4
-GRAVIDA E MIMADA PELO BILIONARIO	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301972.mp4
-GRAVIDA E SEM VOLTA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302460.mp4
-GRAVIDEZ INESPERADA, PAIXAO DESTINADA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302461.mp4
-GRAVIDEZ PERFEITA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302473.mp4
-GRAVIDEZ POR ENGANO	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302832.mp4
-GREAT PRETENDER razbliuto (2024)	dub=18:1220441	leg=https://embedplayer2.xyz/cdn/hls/42de6b0936e88178bc55ab2eda483a91/master.txt
-GRISALHA A VISTOSA, AMOR A CINZA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302254.mp4
-GTMAX	dub=18:1171640,https://embedplayer2.xyz/cdn/hls/e29cb32264ff0427d3b786d9bad8a890/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3937.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73896.mp4
-GTOリバイバル	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309520.mp4
-GUARDA-COSTAS SUPREMO UM SOCO UM JOGO NOVO	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302770.mp4
-GUIANDO MINHA FAMILIA ENTRE PRAGAS E CAOS	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302645.mp4
-Gabriel Medina	dub=18:670303	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=670303&versao=leg
-Gabriel e a Montanha (2017)	dub=18:453356,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38278.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=453356&versao=leg
-Gabriel's Inferno: Part IV	dub=18:968580	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=968580&versao=leg
+A Galera do Pretinho em Deixa eu te Falar	dub=20:202246,21:202246
+A Garota de Miller 4K (2024)	dub=20:261332,21:261332
+A Garota Francesa 4K (2024)	dub=20:286348,21:286348
+A Grã-Bretanha e a Blitz 4K (2025)	dub=20:320552,21:320552
+A Grande Entrevista 4K (2024)	dub=20:256842,21:256842
+A Grande Família: O Filme (2007)	dub=23:1863827
+A Grande Inundação 4K (2025)	dub=20:358161,21:358161
+A Greve da Seleção da França 4K (2026)	dub=20:391577,21:391577
+A Guerra do Amanhã 4K (2021)	dub=20:112972,21:112972
+A Guerra do Hambúrguer 2 4K (2023)	dub=20:247934,21:247934
+As Golpistas 4K	dub=20:36060,21:36060
+G.D.N (2026)	dub=20:399005,21:399005
+G.I. Joe A Origem de Cobra	dub=20:403872,20:403871,20:119723,20:119710,21:403872,21:403871,21:119723,21:119710,22:3841	leg=22:73318
+G.I. Joe Origens Snake Eyes	dub=18:568620,20:130200,20:121156,21:130200,21:121156,22:56008,22:3845	leg=18:568620.mp4?lang=leg,22:73333
+G.I. Joe Origens: Snake Eyes 4K (2021)	dub=20:130202,21:130202
+G.I. Joe Retaliação	dub=18:72559,20:119728,20:119725,21:119728,21:119725,22:3857	leg=22:73348
+G-Loc	dub=20:67487,21:67487	leg=18:720124.mp4?lang=leg,22:73323
+G20 (2025)	dub=18:1045938,20:318101,20:318099,21:318101,21:318099,https://embedplayer2.xyz/cdn/hls/590f2dafb62ebb028718434040441c84/master.txt,22:56013,22:3865	leg=22:73328
+G20 4K (2025)	dub=20:318100,21:318100
 Gabriel: A Vinganca de um Anjo (2007)	dub=18:9997	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9997&versao=leg
-Gabriela Rocha - Até Transbordar	dub=18:431768	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=431768&versao=leg
+Gabriel Diniz Ao Vivo em Recife	dub=20:24390,21:24390
+Gabriel e a Montanha (2017)	dub=18:453356,20:22587,21:22587,22:38278	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=453356&versao=leg
+Gabriel Medina	dub=18:670303,20:35262,21:35262,23:1866189	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=670303&versao=leg
+Gabriel's Inferno: Part IV	dub=18:968580	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=968580&versao=leg
 Gabriela, Cravo e Canela (1983)	dub=18:42109	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42109&versao=leg
-Gabriels Inferno Part II	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73343.mp4
-Gaby Estrella O Filme	dub=18:492404,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38283.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73359.mp4
-Gafanhoto	dub=18:1131460,https://embedplayer2.xyz/cdn/hls/7181925bce36da28f871e8fe23e43c86/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253369.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254747.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253374.mp4
-Gaga Chromatica Ball	dub=18:1063549	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1063549&versao=leg
-Gaga: Five Foot Two	dub=18:472424	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=472424&versao=leg
-Gaia	dub=18:795853	leg=18:795853.mp4?lang=leg
-Gaiola Mental (2022)	dub=18:1043565	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1043565&versao=leg
-Galaxy Games	dub=18:995906	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=995906&versao=leg
-Galeria Futuro	dub=18:896244,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15306.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=896244&versao=leg
-Galinha Pintadinha	dub=18:1615391,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37346.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1615391&versao=leg
-Galinha Pintadinha 1	dub=18:67200	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=67200&versao=leg
-Galinha Pintadinha 2	dub=18:67201,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37348.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=67201&versao=leg
-Galinha Pintadinha 3	dub=18:122355,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37362.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=122355&versao=leg
-Galinha Pintadinha 4	dub=18:289354,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37353.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=289354&versao=leg
-Galinha Pintadinha Mini - Volume 7	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37357.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=997687&versao=leg
-Galinha Pintadinha – 10 Anos	dub=18:433361	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=433361&versao=leg
-Galveston	dub=18:485403,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3897.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=283601&versao=leg
-Galveston: Destinos Cruzados (2018)	dub=18:283601	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=283601&versao=leg
+Gabriela Rocha - Até Transbordar	dub=18:431768	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=431768&versao=leg
+Gabriela So Tem 3 Meses E Esta A Solta	dub=20:389553,21:389553
+Gabriels Inferno Part II	dub=20:68447,21:68447	leg=23:1817619,22:73343
+Gaby Estrella O Filme	dub=18:492404,20:279205,20:279204,21:279205,21:279204,22:38283	leg=22:73359
+Gafanhoto	dub=18:1131460,20:375559,20:375558,21:375559,21:375558,https://embedplayer2.xyz/cdn/hls/7181925bce36da28f871e8fe23e43c86/master.txt,22:253369,22:254747	leg=22:253374
+Gaga Chromatica Ball	dub=18:1063549,23:1888365	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1063549&versao=leg
+Gaga: Five Foot Two	dub=18:472424,23:1887386	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=472424&versao=leg
+Gaia	dub=18:795853,23:1857512	leg=18:795853.mp4?lang=leg
+Gaiola Mental (2022)	dub=18:1043565,22:56964	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1043565&versao=leg
 Galáxia do Terror	dub=18:28893	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=28893&versao=leg
+Galaxy Games	dub=18:995906	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=995906&versao=leg
+Galeria Futuro	dub=18:896244,20:150120,21:150120,22:15306	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=896244&versao=leg
+Galinha Pintadinha	dub=18:1615391,20:21405,21:21405,22:37346	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1615391&versao=leg
+Galinha Pintadinha 1	dub=18:67200,23:1888674	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=67200&versao=leg
+Galinha Pintadinha – 10 Anos	dub=18:433361	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=433361&versao=leg
+Galinha Pintadinha 2	dub=18:67201,20:21402,21:21402,22:37348	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=67201&versao=leg
+Galinha Pintadinha 3	dub=18:122355,20:21403,21:21403,22:37362	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=122355&versao=leg
+Galinha Pintadinha 4	dub=18:289354,20:21404,21:21404,22:37353	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=289354&versao=leg
+Galinha Pintadinha Mini - Volume 7	dub=20:30395,21:30395,22:37357	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=997687&versao=leg
+Galinha Pintadinha: O Filme (2026)	dub=20:405572,20:405571,21:405572,21:405571
+Galinha Pintadinha: O Filme 4K (2026)	dub=20:406113,21:406113
+Galveston	dub=18:485403,20:24391,21:24391,22:3897	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=283601&versao=leg
+Galveston: Destinos Cruzados (2018)	dub=18:283601,23:1873655	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=283601&versao=leg
 Gamal, O Delírio do Sexo	dub=18:330456
-Game Mortal	dub=https://embedplayer2.xyz/cdn/hls/b352b41640674ec4d6308f6e3a593676/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35858.mp4	leg=https://embedplayer2.xyz/cdn/hls/40fbe1d7164a4d2a18864eca52c7cd3b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73338.mp4
-Game Over Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73369.mp4
-Game Star A Jogada Final	dub=18:647781,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35853.mp4	leg=18:647781.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73364.mp4
+Game Mortal	dub=20:347667,20:347666,21:347667,21:347666,https://embedplayer2.xyz/cdn/hls/b352b41640674ec4d6308f6e3a593676/master.txt,22:35858	leg=https://embedplayer2.xyz/cdn/hls/40fbe1d7164a4d2a18864eca52c7cd3b/master.txt,22:73338
 Game of Deceit (2023)	dub=18:1104284,https://embedplayer2.xyz/cdn/hls/b88b73e13674ca5cf0a06ee20b6cef2e/master.txt	leg=https://embedplayer2.xyz/cdn/hls/6188be3dcbf7c3e5f8ef62cd270977e5/master.txt
-Game of Thrones The Last Watch	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73353.mp4
+Game of Thrones The Last Watch	dub=20:23605,21:23605,23:1865778	leg=22:73353
+Game Over Legendado	leg=20:28765,21:28765,22:73369
 Game, Set, Love	leg=18:1002371.mp4?lang=leg
-Gamer (2009)	dub=18:18501,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300818.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3863.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255386.mp4
-Gananciosos (2024)	dub=18:974250,https://embedplayer2.xyz/cdn/hls/e54cd5369fb8cd1d25f97bf838549d09/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15333.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73374.mp4
-Gandhari (2026)	dub=18:1355228,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314380.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315404.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314396.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314656.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314510.mp4
+Game Star A Jogada Final	dub=18:647781,20:369403,20:369402,20:347117,20:347116,21:369403,21:369402,21:347117,21:347116,22:35853	leg=18:647781.mp4?lang=leg,22:73364
+Gamer (2009)	dub=18:18501,20:378047,20:378046,20:352207,21:378047,21:378046,21:352207,22:300818,22:3863	leg=22:255386
+Gananciosos (2024)	dub=18:974250,20:318103,20:318102,21:318103,21:318102,https://embedplayer2.xyz/cdn/hls/e54cd5369fb8cd1d25f97bf838549d09/master.txt,22:15333	leg=22:73374
+Gandhari (2026)	dub=18:1355228,20:395030,20:395029,21:395030,21:395029,22:314380,22:315404,22:314396,22:314656	leg=22:314510
+Gandhari 4K (2026)	dub=20:395954,20:395321,21:395954,21:395321
 Gandhi	dub=18:783	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=783&versao=leg
-Gangs of Godavari	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73380.mp4
+Gangs of Godavari	dub=20:269951,21:269951	leg=22:73380
 Gangster Sem Nome	dub=18:89501	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=89501&versao=leg
 Gangues de Lagos	dub=18:1104040	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1104040&versao=leg
-Gangues de Londres (2019)	dub=18:621191,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26358.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=621191&versao=leg
-Gangues de Los Angeles (2020)	dub=18:1156347,https://embedplayer2.xyz/cdn/hls/28ca1c35dca67ddede98ee084d313412/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251424.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1156347&versao=leg
-Gangues de Nova York	dub=18:3131,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26363.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=3131&versao=leg
-Ganoon	dub=18:1632473,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311936.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311950.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311941.mp4
+Gangues de Londres (2019)	dub=18:621191,20:45038,21:45038,22:26358	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=621191&versao=leg
+Gangues de Los Angeles (2020)	dub=18:1156347,https://embedplayer2.xyz/cdn/hls/28ca1c35dca67ddede98ee084d313412/master.txt,22:251424	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1156347&versao=leg
+Gangues de Nova York	dub=18:3131,20:101673,21:101673,22:26363	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=3131&versao=leg
+Ganhei O Presidente	dub=20:389554,21:389554
+Ganito, Ganyan, Ganoon (2026)	dub=20:392423,20:392422,21:392423,21:392422
+Ganoon	dub=18:1632473,22:311936,22:311950	leg=22:311941
+GANTZ:O (2016)	dub=18:396263,20:21297,21:21297,https://embedplayer2.xyz/cdn/hls/b1e8602562f43f9c1137f2d8060ced5a/master.txt,22:33907	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=396263&versao=leg
 Garagem de Mistérios: A Arte de Assassinar	dub=18:423671
-Garantia de Morte (1990)	dub=18:17466,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3877.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17466&versao=leg
-Garcia & Garcia	dub=18:774456,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15311.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73396.mp4
-Garfield - Fora de Casa	dub=18:748783,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56023.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9543.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73390.mp4
-Garfield 2	dub=18:9513,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15316.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9513&versao=leg
+Garantia de Morte (1990)	dub=18:17466,20:106827,21:106827,22:3877	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17466&versao=leg
+Garcia & Garcia	dub=18:774456,20:289606,20:289605,21:289606,21:289605,22:15311	leg=22:73396
+GARCOM COM QUEM ME CASEI ERA UM FIGURAO	leg=22:302466
+Garçonete	dub=18:10758,20:30577,21:30577,22:15347	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10758&versao=leg
+Garfield 2	dub=18:9513,22:15316	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9513&versao=leg
+Garfield - Fora de Casa	dub=18:748783,20:269954,20:269952,21:269954,21:269952,22:56023,22:9543	leg=22:73390
+Garfield - Fora de Casa 4K (2024)	dub=20:269953,21:269953
 Garfield Holiday Celebrations	dub=18:429506	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=429506&versao=leg
 Garfield no Paraíso	dub=18:64170	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=64170&versao=leg
-Garfield: O Filme (2004)	dub=18:8920,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15324.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8920&versao=leg
+Garfield: O Filme (2004)	dub=18:8920,20:31744,21:31744,22:15324	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8920&versao=leg
 Garfield: Um Super-Herói Animal	dub=18:19508	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19508&versao=leg
 Garganta do Diabo (2003)	dub=18:12767,https://embedplayer2.xyz/cdn/hls/d9b4f59a5d5d375b485165dc0032ffeb/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12767&versao=leg
-Garo Red Requiem	dub=18:75930,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255423.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255450.mp4
+Garis Waktu (2022)	dub=20:194201,21:194201
+Garo Red Requiem	dub=18:75930,20:378676,20:378675,21:378676,21:378675,22:255423	leg=22:255450
+GAROTA BILIONARIA DISFARCADA	dub=22:301671
 Garota Boa de Bola	dub=18:18598	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18598&versao=leg
-Garota Caipira Casou com o Bilionario	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303172.mp4
-Garota Desconhecida (2023)	dub=18:886544,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254638.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254751.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254652.mp4
-Garota Dourada	dub=18:150665,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26367.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=150665&versao=leg
-Garota Enxuta	dub=18:266565,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26372.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=266565&versao=leg
-Garota Exemplar	dub=18:210577,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44616.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73399.mp4
-Garota Fantástica	dub=18:22798,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26377.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73419.mp4
-Garota Infernal	dub=18:19994,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15320.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19994&versao=leg
-Garota Mimada	dub=18:13971,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15329.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308826.mp4
+Garota Caipira Casou com o Bilionario	leg=22:303172
+Garota da Moto	dub=18:876262,20:139253,21:139253,22:3869	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=876262&versao=leg
+Garota Desconhecida (2023)	dub=18:886544,20:378008,20:378007,21:378008,21:378007,22:254638,22:254751	leg=22:254652
+GAROTA DO INTERIOR VS DONO DO CRIME	dub=22:303057
+Garota do Século 20	dub=18:851644,20:178273,20:178269,21:178273,21:178269,22:56028,22:42022	leg=22:73385
+Garota do Século 20 4K (2022)	dub=20:190981,21:190981
+Garota Dourada	dub=18:150665,20:307944,21:307944,22:26367	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=150665&versao=leg
+Garota em Chamas: Rebeliao (2018)	dub=18:530254,23:1882069	leg=18:530254.mp4?lang=leg
+Garota Enxuta	dub=18:266565,20:349043,21:349043,22:26372	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=266565&versao=leg
+Garota Exemplar	dub=18:210577,20:348799,20:348798,20:21617,21:348799,21:348798,21:21617,22:44616	leg=22:73399
+Garota Fantástica	dub=18:22798,20:347119,20:347118,21:347119,21:347118,22:26377	leg=22:73419
+Garota Infernal	dub=18:19994,20:20625,21:20625,22:15320	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19994&versao=leg
+Garota, Interrompida	dub=18:3558,20:317454,20:317453,21:317454,21:317453	leg=18:3558.mp4?lang=leg
+Garota Mimada	dub=18:13971,20:387052,20:387051,20:239598,21:387052,21:387051,21:239598,22:15329	leg=22:308826
 Garota Motocross	dub=18:71885	leg=18:71885.mp4?lang=leg
-Garota Rebelde	dub=18:945916,https://embedplayer2.xyz/cdn/hls/80c764e768143199ed7fa457aad4f3a1/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250520.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254749.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250471.mp4
-Garota Roubada (2025)	dub=18:1280450,https://embedplayer2.xyz/cdn/hls/60317d097eb3e9b9c540e2db41586318/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44621.mp4	leg=https://embedplayer2.xyz/cdn/hls/6929dbe9d4a36ea6cade62af8f76eb43/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73405.mp4
+Garota Rebelde	dub=18:945916,20:383329,20:383328,20:371662,20:371661,21:383329,21:383328,21:371662,21:371661,https://embedplayer2.xyz/cdn/hls/80c764e768143199ed7fa457aad4f3a1/master.txt,22:250520,22:254749	leg=22:250471
+Garota Renascida Mudando O Destino Tragico Da Mamae	dub=20:389555,21:389555
+Garota Roubada (2025)	dub=18:1280450,20:348323,20:348322,21:348323,21:348322,https://embedplayer2.xyz/cdn/hls/60317d097eb3e9b9c540e2db41586318/master.txt,22:44621	leg=https://embedplayer2.xyz/cdn/hls/6929dbe9d4a36ea6cade62af8f76eb43/master.txt,22:73405
 Garota Sinal Verde	dub=18:8992
 Garota Sombria Caminha pela Noite	dub=18:252171
-Garota Veneno	dub=18:11852,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15343.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11852&versao=leg
-Garota da Moto	dub=18:876262,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3869.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=876262&versao=leg
-Garota do Século 20	dub=18:851644,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56028.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42022.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73385.mp4
-Garota em Chamas: Rebeliao (2018)	dub=18:530254	leg=18:530254.mp4?lang=leg
-Garota vs. Monstro	dub=18:138038,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35863.mp4	leg=18:138038.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73415.mp4
-Garota, Interrompida	dub=18:3558	leg=18:3558.mp4?lang=leg
+Garota Veneno	dub=18:11852,20:162583,21:162583,22:15343	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11852&versao=leg
+Garota vs. Monstro	dub=18:138038,20:317456,20:317455,21:317456,21:317455,22:35863	leg=18:138038.mp4?lang=leg,22:73415
+Garotas do ABC	dub=20:367039,21:367039,22:98060	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=77707&versao=leg
+Garotas do Calendário	dub=18:8696,20:372754,20:372753,21:372754,21:372753,22:251203	leg=22:251225
+Garotas em Fuga (2024)	dub=18:957304,20:259336,20:259335,21:259336,21:259335,https://embedplayer2.xyz/cdn/hls/9ef45a19523dc9b84455d61b78c81e50/master.txt,22:56042,22:15338	leg=22:73410
+Garotas em Fuga 4K (2024)	dub=20:286603,21:286603
 Garotas Inocentes (2013)	dub=18:70706	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70706&versao=leg
 Garotas Paranoicas	dub=18:371081
 Garotas SA (2008)	dub=18:34482	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=34482&versao=leg
@@ -112,442 +118,517 @@ Garotas Selvagens	dub=18:617
 Garotas Selvagens 2	dub=18:10367	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10367&versao=leg
 Garotas Selvagens 3	dub=18:17124	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17124&versao=leg
 Garotas Selvagens 4	dub=18:37708	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=37708&versao=leg
-Garotas Sem Rumo	dub=18:14695,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3873.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14695&versao=leg
-Garotas Só Querem Vingança	dub=18:1283636	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1283636&versao=leg
-Garotas do ABC	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98060.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=77707&versao=leg
-Garotas do Calendário	dub=18:8696,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251203.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251225.mp4
-Garotas em Fuga (2024)	dub=18:957304,https://embedplayer2.xyz/cdn/hls/9ef45a19523dc9b84455d61b78c81e50/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56042.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15338.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73410.mp4
-Garoto	dub=18:354431	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=354431&versao=leg
+Garotas Sem Rumo	dub=18:14695,20:30632,21:30632,22:3873	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14695&versao=leg
+Garotas Só Querem Vingança	dub=18:1283636,20:399904,21:399904	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1283636&versao=leg
+Garoto	dub=18:354431,22:17631	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=354431&versao=leg
 Garoto Prodígio	dub=18:80188
-Garoto Sem Rumo	dub=18:244536	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244536&versao=leg
-Garotos	dub=18:244063	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244063&versao=leg
+Garoto Rico, Garota Rica (2018)	dub=20:399656,20:399655,21:399656,21:399655
+Garoto Sem Rumo	dub=18:244536,22:44660	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244536&versao=leg
+Garotos	dub=18:244063,22:57977	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244063&versao=leg
+Garotos de Bem	dub=18:747687,20:173313,20:173311,21:173313,21:173311,22:26381	leg=22:73425
+Garotos de Lugar Nenhum: O Livro das Sombras	dub=18:369406	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=369406&versao=leg
+Garotos de Programa	dub=18:468,20:395062,20:395061,21:395062,21:395061,22:314453	leg=22:314511
+Garotos em Guerra	dub=18:366656,20:20367,21:20367,22:9551	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=366656&versao=leg
 Garotos Incríveis	dub=18:11004	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11004&versao=leg
 Garotos Perdidos 2: A Tribo	dub=18:13489
 Garotos Perdidos 3: A Sede	dub=18:46812	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46812&versao=leg
-Garotos de Bem	dub=18:747687,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26381.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73425.mp4
-Garotos de Lugar Nenhum: O Livro das Sombras	dub=18:369406	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=369406&versao=leg
-Garotos de Programa	dub=18:468,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314453.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314511.mp4
-Garotos em Guerra	dub=18:366656,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9551.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=366656&versao=leg
-Garra de Ferro (2023)	dub=18:850165,https://embedplayer2.xyz/cdn/hls/6b67e18ca7578cde6e789a60938b46b9/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56037.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26386.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73440.mp4
-Garras Vorazes (2023)	dub=18:1040892,https://embedplayer2.xyz/cdn/hls/52e718922f6b92e0ff1fac29a116b58b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48990.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73462.mp4
-Garras de Tigre	dub=18:66006,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3885.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73445.mp4
-Garras de Tigre 2	dub=18:37677,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3881.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73430.mp4
-Garras de Tigre 3	dub=18:205680,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3889.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73435.mp4
+Garra de Ferro (2023)	dub=18:850165,20:256940,20:256939,21:256940,21:256939,https://embedplayer2.xyz/cdn/hls/6b67e18ca7578cde6e789a60938b46b9/master.txt,22:56037,22:26386	leg=22:73440
+Garra de Ferro 4K (2023)	dub=20:263711,21:263711
+Garras de Tigre	dub=18:66006,20:348106,20:348105,21:348106,21:348105,22:3885	leg=22:73445
+Garras de Tigre 2	dub=18:37677,20:348108,20:348107,21:348108,21:348107,22:3881	leg=22:73430
+Garras de Tigre 3	dub=18:205680,20:348110,20:348109,21:348110,21:348109,22:3889	leg=22:73435
+Garras Vorazes (2023)	dub=18:1040892,20:229166,20:229156,21:229166,21:229156,https://embedplayer2.xyz/cdn/hls/52e718922f6b92e0ff1fac29a116b58b/master.txt,22:48990	leg=22:73462
 Garrincha	dub=18:580513	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=580513&versao=leg
-Gary (2026)	dub=18:1688652,https://embedplayer2.xyz/cdn/hls/462b4da12b0e0dae9b9392b3c077eb05/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254216.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254221.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254750.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254228.mp4
-Gary - Um Treinador Muito Louco	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52872.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73464.mp4
-Garçonete	dub=18:10758,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15347.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10758&versao=leg
-Gasoline Rainbow	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73456.mp4
-Gasparzinho - Especial do Dia das Bruxas	dub=18:392410	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=392410&versao=leg
+Gary (2026)	dub=18:1688652,20:377099,20:377098,21:377099,21:377098,https://embedplayer2.xyz/cdn/hls/462b4da12b0e0dae9b9392b3c077eb05/master.txt,22:254216,22:254221,22:254750	leg=22:254228
+Gary 4K (2026)	dub=20:377097,21:377097
+Gary - Um Treinador Muito Louco	dub=20:358817,20:358816,21:358817,21:358816,22:52872	leg=22:73464
+Gasoline Rainbow	dub=20:264114,21:264114	leg=22:73456
 Gasparzinho, Como Tudo Começou	dub=18:39346
-Gasparzinho, o Fantasminha Camarada	dub=18:8839	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8839&versao=leg
+Gasparzinho - Especial do Dia das Bruxas	dub=18:392410	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=392410&versao=leg
+Gasparzinho, o Fantasminha Camarada	dub=18:8839,20:386805,20:386804,20:105242,21:386805,21:386804,21:105242	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8839&versao=leg
 Gata em Fuga 2	dub=18:273621	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=273621&versao=leg
-Gatao: Tal Pai, Tal Filho	leg=18:1303236.mp4?lang=leg
+Gata para Caraca (2008)	dub=22:15596
+Gatao: Tal Pai, Tal Filho	dub=20:320084,21:320084	leg=18:1303236.mp4?lang=leg
 Gatas de Aço	dub=18:68868	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=68868&versao=leg
 Gatilheiro (2025)	dub=18:1450529,https://embedplayer2.xyz/cdn/hls/21755ed45b6a3150733e04df82929af8/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1450529&versao=leg
-Gatillero	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44626.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73451.mp4
-Gatinhas Espertas	dub=18:134153	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134153&versao=leg
+Gatillero	dub=20:345275,20:345274,21:345275,21:345274,https://embedplayer2.xyz/cdn/hls/21755ed45b6a3150733e04df82929af8/master.txt,22:44626	leg=22:73451
 Gatinhas e Gatoes (1984)	dub=18:15144	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15144&versao=leg
-Gato	dub=18:10588,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/290803.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10588&versao=leg
-Gato Galáctico e o Feitiço do Tempo (2024)	dub=18:1209095,https://embedplayer2.xyz/cdn/hls/2c0f274d990173bd25af240e1cafab98/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38286.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1209095&versao=leg
-Gato Selvagem	dub=18:1019446	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1019446&versao=leg
-Gato Sórdido	dub=18:355066,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15352.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=355066&versao=leg
-Gato de Botas	dub=18:417859,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9547.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=417859&versao=leg
-Gato de Botas 2 O Último Pedido	dub=18:315162,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56033.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9552.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73450.mp4
+Gatinhas Espertas	dub=18:134153,22:18864	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=134153&versao=leg
+Gato	dub=18:10588,20:380467,21:380467,23:1862758,22:290803	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10588&versao=leg
+Gato de Botas	dub=18:417859,20:112416,20:20368,21:112416,21:20368,22:9547	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=417859&versao=leg
+Gato de Botas 2 O Último Pedido	dub=18:315162,20:187156,20:187154,21:187156,21:187154,22:56033,22:9552	leg=22:73450
+Gato de Botas 2: O Último Pedido 4K (2022)	dub=20:187157,21:187157
 Gato de Botas: Preso Num Conto Épico	dub=18:462650
-Gatos Numa Roubada	dub=18:10646,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15359.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10646&versao=leg
-Gatos no Museu	dub=18:923579,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9556.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73458.mp4
+Gato Galáctico e o Feitiço do Tempo (2024)	dub=18:1209095,20:253536,21:253536,https://embedplayer2.xyz/cdn/hls/2c0f274d990173bd25af240e1cafab98/master.txt,22:38286	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1209095&versao=leg
+Gato Selvagem	dub=18:1019446,23:1890322	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1019446&versao=leg
+Gato Sórdido	dub=18:355066,20:33376,21:33376,22:15352	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=355066&versao=leg
 Gatos, Fios-dentais e Amassos (2008)	dub=18:12689	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12689&versao=leg
-Gattaca - A Experiência Genética	dub=18:782,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35867.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306381.mp4
-Gauguin : Voyage de Tahiti (2017)	dub=18:446132	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=446132&versao=leg
-Gauguin Viagem Ao Taiti	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26391.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=446132&versao=leg
-Gavin - Um Ratinho Corajoso (2015)	dub=18:400328	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=400328&versao=leg
-Gavin o Ratinho Corajoso	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9560.mp4
+Gatos no Museu	dub=18:923579,20:243868,20:243867,21:243868,21:243867,22:9556	leg=22:73458
+Gatos Numa Roubada	dub=18:10646,20:134076,21:134076,22:15359	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10646&versao=leg
+Gatta Kusthi 2 (2026)	dub=20:402264,21:402264
+Gattaca - A Experiência Genética	dub=18:782,20:383331,20:383330,20:179717,21:383331,21:383330,21:179717,22:35867	leg=22:306381
+Gaua (2025)	dub=20:399657,21:399657
 Gaúcho Negro	dub=18:84744	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=84744&versao=leg
+Gauguin Viagem Ao Taiti	dub=20:24308,21:24308,22:26391	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=446132&versao=leg
+Gauguin : Voyage de Tahiti (2017)	dub=18:446132	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=446132&versao=leg
+Gavin o Ratinho Corajoso	dub=20:20369,21:20369,22:9560
+Gavin - Um Ratinho Corajoso (2015)	dub=18:400328	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=400328&versao=leg
 Geleira Sangrenta	dub=18:210913	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=210913&versao=leg
-Gelo em Chamas	dub=18:599379	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=599379&versao=leg
+Gelo em Chamas	dub=18:599379,20:26862,21:26862,23:1864155	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=599379&versao=leg
+Gêmea Assassina	dub=18:705054,20:230591,20:230587,20:138850,20:138838,21:230591,21:230587,21:138850,21:138838,22:3992	leg=22:74043
+GEMEAS FOFAS E SEU PAPAI CEO	leg=22:302471
+Gêmeo Maligno	dub=18:477462,20:178822,20:178811,21:178822,21:178811,22:49034	leg=22:74054
+Gêmeos: Mórbida Semelhança	dub=18:9540
+GEMEOS TRAZEM AMOR PARA CASA - TWIN KIDS BRING LOVE HOME	leg=22:301953
 Gemidos de Prazer	dub=18:88174	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=88174&versao=leg
-Gemini Man Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73469.mp4
-Gemini O Planeta Sombrio	dub=18:575322,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35872.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73477.mp4
+Gemini Man Legendado	leg=20:30661,21:30661,22:73469
+Gemini O Planeta Sombrio	dub=18:575322,20:343138,20:343137,20:190574,20:190573,21:343138,21:343137,21:190574,21:190573,22:35872	leg=22:73477
 Gen Pés Descalços	dub=18:14087
-General Hadik	dub=18:925615,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26400.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73475.mp4
-Genesis | In Concert (1977)	dub=18:60714	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=60714&versao=leg
+General Hadik	dub=18:925615,20:281508,20:281507,21:281508,21:281507,22:26400	leg=22:73475
+GENERAL VOCE ERROU	dub=22:301668	leg=22:301974
+Generation Ikea	dub=20:404229,20:404228,21:404229,21:404228
+Gênesis (1994)	dub=18:463325,18:2703,20:273057,21:273057,22:40818,22:34324	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2703&versao=leg
+Genesis | In Concert (1977)	dub=18:60714,20:144896,21:144896,24:6377496	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=60714&versao=leg
 Gengis Khan	dub=18:4868	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4868&versao=leg
-Genie - A Magia do Natal	dub=18:1189198,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33911.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73481.mp4
-Genro Não! Ele é Guardião dos Três Mundos	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98122.mp4
-Gente Como a Gente	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26409.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73486.mp4
+Genie - A Magia do Natal	dub=18:1189198,20:239797,20:239796,21:239797,21:239796,22:33911	leg=22:73481
+GENIO 2.0 LACOS FAMILIARES ROMPIDOS - O GENIO INDEPENDENTE	leg=22:301970
+Gênio Desafiando a Gravidade e o Amor	dub=18:73527	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73527&versao=leg
+Gênio Indomável	dub=18:489,20:352209,20:352208,20:75686,21:352209,21:352208,21:75686,22:26573	leg=22:74059
+GENIO MEDICA, NAO E ALGUEM PARA MEXER	leg=22:302481
+Gênios da Trapaça	dub=20:376716,21:376716,https://embedplayer2.xyz/cdn/hls/243bd75f3965685ee1046b4585e2b1f1/master.txt	leg=22:253824
+Gênios do Crime (2016)	dub=18:213681,20:198530,22:311933	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=213681&versao=leg
+Genro Não! Ele é Guardião dos Três Mundos	dub=22:98122
+Gente Como a Gente	dub=20:308391,20:308390,21:308391,21:308390,22:26409	leg=22:73486
+Gente de Bem	dub=18:452731,20:20992,21:20992,22:26395	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=452731&versao=leg
 Gente Fina é Outra Coisa	dub=18:265821	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=265821&versao=leg
+Gente Grande 1	dub=20:20627,21:20627,22:15354
+Gente Grande 2	dub=18:109418,20:20628,21:20628,22:15363	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=109418&versao=leg
 Gente Grande (2010)	dub=18:38365	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38365&versao=leg
-Gente Grande 1	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15354.mp4
-Gente Grande 2	dub=18:109418,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15363.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=109418&versao=leg
-Gente de Bem	dub=18:452731,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26395.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=452731&versao=leg
-Gente que Vai e Volta (2019)	dub=18:512019,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15364.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=512019&versao=leg
-George A. Romero's Resident Evil	dub=18:1019923	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73491.mp4
-George Clooney Leading Man	dub=18:1374428	leg=18:1374428.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73496.mp4
-George Foreman Sua Historia (2023)	dub=18:878361,https://embedplayer2.xyz/cdn/hls/018188d8efccd7b3a65af04ea5ac27d8/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26405.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73506.mp4
+Gente que Vai e Volta (2019)	dub=18:512019,20:22486,21:22486,22:15364	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=512019&versao=leg
+GENTILEZA OU AMOR	leg=22:301973
+George A. Romero's Resident Evil	dub=18:1019923,20:312859,21:312859	leg=22:73491
+George Clooney Leading Man	dub=18:1374428,20:299619,21:299619	leg=18:1374428.mp4?lang=leg,22:73496
+George Foreman Sua Historia (2023)	dub=18:878361,20:230296,20:230273,21:230296,21:230273,https://embedplayer2.xyz/cdn/hls/018188d8efccd7b3a65af04ea5ac27d8/master.txt,22:26405	leg=22:73506
 George Michael: Freedom Uncut	dub=18:965132	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=965132&versao=leg
 George O Curioso 2 Siga Aquele Macaco (2009)	dub=18:23903	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=23903&versao=leg
-George Washington (2026)	dub=18:1308767,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/312531.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311842.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311914.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311871.mp4
-George Washington - O Primeiro Presidente da América	dub=18:926016,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26414.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73511.mp4
-George o Rei da Floresta (1997)	dub=18:10603,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15369.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10603&versao=leg
-George o Rei da Floresta 2 (2003)	dub=18:26264	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26264&versao=leg
-George, o Curioso: Aventuras no Mar (2021)	dub=18:918832,https://embedplayer2.xyz/cdn/hls/7ee9c46e5cec22e3a265faf8534ad159/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=918832&versao=leg
+George, o Curioso 3: De Volta para a Selva (2015)	dub=20:400046,20:400045,21:400046,21:400045
+George, o Curioso: Aventuras no Mar (2021)	dub=18:918832,20:237167,20:237164,21:237167,21:237164,https://embedplayer2.xyz/cdn/hls/7ee9c46e5cec22e3a265faf8534ad159/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=918832&versao=leg
 George,o Curioso - Uma Aventura na Primavera	dub=18:270029	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=270029&versao=leg
+George o Rei da Floresta (1997)	dub=18:10603,20:103139,21:103139,22:15369	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10603&versao=leg
+George o Rei da Floresta 2 (2003)	dub=18:26264	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26264&versao=leg
+George Washington (2026)	dub=18:1308767,20:392264,20:392263,21:392264,21:392263,22:312531,22:311842,22:311914	leg=22:311871
+George Washington 4K (2026)	dub=20:393191,21:393191
+George Washington - O Primeiro Presidente da América	dub=18:926016,20:291897,20:291896,21:291897,21:291896,22:26414	leg=22:73511
+Geração do Futuro	dub=18:889675,20:317458,20:317457,21:317458,21:317457,22:35884	leg=18:889675.mp4?lang=leg,22:73517
 Geração Marte	dub=18:433878
 Geração X	dub=18:26623
 Geração X em Ação	dub=18:13099
-Geração do Futuro	dub=18:889675,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35884.mp4	leg=18:889675.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73517.mp4
-Gerda	dub=18:1237276,18:656097,https://embedplayer2.xyz/cdn/hls/f8b56b5a2f91319920b0ed9d68333221/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26419.mp4	leg=18:1237276.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73501.mp4
-Gerônimo Uma Lenda Americana	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254255.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254263.mp4
-Get Duked! (2019)	dub=18:580629,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15370.mp4	leg=18:580629.mp4?lang=leg
-Get on Up A História de James Brown	dub=18:239566,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26423.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73522.mp4
-Getúlio (2014)	dub=18:259719,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38289.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=259719&versao=leg
-Ghislaine Maxwell: Filthy Rich	dub=18:1040599	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1040599&versao=leg
-Ghost Do Outro Lado da Vida (1990)	dub=18:251,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42012.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=251&versao=leg
-Ghost House Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73531.mp4
-Ghost Killer	dub=18:1330435	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250472.mp4
-Ghost Lab	dub=18:710871,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26428.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=710871&versao=leg
-Ghost Town - Um Espírito Atrás de Mim	dub=18:12797,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15374.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12797&versao=leg
-Ghost Town: The Movie	dub=18:59943
+Gerda	dub=18:1237276,18:656097,20:317272,20:317271,21:317272,21:317271,https://embedplayer2.xyz/cdn/hls/f8b56b5a2f91319920b0ed9d68333221/master.txt,22:26419	leg=18:1237276.mp4?lang=leg,22:73501
+Gerônimo Uma Lenda Americana	dub=20:377227,20:377226,21:377227,21:377226,22:254255	leg=22:254263
+Get Duked! (2019)	dub=18:580629,20:69940,21:69940,22:15370	leg=18:580629.mp4?lang=leg
+Get on Up A História de James Brown	dub=18:239566,20:369405,20:369404,20:352211,20:352210,21:369405,21:369404,21:352211,21:352210,22:26423	leg=22:73522
+Getúlio (2014)	dub=18:259719,20:124502,21:124502,22:38289	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=259719&versao=leg
+Ghislaine Maxwell: Filthy Rich	dub=18:1040599,20:181401,21:181401,23:1866127	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1040599&versao=leg
+Ghost Do Outro Lado da Vida (1990)	dub=18:251,20:91416,21:91416,22:42012	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=251&versao=leg
+Ghost House Legendado	leg=20:28106,21:28106,22:73531
+Ghost in the Cell (2026)	dub=20:401203,21:401203
 Ghost in the Shell Arise: Limite 1 - Dor Fantasma (2013)	dub=18:196750	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=196750&versao=leg
 Ghost in the Shell Arise: Limite 2 - Sussurros Fantasmas (2013)	dub=18:212168	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=212168&versao=leg
 Ghost in the Shell Arise: Limite 3 - Lágrimas Fantasmas	dub=18:240341
 Ghost in the Shell Arise: Limite 4 - Fantasma Solitário (2014)	dub=18:279254	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=279254&versao=leg
-Ghost in the Shell O Homem Risonho	dub=18:18839,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9565.mp4
-Ghost in the Shell SAC_2045 – Guerra Sustentável	dub=18:965244,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314404.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=965244&versao=leg
-Ghost in the Shell: O Fantasma do Futuro (1995)	dub=18:9323	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9323&versao=leg
+Ghost in the Shell: O Fantasma do Futuro (1995)	dub=18:9323,24:6023968	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9323&versao=leg
+Ghost in the Shell O Homem Risonho	dub=18:18839,20:328233,21:328233,22:9565
 Ghost in the Shell: O Novo Filme	dub=18:334376
-Ghost in the Shell: SAC_2045 – Guerra Sustentável	dub=18:965244,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314404.mp4
-Ghostbusters: Apocalipse de Gelo (2024)	dub=18:967847,https://embedplayer2.xyz/cdn/hls/9288ce7353b0316907ce599aaab80d61/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56046.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33914.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73536.mp4
-Ghostbusters: Mais Alem (2021)	dub=18:425909,https://embedplayer2.xyz/cdn/hls/33b78e7f126389612ce266b5170b255d/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56051.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15378.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73527.mp4
-Ghosted: Sem Resposta (2023)	dub=18:868759,https://embedplayer2.xyz/cdn/hls/48308b432c5ee44cb2f53b1782b392ea/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56056.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73542.mp4
+Ghost in the Shell SAC_2045 – Guerra Sustentável	dub=18:965244,20:395690,21:395690,22:314404	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=965244&versao=leg
+Ghost in the Shell: SAC_2045 – Guerra Sustentável	dub=18:965244,22:314404
+Ghost Killer	dub=18:1330435,20:371663,21:371663	leg=22:250472
+Ghost Lab	dub=18:710871,20:108556,21:108556,22:26428	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=710871&versao=leg
+Ghost Town: The Movie	dub=18:59943
+Ghost Town - Um Espírito Atrás de Mim	dub=18:12797,20:120647,21:120647,22:15374	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12797&versao=leg
+Ghostbusters: Apocalipse de Gelo (2024)	dub=18:967847,20:259319,20:259317,21:259319,21:259317,https://embedplayer2.xyz/cdn/hls/9288ce7353b0316907ce599aaab80d61/master.txt,22:56046,22:33914	leg=22:73536
+Ghostbusters: Apocalipse de Gelo 4K (2024)	dub=20:259318,21:259318
+Ghostbusters: Mais Alem (2021)	dub=18:425909,20:145363,20:145362,21:145363,21:145362,https://embedplayer2.xyz/cdn/hls/33b78e7f126389612ce266b5170b255d/master.txt,22:56051,22:15378	leg=22:73527
+Ghostbusters: Mais Além 4K (2021)	dub=20:146757,21:146757
+Ghosted: Sem Resposta (2023)	dub=18:868759,20:192601,21:192601,https://embedplayer2.xyz/cdn/hls/48308b432c5ee44cb2f53b1782b392ea/master.txt,22:56056	leg=22:73542
+Ghosted: Sem Resposta 4K (2023)	dub=20:193256,21:193256
 Ghostland: Terra Sem Lei (2021)	dub=18:523638	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=523638&versao=leg
-Ghosts Of War	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73547.mp4
 Ghosts of Red Ridge (2024)	dub=18:1337133,https://embedplayer2.xyz/cdn/hls/f73ed5b9498a8a505b6c97443c76b55d/master.txt	leg=https://embedplayer2.xyz/cdn/hls/0a7e0c31293288409d9cd4fef93b9431/master.txt
+Ghosts Of War	dub=20:63077,21:63077	leg=22:73547,22:48844
 Ghoulies	dub=18:18498
 Ghoulies II	leg=18:28605.mp4?lang=leg
 Ghoulies IV: Eles Estão Próximos	dub=18:30654
-Gia Fama e Destruição	dub=18:14533,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42026.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14533&versao=leg
+GI Joe A Origem de Cobra (2009)	dub=18:14869	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14869&versao=leg
+Gia Fama e Destruição	dub=18:14533,20:134028,21:134028,22:42026	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14533&versao=leg
 Giannis: A Incrível Jornada	dub=18:1231942	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1231942&versao=leg
-Gigantes (2024)	dub=18:945013,18:1354124,https://embedplayer2.xyz/cdn/hls/89e85f14c352ca431abbd4764f682770/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9561.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73558.mp4
-Gigantes Solitários	dub=18:618231,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26432.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73563.mp4
-Gigantes de Aço (2011)	dub=18:39254,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3893.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73552.mp4
-Gigantes em Luta (1967)	dub=18:27277,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35011.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310029.mp4
-Gigi & Nate	dub=18:829503,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26437.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73568.mp4
+Gigantes (2024)	dub=18:945013,18:1354124,20:292297,20:292296,21:292297,21:292296,https://embedplayer2.xyz/cdn/hls/89e85f14c352ca431abbd4764f682770/master.txt,22:9561	leg=22:73558
+Gigantes de Aço (2011)	dub=18:39254,20:348801,20:348800,20:20034,21:348801,21:348800,21:20034,22:3893	leg=22:73552
+Gigantes em Luta (1967)	dub=18:27277,20:388685,20:388684,20:21381,21:388685,21:388684,21:21381,22:35011	leg=22:310029
+Gigantes Solitários	dub=18:618231,20:201990,20:201989,21:201990,21:201989,22:26432	leg=22:73563
+Gigi & Nate	dub=18:829503,20:192596,20:192595,21:192596,21:192595,22:26437	leg=22:73568
 Gigolo Americano (1980)	dub=18:2768	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2768&versao=leg
-Gigolo por Acidente (1999)	dub=18:10402,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15381.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73573.mp4
-Gigolô Europeu por Acidente	dub=18:11453,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15383.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11453&versao=leg
+Gigolô Europeu por Acidente	dub=18:11453,20:33377,21:33377,22:15383,22:250811	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11453&versao=leg
+Gigolo por Acidente (1999)	dub=18:10402,20:307323,20:307322,21:307323,21:307322,22:15381	leg=22:73573
 Gilbert Grape: Aprendiz de Sonhador (1993)	dub=18:1587	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1587&versao=leg
-Gilberto Gil Tempo Rei	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256501.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=269474&versao=leg
-Gilberto Gil Um Deus em seu Jardim	dub=18:865125,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38293.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=865125&versao=leg
-Gilda Não Me Arrependo Desse Amor	dub=18:416680,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26442.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=416680&versao=leg
-Gilda, Lúcia e o Bode	dub=18:779918	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=779918&versao=leg
+Gilberto Gil Tempo Rei	dub=20:379460,21:379460,22:256501	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=269474&versao=leg
+Gilberto Gil Um Deus em seu Jardim	dub=18:865125,20:138929,21:138929,22:38293	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=865125&versao=leg
+Gilda, Lúcia e o Bode	dub=18:779918,20:380522,20:94168,21:380522,21:94168	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=779918&versao=leg
+Gilda Não Me Arrependo Desse Amor	dub=18:416680,20:113026,21:113026,22:26442	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=416680&versao=leg
+GIMS: Ícone do Rap	dub=18:739246,20:73273,21:73273,23:1887770	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=739246&versao=leg
 Ginger e Rosa	dub=18:121872
-Gintama: Yoshiwara em Chamas (2026)	dub=18:1530941,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314109.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314128.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314118.mp4
+Gintama: Yoshiwara em Chamas (2026)	dub=18:1530941,20:394630,20:394629,21:394630,21:394629,22:314109,22:314128	leg=22:314118
 Giovanni Improtta	dub=18:194143	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=194143&versao=leg
-Girl	dub=18:552882,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44631.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73584.mp4
-Girl In The Basement	dub=18:688639,18:801335	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73578.mp4
-Girl Lost - A Garota de Programa (2018)	dub=18:525102,https://embedplayer2.xyz/cdn/hls/d12f34bda7545139a46f44304f1e5097/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26456.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73610.mp4
-Girl Lost 2 - Uma História de Hollywood (2020)	dub=18:771185,https://embedplayer2.xyz/cdn/hls/e91a5d070778d384309d244e07e146e5/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26451.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73589.mp4
-Girl On The Third Floor	dub=18:580630	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73590.mp4
+Girl	dub=18:552882,20:353472,20:117380,20:117065,21:353472,21:117380,21:117065,22:44631	leg=22:73584
+Girl In The Basement	dub=18:688639,18:801335,20:110262,21:110262	leg=22:73578,22:7656
+Girl Lost 2 - Uma História de Hollywood (2020)	dub=18:771185,20:288516,20:288515,21:288516,21:288515,https://embedplayer2.xyz/cdn/hls/e91a5d070778d384309d244e07e146e5/master.txt,22:26451	leg=22:73589
+Girl Lost - A Garota de Programa (2018)	dub=18:525102,20:347121,20:347120,21:347121,21:347120,https://embedplayer2.xyz/cdn/hls/d12f34bda7545139a46f44304f1e5097/master.txt,22:26456	leg=22:73610
+Girl On The Third Floor	dub=18:580630,20:32239,21:32239	leg=23:1874377,22:73590
+Girls!	leg=24:6386287,22:73605
+Girls! Beyond the Bottom	leg=23:1845707,22:73615
 Girls Just Wanna Have Blood	dub=18:549703
-Girls Like Girls	dub=18:1397485	leg=18:1397485.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311922.mp4
-Girls State	dub=18:986355	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73595.mp4
-Girls Will Be Girls	dub=18:21059	leg=18:21059.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73600.mp4
-Girls!	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73605.mp4
-Girls! Beyond the Bottom	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73615.mp4
-Girls! Shin Shou	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73626.mp4
-Gisaku e a Chave do Tempo	dub=18:50007,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251182.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251226.mp4
-Give Me Liberty	dub=18:565720	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73632.mp4
-Given Movie Hiiragi Mix	dub=18:1230477	leg=18:1230477.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73620.mp4
-Given Movie: Hiiragi Mix	dub=18:1230477	leg=18:1230477.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73620.mp4
-Given On The Other Hand	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73621.mp4
-Gladiador	dub=18:98,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3901.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=98&versao=leg
-Gladiador 2 (2024)	dub=18:558449,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56059.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3909.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73637.mp4
-Gladiadores (2025)	dub=18:1499984,https://embedplayer2.xyz/cdn/hls/a07c9c851be8bf3875051ff3f142cbf1/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98575.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98652.mp4
-Gladiator: O Desafio (1992)	dub=18:16219,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3905.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=16219&versao=leg
-Glamour Girls	dub=18:982981,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26446.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73642.mp4
-Glass Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73647.mp4
-Glass Onion Um Mistério Knives Out	dub=18:661374,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56062.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44640.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73667.mp4
+Girls Like Girls	dub=18:1397485,20:392320,21:392320	leg=18:1397485.mp4?lang=leg,22:311922
+Girls Like Girls: Uma História de Amor Entre Garotas (2026)	dub=20:400956,21:400956
+Girls Like Girls: Uma História de Amor Entre Garotas 4K (2026)	dub=20:400963,21:400963
+Girls! Shin Shou	leg=23:1828941,22:73626
+Girls State	dub=18:986355,20:256270,21:256270	leg=23:1867389,22:73595
+Girls Will Be Girls	dub=18:21059,20:310386,21:310386	leg=18:21059.mp4?lang=leg,22:73600
+Gisaku e a Chave do Tempo	dub=18:50007,20:372756,20:372755,21:372756,21:372755,22:251182	leg=22:251226
+Give Me Liberty	dub=18:565720,20:47416,21:47416	leg=22:73632
+Given Movie Hiiragi Mix	dub=18:1230477,20:300634,21:300634	leg=18:1230477.mp4?lang=leg,22:73620
+Given Movie: Hiiragi Mix	dub=18:1230477	leg=18:1230477.mp4?lang=leg,22:73620
+Given On The Other Hand	dub=20:363191,21:363191	leg=22:73621
+Gladiador	dub=18:98,20:92576,21:92576,22:3901	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=98&versao=leg
+Gladiador 2 (2024)	dub=18:558449,20:300645,20:300644,21:300645,21:300644,22:56059,22:3909	leg=22:73637
+Gladiador 2 4K (2024)	dub=20:300648,21:300648
+Gladiadores (2025)	dub=18:1499984,20:367825,20:367824,21:367825,21:367824,https://embedplayer2.xyz/cdn/hls/a07c9c851be8bf3875051ff3f142cbf1/master.txt,22:98575	leg=22:98652
+Gladiator: O Desafio (1992)	dub=18:16219,20:73274,21:73274,22:3905	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=16219&versao=leg
+Glamour Girls	dub=18:982981,20:163590,20:163589,21:163590,21:163589,22:26446	leg=22:73642
+Glass Legendado	leg=20:22109,21:22109,22:73647
+Glass Onion Um Mistério Knives Out	dub=18:661374,20:182650,20:182641,21:182650,21:182641,22:56062,22:44640	leg=22:73667
+Glass Onion: Um Mistério Knives Out 4K (2022)	dub=20:184037,21:184037
 Glee 3D - O Filme	dub=18:67675
 Gli amori di Ercole	dub=18:56147
-Glimmer Man: O Homem das Sombras	dub=18:9625	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9625&versao=leg
-Globo de Neve	dub=18:68591,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33917.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=68591&versao=leg
-Gloria Bell	dub=18:491473,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42017.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=491473&versao=leg
-Gloria! Acordes para a Liberdade	dub=18:1231035	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73652.mp4
-Glória	dub=18:10889,18:245749,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26452.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73657.mp4
-Glória Feita de Sangue	dub=18:975,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250836.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250473.mp4
-Gnomeu e Julieta (2011)	dub=18:45772,https://embedplayer2.xyz/cdn/hls/ea3d4466b2cb9daabfa25b763e6d7da8/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9574.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45772&versao=leg
-Gnomeu e Julieta: O Mistério do Jardim (2018)	dub=18:370567,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9570.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=370567&versao=leg
-Go! Festa Inesquecível (2019)	dub=18:648337,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37369.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=648337&versao=leg
+Glimmer Man: O Homem das Sombras	dub=18:9625,23:2335092	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9625&versao=leg
+Glitter: O Brilho de uma Estrela (2001)	dub=20:401502,20:401501,21:401502,21:401501
+Globo de Neve	dub=18:68591,20:144085,21:144085,22:33917	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=68591&versao=leg
+Glória	dub=18:10889,18:245749,20:329660,20:329659,21:329660,21:329659,22:26452	leg=22:73657
+Gloria! Acordes para a Liberdade	dub=18:1231035,20:343126,21:343126	leg=22:73652
+Gloria Bell	dub=18:491473,20:26579,21:26579,22:42017	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=491473&versao=leg
+Glória Feita de Sangue	dub=18:975,20:371885,20:371884,21:371885,21:371884,22:250836	leg=22:250473
+Gnomeu e Julieta (2011)	dub=18:45772,20:20370,21:20370,https://embedplayer2.xyz/cdn/hls/ea3d4466b2cb9daabfa25b763e6d7da8/master.txt,22:9574	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45772&versao=leg
+Gnomeu e Julieta: O Mistério do Jardim (2018)	dub=18:370567,20:21465,21:21465,22:9570	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=370567&versao=leg
+Go! Festa Inesquecível (2019)	dub=18:648337,20:34184,21:34184,23:1886854,22:37369	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=648337&versao=leg
 Go! Go! Cory Carson: Chrissy	dub=18:696048	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=696048&versao=leg
-Goblin - O Sacrifício	dub=18:70740,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48996.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73675.mp4
-God Complex - O Complexo Industrial da Censura	dub=18:1564418,18:1456032,https://embedplayer2.xyz/cdn/hls/0d8044962d7e0bb7d75985443f0a44e2/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97439.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99986.mp4
-God's Country	dub=18:79179,18:428493,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35020.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73678.mp4
-Godard par Godard	dub=18:1122965	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73672.mp4
-Gods of the Deep (2023)	dub=18:854887,https://embedplayer2.xyz/cdn/hls/9dd1922836b399e5be840e715dc27217/master.txt	leg=18:854887.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73683.mp4
-Godzilla	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3913.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=124905&versao=leg
+Go Where You Are Episode	dub=20:389556,21:389556
+GOAT (2025)	dub=18:986097,18:894723,20:350966,20:350965,20:348302,21:350966,21:350965,21:348302,22:48994,22:249851	leg=22:73662
+Goblin - O Sacrifício	dub=18:70740,20:348063,20:348062,21:348063,21:348062,22:48996	leg=22:73675
+God Complex - O Complexo Industrial da Censura	dub=18:1564418,18:1456032,20:365059,20:365058,21:365059,21:365058,https://embedplayer2.xyz/cdn/hls/0d8044962d7e0bb7d75985443f0a44e2/master.txt,22:97439	leg=22:99986
+God Complex - O Complexo Industrial da Censura 4K (2025)	dub=20:365122,21:365122
+God's Country	dub=18:79179,18:428493,20:194868,20:194867,21:194868,21:194867,22:35020	leg=22:73678
+Godard par Godard	dub=18:1122965,20:362256,21:362256	leg=22:73672
+Gods of the Deep (2023)	dub=18:854887,20:249704,21:249704,https://embedplayer2.xyz/cdn/hls/9dd1922836b399e5be840e715dc27217/master.txt	leg=18:854887.mp4?lang=leg,22:73683
+Godzilla	dub=20:100383,21:100383,https://embedplayer2.xyz/cdn/hls/6604b568012945cc0e21eb3237d359b2/master.txt,22:3913	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=124905&versao=leg
 Godzilla (1998)	dub=18:929	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=929&versao=leg
-Godzilla (2014)	dub=18:124905,https://embedplayer2.xyz/cdn/hls/6604b568012945cc0e21eb3237d359b2/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=124905&versao=leg
 Godzilla 2 Rei dos Monstros (2019)	dub=18:373571	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=373571&versao=leg
-Godzilla II Rei dos Monstros	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56071.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3917.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=373571&versao=leg
-Godzilla King of the Monsters Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73688.mp4
-Godzilla Minus One (2023)	dub=18:940721,https://embedplayer2.xyz/cdn/hls/e3b7d42ac387d994473a243fe43c0970/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49000.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49003.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73698.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73702.mp4
-Godzilla Minus Zero (2026)	dub=18:1381071	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1381071&versao=leg
-Godzilla Ressurge	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35881.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=315011&versao=leg
-Godzilla e Kong: O Novo Império (2024)	dub=18:823464,https://embedplayer2.xyz/cdn/hls/4a9776cb9d3382d510fe1df74e59fa36/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56067.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35877.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73692.mp4
-Godzilla vs. Kong (2021)	dub=18:399566,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56075.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35887.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73709.mp4
+Godzilla (2014)	dub=18:124905,https://embedplayer2.xyz/cdn/hls/6604b568012945cc0e21eb3237d359b2/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=124905&versao=leg
 Godzilla: Cidade no Limiar da Batalha (2018)	dub=18:492719,https://embedplayer2.xyz/cdn/hls/937a65037b90acf598770d3e9a8a6760/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=492719&versao=leg
+Godzilla e Kong: O Novo Império (2024)	dub=18:823464,20:260576,20:260574,21:260576,21:260574,https://embedplayer2.xyz/cdn/hls/4a9776cb9d3382d510fe1df74e59fa36/master.txt,22:56067,22:35877	leg=22:73692
+Godzilla e Kong: O Novo Império 4K (2024)	dub=20:260575,21:260575
+Godzilla II Rei dos Monstros	dub=20:100384,21:100384,22:56071,22:3917	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=373571&versao=leg
+Godzilla II Rei dos Monstros 4K	dub=20:28284,21:28284
+Godzilla King of the Monsters Legendado	leg=20:28107,21:28107,22:73688
+Godzilla Minus One (2023)	dub=18:940721,20:278121,20:278120,20:263730,20:263729,21:278121,21:278120,21:263730,21:263729,https://embedplayer2.xyz/cdn/hls/e3b7d42ac387d994473a243fe43c0970/master.txt,22:49000,22:49003	leg=22:73698,22:73702
+Godzilla Minus One 4K (2023)	dub=20:400246,21:400246
+Godzilla Minus Zero (2026)	dub=18:1381071	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1381071&versao=leg
 Godzilla: O Devorador de Planetas	dub=18:536115	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=536115&versao=leg
 Godzilla: Planeta dos Monstros	dub=18:449574	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=449574&versao=leg
+Godzilla Ressurge	dub=20:180164,21:180164,22:35881	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=315011&versao=leg
+Godzilla vs. Kong (2021)	dub=18:399566,20:108075,20:100382,21:108075,21:100382,22:56075,22:35887	leg=22:73709
+Godzilla Vs Kong 4K	dub=20:108076,21:108076
 Going Bananas	dub=18:292201	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=292201&versao=leg
-Going Postal The Legacy Foretold	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307287.mp4
+Going Postal The Legacy Foretold	dub=20:384474,21:384474	leg=22:307287
 Going to the Dogs	dub=18:1568272	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1568272&versao=leg
-Gol 1	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26461.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=254448&versao=leg
-Gol 2	dub=18:548405,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26457.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=548405&versao=leg
-Gol 3	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26470.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19139&versao=leg
-Gol! - O Sonho Impossivel (2005)	dub=18:9763	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9763&versao=leg
+Gol 1	dub=20:20993,21:20993,22:26461	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=254448&versao=leg
+Gol 2	dub=18:548405,20:20994,21:20994,22:26457	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=548405&versao=leg
+Gol 3	dub=20:20995,21:20995,22:26470	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19139&versao=leg
 Gol! II: Vivendo o Sonho (2007)	dub=18:9815	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9815&versao=leg
+Gol! - O Sonho Impossivel (2005)	dub=18:9763	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9763&versao=leg
 Gold	dub=18:159344	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=159344&versao=leg
 Golda (2023)	dub=18:899524,https://embedplayer2.xyz/cdn/hls/aa988650785348f3ac2d74331569dc3e/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=899524&versao=leg
-Golda - A Mulher de uma Nação	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26465.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73708.mp4
-Golden Arm	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15388.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73714.mp4
-Golden Kamuy (2024)	dub=18:1171462,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9579.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73717.mp4
-Golden Kamuy 3 - Invasão a Prisão Abashiri (2026)	dub=18:1397201,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308806.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308807.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308805.mp4
-Golfinhos de Perto com Bertie Gregory	dub=18:1541827	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73721.mp4
-Golpe Baixo	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15392.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9291&versao=leg
-Golpe Baixo (2005)	dub=18:9291	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9291&versao=leg
+Golda - A Mulher de uma Nação	dub=20:340965,20:340964,20:223108,20:223086,21:340965,21:340964,21:223108,21:223086,https://embedplayer2.xyz/cdn/hls/aa988650785348f3ac2d74331569dc3e/master.txt,22:26465	leg=22:73708
+Golden Arm	dub=20:133978,20:133963,21:133978,21:133963,22:15388	leg=22:73714
+Golden Kamuy (2024)	dub=18:1171462,20:261645,20:261644,21:261645,21:261644,22:9579	leg=22:73717
+Golden Kamuy 3 - Invasão a Prisão Abashiri (2026)	dub=18:1397201,20:386960,20:386959,21:386960,21:386959,22:308806,22:308807	leg=22:308805
+Golfinhos de Perto com Bertie Gregory	dub=18:1541827,20:344529,20:344528,21:344529,21:344528	leg=22:73721
+Gölgeler ve Suretler	dub=18:128015,20:313289,20:313288,21:313289,21:313288,22:26578	leg=18:128015.mp4?lang=leg,22:74064
+Golpe Baixo	dub=20:20629,21:20629,22:15392	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9291&versao=leg
+Golpe Baixo (2005)	dub=18:9291,20:319157,21:319157	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9291&versao=leg
 Golpe Baixo (2018)	dub=18:545303	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=545303&versao=leg
-Golpe De Classe	dub=18:743382	leg=18:743382.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73725.mp4
-Golpe Duplo	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26479.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=256591&versao=leg
-Golpe Explosivo (2026)	dub=18:1242265,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314381.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309046.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309058.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309051.mp4
-Golpe Fulminante	dub=18:37498,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3929.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=37498&versao=leg
-Golpe Parisiense	dub=18:958502,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/565.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73743.mp4
-Golpe Perigoso	dub=18:1133602	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73734.mp4
-Golpe de Gênio	dub=18:113655,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15396.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=113655&versao=leg
-Golpe de Mestre (1973)	dub=18:9277	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9277&versao=leg
-Golpe de Risco	dub=18:452551,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3921.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=452551&versao=leg
-Golpe de Sorte em Paris	dub=18:859235	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=859235&versao=leg
-Golpe de Superação (2025)	dub=18:1391385,https://embedplayer2.xyz/cdn/hls/ea3aa74eea14f5599e92005618854063/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26474.mp4	leg=18:1391385.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73732.mp4
-Golpes Certeiros	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314119.mp4
-Golpes de Vingança (2022)	dub=18:890656,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3925.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73727.mp4
-Gone in the Night	dub=18:174411,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44645.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73748.mp4
+Golpe De Classe	dub=18:743382,20:76920,21:76920	leg=18:743382.mp4?lang=leg,22:73725
+Golpe de Gênio	dub=18:113655,20:336839,20:102562,21:336839,21:102562,22:15396	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=113655&versao=leg
+Golpe de Mestre (1973)	dub=18:9277,20:398522,20:398521,21:398522,21:398521,24:6078186	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9277&versao=leg
+Golpe de Risco	dub=18:452551,20:22025,21:22025,22:3921	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=452551&versao=leg
+Golpe de Sorte em Paris	dub=18:859235,23:1815466	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=859235&versao=leg
+Golpe de Superação (2025)	dub=18:1391385,20:316362,20:316361,21:316362,21:316361,https://embedplayer2.xyz/cdn/hls/ea3aa74eea14f5599e92005618854063/master.txt,22:26474	leg=18:1391385.mp4?lang=leg,22:73732
+Golpe Duplo	dub=20:180692,20:21568,21:180692,21:21568,22:26479	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=256591&versao=leg
+Golpe Explosivo (2026)	dub=18:1242265,20:387401,20:387398,21:387401,21:387398,22:314381,22:309046,22:309058	leg=22:309051
+Golpe Explosivo 4K (2026)	dub=20:395360,21:395360
+Golpe Fulminante	dub=18:37498,20:260986,21:260986,22:3929	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=37498&versao=leg
+Golpe Parisiense	dub=18:958502,20:358138,20:358137,21:358138,21:358137,22:565	leg=22:73743
+Golpe Perigoso	dub=18:1133602,20:246172,21:246172	leg=22:73734
+Golpes Certeiros	dub=20:394632,21:394632	leg=22:314119
+Golpes de Vingança (2022)	dub=18:890656,20:150129,20:150126,21:150129,21:150126,22:3925	leg=22:73727
+Gone in the Night	dub=18:174411,20:182283,20:182279,21:182283,21:182279,22:44645	leg=22:73748
+GONE, YET LOVED BY HIM	leg=22:302151
 Gonjiam: Manicômio Assombrado (2018)	dub=18:508642	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=508642&versao=leg
-Gonzaga De Pai pra Filho (2012)	dub=18:129705,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26483.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=129705&versao=leg
-Good Bad Ugly	dub=18:1259024	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73754.mp4
-Good Boys Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73738.mp4
-Good News	dub=18:1296404,18:783516,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26488.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73758.mp4
-Goodbye Butterfly	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73752.mp4
-Goodbye Fairyland	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313366.mp4
-Goodbye Horses As Várias Vidas de Q Lazzarus	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314120.mp4
-Goodbye Stranger	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253822.mp4
+Gonzaga De Pai pra Filho (2012)	dub=18:129705,20:20996,21:20996,22:26483	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=129705&versao=leg
+Good Bad Ugly	dub=18:1259024,20:323712,21:323712	leg=22:73754
+Good Boys Legendado	leg=20:30636,21:30636,22:73738
+Good Morning, Killer (2011)	dub=20:372757,21:372757
+Good News	dub=18:1296404,18:783516,20:348837,20:348836,21:348837,21:348836,22:26488	leg=22:73758
+Goodbye Butterfly	dub=20:93484,21:93484	leg=23:1871781,22:73752
+Goodbye Fairyland	leg=22:313366
+Goodbye Horses As Várias Vidas de Q Lazzarus	dub=20:394639,21:394639	leg=22:314120
+Goodbye Stranger	dub=20:376719,21:376719	leg=22:253822
 Goodnight Moon & Other Sleepytime Tales	dub=18:96899	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=96899&versao=leg
-Goosebumps 2 Halloween Assombrado	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15401.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73768.mp4
 Goosebumps 2: Arrepios no Halloween (2018)	dub=18:442062	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=442062&versao=leg
-Goosebumps: Monstros e Arrepios (2015)	dub=18:257445,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56080.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49013.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=257445&versao=leg
-Gorongosa O Paraíso Renasce	dub=18:1019362	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73763.mp4
-Gospel	dub=18:1069561,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15403.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73773.mp4
-Gospel de Natal	dub=18:1559980
-Gosto Infernal	dub=18:1365149,https://embedplayer2.xyz/cdn/hls/39d67339b0e9148092a09ddbf95d3822/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251117.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254752.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251111.mp4
+Goosebumps 2 Halloween Assombrado	dub=20:353927,20:353926,21:353927,21:353926,22:15401	leg=22:73768
+Goosebumps: Monstros e Arrepios (2015)	dub=18:257445,20:21740,21:21740,22:56080,22:49013	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=257445&versao=leg
+Goosebumps - Monstros e Arrepios 4K	dub=20:22505,21:22505
+GORDA	leg=22:301776
+Gorongosa O Paraíso Renasce	dub=18:1019362,20:334599,20:334598,21:334599,21:334598	leg=22:73763
+Gospel	dub=18:1069561,20:208228,20:208225,21:208228,21:208225,22:15403	leg=22:73773
+Gospel de Natal	dub=18:1559980,20:404046,20:404045,21:404046,21:404045
+Gospel de Natal 4K (2026)	dub=20:404270,20:404205,21:404270,21:404205
+Gospel: Fernanda Brum - Da Eternidade	dub=20:21963,21:21963
 Gosto de Sangue	dub=18:11368	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11368&versao=leg
-Gosto se Discute (2017)	dub=18:482016	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=482016&versao=leg
+Gosto Infernal	dub=18:1365149,20:372724,20:372723,21:372724,21:372723,https://embedplayer2.xyz/cdn/hls/39d67339b0e9148092a09ddbf95d3822/master.txt,22:251117,22:254752	leg=22:251111
+Gosto se Discute (2017)	dub=18:482016,23:1808887	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=482016&versao=leg
 Gostosas,Lindas e Sexies	dub=18:440460	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=440460&versao=leg
 Gota D'Água	dub=18:1113638	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1113638&versao=leg
 Gotcha!: Uma Arma do Barulho	dub=18:27590
 Gotti	dub=18:14786	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14786&versao=leg
-Gotti - O Chefe da Máfia (2018)	dub=18:339103,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26507.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=339103&versao=leg
-Goyo (2024)	dub=18:1191610,https://embedplayer2.xyz/cdn/hls/6c3ffc91cecc7d97b9000cde55885da7/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42033.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73779.mp4
-Grace (2018)	dub=18:546377,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15406.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=546377&versao=leg
-Grace by Night	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253612.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254753.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253323.mp4
-Grace: Entre a Fé e a Fama (2013)	dub=18:206284,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40804.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=206284&versao=leg
-Gracinha	dub=18:893656,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26497.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=893656&versao=leg
-Grafted	dub=18:1201262	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73799.mp4
-Gran Torino	dub=18:13223,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26492.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13223&versao=leg
-Gran Turismo De Jogador a Corredor (2023)	dub=18:980489,https://embedplayer2.xyz/cdn/hls/da3f9d708750c08eff6a79ddc8ffbf27/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56085.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3932.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73789.mp4
-Grand Canyon ao Extremo	dub=18:584765	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=584765&versao=leg
-Grand Finale	dub=18:1237099,18:368187,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15410.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73784.mp4
-Grand Prix	dub=18:20379	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20379&versao=leg
-Grand Prix A Toda Velocidade	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289927.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289962.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289941.mp4
-Grand Prix of Europe (2025)	dub=18:1316147,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289525.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1316147&versao=leg
-Grand Theft Auto VI: Um Olhar Estendido (2026)	dub=18:1744462,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313698.mp4	leg=18:1744462.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313720.mp4
-Grand Theft Hamlet	dub=18:1234397	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73794.mp4
-Grand Tour	dub=18:1098709	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1098709&versao=leg
-Grande Albert	dub=18:15045	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15045&versao=leg
-Grande Hotel (1995)	dub=18:5,18:33680,18:231488,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15415.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=5&versao=leg
-Grande Marido Malvado por Favor Acorde 2	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302943.mp4
-Grande Menina, Pequena Mulher	dub=18:14926	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14926&versao=leg
-Grande Problema (2002)	dub=18:2185,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251425.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2185&versao=leg
-Grande Saída	dub=18:407719,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96715.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99991.mp4
-Grande Sertao (2024)	dub=18:1097175,https://embedplayer2.xyz/cdn/hls/7ece2ca7a86dea297ccd9212b09c8316/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38298.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1097175&versao=leg
-Grande Tubarão Branco (2021)	dub=18:534072	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73805.mp4
+Gotti - O Chefe da Máfia (2018)	dub=18:339103,20:30396,21:30396,22:26507	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=339103&versao=leg
+Goyo (2024)	dub=18:1191610,20:267978,20:267977,21:267978,21:267977,https://embedplayer2.xyz/cdn/hls/6c3ffc91cecc7d97b9000cde55885da7/master.txt,22:42033	leg=22:73779
+GPK: The Kill Room	dub=18:1418450	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1418450&versao=leg
+Graça e Coragem	dub=18:347616,20:162970,20:162969,21:162970,21:162969,22:26511	leg=22:73826
+Graça e Perdão	dub=18:45792,20:111588,21:111588,22:40809	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45792&versao=leg
+Graças a Deus	dub=18:509364,20:30397,21:30397,22:26516	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=509364&versao=leg
+Grace (2018)	dub=18:546377,20:30637,21:30637,22:15406	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=546377&versao=leg
+Grace by Night	dub=20:374490,20:374489,21:374490,21:374489,https://embedplayer2.xyz/cdn/hls/659a3769873f1e5c7c8b654b8c4eafcb/master.txt,22:253612,22:254753	leg=22:253323
+Grace: Entre a Fé e a Fama (2013)	dub=18:206284,20:21524,21:21524,22:40804	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=206284&versao=leg
+Grace Kelly: Uma Princesa American (1987)	dub=20:360849,21:360849
+Gracinha	dub=18:893656,20:312298,21:312298,22:26497	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=893656&versao=leg
+Grafted	dub=18:1201262,20:307930,21:307930	leg=22:73799
+Gran Torino	dub=18:13223,20:322005,20:175805,21:322005,21:175805,22:26492	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13223&versao=leg
+Gran Turismo De Jogador a Corredor (2023)	dub=18:980489,20:217202,20:217201,21:217202,21:217201,https://embedplayer2.xyz/cdn/hls/da3f9d708750c08eff6a79ddc8ffbf27/master.txt,22:56085,22:3932	leg=22:73789
+Gran Turismo: De Jogador a Corredor 4K (2023)	dub=20:217275,21:217275
+Grand Canyon ao Extremo	dub=18:584765,20:310600,20:92558,21:310600,21:92558,23:1864775	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=584765&versao=leg
+Grand Finale	dub=18:1237099,18:368187,20:338550,20:338549,21:338550,21:338549,22:15410	leg=22:73784
+Grand Prix	dub=18:20379,23:1860842	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20379&versao=leg
+Grand Prix A Toda Velocidade	dub=20:380280,20:380279,21:380280,21:380279,22:289927,22:289962	leg=22:289941
+Grand Prix of Europe (2025)	dub=18:1316147,22:289525	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1316147&versao=leg
+Grand Theft Auto VI: Um Olhar Estendido (2026)	dub=18:1744462,20:394388,21:394388,22:313698	leg=18:1744462.mp4?lang=leg,22:313720
+Grand Theft Auto VI: Um Olhar Estendido 4K (2026)	dub=20:394406,21:394406
+Grand Theft Hamlet	dub=18:1234397,20:312852,21:312852	leg=22:73794
+Grand Tour	dub=18:1098709,23:1827632	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1098709&versao=leg
+Grande Albert	dub=18:15045,23:1862060	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15045&versao=leg
+Grande Hotel (1995)	dub=18:5,18:33680,18:231488,20:104411,21:104411,23:1811320,22:15415	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=5&versao=leg
+Grande Marido Malvado por Favor Acorde 2	leg=22:302943
+Grande Menina, Pequena Mulher	dub=18:14926,20:316424,21:316424	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14926&versao=leg
+Grande Problema (2002)	dub=18:2185,23:1886308,22:251425	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2185&versao=leg
+Grande Saída	dub=18:407719,20:365256,20:365255,21:365256,21:365255,22:96715	leg=22:99991
+Grande Sertao (2024)	dub=18:1097175,20:294984,21:294984,https://embedplayer2.xyz/cdn/hls/7ece2ca7a86dea297ccd9212b09c8316/master.txt,22:38298	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1097175&versao=leg
+Grande Tubarão Branco (2021)	dub=18:534072,20:117391,20:117060,21:117391,21:117060	leg=22:73805
 Grandes Astros: Superman (2011)	dub=18:56590	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=56590&versao=leg
 Grandes Clássicos Sertanejo Acústico	dub=18:152402
-Grandes Esperanças (1998)	dub=18:9410,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26502.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9410&versao=leg
-Grandes Hits	dub=18:1011082	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73815.mp4
-Grandes Olhos	dub=18:87093	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=87093&versao=leg
-Granizo (2022)	dub=18:682344,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300917.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15420.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73809.mp4
+Grandes Esperanças (1998)	dub=18:9410,20:20997,21:20997,22:26502	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9410&versao=leg
+Grandes Garotos	dub=23:2341567
+Grandes Hits	dub=18:1011082,20:256848,21:256848	leg=22:73815
+Grandes Olhos	dub=18:87093,20:399659,20:399658,21:399659,21:399658,24:6250691	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=87093&versao=leg
+Granizo (2022)	dub=18:682344,20:369986,20:369985,20:156692,20:156678,21:369986,21:369985,21:156692,21:156678,22:300917,22:15420	leg=22:73809
 Grave	dub=18:393519
 Grave Torture (2024)	dub=18:1119527	leg=https://embedplayer2.xyz/cdn/hls/765d70d8f7881cda870c926aa040497c/master.txt
 Graveyard Shark (2024)	dub=18:1265614,https://embedplayer2.xyz/cdn/hls/db3368be7974b17a57c489a483de0655/master.txt	leg=https://embedplayer2.xyz/cdn/hls/b76d4f0acccf47be4c84ec8856424678/master.txt
-Gravida Acidentalmente	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303187.mp4
-Gravida Pelo pai do meu ex	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303293.mp4
-Gravida aos 40 anos O amor Inesperado do Ceo (2025)	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303438.mp4
-Gravidade (2013)	dub=18:49047,18:601943,https://embedplayer2.xyz/cdn/hls/32784c0836f631427cd1e395f495ed50/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33920.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49047&versao=leg
-Gravidez Inesperada	dub=18:872284,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15433.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73820.mp4
-Gravidez Monstruosa	dub=18:580632,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33926.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=580632&versao=leg
-Gravidez a Qualquer Custo (2023)	dub=18:1081683,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15414.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73825.mp4
-Graça e Coragem	dub=18:347616,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26511.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73826.mp4
-Graça e Perdão	dub=18:45792,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40809.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45792&versao=leg
-Graças a Deus	dub=18:509364,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26516.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=509364&versao=leg
-Grease 2 Os Tempos da Brilhantina Voltaram	dub=18:9037,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15429.mp4	leg=18:9037.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73837.mp4
-Grease Ao Vivo	dub=18:348089,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15424.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=348089&versao=leg
-Grease: Nos Tempos da Brilhantina (1978)	dub=18:621,https://embedplayer2.xyz/cdn/hls/ff42fee9247ce242745277c20f44ccce/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42049.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=621&versao=leg
-Great White	dub=18:264642	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73832.mp4
-Great White Serial Killer Sea of Blood	dub=18:1326790	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73842.mp4
-Greed	dub=18:334210,18:1440251,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15438.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73836.mp4
-Green Book: O Guia (2018)	dub=18:490132,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56090.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26518.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=490132&versao=leg
+Gravida Acidentalmente	leg=22:303187
+Gravida aos 40 anos O amor Inesperado do Ceo (2025)	leg=22:303438
+GRAVIDA DO MEU RIGIDO CEO PAI	leg=22:302193
+GRAVIDA E CASADA COM UMA ESTRELA DE CINEMA	dub=20:389557,21:389557	leg=22:302679
+GRAVIDA E MIMADA PELO BILIONARIO	leg=22:301972
+Grávida e Perseguida	dub=18:764853,20:362859,21:362859,24:4433642,22:53543	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=764853&versao=leg
+GRAVIDA E SEM VOLTA	leg=22:302460
+Gravida Pelo pai do meu ex	dub=22:303293
+Gravidade (2013)	dub=18:49047,18:601943,20:108286,21:108286,https://embedplayer2.xyz/cdn/hls/32784c0836f631427cd1e395f495ed50/master.txt,22:33920	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49047&versao=leg
+Gravidez a Qualquer Custo (2023)	dub=18:1081683,20:259066,20:259065,21:259066,21:259065,22:15414	leg=22:73825
+Gravidez Inesperada	dub=18:872284,20:184078,20:184060,21:184078,21:184060,22:15433	leg=22:73820
+GRAVIDEZ INESPERADA, PAIXAO DESTINADA	leg=22:302461
+Gravidez Monstruosa	dub=18:580632,20:41198,21:41198,22:33926	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=580632&versao=leg
+GRAVIDEZ PERFEITA	leg=22:302473
+GRAVIDEZ POR ENGANO	leg=22:302832
+Grease 2 Os Tempos da Brilhantina Voltaram	dub=18:9037,20:317460,20:317459,21:317460,21:317459,22:15429	leg=18:9037.mp4?lang=leg,22:73837
+Grease Ao Vivo	dub=18:348089,20:105243,21:105243,22:15424	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=348089&versao=leg
+Grease: Nos Tempos da Brilhantina (1978)	dub=18:621,20:21569,21:21569,https://embedplayer2.xyz/cdn/hls/ff42fee9247ce242745277c20f44ccce/master.txt,22:42049	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=621&versao=leg
+GREAT PRETENDER razbliuto (2024)	dub=18:1220441	leg=https://embedplayer2.xyz/cdn/hls/42de6b0936e88178bc55ab2eda483a91/master.txt
+Great White	dub=18:264642,20:108306,21:108306	leg=22:73832
+Great White Serial Killer Sea of Blood	dub=18:1326790,20:335696,20:335695,21:335696,21:335695	leg=22:73842
+Greed	dub=18:334210,18:1440251,20:95990,20:48263,21:95990,21:48263,22:15438	leg=22:73836
+Green Book: O Guia (2018)	dub=18:490132,20:21436,21:21436,22:56090,22:26518	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=490132&versao=leg
+Green Book O Guia 4K	dub=20:22506,21:22506
 Green Day: Bullet in a Bible	dub=18:26627	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26627&versao=leg
 Green Day: MTV World Stage	dub=18:77763	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=77763&versao=leg
-Green Night	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73847.mp4
-Green Rush	dub=18:693551	leg=18:693551.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73858.mp4
-Greenfield - Segredos Explosivos	dub=18:630881,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256163.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73853.mp4
-Greenland	dub=18:1392823	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73863.mp4
-Greice	dub=18:1067231,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314619.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314657.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1067231&versao=leg
-Gremlins (1984)	dub=18:927,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33922.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=927&versao=leg
-Gremlins 2: A Nova Geracao (1990)	dub=18:928,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33931.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=928&versao=leg
-Grenal: O Maior Clássico das Américas	dub=18:1770768	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1770768&versao=leg
-Greta	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26522.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471506&versao=leg
-Greta (2009)	dub=18:570744,18:26035,18:816654,https://embedplayer2.xyz/cdn/hls/56e0089f57b9bc5606effb9185758979/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26035&versao=leg
+Green Night	dub=20:352658,21:352658	leg=22:73847
+Green Rush	dub=18:693551,20:64455,21:64455	leg=18:693551.mp4?lang=leg,22:73858
+Greenfield - Segredos Explosivos	dub=18:630881,20:148655,20:148653,21:148655,21:148653,22:256163	leg=22:73853
+Greenland	dub=18:1392823,20:89003,21:89003,https://embedplayer2.xyz/cdn/hls/ba6cc385a4bad418749264c61e63d8ef/master.txt	leg=22:73863
+Greice	dub=18:1067231,20:395625,21:395625,22:314619,22:314657	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1067231&versao=leg
+Gremlins (1984)	dub=18:927,20:94724,21:94724,22:33922	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=927&versao=leg
+Gremlins 2: A Nova Geracao (1990)	dub=18:928,20:120707,21:120707,22:33931	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=928&versao=leg
+Grenal: O Maior Clássico das Américas	dub=18:1770768,20:400202,21:400202,23:2381700	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1770768&versao=leg
+Greta	dub=20:69602,21:69602,https://embedplayer2.xyz/cdn/hls/56e0089f57b9bc5606effb9185758979/master.txt,22:26522	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471506&versao=leg
+Greta (2009)	dub=18:570744,18:26035,18:816654,20:138902,21:138902,https://embedplayer2.xyz/cdn/hls/56e0089f57b9bc5606effb9185758979/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26035&versao=leg
 Greta (2019)	dub=18:471506	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471506&versao=leg
-Greta Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73868.mp4
-Greta Thunberg: O Futuro e Hoje (2020)	dub=18:676831	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=676831&versao=leg
-Gretchen	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306418.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=86493&versao=leg
-Grey Gardens Do Luxo à Decadência	dub=18:19851,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26529.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19851&versao=leg
-Greyhound	dub=18:1376543,18:516486	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73873.mp4
-Greyhound - Na Mira do Inimigo	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3933.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=516486&versao=leg
-Greystoke: A Lenda de Tarzan,o Rei da Selva (1984)	dub=18:11002	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11002&versao=leg
-Gridman Universe	dub=18:915403	leg=18:915403.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73878.mp4
-Griffin in Summer	dub=18:1275974	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73883.mp4
-Gringa	dub=18:801787,18:1122121,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56095.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15451.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73888.mp4
-Gringo Vivo ou Morto	dub=18:340022,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15446.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73893.mp4
+Greta Legendado	leg=20:23237,21:23237,22:73868
+Greta Thunberg: O Futuro e Hoje (2020)	dub=18:676831,23:1865119	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=676831&versao=leg
+Gretchen	dub=22:306418	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=86493&versao=leg
+Grey Gardens Do Luxo à Decadência	dub=18:19851,20:131023,21:131023,22:26529	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19851&versao=leg
+Greyhound	dub=18:1376543,18:516486,20:62504,21:62504	leg=22:73873
+Greyhound - Na Mira do Inimigo	dub=20:62503,21:62503,22:3933	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=516486&versao=leg
+Greystoke: A Lenda de Tarzan,o Rei da Selva (1984)	dub=18:11002,20:130220,21:130220	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11002&versao=leg
+Gridman Universe	dub=18:915403,20:292862,21:292862	leg=18:915403.mp4?lang=leg,22:73878
+Griffin in Summer	dub=18:1275974,20:350370,21:350370	leg=23:1811707,22:73883
+Gringa	dub=18:801787,18:1122121,20:284547,20:284545,20:246192,21:284547,21:284545,21:246192,22:56095,22:15451	leg=22:73888
+Gringa 4K (2023)	dub=20:284546,21:284546
+Gringo Vivo ou Morto	dub=18:340022,20:333435,20:333434,21:333435,21:333434,22:15446	leg=22:73893
 Grisaia: Phantom Trigger The Animation	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=601980&versao=dub
 Grisaia: Phantom Trigger The Animation - Stargazer	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=601980&versao=dub
+GRISALHA A VISTOSA, AMOR A CINZA	leg=22:302254
 Grite, Grite Outra Vez (1970)	dub=18:42594	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42594&versao=leg
-Grito Silencioso	dub=18:673168,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49014.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=673168&versao=leg
-Grito da Terra	dub=18:341863	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=341863&versao=leg
-Grito de Horror	dub=18:11298,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49008.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11298&versao=leg
-Grito de Horror 2	dub=18:29794,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49017.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=29794&versao=leg
-Grito de Horror 3: A Nova Raça	dub=18:32595	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=32595&versao=leg
-Grito de Horror 4: Um Arrepio na Noite	dub=18:38500	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38500&versao=leg
+Grito da Terra	dub=18:341863,20:397906,21:397906	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=341863&versao=leg
+Grito de Horror	dub=18:11298,20:105244,21:105244,22:49008	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11298&versao=leg
+Grito de Horror 2	dub=18:29794,20:105245,21:105245,22:49017	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=29794&versao=leg
+Grito de Horror 3: A Nova Raça	dub=18:32595,23:1870733	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=32595&versao=leg
+Grito de Horror 4: Um Arrepio na Noite	dub=18:38500,23:1871145	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38500&versao=leg
 Grito de Horror 5: O Renascimento	dub=18:35945	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=35945&versao=leg
-Grito de Horror 6	dub=18:36421	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36421&versao=leg
+Grito de Horror 6	dub=18:36421,23:1868900	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=36421&versao=leg
 Grito de Pânico	dub=18:309013	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=309013&versao=leg
-Gritos Mortais (2007)	dub=18:14001,https://embedplayer2.xyz/cdn/hls/7b9c2a309e8f7a8337f64e912486a9f9/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49020.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14001&versao=leg
+Grito Silencioso	dub=18:673168,20:77649,21:77649,22:49014	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=673168&versao=leg
 Gritos da Noite	dub=18:464880
-Gritos de Horror: O Renascimento	dub=18:75623	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75623&versao=leg
+Gritos de Horror: O Renascimento	dub=18:75623,23:1871268	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75623&versao=leg
 Gritos do Além	dub=18:60950
-Grizzly Night (2026)	dub=18:1249508,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289524.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1249508&versao=leg
-Groenlândia O Eldorado do Gelo	dub=18:1608797	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99997.mp4
+Gritos Mortais (2007)	dub=18:14001,20:21741,21:21741,https://embedplayer2.xyz/cdn/hls/7b9c2a309e8f7a8337f64e912486a9f9/master.txt,22:49020	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14001&versao=leg
+Grizzly Night (2026)	dub=18:1249508,22:289524	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1249508&versao=leg
+Groenlândia O Eldorado do Gelo	dub=18:1608797,20:365060,21:365060	leg=22:99997
 Groomed: Uma História de Abusos	dub=18:800329	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=800329&versao=leg
-Grávida e Perseguida	dub=18:764853,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53543.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=764853&versao=leg
+GTMAX	dub=18:1171640,20:295701,20:295700,21:295701,21:295700,https://embedplayer2.xyz/cdn/hls/e29cb32264ff0427d3b786d9bad8a890/master.txt,22:3937	leg=22:73896
+GTOリバイバル	dub=20:388177,21:388177	leg=22:309520
 Guarda Costas e Assassinos (2009)	dub=18:30596	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=30596&versao=leg
-Guardioes (2021)	dub=18:81188,18:822264,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3941.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73920.mp4
-Guardioes Da Galaxia Vol.2	dub=18:283995,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3935.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35892.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=283995&versao=leg
-Guardioes da Galáxia (2014)	dub=18:118340,https://embedplayer2.xyz/cdn/hls/d696fc26a2a4082b65ca7a4ae6badacf/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56100.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3945.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=118340&versao=leg
-Guardioes da Galáxia: Vol. 3 (2023)	dub=18:447365,https://embedplayer2.xyz/cdn/hls/acc1fd44d06c66a536822232ff190b4a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56105.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308267.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35896.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73898.mp4
-Guardião do Espelho	dub=18:1440646,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38303.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73915.mp4
-Guardiões da Galáxia: Especial de Festas (2022)	dub=18:774752,https://embedplayer2.xyz/cdn/hls/ed7bbb2d2c0cddfd6d221cf402f2971f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15442.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73904.mp4
-Guardiões das Ilhas Galápagos	dub=18:1452829	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73910.mp4
+GUARDA-COSTAS SUPREMO UM SOCO UM JOGO NOVO	leg=22:302770
+Guarde o Coração na Palma da Mão e Caminhe (2025)	dub=20:401716,21:401716
+Guardião do Espelho	dub=18:1440646,20:347669,20:347668,21:347669,21:347668,22:38303	leg=22:73915
+Guardioes (2021)	dub=18:81188,18:822264,20:184081,20:184080,21:184081,21:184080,22:3941	leg=22:73920
+Guardioes da Galáxia (2014)	dub=18:118340,20:98654,21:98654,https://embedplayer2.xyz/cdn/hls/d696fc26a2a4082b65ca7a4ae6badacf/master.txt,22:56100,22:3945	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=118340&versao=leg
+Guardioes da Galaxia 4K	dub=20:21482,21:21482
+Guardiões da Galáxia: Especial de Festas (2022)	dub=18:774752,20:181103,20:181084,21:181103,21:181084,https://embedplayer2.xyz/cdn/hls/ed7bbb2d2c0cddfd6d221cf402f2971f/master.txt,22:15442	leg=22:73904
+Guardioes Da Galaxia Vol.2	dub=18:283995,20:316403,20:98659,21:316403,21:98659,22:3935,22:35892	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=283995&versao=leg
+Guardioes da Galáxia: Vol. 3 (2023)	dub=18:447365,20:205550,20:202243,21:205550,21:202243,https://embedplayer2.xyz/cdn/hls/acc1fd44d06c66a536822232ff190b4a/master.txt,22:56105,22:308267,22:35896	leg=22:73898
+Guardiões da Galáxia: Vol. 3 4K (2023)	dub=20:386179,20:205923,21:386179,21:205923
+Guardiões das Ilhas Galápagos	dub=18:1452829,20:334695,21:334695	leg=22:73910
 Guardiões de Oz	dub=18:268689	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=268689&versao=leg
 Guardiões do Ceu (2013)	dub=18:239318	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=239318&versao=leg
 Guardiões do Dia	dub=18:2269
 Guardiões do Sol	dub=18:53006
-Guardiões do Tempo	dub=18:594958,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33936.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73908.mp4
-Guardiões do Tesouro (2011)	dub=18:75713,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300819.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3949.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75713&versao=leg
-Guarnieri	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310047.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=439296&versao=leg
-Guaxinins Assassinos: Armados Até os Dentes (2019)	dub=18:656793,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49025.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73930.mp4
-Guaxuma	dub=18:530392	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=530392&versao=leg
+Guardiões do Tempo	dub=18:594958,20:163282,20:163278,21:163282,21:163278,22:33936	leg=22:73908
+Guardiões do Tesouro (2011)	dub=18:75713,20:124512,20:122923,21:124512,21:122923,22:300819,22:3949	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75713&versao=leg
+Guarnieri	dub=20:388686,21:388686,22:310047	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=439296&versao=leg
+Guaxinins Assassinos: Armados Até os Dentes (2019)	dub=18:656793,20:254650,20:254649,21:254650,21:254649,22:49025	leg=22:73930
+Guaxuma	dub=18:530392,20:292298,21:292298,23:1822790	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=530392&versao=leg
 Guerra	dub=18:752592	leg=18:752592.mp4?lang=leg
-Guerra 2	dub=18:1562262,18:1109086,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/551.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73934.mp4
-Guerra Alienígena	dub=18:516237,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35901.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73925.mp4
+Guerra 2	dub=18:1562262,18:1109086,20:356892,20:356891,21:356892,21:356891,22:551	leg=22:73934
+Guerra Alienígena	dub=18:516237,20:193051,20:193050,21:193051,21:193050,22:35901	leg=22:73925
+Guerra ao Cartel	dub=18:982932,20:283254,20:283253,21:283254,21:283253,22:3953	leg=22:73939
+Guerra ao Terror (2008)	dub=18:12162,20:239602,21:239602,22:26526	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12162&versao=leg
+Guerra ao Tráfico	dub=18:1169368,20:297817,20:297816,21:297817,21:297816,22:3957	leg=22:73941
 Guerra Biológica	dub=18:6058	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6058&versao=leg
-Guerra Civil (2024)	dub=18:929590,https://embedplayer2.xyz/cdn/hls/f9a466497ccc8038746ad0284978c13c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56110.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36928.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73956.mp4
-Guerra Contra o Terror	dub=18:1077969,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3961.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73946.mp4
-Guerra Entre Gangues	dub=18:13054
-Guerra Entre Herdeiros	dub=18:910858,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15474.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73951.mp4
-Guerra Fria (2018)	dub=18:440298,18:416249	leg=18:440298.mp4?lang=leg
-Guerra Interior	dub=18:302626	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=302626&versao=leg
-Guerra Mundial Z	dub=18:72190,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49029.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301107.mp4
-Guerra Oculta (2022)	dub=18:848123,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3972.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301108.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73966.mp4
-Guerra Primitiva (2025)	dub=18:1257009,https://embedplayer2.xyz/cdn/hls/8d21cb07d22eb4fc2ecada6e21842f6f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315662.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315719.mp4	leg=18:1257009.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315684.mp4
-Guerra Sem Fim A Espada é a Lei	dub=18:763484,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3980.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=763484&versao=leg
-Guerra Sem Regras	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56115.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36948.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73977.mp4
-Guerra Sob a Terra (2021)	dub=18:810413,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26545.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73982.mp4
-Guerra ao Cartel	dub=18:982932,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3953.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73939.mp4
-Guerra ao Terror (2008)	dub=18:12162,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26526.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12162&versao=leg
-Guerra ao Tráfico	dub=18:1169368,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3957.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73941.mp4
-Guerra contra Aliens (2019)	dub=18:593035,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3969.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=593035&versao=leg
-Guerra contra Todos	dub=18:333663,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250793.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250474.mp4
-Guerra das Colas	dub=18:624417,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26532.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=624417&versao=leg
-Guerra de Algodão	dub=18:471287,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26541.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471287&versao=leg
-Guerra de Canudos	dub=18:50370	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50370&versao=leg
+Guerra Civil (2024)	dub=18:929590,20:347670,20:264348,20:264346,20:264143,21:347670,21:264348,21:264346,21:264143,https://embedplayer2.xyz/cdn/hls/f9a466497ccc8038746ad0284978c13c/master.txt,22:56110,22:36928	leg=22:73956
+Guerra Civil 4K (2024)	dub=20:264347,21:264347
+Guerra contra Aliens (2019)	dub=18:593035,20:22026,21:22026,22:3969	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=593035&versao=leg
+Guerra Contra o Terror	dub=18:1077969,20:297427,20:297426,21:297427,21:297426,22:3961	leg=22:73946
+Guerra contra Todos	dub=18:333663,20:371887,20:371886,21:371887,21:371886,22:250793	leg=22:250474
+Guerra das Colas	dub=18:624417,20:82556,21:82556,22:26532	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=624417&versao=leg
+Guerra de Algodão	dub=18:471287,20:398523,20:92611,21:398523,21:92611,22:26541	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=471287&versao=leg
+Guerra de Canudos	dub=18:50370,20:404778,21:404778	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50370&versao=leg
 Guerra de Cocaína - A Luta Pelo Fim	dub=18:731894	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=731894&versao=leg
-Guerra de Likes (2021)	dub=18:709629,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15456.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=709629&versao=leg
-Guerra dos Monstros (2015)	dub=18:218784,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15460.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=218784&versao=leg
-Guerra dos Mundos (2005)	dub=18:74,18:8974,https://embedplayer2.xyz/cdn/hls/5f4abfe77846b84c541a503e5c3f98ea/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33940.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=74&versao=leg
+Guerra de Likes (2021)	dub=18:709629,20:100349,21:100349,22:15456	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=709629&versao=leg
+Guerra dos Monstros (2015)	dub=18:218784,20:24309,21:24309,24:4424709,22:15460	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=218784&versao=leg
+Guerra dos Mundos (2005)	dub=18:74,18:8974,20:100018,21:100018,https://embedplayer2.xyz/cdn/hls/5f4abfe77846b84c541a503e5c3f98ea/master.txt,22:33940,22:35417	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=74&versao=leg
 Guerra dos Sexos	dub=18:338227	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=338227&versao=leg
-Guerra e Revolta	dub=18:1075676,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3965.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73961.mp4
-Guerra nas Estrelas	dub=https://embedplayer2.xyz/cdn/hls/626efe1003123018c7714571e468ca52/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35906.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11&versao=leg
-Guerra nas Estrelas O Império Contra-Ataca	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35910.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1891&versao=leg
-Guerra nas Estrelas O Retorno de Jedi	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35915.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1892&versao=leg
+Guerra é Guerra! (2012)	dub=18:59962,20:20998,21:20998,22:26536	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=59962&versao=leg
+Guerra e Revolta	dub=18:1075676,20:289608,20:289607,21:289608,21:289607,22:3965	leg=22:73961
+Guerra Entre Gangues	dub=18:13054
+Guerra Entre Herdeiros	dub=18:910858,20:226065,20:226059,21:226065,21:226059,22:15474	leg=22:73951
+Guerra Fria (2018)	dub=18:440298,18:416249	leg=18:440298.mp4?lang=leg
+Guerra Interior	dub=18:302626,22:91709	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=302626&versao=leg
+Guerra Mundial Z	dub=18:72190,20:382988,20:382987,20:21742,21:382988,21:382987,21:21742,22:49029	leg=22:301107
+Guerra nas Estrelas	dub=20:328183,21:328183,https://embedplayer2.xyz/cdn/hls/626efe1003123018c7714571e468ca52/master.txt,22:35906	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11&versao=leg
+Guerra nas Estrelas O Império Contra-Ataca	dub=20:328184,21:328184,22:35910	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1891&versao=leg
+Guerra nas Estrelas O Retorno de Jedi	dub=20:328185,21:328185,22:35915	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1892&versao=leg
 Guerra nas Ruas	dub=18:273817,18:475964	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=475964&versao=leg
 Guerra no Pacífico	dub=18:921912	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=921912&versao=leg
-Guerra é Guerra! (2012)	dub=18:59962,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26536.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=59962&versao=leg
+Guerra Oculta (2022)	dub=18:848123,20:355682,20:187873,20:187872,21:355682,21:187873,21:187872,22:3972	leg=22:301108,22:73966
+Guerra Primitiva (2025)	dub=18:1257009,20:396146,20:396145,21:396146,21:396145,https://embedplayer2.xyz/cdn/hls/8d21cb07d22eb4fc2ecada6e21842f6f/master.txt,22:315662,22:315719	leg=18:1257009.mp4?lang=leg,22:315684
+Guerra Sem Fim A Espada é a Lei	dub=18:763484,20:89506,21:89506,22:3980	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=763484&versao=leg
+Guerra Sem Regras	dub=20:276028,20:276026,21:276028,21:276026,22:56115,22:36948	leg=22:73977
+Guerra Sem Regras 4K (2024)	dub=20:276027,21:276027
+Guerra Sob a Terra (2021)	dub=18:810413,20:142434,20:142429,21:142434,21:142429,22:26545	leg=22:73982
 Guerras de Drones	dub=18:429524	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=429524&versao=leg
-Guerras de Verão	dub=18:28874,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253289.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253583.mp4
-Guerreira De Sangue	dub=18:289269,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3976.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=289269&versao=leg
-Guerreiras do Ar (2024)	dub=18:598997,https://embedplayer2.xyz/cdn/hls/af9a784c43c5b459f85175b0882afcfb/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/547.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73971.mp4
-Guerreiras do K Pop (2025)	dub=18:803796,https://embedplayer2.xyz/cdn/hls/ba2b729987061c2d2eb907fe0af84b81/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9583.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73985.mp4
-Guerreiro	dub=18:59440,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26550.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=59440&versao=leg
-Guerreiro Americano	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253763.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253823.mp4
-Guerreiro Virtual (2022)	dub=18:875279,https://embedplayer2.xyz/cdn/hls/8c56a2533f3b6534578b08a893377d7d/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3988.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73988.mp4
-Guerreiro da Escuridão	dub=18:425298,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3984.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=425298&versao=leg
+Guerras de Verão	dub=18:28874,20:374295,20:374294,21:374295,21:374294,22:253289	leg=22:253583
+Guerreira De Sangue	dub=18:289269,20:20037,21:20037,22:3976	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=289269&versao=leg
+Guerreiras do Ar (2024)	dub=18:598997,20:355550,20:355549,21:355550,21:355549,https://embedplayer2.xyz/cdn/hls/af9a784c43c5b459f85175b0882afcfb/master.txt,22:547	leg=22:73971
+Guerreiras do K Pop (2025)	dub=18:803796,20:341310,20:341309,20:329431,20:329430,21:341310,21:341309,21:329431,21:329430,https://embedplayer2.xyz/cdn/hls/ba2b729987061c2d2eb907fe0af84b81/master.txt,22:9583	leg=22:73985
+Guerreiro	dub=18:59440,20:171555,21:171555,22:26550	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=59440&versao=leg
+Guerreiro Americano	dub=20:376781,20:376780,21:376781,21:376780,22:253763	leg=22:253823
+Guerreiro da Escuridão	dub=18:425298,20:399661,20:399660,20:20038,21:399661,21:399660,21:20038,22:3984	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=425298&versao=leg
 Guerreiro do Fogo	dub=18:14818	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14818&versao=leg
-Guerreiros Mágicos A Lenda das Oito Luas	dub=18:1134424	leg=18:1134424.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74015.mp4
+Guerreiro Virtual (2022)	dub=18:875279,20:215903,20:215902,21:215903,21:215902,https://embedplayer2.xyz/cdn/hls/8c56a2533f3b6534578b08a893377d7d/master.txt,22:3988	leg=22:73988
 Guerreiros da Morte	dub=18:25646	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25646&versao=leg
 Guerreiros da Virtude	dub=18:49478	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49478&versao=leg
+Guerreiros de Fogo	dub=23:1857606
 Guerreiros do Amanhã (2010)	dub=18:43930,https://embedplayer2.xyz/cdn/hls/211dd88610f0238c09d0f21f099608b6/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=43930&versao=leg
-Guerreiros do Basquete	dub=18:858414,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26559.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73994.mp4
-Guerreiros do Futuro (2018)	dub=18:411135,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33945.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=411135&versao=leg
+Guerreiros do Basquete	dub=18:858414,20:288362,20:288361,21:288362,21:288361,22:26559	leg=22:73994
+Guerreiros do Futuro (2018)	dub=18:411135,20:22577,21:22577,22:33945	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=411135&versao=leg
 Guerreiros do Inferno	dub=18:12576
-Guerrilha Sem Face	dub=18:20689,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21428.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74004.mp4
-Gueules noires	dub=https://embedplayer2.xyz/cdn/hls/13ad5fb60c9e05db7738c9831397984a/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73999.mp4
+Guerreiros em Campo (2022)	dub=https://embedplayer2.xyz/cdn/hls/630888ed051b3e7512daa6871e7fb179/master.txt
+Guerreiros Mágicos A Lenda das Oito Luas	dub=18:1134424,20:282083,21:282083	leg=18:1134424.mp4?lang=leg,22:74015
+Guerrilha Sem Face	dub=18:20689,20:330019,20:330018,21:330019,21:330018,22:21428	leg=22:74004
+Gueules noires	dub=20:266662,21:266662,https://embedplayer2.xyz/cdn/hls/13ad5fb60c9e05db7738c9831397984a/master.txt	leg=22:73999
 Gugu, o Bom de Cama (1979)	dub=18:320618	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=320618&versao=leg
-Guia Romântico para Lugares Perdidos	dub=18:727024,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26554.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=727024&versao=leg
-Guia de Viagem para o Amor (2023)	dub=18:813726,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311019.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42047.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74018.mp4
-Guiado pelo Luar	dub=18:1075969,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26564.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74009.mp4
-Guigo Offline	dub=18:488913,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38304.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=488913&versao=leg
+Guia de Viagem para o Amor (2023)	dub=18:813726,20:192606,20:192605,21:192606,21:192605,22:311019,22:42047	leg=22:74018
+Guia de Viagem para o Amor 4K (2023)	dub=20:390342,21:390342
+Guia Romântico para Lugares Perdidos	dub=18:727024,20:161527,20:161521,21:161527,21:161521,22:26554	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=727024&versao=leg
+Guiado pelo Luar	dub=18:1075969,20:215885,20:215880,21:215885,21:215880,22:26564	leg=22:74009
+GUIANDO MINHA FAMILIA ENTRE PRAGAS E CAOS	leg=22:302645
+Guigo Offline	dub=18:488913,20:353003,21:353003,22:38304	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=488913&versao=leg
 Guilty Pleasure	dub=18:1367099	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1367099&versao=leg
-Gulabo Sitabo	dub=18:611356	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=611356&versao=leg
-Gump 2 - Aventura em Dobro	dub=18:1155690,https://embedplayer2.xyz/cdn/hls/c229b6a1eaa55e33b0b15f4fadef6fb9/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249173.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249222.mp4
-Gump: Uma Lição de Vida (2021)	dub=18:725133,https://embedplayer2.xyz/cdn/hls/2fa96e2e30841be74715d8e3e003fa71/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26568.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74021.mp4
-Gun City	dub=18:529210	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=529210&versao=leg
-Gundala	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74027.mp4
-Gundala: A Ascensão de um Herói (2019)	dub=18:516700	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=516700&versao=leg
-Guns Akimbo	dub=https://embedplayer2.xyz/cdn/hls/fddcd5526398fbb4abb58e5181ea16a0/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74026.mp4
-Gunslingers	dub=18:1286535,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/563.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74038.mp4
-Guru Guru Gokil	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74033.mp4
-Guru do Amor	dub=18:12177,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15465.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12177&versao=leg
-Guy (2018)	dub=18:518668,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15469.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=518668&versao=leg
+Gulabo Sitabo	dub=18:611356,23:1811203	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=611356&versao=leg
+Gump 2 - Aventura em Dobro	dub=18:1155690,20:370145,20:370144,21:370145,21:370144,https://embedplayer2.xyz/cdn/hls/c229b6a1eaa55e33b0b15f4fadef6fb9/master.txt,22:249173	leg=22:249222
+Gump: Uma Lição de Vida (2021)	dub=18:725133,20:254851,20:254850,21:254851,21:254850,https://embedplayer2.xyz/cdn/hls/2fa96e2e30841be74715d8e3e003fa71/master.txt,22:26568	leg=22:74021
+Gun City	dub=18:529210,23:1878347	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=529210&versao=leg
+Gunda (2021)	dub=20:340461,21:340461,23:1866246
+Gundala	dub=20:63101,21:63101	leg=23:1827616,22:74027
+Gundala: A Ascensão de um Herói (2019)	dub=18:516700,23:1827616	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=516700&versao=leg
+Guns Akimbo	dub=20:41199,21:41199,https://embedplayer2.xyz/cdn/hls/fddcd5526398fbb4abb58e5181ea16a0/master.txt	leg=22:74026
+Gunslingers	dub=18:1286535,20:352371,20:352370,21:352371,21:352370,22:563	leg=22:74038
+Guru do Amor	dub=18:12177,20:189985,21:189985,22:15465	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12177&versao=leg
+Guru Guru Gokil	dub=20:68448,21:68448	leg=22:74033
+Guy (2018)	dub=18:518668,20:34185,21:34185,22:15469	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=518668&versao=leg
 Guy Manley: A Real Movie (2024)	dub=18:1181214,https://embedplayer2.xyz/cdn/hls/bce80a75444a2d0caf667c78a8b245db/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1181214&versao=leg
-Gwen (2018)	dub=18:543768	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=543768&versao=leg
-Gwen Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74048.mp4
-Gêmea Assassina	dub=18:705054,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3992.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74043.mp4
-Gêmeo Maligno	dub=18:477462,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49034.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74054.mp4
-Gêmeos: Mórbida Semelhança	dub=18:9540
-Gênesis (1994)	dub=18:463325,18:2703,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40818.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2703&versao=leg
-Gênio Desafiando a Gravidade e o Amor	dub=18:73527	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73527&versao=leg
-Gênio Indomável	dub=18:489,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26573.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74059.mp4
-Gênios da Trapaça	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253824.mp4
-Gênios do Crime (2016)	dub=18:213681,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311933.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=213681&versao=leg
-Gölgeler ve Suretler	dub=18:128015,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26578.mp4	leg=18:128015.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74064.mp4
+Gwen (2018)	dub=18:543768,23:2070853	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=543768&versao=leg
+Gwen Legendado	leg=20:30610,21:30610,22:74048
+O Garoto-Formiga 2: A Vingança da Fúria Vermelha (2014)	dub=23:2381224
+O Genro 4K (2026)	dub=20:391644,21:391644
+O Golpe Final	dub=22:301351
+O Grande Hotel Budapeste	dub=23:1811320
+O Grande Ivan 4K	dub=20:85135,21:85135
+O Grande Mestre 4: A Batalha Final 4K	dub=20:91270,21:91270
+O Grinch 4K	dub=20:21495,21:21495
+O Guardião da Lua (2015)	dub=23:1823454
+Os Guardiões dos 5 Reinos (2023)	dub=20:406549,20:406548,21:406549,21:406548

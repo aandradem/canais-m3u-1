@@ -1,557 +1,657 @@
-H2 Halloween 2	dub=18:24150,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49035.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254264.mp4
-HACKEANDO O CORACAO DO CEO	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301978.mp4
-HAIKYU!! The Dumpster Battle	dub=18:1012201,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9587.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74105.mp4
-HALLOWEEN MIDNIGHT CIRCUS	dub=18:896430	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=896430&versao=leg
-HELL HOUSE LLC: A HERANÇA	dub=18:1202306
-HERDEIRA APAIXONADA	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302468.mp4
-HERDEIRA DURONA SALVA A FAMILIA	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301673.mp4
-HERDEIRA GRAVIDA MIMADA POR 5 TIOS BILIONARIOS	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301669.mp4
-HERDEIRA ROUBADA, AMOR INABALAVEL	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302093.mp4
-HERDEIRA TROCADA PELA MELHOR AMIGA	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301525.mp4
-HERDEIRA TROCADA, VINGANCA EM JOGO	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301979.mp4
-HERDEIRO SALVO	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302680.mp4
-HIT O Terceiro Caso	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74498.mp4
-HIV A Pandemia Negligenciada	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74506.mp4
-HIV: The Neglected Pandemic	dub=18:836779	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=836779&versao=leg
-HUZ Desenhando a Vida	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/312555.mp4
-Ha Algo no Celeiro (2023)	dub=18:956920,https://embedplayer2.xyz/cdn/hls/725d3d1128375563879785d8296fcd15/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15605.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74814.mp4
+A Herança 4K (2025)	dub=20:319041,21:319041
+A Hipótese do Amor 4K (2026)	dub=20:398796,21:398796
+A História de Um Gorila com David Attenborough 4K (2026)	dub=20:375104,21:375104
+A Hora do Mal 4K (2025)	dub=20:365065,21:365065
+A Hora do Orvalho (2024)	dub=20:400456,21:400456
+A Hora do Vampiro 4K (2024)	dub=20:288561,21:288561
+A Hora dos Valentes 4K (2025)	dub=20:359662,21:359662
+H2 Halloween 2	dub=18:24150,20:377229,20:377228,20:21743,21:377229,21:377228,21:21743,22:49035	leg=22:254264
+Ha Algo no Celeiro (2023)	dub=18:956920,20:230878,20:230874,21:230878,21:230874,https://embedplayer2.xyz/cdn/hls/725d3d1128375563879785d8296fcd15/master.txt,22:15605	leg=22:74814
 Habit	dub=18:682376	leg=18:682376.mp4?lang=leg
 Habitantes - Eles Estão Aqui	dub=18:421987
-Hachiko: Para Sempre (2023)	dub=18:1107387,https://embedplayer2.xyz/cdn/hls/cd0687176de1e50ddab9e1a89d44bf7f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26582.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74069.mp4
+Hachiko: Para Sempre (2023)	dub=18:1107387,20:300647,20:300646,21:300647,21:300646,https://embedplayer2.xyz/cdn/hls/cd0687176de1e50ddab9e1a89d44bf7f/master.txt,22:26582	leg=22:74069
 Hackeando o Amor	dub=18:529573
-Hacker	dub=18:449811,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44635.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=201088&versao=leg
-Hacker - Privacidade Violada	dub=18:662231,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44649.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74080.mp4
-Hacker Todo Crime Tem Um Inicio (2016)	dub=18:413052,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256190.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256212.mp4
-Hackers - Piratas de Computador	dub=18:10428,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3996.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74074.mp4
-Hackers no Controle	dub=18:944864,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4000.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74085.mp4
-Hadestown: O Musical	leg=18:1439808.mp4?lang=leg
-Haikyuu!! Movie Owari to Hajimari	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74100.mp4
-Haikyuu!! Movie: Owari to Hajimari	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74100.mp4
-Hail Satan	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74111.mp4
-Hair	dub=18:10654	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10654&versao=leg
+HACKEANDO O CORACAO DO CEO	leg=22:301978
+Hacker	dub=18:449811,20:102480,21:102480,22:44635	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=201088&versao=leg
+Hacker - Privacidade Violada	dub=18:662231,20:299197,20:299196,21:299197,21:299196,22:44649	leg=22:74080
+Hacker Todo Crime Tem Um Inicio (2016)	dub=18:413052,20:379106,20:379105,21:379106,21:379105,22:256190	leg=22:256212
+Hackers no Controle	dub=18:944864,20:178856,20:178791,21:178856,21:178791,22:4000	leg=22:74085
+Hackers - Piratas de Computador	dub=18:10428,20:355728,20:355727,20:21618,21:355728,21:355727,21:21618,22:3996	leg=22:74074
+Hadestown: O Musical	dub=20:405136,21:405136	leg=18:1439808.mp4?lang=leg
+HAIKYU!! The Dumpster Battle	dub=18:1012201,20:292418,20:292417,21:292418,21:292417,22:9587	leg=22:74105
+Haikyuu!! Movie Owari to Hajimari	dub=20:281483,21:281483	leg=22:74100
+Haikyuu!! Movie: Owari to Hajimari	leg=22:74100
+Hail Satan	dub=20:114406,21:114406	leg=22:74111
+Hair	dub=18:10654,23:1887530	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10654&versao=leg
 Hairspray Brasil	dub=18:1352635	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1352635&versao=leg
-Hairspray Em Busca da Fama (2007)	dub=18:2976,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300918.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15478.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2976&versao=leg
+Hairspray Em Busca da Fama (2007)	dub=18:2976,20:376317,20:104412,21:376317,21:104412,22:300918,22:15478	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2976&versao=leg
 Hairspray Live!	dub=18:409447	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=409447&versao=leg
-Hala (2019)	dub=18:535308,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300778.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56120.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56125.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26587.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=535308&versao=leg
-Hallelujah: Leonard Cohen, Uma Jornada, Uma canção	dub=18:854513	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=854513&versao=leg
-Hallow Road	dub=https://embedplayer2.xyz/cdn/hls/c28d75064397ac4d7dd7031c8857a819/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74090.mp4
-Hallow Road Caminho Sem Volta (2025)	dub=18:1205656,https://embedplayer2.xyz/cdn/hls/c28d75064397ac4d7dd7031c8857a819/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98402.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74095.mp4
-Hallowarrior	leg=18:1393929.mp4?lang=leg
-Halloween '87	dub=18:657929	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=657929&versao=leg
-Halloween (2018)	dub=18:424139,https://embedplayer2.xyz/cdn/hls/757a97139078877f5799aa92d2cbd55b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56126.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=948&versao=leg
-Halloween - A Noite do Terror	dub=18:948,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49039.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=948&versao=leg
-Halloween - O Espantalho Assassino	dub=18:1503900,https://embedplayer2.xyz/cdn/hls/0cb79f3d16db83f10f0331cf2fbec33b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253692.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254754.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253683.mp4
-Halloween 1	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49043.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=573472&versao=leg
-Halloween 2	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49049.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=442062&versao=leg
-Halloween 3	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49045.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1036066&versao=leg
+Hala (2019)	dub=18:535308,20:31596,21:31596,22:300778,22:56120,22:56125,22:26587	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=535308&versao=leg
+Hala 4K (2019)	dub=20:367698,20:40617,20:40593,21:367698,21:40617,21:40593
+Hallelujah: Leonard Cohen, Uma Jornada, Uma canção	dub=18:854513,20:252170,20:252169,21:252170,21:252169	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=854513&versao=leg
+Hallow Road	dub=20:340243,21:340243,https://embedplayer2.xyz/cdn/hls/c28d75064397ac4d7dd7031c8857a819/master.txt	leg=22:74090
+Hallow Road Caminho Sem Volta (2025)	dub=18:1205656,20:367411,20:367410,20:350964,21:367411,21:367410,21:350964,https://embedplayer2.xyz/cdn/hls/c28d75064397ac4d7dd7031c8857a819/master.txt,22:98402	leg=22:74095
+Hallowarrior	dub=20:405135,21:405135	leg=18:1393929.mp4?lang=leg
+Halloween 1	dub=20:21744,21:21744,22:49043	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=573472&versao=leg
+Halloween 2	dub=20:21745,21:21745,22:49049,22:15401	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=442062&versao=leg
+Halloween (2018)	dub=18:424139,https://embedplayer2.xyz/cdn/hls/757a97139078877f5799aa92d2cbd55b/master.txt,22:56126	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=948&versao=leg
+Halloween 3	dub=20:21746,21:21746,22:49045	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1036066&versao=leg
 Halloween 3 A Noite das Bruxas (1982)	dub=18:10676	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10676&versao=leg
-Halloween 4	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49053.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11357&versao=leg
+Halloween 4	dub=20:21747,21:21747,22:49053	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11357&versao=leg
 Halloween 4 O Retorno de Michael Myers (1988)	dub=18:11357	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11357&versao=leg
-Halloween 5	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49059.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11361&versao=leg
+Halloween 4K	dub=20:21483,21:21483
+Halloween 5	dub=20:21748,21:21748,22:49059	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11361&versao=leg
 Halloween 5 A Vinganca de Michael Myers (1989)	dub=18:11361	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11361&versao=leg
-Halloween 6	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49062.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10987&versao=leg
+Halloween 6	dub=20:21749,21:21749,22:49062	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10987&versao=leg
 Halloween 6: A Última Vingança (1995)	dub=18:10987	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10987&versao=leg
-Halloween 7	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49055.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1744005&versao=leg
-Halloween 8	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49065.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=83020&versao=leg
-Halloween Ends	dub=18:616820,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56130.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49070.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74116.mp4
-Halloween H20: Vinte Anos Depois (1998)	dub=18:11675,https://embedplayer2.xyz/cdn/hls/fc6989422ac609ff3dbe0080c838c75f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11675&versao=leg
-Halloween Heroes	dub=18:850885	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850885&versao=leg
-Halloween II: O Pesadelo Continua (1981)	dub=18:11281,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49077.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11281&versao=leg
-Halloween Kills O Terror Continua	dub=18:610253,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56140.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49071.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74122.mp4
-Halloween Macabro	dub=18:35946	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=262169&versao=leg
-Halloween O Inicio	dub=18:2082,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49084.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254265.mp4
-Halloween Ressurreição	dub=18:11442,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49079.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11442&versao=leg
-Halloween na Casa da Tia Ethel (2019)	dub=18:558294	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=558294&versao=leg
+Halloween 7	dub=20:21750,21:21750,22:49055	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1744005&versao=leg
+Halloween 8	dub=20:21751,21:21751,22:49065	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=83020&versao=leg
+Halloween '87	dub=18:657929	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=657929&versao=leg
 Halloween: A Lenda de Jack	dub=18:550412	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=550412&versao=leg
 Halloween: A Maldição Está de Volta!	dub=18:27498	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27498&versao=leg
-Halloweentown 2 A Vingança de Kalabar	dub=18:34205,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253410.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253427.mp4
+Halloween - A Noite do Terror	dub=18:948,20:133073,20:21438,21:133073,21:21438,22:49039	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=948&versao=leg
+Halloween Ends	dub=18:616820,20:180596,20:177222,21:180596,21:177222,22:56130,22:49070	leg=22:74116
+Halloween Ends 4K (2022)	dub=20:180594,21:180594
+Halloween H20: Vinte Anos Depois (1998)	dub=18:11675,https://embedplayer2.xyz/cdn/hls/fc6989422ac609ff3dbe0080c838c75f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11675&versao=leg
+Halloween Heroes	dub=18:850885	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850885&versao=leg
+Halloween II: O Pesadelo Continua (1981)	dub=18:11281,20:285811,21:285811,22:49077	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11281&versao=leg
+Halloween Kills O Terror Continua	dub=18:610253,20:387054,20:387053,20:146812,20:140799,21:387054,21:387053,21:146812,21:140799,22:56140,22:49071	leg=22:74122
+Halloween Kills: O Terror Continua 4K (2021)	dub=20:147462,21:147462
+Halloween Macabro	dub=18:35946,22:11882	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=262169&versao=leg
+HALLOWEEN MIDNIGHT CIRCUS	dub=18:896430	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=896430&versao=leg
+Halloween na Casa da Tia Ethel (2019)	dub=18:558294	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=558294&versao=leg
+Halloween - O Espantalho Assassino	dub=18:1503900,20:375703,20:375702,21:375703,21:375702,https://embedplayer2.xyz/cdn/hls/0cb79f3d16db83f10f0331cf2fbec33b/master.txt,22:253692,22:254754	leg=22:253683
+Halloween O Inicio	dub=18:2082,20:377231,20:377230,20:21752,21:377231,21:377230,21:21752,22:49084	leg=22:254265
+Halloween Ressurreição	dub=18:11442,20:286473,21:286473,22:49079	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11442&versao=leg
+Halloweentown 2 A Vingança de Kalabar	dub=18:34205,20:376319,20:376318,21:376319,21:376318,22:253410	leg=22:253427
 Halloweentown: O Portal	dub=18:34560	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=34560&versao=leg
 Halo: Nightfall	dub=18:487186	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=487186&versao=leg
-Hamburger Hill	dub=18:10652,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4006.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256213.mp4
-Hamilton	dub=18:556574,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308808.mp4	leg=18:556574.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74117.mp4
-Hamlet	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308104.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308161.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308124.mp4
-Hamlet (1990)	dub=18:843342,18:10264	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10264&versao=leg
-Hammarskjöld: Luta pela Paz	dub=18:1084145	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1084145&versao=leg
-Hamnet A Vida Antes de Hamlet (2025)	dub=18:858024,https://embedplayer2.xyz/cdn/hls/a7274706c51f173b3931c0d2f5bb2a34/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97668.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250906.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97701.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/100003.mp4
-Hampstead Nunca é Tarde para Amar	dub=18:441728,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42042.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=441728&versao=leg
-Han Solo: Uma História Star Wars (2018)	dub=18:348350,https://embedplayer2.xyz/cdn/hls/e7dceb7b49bacb82102159ba9246cf62/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56135.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33954.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=348350&versao=leg
-Hanami	dub=18:1315405	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253300.mp4
-Hancock (2008)	dub=18:8960,https://embedplayer2.xyz/cdn/hls/9d081d3deb9bc0aff94c6a9a986f0ee1/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4004.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74132.mp4
-Handling The Undead (2024)	dub=18:1020896,https://embedplayer2.xyz/cdn/hls/7e10f99e82202c96b5c569f0f6317cbd/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74128.mp4
-Handsome Um Filme de Mistério Netflix	dub=18:402582,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255368.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255387.mp4
+Hamburger Hill	dub=18:10652,20:379108,20:379107,20:94725,21:379108,21:379107,21:94725,22:4006	leg=22:256213
+Hamilton	dub=18:556574,20:387055,20:62558,21:387055,21:62558,22:308808	leg=18:556574.mp4?lang=leg,22:74117
+Hamlet	dub=20:385849,20:385848,21:385849,21:385848,22:308104,22:308161	leg=22:308124
+Hamlet (1990)	dub=18:843342,18:10264,20:401503,21:401503	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10264&versao=leg
+Hammarskjöld: Luta pela Paz	dub=18:1084145,20:399941,20:399940,21:399941,21:399940,24:6250869	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1084145&versao=leg
+Hammer: Heroes, Legends and Monsters (2024)	dub=20:383887,21:383887
+Hamnet A Vida Antes de Hamlet (2025)	dub=18:858024,20:367000,20:366999,20:365650,21:367000,21:366999,21:365650,https://embedplayer2.xyz/cdn/hls/a7274706c51f173b3931c0d2f5bb2a34/master.txt,22:97668,22:250906,22:97701	leg=22:100003
+Hamnet: A Vida Antes de Hamlet 4K (2025)	dub=20:366998,21:366998
+Hampstead Nunca é Tarde para Amar	dub=18:441728,20:94726,21:94726,22:42042	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=441728&versao=leg
+Han Solo: Uma História Star Wars (2018)	dub=18:348350,20:21301,21:21301,https://embedplayer2.xyz/cdn/hls/e7dceb7b49bacb82102159ba9246cf62/master.txt,22:56135,22:33954	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=348350&versao=leg
+Han Solo - Uma Historia Star Wars 4K	dub=20:21484,21:21484
+Hanami	dub=18:1315405,20:373789,21:373789	leg=22:253300
+Hancock (2008)	dub=18:8960,20:314676,20:314675,20:45095,21:314676,21:314675,21:45095,https://embedplayer2.xyz/cdn/hls/9d081d3deb9bc0aff94c6a9a986f0ee1/master.txt,22:4004	leg=22:74132
+Handling The Undead (2024)	dub=18:1020896,20:266651,21:266651,https://embedplayer2.xyz/cdn/hls/7e10f99e82202c96b5c569f0f6317cbd/master.txt	leg=22:74128
+Handsome Um Filme de Mistério Netflix	dub=18:402582,20:378049,20:378048,21:378049,21:378048,22:255368	leg=22:255387
+Hanging by a Wire (2026)	dub=20:401656,20:401186,21:401656,21:401186
 Hanky Panky, Uma Dupla em Apuros (1982)	dub=18:25001	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25001&versao=leg
-Hanna	dub=18:50456,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4008.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50456&versao=leg
+Hanna	dub=18:50456,20:317050,20:133779,21:317050,21:133779,22:4008	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50456&versao=leg
 Hannah	leg=18:468287.mp4?lang=leg
+Hannah e Suas Irmãs	dub=18:5143,20:363877,20:363876,21:363877,21:363876,22:53683	leg=22:74153
+Hannah Montana Especial de 20 Aniversario (2026)	dub=18:1637319,20:371103,21:371103,https://embedplayer2.xyz/cdn/hls/97172f0cbc1c792061537efa7d4d88d1/master.txt	leg=22:249880
 Hannah Montana & Miley Cyrus: Show - O Melhor dos Dois Mundos	dub=18:253353	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=253353&versao=leg
-Hannah Montana Especial de 20 Aniversario (2026)	dub=18:1637319,https://embedplayer2.xyz/cdn/hls/97172f0cbc1c792061537efa7d4d88d1/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249880.mp4
-Hannah Montana O Filme	dub=18:18126,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15481.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18126&versao=leg
+Hannah Montana O Filme	dub=18:18126,20:130211,21:130211,22:15481	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18126&versao=leg
 Hannah Waddingham - Em Casa Para o Natal	dub=18:1192548	leg=18:1192548.mp4?lang=leg
-Hannah e Suas Irmãs	dub=18:5143,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53683.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74153.mp4
-Hannibal	dub=18:9740,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26591.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9740&versao=leg
+Hannibal	dub=18:9740,20:104413,21:104413,22:26591	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9740&versao=leg
+Hannibal a Origem do Mal (2007)	dub=18:1248,20:108311,21:108311,22:26605	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1248&versao=leg
 Hannibal Hopkins et Sir Anthony	dub=18:846652	leg=18:846652.mp4?lang=leg
-Hannibal a Origem do Mal (2007)	dub=18:1248,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26605.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1248&versao=leg
-Hans Zimmer: Ao Vivo em Praga (2017)	dub=18:435011	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=435011&versao=leg
-Happiest Season	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74137.mp4
-Happily	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74143.mp4
-Happy Feet 2: O Pinguim (2011)	dub=18:65759,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9609.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65759&versao=leg
-Happy Feet: O Pinguim (2006)	dub=18:9836,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9591.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9836&versao=leg
-Happy Hour - Verdades e Consequências	dub=18:555768,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15490.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555768&versao=leg
-Happy Patel Khatarnak Jasoos	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253301.mp4
+Hans Zimmer: Ao Vivo em Praga (2017)	dub=18:435011,20:31421,21:31421,23:1888787	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=435011&versao=leg
+Happiest Season	dub=20:89004,21:89004	leg=22:74137
+Happily	dub=20:99894,21:99894	leg=22:74143,22:12409
+Happy Feet 2: O Pinguim (2011)	dub=18:65759,20:110817,21:110817,22:9609	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=65759&versao=leg
+Happy Feet: O Pinguim (2006)	dub=18:9836,20:110816,21:110816,22:9591	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9836&versao=leg
+Happy Hour - Verdades e Consequências	dub=18:555768,20:26387,21:26387,22:15490	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=555768&versao=leg
+Happy Patel Khatarnak Jasoos	dub=20:374337,21:374337	leg=22:253301
 Haps: Crime Doesn&#039;t Pay	leg=18:1300258.mp4?lang=leg
-Haq	dub=18:58478	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74158.mp4
+Haps: Crime Doesn't Pay (2025)	dub=20:406108,21:406108
+Haq	dub=18:58478,20:359295,21:359295	leg=22:74158
 Harbinger Down - Terror no Gelo	dub=18:296130	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=296130&versao=leg
 Hard Home (2024)	dub=18:1281532,https://embedplayer2.xyz/cdn/hls/d5c23cfbfa1947ccaf2f916a4511d746/master.txt	leg=https://embedplayer2.xyz/cdn/hls/b1e3b4d9b52ad39740bec79b3f873292/master.txt
-Hard Kill	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74148.mp4
-Hardball O Jogo Da Vida	dub=18:20857,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26596.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26601.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20857&versao=leg
+Hard Kill	dub=20:69603,21:69603,https://embedplayer2.xyz/cdn/hls/ad7b7e002328c146d1d289c7c157d5fc/master.txt	leg=https://embedplayer2.xyz/cdn/hls/ad7b7e002328c146d1d289c7c157d5fc/master.txt,22:74148
+Hardball O Jogo Da Vida	dub=18:20857,20:134078,20:26869,21:134078,21:26869,22:26596,22:26601	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20857&versao=leg
 Hardballer	dub=18:748066	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=748066&versao=leg
-Hardcore Missao Extrema (2015)	dub=18:325348,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4012.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74168.mp4
-Hardcore No Submundo do Sexo	dub=18:42172,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99738.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99528.mp4
-Hardflip	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306344.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=112456&versao=leg
+Hardcore Missao Extrema (2015)	dub=18:325348,20:333437,20:333436,21:333437,21:333436,22:4012	leg=22:74168
+Hardcore No Submundo do Sexo	dub=18:42172,22:99738	leg=22:99528
+Hardflip	dub=20:383334,21:383334,22:306344	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=112456&versao=leg
 Harley Davidson e Marlboro Man - Caçada Sem Tréguas	dub=18:2453
-Harmonia Silenciosa	dub=18:641023,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26610.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74172.mp4
-Harold	dub=18:13578,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15488.mp4	leg=18:13578.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74162.mp4
-Harold e o Lápis Mágico (2024)	dub=18:826510,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56150.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15483.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74176.mp4
-Harpia Presenca Maligna (2025)	dub=18:1090983,https://embedplayer2.xyz/cdn/hls/36b84562adcc4a053f508eeb7c9a6f6e/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53634.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74179.mp4
-Harriet (2019)	dub=18:506528,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26615.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74184.mp4
-Harry Brown (2009)	dub=18:25941,https://embedplayer2.xyz/cdn/hls/64059088c02b063daa109d12f98407be/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44650.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25941&versao=leg
-Harry Potter Pedra Filosofal (2001)	dub=18:671	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=671&versao=leg
+Harmonia Silenciosa	dub=18:641023,20:223103,20:223100,21:223103,21:223100,22:26610	leg=22:74172
+Harold	dub=18:13578,20:316405,20:316404,21:316405,21:316404,22:15488	leg=18:13578.mp4?lang=leg,22:74162
+Harold e o Lápis Mágico (2024)	dub=18:826510,20:285148,20:285146,21:285148,21:285146,22:56150,22:15483	leg=22:74176
+Harold e o Lápis Mágico 4K (2024)	dub=20:285147,21:285147
+Harpia Presenca Maligna (2025)	dub=18:1090983,20:363619,20:363618,21:363619,21:363618,https://embedplayer2.xyz/cdn/hls/36b84562adcc4a053f508eeb7c9a6f6e/master.txt,22:53634	leg=22:74179
+Harriet (2019)	dub=18:506528,20:46162,20:33982,21:46162,21:33982,22:26615	leg=22:74184
+Harry &amp; Sally: Feitos um para o Outro (1989)	dub=23:1819670
+Harry Brown (2009)	dub=18:25941,20:104722,21:104722,https://embedplayer2.xyz/cdn/hls/64059088c02b063daa109d12f98407be/master.txt,22:44650	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25941&versao=leg
+Harry: O Príncipe Que Sobrou (2023)	dub=18:1112096,20:194861,21:194861,23:1866117	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1112096&versao=leg
+Harry Potter 2 A Câmara Secreta (2002)	dub=https://embedplayer2.xyz/cdn/hls/a9477756ed0363a0c6661ea99235b44f/master.txt
+Harry Potter 3 O Prisioneiro de Azkaban (2004)	dub=https://embedplayer2.xyz/cdn/hls/b9d01bf713fc1d4384d63c4647eabc88/master.txt
+Harry Potter 4 O Cálice de Fogo (2005)	dub=https://embedplayer2.xyz/cdn/hls/2249bf682dd046b7d44afcd8e1145f81/master.txt
+Harry Potter 5 A Ordem da Fênix (2007)	dub=https://embedplayer2.xyz/cdn/hls/680fdba3cad8fde5bad8304900467c51/master.txt
+Harry Potter 6 Enigma do Príncipe (2009)	dub=https://embedplayer2.xyz/cdn/hls/0ef49ca3037f377a5148a43e0315b08a/master.txt
+Harry Potter 7 Relíquias da Morte - Parte 1 (2010)	dub=https://embedplayer2.xyz/cdn/hls/69bd12f12a45f3d202ef84852a8ceebb/master.txt
+Harry Potter 8 Relíquias da Morte - Parte 2 (2011)	dub=https://embedplayer2.xyz/cdn/hls/cd2c24fb76872fc337cfee90589c00b4/master.txt
+Harry Potter e a Câmara Secreta (2002)	dub=18:672,20:252733,20:82524,21:252733,21:82524,https://embedplayer2.xyz/cdn/hls/a9477756ed0363a0c6661ea99235b44f/master.txt,22:33950	leg=22:74188
+Harry Potter E A Camera Secreta 4K	dub=20:23919,21:23919
+Harry Potter e a Ordem da Fênix	dub=18:675,20:82536,21:82536,https://embedplayer2.xyz/cdn/hls/680fdba3cad8fde5bad8304900467c51/master.txt,22:33959,22:53864	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=675&versao=leg
+Harry Potter E A Ordem Da Fenix 4K	dub=20:23922,21:23922
+Harry Potter e a Pedra Filosofal	dub=20:82520,21:82520,https://embedplayer2.xyz/cdn/hls/9ac541c55361ebe661899a2d51197bb8/master.txt,22:33969,22:53795	leg=22:74195
+Harry Potter E A Pedra Filosofal 4K	dub=20:23917,21:23917
+Harry Potter e as Relíquias da Morte - Parte 1	dub=18:12444,20:82544,21:82544,https://embedplayer2.xyz/cdn/hls/69bd12f12a45f3d202ef84852a8ceebb/master.txt,22:33964,22:53872	leg=18:12445.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12445&versao=leg
+Harry Potter e as Reliquias da Morte - Parte 1 4K	dub=20:23924,21:23924
+Harry Potter e as Relíquias da Morte - Parte 2	dub=18:12445,20:82548,21:82548,https://embedplayer2.xyz/cdn/hls/cd2c24fb76872fc337cfee90589c00b4/master.txt,22:33975,22:53909	leg=18:12445.mp4?lang=leg
+Harry Potter e as Reliquias da Morte - Parte 2 4K	dub=20:23925,21:23925
+Harry Potter e o Cálice de Fogo (2005)	dub=18:674,20:252735,21:252735,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F26%2F99644a15c905e2bea0236398dd480dd5%2Fmaster.txt%3Fs%3D1%26id%3D28483%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DD5WQKV9C&seg=direct,22:33972	leg=22:74190
+Harry Potter E O Calice De Fogo 4K	dub=20:23921,21:23921
+Harry Potter e o Enigma do Príncipe	dub=18:767,20:82540,21:82540,https://embedplayer2.xyz/cdn/hls/0ef49ca3037f377a5148a43e0315b08a/master.txt,22:33979,22:53858	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=767&versao=leg
+Harry Potter E O Enigma Do Principe 4K	dub=20:23923,21:23923
+Harry Potter e o Prisioneiro de Azkaban	dub=20:82528,21:82528,https://embedplayer2.xyz/cdn/hls/b9d01bf713fc1d4384d63c4647eabc88/master.txt,22:33988,22:53837	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=673&versao=leg
+Harry Potter E O Prisioneiro De Azkaban 4K	dub=20:23920,21:23920
+Harry Potter Pedra Filosofal (2001)	dub=18:671,https://embedplayer2.xyz/cdn/hls/9ac541c55361ebe661899a2d51197bb8/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=671&versao=leg
 Harry Potter Uma História da Magia (2017)	dub=18:482408	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=482408&versao=leg
-Harry Potter e a Câmara Secreta (2002)	dub=18:672,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33950.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74188.mp4
-Harry Potter e a Ordem da Fênix	dub=18:675,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33959.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=675&versao=leg
-Harry Potter e a Pedra Filosofal	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33969.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74195.mp4
-Harry Potter e as Relíquias da Morte - Parte 1	dub=18:12444,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33964.mp4	leg=18:12445.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12445&versao=leg
-Harry Potter e as Relíquias da Morte - Parte 2	dub=18:12445,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33975.mp4	leg=18:12445.mp4?lang=leg
-Harry Potter e o Cálice de Fogo (2005)	dub=18:674,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33972.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74190.mp4
-Harry Potter e o Enigma do Príncipe	dub=18:767,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33979.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=767&versao=leg
-Harry Potter e o Prisioneiro de Azkaban	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33988.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=673&versao=leg
 Harry Styles: Uma Noite em Manchester	dub=18:1644807	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1644807&versao=leg
-Harry: O Príncipe Que Sobrou (2023)	dub=18:1112096	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1112096&versao=leg
-Hasan Minhaj Off With His Head	dub=18:1352149	leg=18:1352149.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74206.mp4
-Hashtag Pedido de Casamento	dub=18:1122755	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1122755&versao=leg
-Hate to Love Nickelback	dub=18:1155815	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74200.mp4
+Haruki Murakami, de "Underground" à "1Q84", l’attentat de la secte Aum (2024)	dub=20:328096,21:328096
+Hasan Minhaj Off With His Head	dub=18:1352149,20:295702,21:295702	leg=18:1352149.mp4?lang=leg,22:74206
+Hashtag Pedido de Casamento	dub=18:1122755,20:399180,21:399180,23:2381079	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1122755&versao=leg
+Hate to Love Nickelback	dub=18:1155815,20:264115,21:264115	leg=22:74200
 Hatfields e McCoys: Sangue Ruim	dub=18:112888	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=112888&versao=leg
 Haunted by Her Name (2024)	dub=18:1008452	leg=https://embedplayer2.xyz/cdn/hls/bffaa33eb0d510252f5174b4dfada535/master.txt
 Hauntology (2024)	dub=18:1063829,https://embedplayer2.xyz/cdn/hls/b024761be6032b3d36788099eeeb109f/master.txt	leg=https://embedplayer2.xyz/cdn/hls/4b61ed010a53203d44184550c88de22f/master.txt
 Haut les mains !	dub=18:1193450	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1193450&versao=leg
 Havai em Chamas (2022)	dub=18:1089315	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1089315&versao=leg
-Havana Darkness	dub=18:434574	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74214.mp4
-Have You Ever Seen Fireflies	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74221.mp4
-Hawa	dub=18:961707,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26619.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74210.mp4
+Havaí: Terra Dos Vulcões	dub=20:31785,21:31785
+Havana Darkness	dub=18:434574,20:64382,21:64382	leg=22:74214
+Have You Ever Seen Fireflies	dub=20:101410,21:101410	leg=22:74221
+Have You Seen Andy? (2003)	dub=20:138871,21:138871
+Haw (2022)	dub=20:194184,21:194184
+Hawa	dub=18:961707,20:181414,20:181412,21:181414,21:181412,22:26619	leg=22:74210
 Hawking: Can You Hear Me?	dub=18:877093	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=877093&versao=leg
 Hawks	dub=18:115616	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=115616&versao=leg
-Hazard	dub=18:70193	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74226.mp4
-He Went That Way (2024)	dub=https://embedplayer2.xyz/cdn/hls/ef979e48bf6a8085e27354dcd1fc9db1/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44655.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74216.mp4
-He-Man and She-Ra: Especial de Natal	dub=18:50063	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50063&versao=leg
-He-Man e She-Ra: O Segredo da Espada Mágica	dub=18:19386	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19386&versao=leg
-Headhunters	dub=18:70670	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70670&versao=leg
+Häxan: A Feitiçaria Através dos Tempos	dub=18:57283	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=57283&versao=leg
+Hazard	dub=18:70193,20:353473,21:353473	leg=22:74226
+He-Man and She-Ra: Especial de Natal	dub=18:50063,24:5444995	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50063&versao=leg
+He-Man e She-Ra: O Segredo da Espada Mágica	dub=18:19386,23:1823359	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19386&versao=leg
+He Went That Way (2024)	dub=20:259006,20:259005,20:246193,21:259006,21:259005,21:246193,https://embedplayer2.xyz/cdn/hls/ef979e48bf6a8085e27354dcd1fc9db1/master.txt,22:44655	leg=22:74216
+Headhunters	dub=18:70670,20:405790,20:405789,21:405790,21:405789,23:1860847	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70670&versao=leg
 Headshot	dub=18:403605
-Heart Eyes (2025)	dub=18:1302916,https://embedplayer2.xyz/cdn/hls/9fdefd96f38844e94ea53a4912b2f40a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56145.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49096.mp4	leg=18:1302916.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74231.mp4
-Hearts on Fire	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307246.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307349.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307288.mp4
-Heartstopper Para Sempre (2026)	dub=18:1468683,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309195.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309185.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309193.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309180.mp4
+Heart Eyes (2025)	dub=18:1302916,20:324694,20:324693,21:324694,21:324693,https://embedplayer2.xyz/cdn/hls/9fdefd96f38844e94ea53a4912b2f40a/master.txt,22:56145,22:49096	leg=18:1302916.mp4?lang=leg,22:74231
+Heart Eyes 4K (2025)	dub=20:341311,21:341311
+Heartbreakers Beach Party (2024)	dub=20:403300,21:403300
+Hearts on Fire	dub=20:382948,20:382945,21:382948,21:382945,22:307246,22:307349	leg=22:307288
+Heartstopper Para Sempre (2026)	dub=18:1468683,20:387503,20:387502,21:387503,21:387502,22:309195,22:309185,22:309193	leg=22:309180
+Heartstopper Para Sempre 4K (2026)	dub=20:387557,21:387557
 Heartstopper: Um Final Feliz	dub=18:1730324
 Heathers: The Musical	leg=18:941605.mp4?lang=leg
-Heavy Metal do Horror O Rock do Dia das Bruxas	dub=18:25438,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49097.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25438&versao=leg
-Hebe A Estrela do Brasil	dub=18:568985,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38321.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=568985&versao=leg
-Hector (2016)	dub=18:345470,18:427713,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26624.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=427713&versao=leg
-Hector e a Procura da Felicidade	dub=18:254375,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4015.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74242.mp4
-Hedda (2025)	dub=18:997113,https://embedplayer2.xyz/cdn/hls/9c9383f5b3e44d12389b91a0266e732d/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26629.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74237.mp4
+Heavier Trip (2024)	dub=20:400047,21:400047
+Heavy Armor 4 Monster Attack (2022)	dub=20:194210,21:194210
+Heavy Metal do Horror O Rock do Dia das Bruxas	dub=18:25438,20:311131,21:311131,22:49097	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25438&versao=leg
+Hebe A Estrela do Brasil	dub=18:568985,20:32252,21:32252,22:38321	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=568985&versao=leg
+Hector (2016)	dub=18:345470,18:427713,20:139256,21:139256,22:26624	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=427713&versao=leg
+Hector e a Procura da Felicidade	dub=18:254375,20:352404,20:352403,21:352404,21:352403,22:4015	leg=22:74242
+Hedda (2025)	dub=18:997113,20:350372,20:350371,21:350372,21:350371,https://embedplayer2.xyz/cdn/hls/9c9383f5b3e44d12389b91a0266e732d/master.txt,22:26629	leg=22:74237
 Hedwig: Rock, Amor e Traição (2001)	dub=18:13403	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13403&versao=leg
-Heel	dub=18:1211932,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311348.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311353.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249743.mp4
-Heidi	dub=18:365045,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9596.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=365045&versao=leg
+Heel	dub=18:1211932,20:391230,20:391229,20:370711,21:391230,21:391229,21:370711,22:311348,22:311353	leg=22:249743
+Heidi	dub=18:365045,20:286866,21:286866,22:9596	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=365045&versao=leg
 Heks	dub=18:718022	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=718022&versao=leg
-Helen	dub=18:724606	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42658&versao=leg
-Helena de Guaratiba	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315706.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315720.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1175173&versao=leg
-Heleno	dub=18:98525,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38318.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=98525&versao=leg
-Hell	dub=18:73262,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4020.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1469342&versao=leg
+Helen	dub=18:724606,20:397907,21:397907	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42658&versao=leg
+Helena de Guaratiba	dub=20:396153,21:396153,22:315706,22:315720	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1175173&versao=leg
+Heleno	dub=18:98525,20:114383,21:114383,22:38318	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=98525&versao=leg
+Hell	dub=18:73262,20:108287,21:108287,22:4020	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1469342&versao=leg
 Hell Dogs	dub=18:910371	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=910371&versao=leg
-Hell Girl (2019)	dub=18:599484	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=599484&versao=leg
-Hell Girl Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74247.mp4
+Hell Girl (2019)	dub=18:599484,23:2070854	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=599484&versao=leg
+Hell Girl Legendado	leg=20:28868,21:28868,22:74247
 Hell Hath No Fury (2021)	dub=18:877013	leg=18:877013.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/ae56fe1187c195fdf098da7a7ea4f123/master.txt
-Hell House - A Origem	dub=18:1035982,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/559.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74252.mp4
+Hell House - A Origem	dub=18:1035982,20:358055,20:358054,21:358055,21:358054,22:559	leg=22:74252
+HELL HOUSE LLC: A HERANÇA	dub=18:1202306
 Hell House LLC II: The Abaddon Hotel	dub=18:532973	leg=18:532973.mp4?lang=leg
-Hell House LLC III: Lake of Fire	dub=18:614722	leg=18:614722.mp4?lang=leg
+Hell House LLC III: Lake of Fire	dub=18:614722,23:1884848	leg=18:614722.mp4?lang=leg
 Hellbender	dub=18:848886	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=848886&versao=leg
-Hellblazers - O Inferno na Terra	dub=18:801691,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49089.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74268.mp4
-Hellboy (2004)	dub=18:456740,18:1487,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33985.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56155.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4016.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1487&versao=leg
-Hellboy 2	dub=18:13204,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33992.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13204&versao=leg
-Hellboy A Espada das Tempestades	dub=18:16774,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254310.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254653.mp4
-Hellboy II: O Exército Dourado	dub=18:11253	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11253&versao=leg
-Hellboy Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74258.mp4
-Hellboy Sangue e Ferro	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255362.mp4
-Hellboy e o Homem Torto (2024)	dub=18:1087822,https://embedplayer2.xyz/cdn/hls/0dbea6f530930542913900afaa470e28/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56160.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49102.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74263.mp4
-Helldose	dub=18:820940,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38308.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=820940&versao=leg
-Hellfire (2026)	dub=18:1088434,https://embedplayer2.xyz/cdn/hls/850dab01c553766146957fe8dd9b2499/master.txt	leg=https://embedplayer2.xyz/cdn/hls/f8f3fa7b3e250c1bd8ccd13a580fc3be/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253584.mp4
-Hellion	dub=18:182970,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44660.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74273.mp4
-Hello Ghost	dub=18:811704	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74279.mp4
-Hello Kitty e Amigos: Vamos Aprender (2017)	dub=18:835192,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9604.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=835192&versao=leg
-Hello Kitty e Amigos: Vamos Brincar (2019)	dub=18:835188,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9613.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=835188&versao=leg
-Hello Kitty e amigos: Nossa Casa (2019)	dub=18:835154,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9600.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=835154&versao=leg
-Hello Ladies O Filme	dub=18:303623,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306310.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301109.mp4
-Hello World	dub=18:604605	leg=18:604605.mp4?lang=leg
-Hello, Love, Again	dub=18:1292359	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1292359&versao=leg
-Hellraiser - O Retorno dos Mortos	dub=18:17455	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17455&versao=leg
-Hellraiser - Renascido do Inferno	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49098.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49122.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74290.mp4
-Hellraiser 3 - Inferno na Terra (1992)	dub=18:11569	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11569&versao=leg
+Hellblazers - O Inferno na Terra	dub=18:801691,20:267752,20:267751,21:267752,21:267751,22:49089	leg=22:74268
+Hellboy 2	dub=18:13204,20:21302,21:21302,22:33992	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13204&versao=leg
+Hellboy (2004)	dub=18:456740,18:1487,20:28287,20:21303,21:28287,21:21303,22:33985,22:56155,22:4016	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1487&versao=leg
+Hellboy 4K	dub=20:28604,21:28604
+Hellboy A Espada das Tempestades	dub=18:16774,20:377834,20:377833,21:377834,21:377833,22:254310	leg=22:254653
+Hellboy e o Homem Torto (2024)	dub=18:1087822,20:291900,20:291898,20:291255,21:291900,21:291898,21:291255,https://embedplayer2.xyz/cdn/hls/0dbea6f530930542913900afaa470e28/master.txt,22:56160,22:49102	leg=22:74263
+Hellboy e o Homem Torto 4K (2024)	dub=20:291899,21:291899
+Hellboy II: O Exército Dourado	dub=18:11253,20:404216,20:404215,21:404216,21:404215,24:6377448	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11253&versao=leg
+Hellboy Legendado	leg=20:25487,21:25487,22:74258
+Hellboy Sangue e Ferro	dub=20:378050,21:378050,22:255362
+Helldose	dub=18:820940,20:256335,21:256335,22:38308	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=820940&versao=leg
+Hellfire (2026)	dub=18:1088434,20:373790,21:373790,https://embedplayer2.xyz/cdn/hls/850dab01c553766146957fe8dd9b2499/master.txt	leg=https://embedplayer2.xyz/cdn/hls/f8f3fa7b3e250c1bd8ccd13a580fc3be/master.txt,22:253584
+Hellion	dub=18:182970,20:328235,20:328234,21:328235,21:328234,22:44660	leg=22:74273
+Hello Ghost	dub=18:811704,20:246194,21:246194	leg=22:74279
+Hello Kitty e amigos: Nossa Casa (2019)	dub=18:835154,20:230134,21:230134,22:9600	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=835154&versao=leg
+Hello Kitty e Amigos: Vamos Aprender (2017)	dub=18:835192,20:230148,21:230148,22:9604	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=835192&versao=leg
+Hello Kitty e Amigos: Vamos Brincar (2019)	dub=18:835188,20:230147,21:230147,22:9613	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=835188&versao=leg
+Hello Ladies O Filme	dub=18:303623,20:400048,20:382990,20:382989,21:400048,21:382990,21:382989,22:306310	leg=22:301109
+Hello, Love, Again	dub=18:1292359,20:311097,21:311097	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1292359&versao=leg
+Hello World	dub=18:604605,23:1824669	leg=18:604605.mp4?lang=leg
+Hellraiser 3 - Inferno na Terra (1992)	dub=18:11569,https://embedplayer2.xyz/cdn/hls/8b8a0b935d43c1417b17e5f384719bcd/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11569&versao=leg
 Hellraiser 9 - Revelacoes (2011)	dub=18:70584	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70584&versao=leg
-Hellraiser II - Renascido das Trevas	dub=18:9064,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49107.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49109.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74274.mp4
-Hellraiser III - Inferno na Terra	dub=https://embedplayer2.xyz/cdn/hls/8b8a0b935d43c1417b17e5f384719bcd/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49113.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49117.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74282.mp4
-Hellraiser IV Herança Maldita	dub=18:8766,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49127.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74285.mp4
-Hellraiser O Julgamento	dub=18:444149,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49131.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=444149&versao=leg
-Hellraiser Renascido do Inferno (1987)	dub=18:9003	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301110.mp4
-Hellraiser V - Inferno	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49136.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12597&versao=leg
-Hellraiser VI - Caçador do Inferno	dub=18:11246,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49141.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11246&versao=leg
-Hellraiser VII - O Retorno dos Mortos	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49148.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17455&versao=leg
-Hellraiser VIII - O Mundo do Inferno	dub=18:12699,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49152.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12699&versao=leg
-Hellraiser: Inferno (2000)	dub=18:12597	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12597&versao=leg
-Hellraiser: Renascido do Inferno (2022)	dub=18:338947,https://embedplayer2.xyz/cdn/hls/30cb04c801e5b6292b0b74c9904c1ffc/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=338947&versao=leg
+Hellraiser: Caçador do Inferno	dub=22:49141
+Hellraiser II - Renascido das Trevas	dub=18:9064,20:349045,20:349044,20:96879,21:349045,21:349044,21:96879,22:49107,22:49109	leg=22:74274
+Hellraiser III - Inferno na Terra	dub=20:349047,20:349046,20:96880,21:349047,21:349046,21:96880,https://embedplayer2.xyz/cdn/hls/8b8a0b935d43c1417b17e5f384719bcd/master.txt,22:49113,22:49117	leg=22:74282
+Hellraiser: Inferno (2000)	dub=18:12597,22:49136	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12597&versao=leg
+Hellraiser IV Herança Maldita	dub=18:8766,20:349049,20:349048,20:96881,21:349049,21:349048,21:96881,22:49127	leg=22:74285
+Hellraiser O Julgamento	dub=18:444149,20:48264,21:48264,22:49131	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=444149&versao=leg
+Hellraiser: O Mundo do Inferno (2005)	dub=22:49152
+Hellraiser - O Retorno dos Mortos	dub=18:17455,22:49148	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17455&versao=leg
+Hellraiser - Renascido do Inferno	dub=20:96878,21:96878,22:49098,22:49122	leg=22:74290
+Hellraiser Renascido do Inferno (1987)	dub=18:9003,20:349051,20:349050,21:349051,21:349050	leg=22:301110
+Hellraiser: Renascido do Inferno (2022)	dub=18:338947,20:181439,20:181413,21:181439,21:181413,https://embedplayer2.xyz/cdn/hls/30cb04c801e5b6292b0b74c9904c1ffc/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=338947&versao=leg
+Hellraiser V - Inferno	dub=20:96882,21:96882,22:49136	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12597&versao=leg
+Hellraiser VI - Caçador do Inferno	dub=18:11246,20:96883,21:96883,22:49141	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11246&versao=leg
+Hellraiser VII - O Retorno dos Mortos	dub=20:96884,21:96884,22:49148	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17455&versao=leg
+Hellraiser VIII - O Mundo do Inferno	dub=18:12699,20:96885,21:96885,22:49152	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12699&versao=leg
 Help	dub=18:851438,18:826796	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=826796&versao=leg
+Help Point (2013)	dub=20:404135,21:404135
 Helter Skelter	dub=18:45759	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45759&versao=leg
 Helvetica	dub=18:13348
-Henry Danger O Filme	dub=18:926670,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56165.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4024.mp4	leg=18:926670.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74295.mp4
-Henry e June - Delírios Eróticos	dub=18:17993,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42057.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74296.mp4
-Heranca (2020)	dub=18:602147,18:1234902,18:1388238,https://embedplayer2.xyz/cdn/hls/cd36d0d191ff2a467f02614ddc0e965f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44665.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74301.mp4
-Heranca de Sangue (2016)	dub=18:309886,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26633.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=309886&versao=leg
-Herança Maldita	dub=18:14795	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74310.mp4
-Herança Maldita (1995)	dub=18:18256,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49146.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18256&versao=leg
-Herança Maldita (2020)	dub=18:796256,18:593655,18:572468,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49156.mp4	leg=18:796256.mp4?lang=leg
-Herança Maldita (2022)	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49158.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=572468&versao=leg
-Herança Roubada	dub=18:1019317,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26647.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74315.mp4
-Herança de Família (2022)	dub=18:949640,https://embedplayer2.xyz/cdn/hls/fc1a29d89c2d9c5fb04687b7b9202153/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26638.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74306.mp4
-Herança de Narcisa (2026)	dub=18:1444084	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1444084&versao=leg
-Herbie Meu Fusca Turbinado	dub=18:11451,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15493.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74317.mp4
-Herbie: Um Fusca em Monte Carlo	dub=18:14140	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14140&versao=leg
-Herchcovitch; Exposto	dub=18:1306203,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56179.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38313.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74328.mp4
+Henry Danger O Filme	dub=18:926670,20:310418,20:310417,21:310418,21:310417,22:56165,22:4024	leg=18:926670.mp4?lang=leg,22:74295
+Henry Danger: O Filme 4K (2025)	dub=20:310580,21:310580
+Henry e June - Delírios Eróticos	dub=18:17993,20:353929,20:353928,21:353929,21:353928,22:42057	leg=22:74296
+Henry & Klauss: Mestres da Mágica	dub=23:1866829
+Her Private Hell (2026)	dub=20:389248,21:389248
+Heranca (2020)	dub=18:602147,18:1234902,18:1388238,20:369409,20:369408,21:369409,21:369408,https://embedplayer2.xyz/cdn/hls/cd36d0d191ff2a467f02614ddc0e965f/master.txt,22:44665	leg=22:74301
+Herança de Família (2022)	dub=18:949640,20:239794,20:239793,21:239794,21:239793,https://embedplayer2.xyz/cdn/hls/fc1a29d89c2d9c5fb04687b7b9202153/master.txt,22:26638	leg=22:74306
+Herança de Narcisa (2026)	dub=18:1444084,20:397553,21:397553,23:2366437	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1444084&versao=leg
+Heranca de Sangue (2016)	dub=18:309886,20:20999,21:20999,22:26633	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=309886&versao=leg
+Herança Maldita	dub=18:14795	leg=22:74310
+Herança Maldita (1995)	dub=18:18256,20:114402,21:114402,24:4432618,22:49146	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18256&versao=leg
+Herança Maldita (2020)	dub=18:796256,18:593655,18:572468,20:112462,21:112462,22:49156,22:49146	leg=18:796256.mp4?lang=leg
+Herança Maldita (2022)	dub=20:179822,20:179819,21:179822,21:179819,22:49158,22:49146	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=572468&versao=leg
+Herança Roubada	dub=18:1019317,20:256324,20:256323,21:256324,21:256323,22:26647	leg=22:74315
+Herbert (2016)	dub=20:398965,20:398964,21:398965,21:398964
+Herbie Meu Fusca Turbinado	dub=18:11451,20:343036,20:343035,21:343036,21:343035,22:15493	leg=22:74317
+Herbie: Um Fusca em Monte Carlo	dub=18:14140,23:1862256	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14140&versao=leg
+Herchcovitch; Exposto	dub=18:1306203,20:328476,20:328475,20:283255,21:328476,21:328475,21:283255,22:56179,22:38313	leg=22:74328
+Herchcovitch; Exposto 4K (2024)	dub=20:328474,21:328474
+Hércules	dub=22:4120	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11970&versao=leg
+Hércules (1997)	dub=18:11970,18:378135,20:309714,21:309714,22:9670	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11970&versao=leg
+Hércules (2014)	dub=20:399663,20:399662,20:376782,20:133762,21:399663,21:399662,21:376782,21:133762,22:300820	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11970&versao=leg
+Hércules: A Lenda Começa	dub=18:188207
+Hércules e as Amazonas	dub=18:37404,20:376916,20:376915,21:376916,21:376915,22:253764	leg=22:253825
+Hércules e o Círculo de Fogo	dub=18:75822,20:376918,20:376917,21:376918,21:376917,22:253765	leg=22:253826
+Hércules e o Labirinto do Minotauro	dub=18:70811	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70811&versao=leg
+Hércules e o Reino Perdido	dub=18:75826,23:1822326	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75826&versao=leg
 Hercules em Nova York (1970)	dub=18:5227	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=5227&versao=leg
-Herdeira Bilionaria Confronta seu Marido Assassino	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303118.mp4
-Herdeira Unica no Mundo	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303404.mp4
-Herdeira Verdadeira VS Rainha Falsa	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303236.mp4
+Hércules no Mundo dos Mortos	dub=18:75834,20:376919,21:376919,22:253766	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75834&versao=leg
+Hércules, Sansão e Ulisses (1963)	dub=18:44457	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=44457&versao=leg
+HERDEIRA APAIXONADA	leg=22:302468
+Herdeira Bilionaria Confronta seu Marido Assassino	dub=22:303118
+HERDEIRA DURONA SALVA A FAMILIA	dub=22:301673
+HERDEIRA GRAVIDA MIMADA POR 5 TIOS BILIONARIOS	dub=22:301669
+HERDEIRA ROUBADA, AMOR INABALAVEL	leg=22:302093
+HERDEIRA TROCADA PELA MELHOR AMIGA	dub=22:301525
+HERDEIRA TROCADA, VINGANCA EM JOGO	dub=22:301979
+Herdeira Unica no Mundo	leg=22:303404
+Herdeira Verdadeira VS Rainha Falsa	leg=22:303236
 Herdeiro (2021)	dub=18:754934,https://embedplayer2.xyz/cdn/hls/231ebba3ee5a08a01ede4a3ee19b9fab/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=754934&versao=leg
+HERDEIRO SALVO	leg=22:302680
 Herdeiros Indesejados	dub=18:816707	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=816707&versao=leg
-Here	dub=18:98644	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74321.mp4
-Here After	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74326.mp4
+Here	dub=18:98644,20:318435,21:318435	leg=22:74321
+Here After	dub=20:286604,21:286604,https://embedplayer2.xyz/cdn/hls/16d4ead645c0c0cb0e91f56b46687097/master.txt	leg=22:74326
 Here Are the Young Men	dub=18:540248	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=540248&versao=leg
-Hereditario	dub=18:493922,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249268.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301111.mp4
-Herege (2024)	dub=18:1138194,https://embedplayer2.xyz/cdn/hls/de30761ab7ef4379ad713edfaef20a48/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56170.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49169.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74337.mp4
+Hereditario	dub=18:493922,20:382404,20:382403,20:21755,21:382404,21:382403,21:21755,22:249268	leg=22:301111
+Herege (2024)	dub=18:1138194,20:301148,20:301146,20:299620,21:301148,21:301146,21:299620,https://embedplayer2.xyz/cdn/hls/de30761ab7ef4379ad713edfaef20a48/master.txt,22:56170,22:49169	leg=22:74337
+Herege 4K (2024)	dub=20:301147,21:301147
 Herencia	dub=18:1089808	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1089808&versao=leg
+Heresy (2024)	dub=20:401780,21:401780
 Herman Vermoordt Mensen	dub=18:922324	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=922324&versao=leg
-Hermanoteu na Terra de Godah O Filme	dub=18:806354,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15497.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=806354&versao=leg
-Hero Dog The Journey Home	dub=https://embedplayer2.xyz/cdn/hls/4859d268f7fd2d8cf689cb11d4f6e115/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/566.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74333.mp4
-Heroes And Cowards	dub=18:650408	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74344.mp4
-Herois (2009)	dub=18:13455,18:83481,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35920.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74370.mp4
-Herois Muito Loucos (1999)	dub=18:9824	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9824&versao=leg
-Herois do Ar (2020)	dub=18:666180,18:84208,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4051.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74385.mp4
-Heroína	dub=18:121961	leg=18:1356670.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74339.mp4
+Hermanoteu na Terra de Godah O Filme	dub=18:806354,20:162028,20:149565,21:162028,21:149565,22:15497	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=806354&versao=leg
+Hermeto, Campeão (1981)	dub=20:393686,21:393686
+Hero Dog The Journey Home	dub=20:358713,20:358712,21:358713,21:358712,https://embedplayer2.xyz/cdn/hls/4859d268f7fd2d8cf689cb11d4f6e115/master.txt,22:566	leg=22:74333
+Heroes And Cowards	dub=18:650408,20:89735,21:89735	leg=22:74344
+Herói (2002)	dub=18:79,20:172043,21:172043,22:4028	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=79&versao=leg
+Herói da Liberdade	dub=18:666219,20:166210,20:166206,21:166210,21:166206,22:26643	leg=18:666219.mp4?lang=leg,22:74349
+Herói de Dois Mundos (2021)	dub=18:611698,20:134011,20:133983,21:134011,21:133983,https://embedplayer2.xyz/cdn/hls/45524c3b8e9fa73694a10580b4222347/master.txt,22:26652	leg=22:74356
+Herói de Sangue (2023)	dub=18:967874,20:404218,20:404217,21:404218,21:404217	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967874&versao=leg
+Herói do Brasil (1998)	dub=23:1808931
+Herói por Acidente	dub=18:10699,20:371889,20:371888,21:371889,21:371888,22:250806	leg=22:250475
+Herói por Encomenda	dub=20:254652,20:254651,21:254652,21:254651,https://embedplayer2.xyz/cdn/hls/cc46f6542fcab2f32fb090769e2e5125/master.txt,22:56175,22:4032	leg=22:74352
+Herói por Encomenda 4K (2023)	dub=20:254658,21:254658
+Heróico (2023)	dub=18:958182,20:246195,21:246195,https://embedplayer2.xyz/cdn/hls/a748c0385f102b4bdd4b24f7a2a2b29a/master.txt	leg=22:74361
+Heroína	dub=18:121961,20:338672,21:338672	leg=18:1356670.mp4?lang=leg,22:74339
 Heroína(s)	dub=18:475345
-Herói (2002)	dub=18:79,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4028.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=79&versao=leg
-Herói da Liberdade	dub=18:666219,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26643.mp4	leg=18:666219.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74349.mp4
-Herói de Dois Mundos (2021)	dub=18:611698,https://embedplayer2.xyz/cdn/hls/45524c3b8e9fa73694a10580b4222347/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26652.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74356.mp4
-Herói de Sangue (2023)	dub=18:967874	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967874&versao=leg
-Herói por Acidente	dub=18:10699,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250806.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250475.mp4
-Herói por Encomenda	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56175.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4032.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74352.mp4
-Heróico (2023)	dub=18:958182,https://embedplayer2.xyz/cdn/hls/a748c0385f102b4bdd4b24f7a2a2b29a/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74361.mp4
 Heróis 2	dub=18:740531	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=740531&versao=leg
-Heróis Pokémon: Latios & Latias (2002)	dub=18:33875,https://embedplayer2.xyz/cdn/hls/3833525da7d8fe3b9a2b68199886d9ea/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9622.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=33875&versao=leg
+Herois (2009)	dub=18:13455,18:83481,20:320229,20:320228,21:320229,21:320228,22:35920	leg=22:74370
 Heróis da Galaxia Ratchet e Clank (2016)	dub=18:234004	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=234004&versao=leg
-Heróis da Máscara Dourada (2023)	dub=18:1109527,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300894.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9617.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74365.mp4
-Heróis de Fogo	dub=18:585257,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4044.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74375.mp4
-Heróis de Guerra	dub=18:517093,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26661.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=517093&versao=leg
-Heróis de Ressaca	dub=18:107985,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15502.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=107985&versao=leg
-Heróis de Uma Guerra (2018)	dub=18:550519,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4036.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=550519&versao=leg
-Heróis do Amanhecer	dub=18:981063,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36933.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74380.mp4
-Hex - Salto Mortal	dub=18:988233,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49163.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74390.mp4
-Hey Arnold! Na Selva – O Filme	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15506.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=439058&versao=leg
-Hey Arnold! O Filme	dub=18:17710,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15515.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17710&versao=leg
-Hibike! Euphonium Movie 3 Chikai no Finale	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9629.mp4
-Hibike! Euphonium: Ensemble Contest-hen (2023)	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74395.mp4	leg=18:1108306.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74395.mp4
-Hidden Murder Island	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53629.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119332&versao=leg
+Heróis da Máscara Dourada (2023)	dub=18:1109527,20:213929,20:213928,20:205199,20:205181,21:213929,21:213928,21:205199,21:205181,22:300894,22:9617	leg=22:74365
+Heróis de Fogo	dub=18:585257,20:384690,20:384689,20:134009,20:133995,21:384690,21:384689,21:134009,21:133995,22:4044	leg=22:74375
+Heróis de Guerra	dub=18:517093,20:162351,20:162350,21:162351,21:162350,22:26661	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=517093&versao=leg
+Heróis de Ressaca	dub=18:107985,20:95912,21:95912,22:15502	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=107985&versao=leg
+Heróis de Uma Guerra (2018)	dub=18:550519,20:47417,21:47417,22:4036	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=550519&versao=leg
+Heróis do Amanhecer	dub=18:981063,20:320256,20:320255,21:320256,21:320255,22:36933	leg=22:74380
+Herois do Ar (2020)	dub=18:666180,18:84208,20:122945,20:122943,21:122945,21:122943,22:4051	leg=22:74385
+Herois Muito Loucos (1999)	dub=18:9824	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9824&versao=leg
+Heróis Pokémon: Latios & Latias (2002)	dub=18:33875,20:77629,21:77629,https://embedplayer2.xyz/cdn/hls/3833525da7d8fe3b9a2b68199886d9ea/master.txt,22:9622	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=33875&versao=leg
+Heróis Unidos (2020)	dub=23:1822129
+Hex - Salto Mortal	dub=18:988233,20:235127,20:235125,21:235127,21:235125,22:49163	leg=22:74390
+Hey Arnold! Na Selva – O Filme	dub=20:69941,21:69941,22:15506	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=439058&versao=leg
+Hey Arnold! O Filme	dub=18:17710,20:69942,21:69942,22:15515	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=17710&versao=leg
+Hibike! Euphonium: Ensemble Contest-hen (2023)	dub=20:264990,21:264990,22:74395	leg=18:1108306.mp4?lang=leg,22:74395
+Hibike! Euphonium Movie 3 Chikai no Finale	dub=20:263146,21:263146,22:9629
+Híbrido	dub=18:69270	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=69270&versao=leg
+Hidden Murder Island	dub=20:363612,21:363612,22:53629	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1119332&versao=leg
 Hide and seek	leg=18:1138190.mp4?lang=leg
-Hideo Kojima: Connecting Worlds (2023)	dub=18:1125978	leg=https://embedplayer2.xyz/cdn/hls/6164b7e16ee20bb3bf6b688e5b6c0e7e/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74415.mp4
-Hierarquia do Crime (2025)	dub=18:1461181,https://embedplayer2.xyz/cdn/hls/e6bbca450cf352b724a79997038e556b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98580.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98657.mp4
-High Flying Bird	dub=18:510498,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26657.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=510498&versao=leg
-High Forces	dub=18:949709	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306382.mp4
-High Ground	dub=https://embedplayer2.xyz/cdn/hls/daf23438d177466b4f441bd2021faf46/master.txt	leg=18:138294.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74405.mp4
+Hideo Kojima: Connecting Worlds (2023)	dub=18:1125978,20:251169,21:251169	leg=https://embedplayer2.xyz/cdn/hls/6164b7e16ee20bb3bf6b688e5b6c0e7e/master.txt,22:74415
+Hierarquia do Crime (2025)	dub=18:1461181,20:367818,20:367817,21:367818,21:367817,https://embedplayer2.xyz/cdn/hls/e6bbca450cf352b724a79997038e556b/master.txt,22:98580	leg=22:98657
+High Flying Bird	dub=18:510498,20:22027,21:22027,22:26657	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=510498&versao=leg
+High Forces	dub=18:949709,20:383777,21:383777	leg=22:306382,22:306959
+High Ground	dub=20:335234,21:335234,https://embedplayer2.xyz/cdn/hls/daf23438d177466b4f441bd2021faf46/master.txt	leg=18:138294.mp4?lang=leg,22:74405
 High Ground Cerco Fechado (2025)	dub=18:1433719,https://embedplayer2.xyz/cdn/hls/daf23438d177466b4f441bd2021faf46/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1433719&versao=leg
-High Life Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74400.mp4
-High Life: Uma Nova Vida (2018)	dub=18:376865,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34002.mp4	leg=18:376865.mp4?lang=leg
-High School Band	dub=18:23367,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15511.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74410.mp4
-High School Musical	dub=18:10947,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15520.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10947&versao=leg
-High School Musical 2	dub=18:13649,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15524.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13649&versao=leg
-High School Musical 3	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15529.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11887&versao=leg
+High Life Legendado	leg=20:22864,21:22864,22:74400
+High Life: Uma Nova Vida (2018)	dub=18:376865,20:88667,21:88667,22:34002	leg=18:376865.mp4?lang=leg
+High School Band	dub=18:23367,20:318549,20:318548,21:318549,21:318548,22:15511	leg=22:74410
+High School Musical	dub=18:10947,20:20632,21:20632,22:15520	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10947&versao=leg
+High School Musical 2	dub=18:13649,20:20630,21:20630,22:15524	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13649&versao=leg
+High School Musical 3	dub=20:20631,21:20631,22:15529	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11887&versao=leg
 High School Musical 3: Ano da Formatura (2008)	dub=18:11887	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11887&versao=leg
-High School Musical O Musical Especial de Festas	dub=18:751126,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4040.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=751126&versao=leg
 High School Musical: O Desafio	dub=18:321187	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=321187&versao=leg
+High School Musical O Musical Especial de Festas	dub=18:751126,20:90737,21:90737,22:4040	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=751126&versao=leg
 High Strung Ao Ritmo do Sonho (2016)	dub=18:382399	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=382399&versao=leg
-Highlander 2 A Ressurreição	dub=18:8010,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4048.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8010&versao=leg
-Highlander 3 O Feiticeiro	dub=18:8011,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4059.mp4
-Highlander 4 A Batalha Final	dub=18:12211,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4055.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74420.mp4
-Highlander: A Origem	dub=18:13360	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13360&versao=leg
-Higuita: El camino del Escorpión (2023)	dub=18:1187872,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314382.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74431.mp4
-Hijack (1971)	dub=18:142583,18:1352776	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74436.mp4
+Higher Calling (2026)	dub=20:401657,21:401657
+Highlander 2 A Ressurreição	dub=18:8010,20:341059,21:341059,22:4048	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8010&versao=leg
+Highlander 3 O Feiticeiro	dub=18:8011,20:350923,21:350923,22:4059
+Highlander 4 A Batalha Final	dub=18:12211,20:348112,20:348111,21:348112,21:348111,22:4055	leg=22:74420
+Highlander: A Origem	dub=18:13360,23:1856076	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13360&versao=leg
+Highlander, O Guerreiro Imortal	dub=20:48185,21:48185
+Higuita: El camino del Escorpión (2023)	dub=18:1187872,20:224734,20:224733,21:224734,21:224733,22:314382	leg=22:74431
+Higuita: El camino del Escorpión 4K (2023)	dub=20:395311,21:395311
+Hijack (1971)	dub=18:142583,18:1352776	leg=22:74436
+Hijack 1971 (2024)	dub=20:288572,21:288572
 Hijr	dub=18:1030801	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1030801&versao=leg
 Hilary e Jackie	dub=18:46992	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46992&versao=leg
-Hilda e o Rei da Montanha (2021)	dub=18:789708,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9626.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74426.mp4
-Hill: Amor Pelo Jogo (2023)	dub=18:862557,https://embedplayer2.xyz/cdn/hls/63eed8826e67958c3b13ae0a61df25cc/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26666.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74440.mp4
-Hinterland	dub=18:843338	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=843338&versao=leg
-Hip-Hop Beats (2019)	dub=18:603519,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26675.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=603519&versao=leg
-Hip-Hop e a Casa Branca	dub=18:1270634,https://embedplayer2.xyz/cdn/hls/05ccba819fbc17d476a1ac2a2932be29/master.txt	leg=18:1270634.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74445.mp4
-Hipnose	dub=18:20321,18:799668,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49164.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74450.mp4
-Hipnótico	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74455.mp4
+Hilda e o Rei da Montanha (2021)	dub=18:789708,20:144912,20:144906,21:144912,21:144906,22:9626	leg=22:74426
+Hill: Amor Pelo Jogo (2023)	dub=18:862557,20:247273,20:247272,21:247273,21:247272,https://embedplayer2.xyz/cdn/hls/63eed8826e67958c3b13ae0a61df25cc/master.txt,22:26666	leg=22:74440
+Hinterland	dub=18:843338,23:1876428	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=843338&versao=leg
+Hip-Hop Beats (2019)	dub=18:603519,20:24864,21:24864,22:26675	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=603519&versao=leg
+Hip-Hop e a Casa Branca	dub=18:1270634,20:286605,21:286605,https://embedplayer2.xyz/cdn/hls/05ccba819fbc17d476a1ac2a2932be29/master.txt	leg=18:1270634.mp4?lang=leg,22:74445
+Hipnose	dub=18:20321,18:799668,20:213967,20:213966,21:213967,21:213966,22:49164	leg=22:74450
+Hipnótico	dub=20:212961,21:212961	leg=22:74455
 Hipocondríaco (2022)	dub=18:915982,https://embedplayer2.xyz/cdn/hls/9026029b74613d7225954c8693ce37c4/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=915982&versao=leg
 Hippopotamus	dub=18:623670	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=623670&versao=leg
 Hirokin O Último Samurai	dub=18:103551	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=103551&versao=leg
 Hiruk-pikuk si Al-kisah	leg=18:616217.mp4?lang=leg
-His & Hers (2024)	dub=18:1325847,https://embedplayer2.xyz/cdn/hls/8c0a0b43c14f8a0b111c1792235bff32/master.txt	leg=https://embedplayer2.xyz/cdn/hls/5f9a331674c8933896db9e7af4cd69f4/master.txt
 His Deadly Affair	dub=18:655602	leg=18:655602.mp4?lang=leg
-Histeria (2011)	dub=18:469686,18:75802,18:41797,18:4226,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15533.mp4	leg=18:75802.mp4?lang=leg
-Historia de um Assassino	dub=18:1427,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26671.mp4	leg=18:1427.mp4?lang=leg
-Historias Assustadoras para Contar no Escuro (2019)	dub=18:417384,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49178.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=417384&versao=leg
-Historias Cruzadas	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26693.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50014&versao=leg
-Historias Cruzadas (2011)	dub=18:50014,https://embedplayer2.xyz/cdn/hls/d5841560613af669ec1895d787c5d7fd/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50014&versao=leg
-Historias Cruzadas (2016)	dub=18:334532	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=334532&versao=leg
-Historietas Assombradas - O Filme	dub=18:477807,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9630.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=477807&versao=leg
-History of Evil (2023)	dub=18:940045,https://embedplayer2.xyz/cdn/hls/db2a658dee3dbe1fe2e5a0f6e929528d/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74460.mp4
-História de Amor em Copenhague (2025)	dub=18:1426674,https://embedplayer2.xyz/cdn/hls/51cad352a9e572f3bfd7a4a461dc4392/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56190.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42062.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74466.mp4
-História de Amor no Inverno (2019)	dub=18:570193,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42052.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=570193&versao=leg
+His & Hers (2024)	dub=18:1325847,https://embedplayer2.xyz/cdn/hls/8c0a0b43c14f8a0b111c1792235bff32/master.txt	leg=https://embedplayer2.xyz/cdn/hls/5f9a331674c8933896db9e7af4cd69f4/master.txt
+Histeria (2011)	dub=18:469686,18:75802,18:41797,18:4226,20:297827,21:297827,22:15533	leg=18:75802.mp4?lang=leg
+História de Amor em Copenhague (2025)	dub=18:1426674,20:313161,20:313160,21:313161,21:313160,https://embedplayer2.xyz/cdn/hls/51cad352a9e572f3bfd7a4a461dc4392/master.txt,22:56190,22:42062	leg=22:74466
+História de Amor em Copenhague 4K (2025)	dub=20:313541,21:313541
+História de Amor no Inverno (2019)	dub=18:570193,20:30398,21:30398,22:42052	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=570193&versao=leg
 História de um Assassinato	dub=18:468291	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=468291&versao=leg
-História de um Casamento (2019)	dub=18:492188,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26680.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=492188&versao=leg
-História de um Crime O Cabeleireiro das Estrelas	dub=18:1202841,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26689.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74471.mp4
+Historia de um Assassino	dub=18:1427,22:26671,22:21809	leg=18:1427.mp4?lang=leg
+História de um Casamento (2019)	dub=18:492188,20:31597,21:31597,22:26680	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=492188&versao=leg
+História de um Crime O Cabeleireiro das Estrelas	dub=18:1202841,20:229162,20:229159,21:229162,21:229159,22:26689	leg=22:74471
 História do Oculto	dub=18:649294	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=649294&versao=leg
-Histórias Estranhas	dub=18:604280,https://embedplayer2.xyz/cdn/hls/cbb457c80f169655d6ae7089fd1e4081/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49180.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=604280&versao=leg
-Histórias Estranhas 2	dub=18:1321107,https://embedplayer2.xyz/cdn/hls/5cfd2dc4d28ba8bd5218bc6c3421f9b2/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/570.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1321107&versao=leg
-Histórias Incomuns (2021)	dub=18:802403,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26684.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=802403&versao=leg
-Histórias Invisíveis (2024)	dub=18:866124,https://embedplayer2.xyz/cdn/hls/376c5df2357b461a22af8817df3c2d14/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26703.mp4	leg=18:866124.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74492.mp4
-Histórias Que Nossas Babás Não Contavam	dub=18:75268,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15537.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75268&versao=leg
-Histórias Que Só Existem Quando Lembradas	dub=18:102860	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=102860&versao=leg
-Histórias de Além-Túmulo	dub=18:429417	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=429417&versao=leg
-Histórias de Amor	dub=18:11518,18:84306,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42065.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74474.mp4
-Histórias de Meninas	dub=18:619443,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26698.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74482.mp4
-Histórias de Terror Para Quem Odeia o Natal	dub=18:512474,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49173.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74477.mp4
-Histórias do Coração (2022)	dub=18:828094,https://embedplayer2.xyz/cdn/hls/ec78ca733af1b39d87717fc3901dd4c6/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15555.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74487.mp4
-Histórias e Rimas - O Filme	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313400.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=842191&versao=leg
-Hit Para Dois (2026)	dub=18:1284016,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311229.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311737.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310541.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308273.mp4
-Hitch: Conselheiro Amoroso (2005)	dub=18:8488,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15542.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8488&versao=leg
-Hitler Guerra no Deserto	dub=18:988823	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74503.mp4
-Hitman Agente 47	dub=18:249070,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4064.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=249070&versao=leg
-Hitman Assassino 47 (2007)	dub=18:1620,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4062.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1620&versao=leg
+Historias Assustadoras para Contar no Escuro (2019)	dub=18:417384,20:30562,21:30562,22:49178	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=417384&versao=leg
+Historias Cruzadas	dub=20:21000,21:21000,22:26693	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50014&versao=leg
+Historias Cruzadas (2011)	dub=18:50014,20:133090,21:133090,https://embedplayer2.xyz/cdn/hls/d5841560613af669ec1895d787c5d7fd/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50014&versao=leg
+Historias Cruzadas (2016)	dub=18:334532	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=334532&versao=leg
+Histórias de Além-Túmulo	dub=18:429417,24:6378053	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=429417&versao=leg
+Histórias de Amor	dub=18:11518,18:84306,20:324821,20:324820,21:324821,21:324820,22:42065	leg=22:74474
+Histórias de Meninas	dub=18:619443,20:215898,20:215897,21:215898,21:215897,22:26698	leg=22:74482
+Histórias de Terror Para Quem Odeia o Natal	dub=18:512474,20:231334,20:231330,21:231334,21:231330,22:49173	leg=22:74477
+Histórias do Coração (2022)	dub=18:828094,20:300660,20:300659,21:300660,21:300659,https://embedplayer2.xyz/cdn/hls/ec78ca733af1b39d87717fc3901dd4c6/master.txt,22:15555	leg=22:74487
+Histórias e Rimas - O Filme	dub=20:393687,21:393687,22:313400	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=842191&versao=leg
+Histórias Estranhas	dub=18:604280,20:310601,21:310601,https://embedplayer2.xyz/cdn/hls/cbb457c80f169655d6ae7089fd1e4081/master.txt,22:49180	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=604280&versao=leg
+Histórias Estranhas 2	dub=18:1321107,20:358141,21:358141,https://embedplayer2.xyz/cdn/hls/5cfd2dc4d28ba8bd5218bc6c3421f9b2/master.txt,22:570	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1321107&versao=leg
+Histórias Incomuns (2021)	dub=18:802403,20:102575,21:102575,22:26684	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=802403&versao=leg
+Histórias Invisíveis (2024)	dub=18:866124,20:310400,20:310399,21:310400,21:310399,https://embedplayer2.xyz/cdn/hls/376c5df2357b461a22af8817df3c2d14/master.txt,22:26703	leg=18:866124.mp4?lang=leg,22:74492
+Histórias Que Nossas Babás Não Contavam	dub=18:75268,20:120673,21:120673,22:15537	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75268&versao=leg
+Histórias Que Só Existem Quando Lembradas	dub=18:102860,23:1815879	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=102860&versao=leg
+Historietas Assombradas - O Filme	dub=18:477807,20:133764,21:133764,22:9630	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=477807&versao=leg
+History of Evil (2023)	dub=18:940045,20:251170,21:251170,https://embedplayer2.xyz/cdn/hls/db2a658dee3dbe1fe2e5a0f6e929528d/master.txt	leg=22:74460
+HIT O Terceiro Caso	dub=20:357623,21:357623	leg=23:1878220,22:74498
+Hit Para Dois (2026)	dub=18:1284016,20:389306,20:386124,21:389306,21:386124,22:311229,22:311737,22:310541	leg=22:308273
+Hit Para Dois 4K (2026)	dub=20:391674,20:391058,21:391674,21:391058
+Hitch: Conselheiro Amoroso (2005)	dub=18:8488,20:20633,21:20633,22:15542	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8488&versao=leg
+Hitler Guerra no Deserto	dub=18:988823,20:241301,20:241300,21:241301,21:241300	leg=22:74503
+Hitman Agente 47	dub=18:249070,20:20039,21:20039,22:4064	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=249070&versao=leg
+Hitman Assassino 47 (2007)	dub=18:1620,20:20040,21:20040,22:4062	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1620&versao=leg
 Hitman, O Rei dos Assassinos (1998)	dub=18:10616	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10616&versao=leg
-Hitori No Shita - The Outcast	dub=18:1245103	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74511.mp4
-Hitpig!	dub=18:756397,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306960.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307238.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306943.mp4
-Hiver à Sokcho	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74516.mp4
-Hoax	dub=18:230855,18:9903	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74521.mp4
-Hoje Consertamos o Mundo	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26711.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74528.mp4
-Hoje Eu Quero Voltar Sozinho (2014)	dub=18:237791	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=237791&versao=leg
-Hoje Falaremos sobre Aquele Dia (2023)	dub=18:1059368,18:613710,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26715.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74533.mp4
-Hoje Você Morre	dub=18:8382,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315663.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315685.mp4
-Hokum O Pesadelo da Bruxa (2026)	dub=18:1430077,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306259.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306429.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306437.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301113.mp4
+Hitori No Shita - The Outcast	dub=18:1245103,20:359312,21:359312	leg=22:74511
+Hitpig!	dub=18:756397,20:384048,20:384047,21:384048,21:384047,22:306960,22:307238	leg=22:306943
+HIV A Pandemia Negligenciada	dub=20:195151,20:195150,21:195151,21:195150	leg=22:74506
+HIV: The Neglected Pandemic	dub=18:836779	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=836779&versao=leg
+Hiver à Sokcho	dub=20:352276,21:352276	leg=23:1819607,22:74516
+Hoax	dub=18:230855,18:9903,20:89392,21:89392	leg=22:74521
+Hoje Consertamos o Mundo	dub=20:155503,20:155502,21:155503,21:155502,22:26711	leg=22:74528
+Hoje Eu Quero Voltar Sozinho (2014)	dub=18:237791,20:404779,21:404779,23:1819875	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=237791&versao=leg
+Hoje Falaremos sobre Aquele Dia (2023)	dub=18:1059368,18:613710,20:204502,20:204501,21:204502,21:204501,22:26715	leg=22:74533
+Hoje Você Morre	dub=18:8382,20:396206,20:396205,21:396206,21:396205,22:315663	leg=22:315685
+Hokum O Pesadelo da Bruxa (2026)	dub=18:1430077,20:383775,20:383774,20:381204,21:383775,21:383774,21:381204,22:306259,22:306429,22:306437	leg=22:301113
+Hokum: O Pesadelo da Bruxa 4K (2026)	dub=20:383816,21:383816
 Hold Your Fire	leg=18:859350.mp4?lang=leg
-Holland (2025)	dub=18:257094,https://embedplayer2.xyz/cdn/hls/38f86ef1c73e3704122a3a3e9c98e859/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56184.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44670.mp4,https://passing-melinda-onomed1-d0cbec40.koyeb.app/stream/1096?hash=316e19b2ea3372af7b2f36b3	leg=18:257094.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74538.mp4
+Holland (2025)	dub=18:257094,20:316910,20:316908,21:316910,21:316908,https://embedplayer2.xyz/cdn/hls/38f86ef1c73e3704122a3a3e9c98e859/master.txt,https://passing-melinda-onomed1-d0cbec40.koyeb.app/stream/1096?hash=316e19b2ea3372af7b2f36b3,22:56184,22:44670	leg=18:257094.mp4?lang=leg,22:74538
+Holland 4K (2025)	dub=20:316909,21:316909
 Hollow	dub=18:1019318,18:892989	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=892989&versao=leg
-HollyBlood (2022)	dub=18:821133,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15546.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74543.mp4
+HollyBlood (2022)	dub=18:821133,20:171927,20:171922,21:171927,21:171922,22:15546	leg=22:74543
 Hollywood.Con	dub=18:735476	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=735476&versao=leg
-Holmes e Watson	dub=18:426563,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15551.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74544.mp4
-Holocausto Brasileiro	dub=18:417548	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=417548&versao=leg
+Hollywood Grit (2025)	dub=20:404164,20:404163,21:404164,21:404163
+Holmes e Watson	dub=18:426563,20:333276,20:333275,20:22028,21:333276,21:333275,21:22028,22:15551	leg=22:74544
+Hölmö nuori sydän	dub=18:476651
+Holo Live at Coachella	dub=20:202584,21:202584
+Holocausto Brasileiro	dub=18:417548,20:252171,21:252171,23:1866211	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=417548&versao=leg
 Holocausto Canibal (1980)	dub=18:8689	leg=18:8689.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/e8bec7c43193378038e71bc5b5f1f035/master.txt
+Holy Night: Demon Hunters (2025)	dub=20:400179,21:400179
 Holy Spider	dub=18:889699	leg=18:889699.mp4?lang=leg
-Home	dub=18:1257727	leg=18:1257727.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314512.mp4
+Home	dub=18:1257727,20:394656,21:394656	leg=18:1257727.mp4?lang=leg,22:314512
 Home Sweet Home: Recomeço (2025)	dub=18:1353117,https://embedplayer2.xyz/cdn/hls/14ec1f0efd71029f6c30e82a920fd062/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1353117&versao=leg
-Homebound	dub=18:312725	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74549.mp4
-Homem Aranha 2 (2004)	dub=18:558,https://embedplayer2.xyz/cdn/hls/36e550fa37a29adadfdd3f0da23e0f0f/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4080.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=558&versao=leg
-Homem Aranha 3 (2007)	dub=18:559,https://embedplayer2.xyz/cdn/hls/c6d4f13653485b3f06b2782e92e46fd2/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4084.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=559&versao=leg
-Homem Aranha Atraves do Aranhaverso (2023)	dub=18:569094,https://embedplayer2.xyz/cdn/hls/647e0226665e545ca6b23482cd27568d/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56210.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9635.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74570.mp4
-Homem Aranha no Aranhaverso (2018)	dub=18:324857,https://embedplayer2.xyz/cdn/hls/c098eb91c41280be6bc66cbcddad957c/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56195.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9639.mp4	leg=18:324857.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74576.mp4
-Homem Aranha: De Volta ao Lar (2017)	dub=18:315635,https://embedplayer2.xyz/cdn/hls/d4b3c2d3d7af4e7672618d0e407f5658/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56205.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4087.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=315635&versao=leg
-Homem Aranha: Longe de Casa (2019)	dub=18:429617,https://embedplayer2.xyz/cdn/hls/f566a180222be1258906f04bff1c42d8/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56215.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4092.mp4	leg=18:429617.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74581.mp4
-Homem Aranha: O Desafio do Dragão (1980)	dub=18:225938,https://embedplayer2.xyz/cdn/hls/31152936ce41e2be99c3f8414980e06c/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=225938&versao=leg
-Homem Aranha: Sem Volta Para Casa (2021)	dub=18:634649,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56220.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35929.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74589.mp4
-Homem Formiga (2015)	dub=18:102899,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4096.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311875.mp4
-Homem Formiga e a Vespa Quantumania (2023)	dub=18:640146,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56225.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35924.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74586.mp4
-Homem Larva	dub=18:52244	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=52244&versao=leg
-Homem Livre	dub=18:461531,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26725.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=461531&versao=leg
-Homem Morto	dub=18:922	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=922&versao=leg
-Homem Onça	dub=18:853662,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38328.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=853662&versao=leg
-Homem ao Mar (2018)	dub=18:454619,18:819415,https://embedplayer2.xyz/cdn/hls/57111aef9ca92cfa93c177c8163def4a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42067.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=454619&versao=leg
-Homem com H (2025)	dub=18:1212121,https://embedplayer2.xyz/cdn/hls/f316ace8ab1cc24a08e1ad99dfb2577b/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38323.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74560.mp4
-Homem de Deus	dub=18:952464,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26729.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74565.mp4
-Homem de Ferro (2008)	dub=18:1726,https://embedplayer2.xyz/cdn/hls/d05503ede4095522620103a36fd49b48/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4068.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311874.mp4
-Homem de Ferro 2 (2010)	dub=18:10138,https://embedplayer2.xyz/cdn/hls/d0800940bb817ef4d20076ab8ff6f1ad/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4072.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311872.mp4
-Homem de Ferro 3 (2013)	dub=18:68721,https://embedplayer2.xyz/cdn/hls/d2d04944487b28db8cd07f48c9aca03a/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4076.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311873.mp4
-Homem de Ferro A Batalha Contra Ezekiel Stane	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256199.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256214.mp4
-Homem de Ferro e Hulk - Super-Herois Unidos (2013)	dub=18:230896	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=230896&versao=leg
-Homem de Fé	dub=18:733209,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26720.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74554.mp4
-Homem de Guerra	dub=18:38940
+Homebound	dub=18:312725,20:357794,21:357794	leg=23:1813106,22:74549
 Homem-Absorvente	dub=18:447856	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=447856&versao=leg
-Homem-Aranha	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4081.mp4	leg=18:969681.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=969681&versao=leg
-Homem-Aranha / Homem Aranha	dub=18:557
+Homem ao Mar (2018)	dub=18:454619,18:819415,20:44558,21:44558,https://embedplayer2.xyz/cdn/hls/57111aef9ca92cfa93c177c8163def4a/master.txt,22:42067	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=454619&versao=leg
+Homem-Aranha	dub=20:93643,21:93643,22:4081	leg=18:969681.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=969681&versao=leg
+Homem Aranha 2 (2004)	dub=18:558,20:93644,21:93644,https://embedplayer2.xyz/cdn/hls/36e550fa37a29adadfdd3f0da23e0f0f/master.txt,22:4080	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=558&versao=leg
+Homem Aranha 3 (2007)	dub=18:559,20:93645,21:93645,https://embedplayer2.xyz/cdn/hls/c6d4f13653485b3f06b2782e92e46fd2/master.txt,22:4084	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=559&versao=leg
+Homem Aranha Atraves do Aranhaverso (2023)	dub=18:569094,20:207380,20:207379,21:207380,21:207379,https://embedplayer2.xyz/cdn/hls/647e0226665e545ca6b23482cd27568d/master.txt,22:56210,22:9635	leg=22:74570
+Homem-Aranha: Através do Aranhaverso 4K (2023)	dub=20:208235,21:208235
+Homem Aranha: De Volta ao Lar (2017)	dub=18:315635,20:400851,20:400850,20:93648,21:400851,21:400850,21:93648,https://embedplayer2.xyz/cdn/hls/d4b3c2d3d7af4e7672618d0e407f5658/master.txt,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F26%2F006779a19c6d62dfc183f9366936fe85%2Fmaster.txt%3Fs%3D1%26id%3D28056%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3DX5U92I0S&seg=direct,22:56205,22:4087	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=315635&versao=leg
+Homem Aranha de Volta ao Lar 4K	dub=20:22507,21:22507
+Homem-Aranha / Homem Aranha	dub=18:557,23:1882589
+Homem Aranha: Longe de Casa (2019)	dub=18:429617,20:400853,20:400852,20:317684,20:317683,20:93649,21:400853,21:400852,21:317684,21:317683,21:93649,https://embedplayer2.xyz/cdn/hls/f566a180222be1258906f04bff1c42d8/master.txt,https://apiflix.duckdns.org/media/hls/index.m3u8?url=https%3A%2F%2Fwatch.brstream.cc%2Fm3u8%2F26%2Faa669fe24aabb489080c05a96e7f594b%2Fmaster.txt%3Fs%3D1%26id%3D28041%26cache%3D1&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Mobile%20Safari%2F537.36&referer=https%3A%2F%2Fwatch.brstream.cc%2Fwatch%3Fv%3D5H4V9X7N&seg=direct,22:56215,22:4092	leg=18:429617.mp4?lang=leg,22:74581
+Homem-Aranha: Longe de Casa 4K	dub=20:30399,21:30399
+Homem Aranha no Aranhaverso (2018)	dub=18:324857,20:316407,20:316406,20:21439,21:316407,21:316406,21:21439,https://embedplayer2.xyz/cdn/hls/c098eb91c41280be6bc66cbcddad957c/master.txt,22:56195,22:9639	leg=18:324857.mp4?lang=leg,22:74576
+Homem Aranha no Aranhaverso 4K	dub=20:21485,21:21485
+Homem Aranha: O Desafio do Dragão (1980)	dub=18:225938,https://embedplayer2.xyz/cdn/hls/31152936ce41e2be99c3f8414980e06c/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=225938&versao=leg
 Homem-Aranha: O Retorno do Duende Verde	dub=18:270764
-Homem-Aranha: Um Novo Dia (2026)	dub=18:969681,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311018.mp4	leg=18:969681.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310642.mp4
-Homem-Formiga e a Vespa (2018)	dub=18:363088,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56200.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4088.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=363088&versao=leg
-Homens Brancos Nao Sabem Enterrar	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56230.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15560.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74603.mp4
+Homem Aranha: Sem Volta Para Casa (2021)	dub=18:634649,20:154575,20:152017,21:154575,21:152017,22:56220,22:35929	leg=22:74589
+Homem-Aranha: Sem Volta Para Casa 4K (2021)	dub=20:155511,21:155511
+Homem-Aranha: Um Novo Dia (2026)	dub=18:969681,20:399611,20:399610,20:390307,20:389765,21:399611,21:399610,21:390307,21:389765,24:6250764,22:311018	leg=18:969681.mp4?lang=leg,22:310642
+Homem-Aranha: Um Novo Dia 4K (2026)	dub=20:400024,20:399916,20:399848,21:400024,21:399916,21:399848
+Homem com H (2025)	dub=18:1212121,20:329330,20:329329,21:329330,21:329329,https://embedplayer2.xyz/cdn/hls/f316ace8ab1cc24a08e1ad99dfb2577b/master.txt,22:38323	leg=22:74560
+Homem de Deus	dub=18:952464,20:158016,20:158014,21:158016,21:158014,22:26729	leg=22:74565
+Homem de Fé	dub=18:733209,20:202580,20:202579,21:202580,21:202579,22:26720	leg=22:74554
+Homem de Ferro 2 (2010)	dub=18:10138,20:391858,20:391857,20:98646,21:391858,21:391857,21:98646,https://embedplayer2.xyz/cdn/hls/d0800940bb817ef4d20076ab8ff6f1ad/master.txt,22:4072	leg=22:311872
+Homem de Ferro (2008)	dub=18:1726,20:391856,20:391855,20:98644,21:391856,21:391855,21:98644,https://embedplayer2.xyz/cdn/hls/d05503ede4095522620103a36fd49b48/master.txt,22:4068	leg=22:311874
+Homem de Ferro 3 (2013)	dub=18:68721,20:391860,20:391859,20:98652,21:391860,21:391859,21:98652,https://embedplayer2.xyz/cdn/hls/d2d04944487b28db8cd07f48c9aca03a/master.txt,22:4076	leg=22:311873
+Homem de Ferro A Batalha Contra Ezekiel Stane	dub=20:379110,20:379109,21:379110,21:379109,22:256199	leg=22:256214
+Homem de Ferro e Hulk - Super-Herois Unidos (2013)	dub=18:230896	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=230896&versao=leg
+Homem de Guerra	dub=18:38940
+Homem Formiga (2015)	dub=18:102899,20:391954,20:391953,21:391954,21:391953,22:4096	leg=22:311875
+Homem-Formiga e a Vespa (2018)	dub=18:363088,20:98663,21:98663,22:56200,22:4088	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=363088&versao=leg
+Homem Formiga e a Vespa 4K	dub=20:22508,21:22508
+Homem Formiga e a Vespa Quantumania (2023)	dub=18:640146,20:195263,20:192527,21:195263,21:192527,22:56225,22:35924	leg=22:74586
+Homem-Formiga e a Vespa: Quantumania 4K (2023)	dub=20:195262,21:195262
+Homem Irracional (2015)	dub=22:29075
+Homem Larva	dub=18:52244,24:6250642	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=52244&versao=leg
+Homem Livre	dub=18:461531,20:336828,20:314677,21:336828,21:314677,22:26725	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=461531&versao=leg
+Homem Morto	dub=18:922	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=922&versao=leg
+Homem Onça	dub=18:853662,20:191139,21:191139,22:38328	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=853662&versao=leg
+Homens à beira de um ataque de nervos	dub=18:783556,20:181461,20:181458,21:181461,21:181458,22:15569	leg=22:74608
+Homens Brancos Nao Sabem Enterrar	dub=20:102645,21:102645,22:56230,22:15560	leg=22:74603
 Homens Brancos Não Sabem Enterrar (1992)	dub=18:10158,18:920125	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10158&versao=leg
-Homens Brancos Não Sabem Enterrar (2023)	dub=https://embedplayer2.xyz/cdn/hls/3bc219289557aca8cd99b2a122daab10/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10158&versao=leg
-Homens De Honra (2000)	dub=18:11978,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26740.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301112.mp4
-Homens Indomáveis	dub=18:27443	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27443&versao=leg
-Homens Maus (2025)	dub=18:1054866,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21433.mp4	leg=https://embedplayer2.xyz/cdn/hls/9c05f306414e08b0cfc0c1a9e4bce91d/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74618.mp4
-Homens Não Choram	dub=18:824386,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26745.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74597.mp4
-Homens Perigosos	dub=18:22073,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313914.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22073&versao=leg
-Homens de Bem	dub=18:129730,18:1233094,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/574.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74592.mp4
-Homens de Coragem	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4100.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251227.mp4
+Homens Brancos Não Sabem Enterrar (2023)	dub=20:195880,20:195879,21:195880,21:195879,https://embedplayer2.xyz/cdn/hls/3bc219289557aca8cd99b2a122daab10/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10158&versao=leg
+Homens Brancos Não Sabem Enterrar 4K (2023)	dub=20:196293,21:196293
+Homens de Bem	dub=18:129730,18:1233094,20:398966,20:354133,20:354132,21:398966,21:354133,21:354132,22:574	leg=22:74592
+Homens de Coragem	dub=22:4100	leg=22:251227
 Homens de Coragem (2016)	dub=18:340945	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=340945&versao=leg
-Homens de Coragem (2017)	dub=18:395991	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=395991&versao=leg
+Homens de Coragem (2017)	dub=18:395991,20:372759,20:372758,21:372759,21:372758	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=395991&versao=leg
 Homens de Guerra	leg=18:1324327.mp4?lang=leg
-Homens de Honrra	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26736.mp4
-Homens de Ouro (2019)	dub=18:605278,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21437.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74613.mp4
-Homens e Deuses (2010)	dub=18:46332,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40814.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46332&versao=leg
-Homens em Furia (2010)	dub=18:44113	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=44113&versao=leg
-Homens à beira de um ataque de nervos	dub=18:783556,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15569.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74608.mp4
-Homens, Mulheres e Filhos	dub=18:243684	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=243684&versao=leg
+Homens De Honra (2000)	dub=18:11978,20:382826,20:382825,20:96002,21:382826,21:382825,21:96002,22:26740	leg=22:301112
+Homens de Honrra	dub=20:21001,21:21001,22:26736
+Homens de Ouro (2019)	dub=18:605278,20:169747,20:169741,21:169747,21:169741,22:21437	leg=22:74613
+Homens e Deuses (2010)	dub=18:46332,20:274983,21:274983,22:40814	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46332&versao=leg
+Homens em Furia (2010)	dub=18:44113,22:54387	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=44113&versao=leg
+Homens Indomáveis	dub=18:27443	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27443&versao=leg
+Homens Maus (2025)	dub=18:1054866,20:294986,20:294985,21:294986,21:294985,22:21433	leg=https://embedplayer2.xyz/cdn/hls/9c05f306414e08b0cfc0c1a9e4bce91d/master.txt,22:74618
+Homens, Mulheres e Filhos	dub=18:243684,20:291857,21:291857	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=243684&versao=leg
+Homens Não Choram	dub=18:824386,20:226082,20:226081,21:226082,21:226081,22:26745	leg=22:74597
+Homens Perigosos	dub=18:22073,20:394566,21:394566,22:313914	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22073&versao=leg
 Homestead	dub=18:1015957	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1015957&versao=leg
-Homicídio	dub=18:22828	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22828&versao=leg
-Homo Argentum (2025)	dub=18:1471345,https://embedplayer2.xyz/cdn/hls/24cb96f774386f2d698eee5010642c94/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74623.mp4
-Honest Thief	dub=https://embedplayer2.xyz/cdn/hls/46fcb8b46b8578c97f2ae2b05cd17da6/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74629.mp4
-Honestino	dub=18:1541074
-Honesty Weekend	dub=18:797484	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74634.mp4
-Honey	dub=18:515596,18:1232174,18:879388,18:1149504,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26755.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1149504&versao=leg
+Homicídio	dub=18:22828,22:311323	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22828&versao=leg
+Homo Argentum (2025)	dub=18:1471345,20:362692,21:362692,https://embedplayer2.xyz/cdn/hls/24cb96f774386f2d698eee5010642c94/master.txt	leg=22:74623
+Honest Thief	dub=20:89736,21:89736,https://embedplayer2.xyz/cdn/hls/46fcb8b46b8578c97f2ae2b05cd17da6/master.txt	leg=22:74629
+Honestino	dub=18:1541074,20:405160,21:405160
+Honesty Weekend	dub=18:797484,20:108307,21:108307	leg=23:1811308,22:74634
+Honey	dub=18:515596,18:1232174,18:879388,18:1149504,20:21005,21:21005,https://embedplayer2.xyz/cdn/hls/9d3418b7ce2a15a3491eb3a17a0cd68e/master.txt,22:26755	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1149504&versao=leg
+Honey 2	dub=18:63710,20:21002,21:21002,22:26750	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=63710&versao=leg
+Honey 3	dub=18:412519,20:21003,21:21003,22:26768	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=412519&versao=leg
+Honey 4	dub=18:515114,20:21004,21:21004,22:26759	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=515114&versao=leg
+Honey Boy	dub=20:43807,21:43807,https://embedplayer2.xyz/cdn/hls/a0f78a24aba450c3d41f40769eee819b/master.txt	leg=22:74639
+Honey Girls: Garotas Talentosas	dub=18:873633,23:1888644	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=873633&versao=leg
+Honey, Não! (2025)	dub=20:357628,20:357626,20:352966,21:357628,21:357626,21:352966
+Honey, Não! 4K (2025)	dub=20:357795,21:357795
 Honey - No Ritmo dos Seus Sonhos (2003)	dub=18:10028,https://embedplayer2.xyz/cdn/hls/9d3418b7ce2a15a3491eb3a17a0cd68e/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10028&versao=leg
-Honey 2	dub=18:63710,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26750.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=63710&versao=leg
-Honey 3	dub=18:412519,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26768.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=412519&versao=leg
-Honey 4	dub=18:515114,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26759.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=515114&versao=leg
-Honey Boy	dub=https://embedplayer2.xyz/cdn/hls/a0f78a24aba450c3d41f40769eee819b/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74639.mp4
-Honey Girls: Garotas Talentosas	dub=18:873633	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=873633&versao=leg
 Honeydew (2021)	dub=18:675575	leg=18:675575.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/917d0f7f7e3f8ec6195c904333675184/master.txt
-Honeyland	dub=18:184547,18:566213	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74655.mp4
-Honor Society (2022)	dub=18:929170,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56234.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15565.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74650.mp4
-Honra & Coragem - As Quatro Plumas	dub=18:9093,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4104.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9093&versao=leg
-Honra ao Mérito (2017)	dub=18:347629,https://embedplayer2.xyz/cdn/hls/11c1d8a47fb04d5e9572df2abcf25639/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26764.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=347629&versao=leg
+Honeyland	dub=18:184547,18:566213,20:42919,21:42919	leg=23:1865150,22:74655
+Honor Society (2022)	dub=18:929170,20:173315,20:173289,21:173315,21:173289,22:56234,22:15565	leg=22:74650
+Honor Society 4K (2022)	dub=20:249900,21:249900
+Honra ao Mérito (2017)	dub=18:347629,20:21006,21:21006,https://embedplayer2.xyz/cdn/hls/11c1d8a47fb04d5e9572df2abcf25639/master.txt,22:26764	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=347629&versao=leg
+Honra & Coragem - As Quatro Plumas	dub=18:9093,20:128632,21:128632,22:4104	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9093&versao=leg
 Honra e Lealdade	dub=18:383001	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=383001&versao=leg
-Hook: A Volta do Capitão Gancho (1991)	dub=18:879,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33997.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34003.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=879&versao=leg
-Hooking Up	dub=18:20983,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15574.mp4	leg=18:673159.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=673159&versao=leg
-Hooligans	dub=18:8923,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26778.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8923&versao=leg
+Hook: A Volta do Capitão Gancho (1991)	dub=18:879,20:400050,20:400049,20:130247,20:21244,21:400050,21:400049,21:130247,21:21244,22:33997,22:34003	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=879&versao=leg
+Hooking Up	dub=18:20983,20:73275,21:73275,22:15574	leg=18:673159.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=movie&id=673159&versao=leg
+Hooligans	dub=18:8923,20:198531,21:198531,22:26778	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8923&versao=leg
 Hooligans 2	dub=18:15809	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15809&versao=leg
-Hop Rebelde Sem Páscoa	dub=18:50359,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9641.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50359&versao=leg
+Hoops, Hopes & Dreams (2025)	dub=20:363455,21:363455
+Hop Rebelde Sem Páscoa	dub=18:50359,21:251910,22:9641	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50359&versao=leg
 Hope	dub=18:1108903	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1108903&versao=leg
-Hope: O Primeiro Impacto (2026)	dub=18:1058424	leg=18:1058424.mp4?lang=leg
-Hopes & Dreams	dub=18:1403477	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74644.mp4
-Hora Errada	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98086.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97995.mp4
-Hora de Brilhar	dub=18:993736,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15578.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=993736&versao=leg
-Hora de Recomeçar (2018)	dub=18:485336,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26773.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=485336&versao=leg
+Hope: O Primeiro Impacto (2026)	dub=18:1058424,20:400493,21:400493	leg=18:1058424.mp4?lang=leg
+Hopes & Dreams	dub=18:1403477	leg=23:1839780,22:74644
+Hora de Brilhar	dub=18:993736,20:168561,21:168561,22:15578	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=993736&versao=leg
+Hora de Recomeçar (2018)	dub=18:485336,20:30401,21:30401,22:26773	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=485336&versao=leg
 Hora do Blec - Planeta Blec	dub=18:1073164	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1073164&versao=leg
-Hora do Massacre (2024)	dub=18:1165466,https://embedplayer2.xyz/cdn/hls/b4c356286169315e2d1a6b52cd802b30/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49184.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74660.mp4
-Hora do Recreio (2026)	dub=18:1418525	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1418525&versao=leg
-Hora do Recreio Novas Aventuras na 5ª Série	dub=18:405894,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9653.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74670.mp4
+Hora do Massacre (2024)	dub=18:1165466,20:290761,20:290760,21:290761,21:290760,https://embedplayer2.xyz/cdn/hls/b4c356286169315e2d1a6b52cd802b30/master.txt,22:49184	leg=22:74660
+Hora do Recreio (2026)	dub=18:1418525,20:399374,20:399373,21:399374,21:399373,23:2368259	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1418525&versao=leg
+Hora do Recreio Novas Aventuras na 5ª Série	dub=18:405894,20:322007,20:322006,21:322007,21:322006,22:9653	leg=22:74670
 Hora do Recreio: O Filme (2001)	dub=18:19405	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19405&versao=leg
 Hora do Recreio: O Início de Tudo	dub=18:84331
-Horas Decisivas (2016)	dub=18:300673,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4116.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=300673&versao=leg
-Horas de Agonia (2018)	dub=18:435097,18:530127,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49189.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=435097&versao=leg
-Horas de Desespero (1990)	dub=18:18612,18:31676,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4108.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=31676&versao=leg
+Hora Errada	dub=23:1817856,22:98086	leg=22:97995
+Horácio (2019)	dub=18:253671,18:593637,20:208220,21:208220,22:38337	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=593637&versao=leg
+Horas de Agonia (2018)	dub=18:435097,18:530127,20:44559,21:44559,22:49189	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=435097&versao=leg
+Horas de Desespero (1990)	dub=18:18612,18:31676,20:405812,20:405811,20:20051,21:405812,21:405811,21:20051,22:4108	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=31676&versao=leg
 Horas de Medo	dub=18:48393
-Hordas Selvagens	dub=18:113220,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35021.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=113220&versao=leg
-Horizon: Uma Saga Americana - Capitulo 1 (2024)	dub=18:932086,https://embedplayer2.xyz/cdn/hls/78c31ebd286bc97166bf5cd103ab42d7/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56239.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35025.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74665.mp4
-Horizonte	dub=18:1265716,18:1225914,18:8413,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253453.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254759.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8413&versao=leg
-Horizonte Profundo	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4112.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=296524&versao=leg
+Horas Decisivas (2016)	dub=18:300673,20:157988,21:157988,22:4116	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=300673&versao=leg
+Hordas Selvagens	dub=18:113220,20:343065,21:343065,22:35021	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=113220&versao=leg
+Horizon: Uma Saga Americana - Capitulo 1 (2024)	dub=18:932086,20:291158,20:291156,20:275505,21:291158,21:291156,21:275505,https://embedplayer2.xyz/cdn/hls/78c31ebd286bc97166bf5cd103ab42d7/master.txt,22:56239,22:35025	leg=22:74665
+Horizon: Uma Saga Americana - Capítulo 1 4K (2024)	dub=20:291157,21:291157
+Horizonte	dub=18:1265716,18:1225914,18:8413,20:376513,21:376513,22:253453,22:254759	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8413&versao=leg
+Horizonte Profundo	dub=20:20052,21:20052,22:4112	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=296524&versao=leg
 Horizonte Profundo Desastre no Golfo (2016)	dub=18:296524	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=296524&versao=leg
-Hormonios a Flor da Pele (2023)	dub=18:1120628,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15582.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74671.mp4
+Hormonios a Flor da Pele (2023)	dub=18:1120628,20:196297,20:196296,21:196297,21:196296,22:15582	leg=22:74671
+Horror em Amityville	dub=18:10065,20:157980,21:157980	leg=23:1871191,22:74676
 Horror Noire	dub=18:863946	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=863946&versao=leg
-Horror Sangrento	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49191.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74686.mp4
-Horror em Amityville	dub=18:10065	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74676.mp4
-Hors Normes	dub=18:579245	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74681.mp4
-Horton e o Mundo dos Quem!	dub=18:12222,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9644.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12222&versao=leg
-Horácio (2019)	dub=18:253671,18:593637,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38337.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=593637&versao=leg
-Hospedagem Mortal	dub=18:600751,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44667.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=600751&versao=leg
+Horror Sangrento	dub=20:168539,20:168523,21:168539,21:168523,22:49191	leg=22:74686
+Hors Normes	dub=18:579245,20:48186,21:48186	leg=22:74681,22:16273
+Horton e o Mundo dos Quem!	dub=18:12222,20:94727,21:94727,22:9644	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12222&versao=leg
+Hospedagem Mortal	dub=18:600751,20:64383,21:64383,22:44667	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=600751&versao=leg
 Hospede Indesejado (2019)	dub=18:524247	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=524247&versao=leg
-Hospedeira	dub=18:1535290	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74691.mp4
-Hospital Macabro	dub=18:53335,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49199.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=53335&versao=leg
+Hospedeira	dub=18:1535290,20:349702,21:349702	leg=24:4441529,22:74691
 Hospício Maldito	dub=18:35951	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=35951&versao=leg
-Host	dub=18:286484	leg=18:286484.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49194.mp4
+Hospital Macabro	dub=18:53335,20:311132,21:311132,22:49199	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=53335&versao=leg
+Host	dub=18:286484,20:76690,21:76690,https://embedplayer2.xyz/cdn/hls/81797b622668cc72329a3f7f07b81a2b/master.txt	leg=18:286484.mp4?lang=leg,22:49194
 Hostage to the Devil	dub=18:407767
 Hoste	dub=18:910802	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=910802&versao=leg
-Hostiles	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35031.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=384680&versao=leg
-Hostis	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313345.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313367.mp4
-Hot Dog: O Filme	dub=18:21989	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=21989&versao=leg
+Hostiles	dub=20:21382,21:21382,22:35031	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=384680&versao=leg
+Hostis	dub=20:393689,20:393688,21:393689,21:393688,22:313345	leg=22:313367
+Hot Dog: O Filme	dub=18:21989,22:54540	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=21989&versao=leg
 Hot Milk	dub=18:933490	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=933490&versao=leg
 Hot Potato: The Story of The Wiggles	dub=18:1034265	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1034265&versao=leg
-Hot Rod Loucos Sobre Rodas (2007)	dub=18:10074,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15591.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10074&versao=leg
-Hot Seat	dub=18:1356742,18:454765,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44675.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74697.mp4
+Hot Rod Loucos Sobre Rodas (2007)	dub=18:10074,20:95944,21:95944,22:15591	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10074&versao=leg
+Hot Seat	dub=18:1356742,18:454765,20:164227,20:164224,21:164227,21:164224,22:44675	leg=22:74697
 Hot Spot - Um Local Muito Quente	dub=18:14864
-Hot Wheels AcceleRacers A Velocidade Do Silêncio	dub=18:39811,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9648.mp4
+Hot Wheels AcceleRacers A Velocidade Do Silêncio	dub=18:39811,20:356264,21:356264,22:9648
 Hot Wheels AcceleRacers Ignicao (2005)	dub=18:72720	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=72720&versao=leg
-Hot Wheels AcceleRacers Ponto De Ruptura	dub=18:39810,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307367.mp4
+Hot Wheels AcceleRacers Ponto De Ruptura	dub=18:39810,20:384664,21:384664,22:307367
 Hot Wheels Let's Race: Attack of the T-Rex	dub=18:1802674
-Hotel Artemis	dub=18:406761,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56244.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35933.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74702.mp4
+Hotel Artemis	dub=18:406761,20:333439,20:333438,20:21619,21:333439,21:333438,21:21619,22:56244,22:35933	leg=22:74702
+Hotel Artemis 4K	dub=20:21487,21:21487
 Hotel Bitcoin (2024)	dub=18:1233083,https://embedplayer2.xyz/cdn/hls/13b0701dd10786fcff2064b8ae2a658b/master.txt	leg=https://embedplayer2.xyz/cdn/hls/bbda7947c2084317182220c74ef7abbd/master.txt
-Hotel Coppelia	dub=18:676150,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26782.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74708.mp4
-Hotel Desire	dub=18:82023	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74718.mp4
-Hotel Dunsmuir (2022)	dub=18:1027950,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49204.mp4	leg=https://embedplayer2.xyz/cdn/hls/88122bf5ab0d3933f6e49cd484b1de46/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74703.mp4
+Hotel Coppelia	dub=18:676150,20:186801,20:186800,21:186801,21:186800,22:26782	leg=22:74708
+Hotel da Morte (2014)	dub=18:58428	leg=18:58428.mp4?lang=leg
+Hotel Desire	dub=18:82023,20:328980,21:328980	leg=22:74718
+Hotel do Medo (2018)	dub=18:569367,20:353750,20:353749,20:233504,20:233498,21:353750,21:353749,21:233504,21:233498,https://embedplayer2.xyz/cdn/hls/4486f88016c0b338692bf06c6e119a40/master.txt,22:575	leg=22:74713
+Hotel Dunsmuir (2022)	dub=18:1027950,20:350374,20:350373,21:350374,21:350373,22:49204	leg=https://embedplayer2.xyz/cdn/hls/88122bf5ab0d3933f6e49cd484b1de46/master.txt,22:74703
 Hotel Inferno	dub=18:256742
-Hotel Inferno 3: The Castle of Screams	dub=18:588440	leg=18:588440.mp4?lang=leg
-Hotel Ruanda (2004)	dub=18:205,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26787.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74728.mp4
-Hotel Transilvania 2 (2015)	dub=18:159824,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9647.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=159824&versao=leg
-Hotel Transilvania 3	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9657.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=400155&versao=leg
+Hotel Inferno 3: The Castle of Screams	dub=18:588440,23:1871220	leg=18:588440.mp4?lang=leg
+Hotel Ruanda (2004)	dub=18:205,20:352215,20:352214,21:352215,21:352214,22:26787	leg=22:74728
+Hotel Transilvânia	dub=18:76492,20:318553,20:318552,21:318553,21:318552,22:9661	leg=22:74723
+Hotel Transilvania 2 (2015)	dub=18:159824,20:20372,21:20372,22:9647	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=159824&versao=leg
+Hotel Transilvania 3	dub=20:20373,21:20373,22:9657	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=400155&versao=leg
 Hotel Transilvania 3: Ferias Monstruosas (2018)	dub=18:400155	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=400155&versao=leg
 Hotel Transilvania 4: Transformonstrao (2022)	dub=18:585083	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=585083&versao=leg
-Hotel Transilvânia	dub=18:76492,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9661.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74723.mp4
-Hotel Transilvânia Transformonstrão	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9664.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74734.mp4
-Hotel Transylvania 1	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9666.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=459159&versao=leg
-Hotel da Morte (2014)	dub=18:58428	leg=18:58428.mp4?lang=leg
-Hotel do Medo (2018)	dub=18:569367,https://embedplayer2.xyz/cdn/hls/4486f88016c0b338692bf06c6e119a40/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/575.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74713.mp4
-HottieBoombaLottie	dub=18:126302,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15596.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=126302&versao=leg
-Houdini,O Homem Miraculoso (1953)	dub=18:43192,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26789.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=43192&versao=leg
+Hotel Transilvânia Transformonstrão	dub=20:318551,20:318550,21:318551,21:318550,22:9664	leg=22:74734
+Hotel Transylvania 1	dub=20:20374,21:20374,22:9666,22:79624	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=459159&versao=leg
+HottieBoombaLottie	dub=18:126302,20:357575,21:357575,23:1817774,22:15596	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=126302&versao=leg
+Houdini,O Homem Miraculoso (1953)	dub=18:43192,20:100364,21:100364,22:26789	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=43192&versao=leg
 Hounddog	dub=18:14882	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14882&versao=leg
-Hour Of Lead	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74739.mp4
-House Party: A Noite é uma Criança	dub=18:212455
+Hour Of Lead	dub=20:68449,21:68449	leg=22:74739,22:31527
 House on Rockingham (2024)	dub=18:1247113,https://embedplayer2.xyz/cdn/hls/8b0676b87a79b39749fa02df0140578f/master.txt	leg=https://embedplayer2.xyz/cdn/hls/b25b4af1af321237079318cbc0b59cf5/master.txt
+House Party: A Noite é uma Criança	dub=18:212455
 Housebound	dub=18:253306
-Housekeeping for Beginners	dub=18:1081593,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15587.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74744.mp4
+Housekeeping for Beginners	dub=18:1081593,20:286493,20:286492,21:286493,21:286492,22:15587	leg=22:74744
 Houvast	dub=18:1196375	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1196375&versao=leg
-Houve Uma Vez Um Verão	dub=18:41357	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41357&versao=leg
 Houve uma Vez Dois Veroes (2002)	dub=18:70148	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70148&versao=leg
-Hovering Blade	dub=18:1122872	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74749.mp4
+Houve Uma Vez Um Verão	dub=18:41357,22:41150	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41357&versao=leg
+Hovering Blade	dub=18:1122872,20:266652,21:266652	leg=22:74749
 How to Blow Up a Pipeline	dub=18:1008048	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1008048&versao=leg
-How to Have Sex (2023)	dub=18:1075175,https://embedplayer2.xyz/cdn/hls/929ef51ac8169db1db8b3267e2dca747/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56258.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26792.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74760.mp4
+How to Have Sex (2023)	dub=18:1075175,20:301174,20:301172,20:246196,21:301174,21:301172,21:246196,https://embedplayer2.xyz/cdn/hls/929ef51ac8169db1db8b3267e2dca747/master.txt,22:56258,22:26792	leg=22:74760
+How to Have Sex 4K (2023)	dub=20:301173,21:301173
 How to Make a Werewolf	dub=18:1304567	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1304567&versao=leg
-How to Train Your Dragon The Hidden World Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74755.mp4
-Howard Sons de um Gênio	dub=18:512191	leg=18:512191.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74765.mp4
+How to Train Your Dragon The Hidden World Legendado	leg=20:22009,21:22009,22:74755,22:55278
 Howard, o Super-Herói (1986)	dub=18:10658	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10658&versao=leg
-Huck e Zelensky - Não Está Tudo Bem (2024)	dub=18:1357069	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1357069&versao=leg
-Hudson Hawk,o Falcão Está à Solta (1991)	dub=18:9292,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4124.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9292&versao=leg
-Hudson – Os Altos e Baixos da Vida	dub=18:529697,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15600.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74770.mp4
+Howard Sons de um Gênio	dub=18:512191,20:352406,20:352405,21:352406,21:352405	leg=18:512191.mp4?lang=leg,23:1887218,22:74765
+Hoy Maharaja (2024)	dub=22:4818
+Huck e Zelensky - Não Está Tudo Bem (2024)	dub=18:1357069,20:286355,21:286355	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1357069&versao=leg
+Hudson Hawk,o Falcão Está à Solta (1991)	dub=18:9292,20:104414,21:104414,22:4124	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9292&versao=leg
+Hudson – Os Altos e Baixos da Vida	dub=18:529697,20:215905,20:215904,21:215905,21:215904,22:15600	leg=22:74770
 Huesera (2023)	dub=18:772515	leg=https://embedplayer2.xyz/cdn/hls/e8d62cca84f529bc91aa07ff36e11bc9/master.txt
+Hugo Sanchez, o Gol e a Glória (2022)	dub=20:403994,20:403993,21:403994,21:403993
 Hulk (2003)	dub=18:1927	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1927&versao=leg
-Hulk Onde os Monstros Habitam	dub=18:422153,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306279.mp4
+Hulk Onde os Monstros Habitam	dub=18:422153,20:382405,21:382405,https://embedplayer2.xyz/cdn/hls/d84fa530228ba3384e94c902012233d5/master.txt,22:306279
 Hulk vs.	dub=18:394355	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=394355&versao=leg
 Hulk vs. Thor	dub=18:101907	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=101907&versao=leg
 Hulk vs. Wolverine	dub=18:15257	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15257&versao=leg
-Humane (2024)	dub=18:914215,https://embedplayer2.xyz/cdn/hls/1af7aa35f484801fa1aeb9f78cb72c0e/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74776.mp4
-Humane Até Onde O Ser Humano Pode Chegar	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56249.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/578.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74781.mp4
+Humane (2024)	dub=18:914215,20:261684,21:261684,https://embedplayer2.xyz/cdn/hls/1af7aa35f484801fa1aeb9f78cb72c0e/master.txt	leg=22:74776
+Humane Até Onde O Ser Humano Pode Chegar	dub=20:352969,20:352968,21:352969,21:352968,https://embedplayer2.xyz/cdn/hls/1af7aa35f484801fa1aeb9f78cb72c0e/master.txt,22:56249,22:578	leg=22:74781
+Humane: Até Onde O Ser Humano Pode Chegar 4K (2024)	dub=20:352967,21:352967
 Humor Negro	dub=18:1063921	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1063921&versao=leg
 Hungarian Rhapsody: Queen Live in Budapest	dub=18:142773	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=142773&versao=leg
 Hungerford	dub=18:268229
-Hungria: A Escolha de um Sonho (2026)	dub=18:1658572,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311346.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311354.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1658572&versao=leg
-Hunted	dub=18:10632	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74787.mp4
-Hunter Hunter	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74784.mp4
+Hungria: A Escolha de um Sonho (2026)	dub=18:1658572,20:391584,21:391584,22:311346,22:311354	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1658572&versao=leg
+Hungria: A Escolha de um Sonho 4K (2026)	dub=20:404529,21:404529
+Hunted	dub=18:10632,20:92578,21:92578	leg=22:74787
+Hunter Hunter	dub=20:92006,21:92006	leg=22:74784,22:56558
 Hunter x Hunter: A Última Missão (2013)	dub=18:239523,https://embedplayer2.xyz/cdn/hls/3415649bba580fa577d957cd981f27c8/master.txt	leg=https://embedplayer2.xyz/cdn/hls/0ad3ec9d9aa0392959ce1cb77ea0ba64/master.txt
 Hunter x Hunter: Fantasma Vermelho (2013)	dub=18:211755,https://embedplayer2.xyz/cdn/hls/2da576ac270c52341eb36505407c065c/master.txt	leg=https://embedplayer2.xyz/cdn/hls/07f4875e1dba3918bc464ae959121901/master.txt
-Hunting Games	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74792.mp4
-Hunting Grounds	dub=18:1424361,18:29706	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74797.mp4
+Hunting Games	dub=20:284329,21:284329	leg=22:74792
+Hunting Grounds	dub=18:1424361,18:29706,20:334600,21:334600	leg=22:74797
 Huntress (2024)	dub=18:978928,18:1313507,https://embedplayer2.xyz/cdn/hls/1880eb51661089c366c938db8b7a1a83/master.txt	leg=https://embedplayer2.xyz/cdn/hls/a20920fb5f2410c62e0ba0d4da7762a0/master.txt
-Hurricane O Furacão	dub=18:10400,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26795.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10400&versao=leg
-Hurricane – Livre como o Vento	dub=18:680447,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53092.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74800.mp4
-Hurry Up Tomorrow Além dos Holofotes	dub=18:1093237,https://embedplayer2.xyz/cdn/hls/39ef166d5a3706f00c4f2448d9626e79/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56254.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44678.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74809.mp4
-Hush - A Morte Ouve (2016)	dub=18:376570,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49214.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=376570&versao=leg
-Hustlers Legendado	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74804.mp4
+Hurricane – Livre como o Vento	dub=18:680447,20:182289,20:182276,21:182289,21:182276,22:53092	leg=22:74800
+Hurricane O Furacão	dub=18:10400,20:204315,21:204315,22:26795	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10400&versao=leg
+Hurry Up Tomorrow Além dos Holofotes	dub=18:1093237,20:330417,20:330415,20:328097,21:330417,21:330415,21:328097,https://embedplayer2.xyz/cdn/hls/39ef166d5a3706f00c4f2448d9626e79/master.txt,22:56254,22:44678	leg=22:74809
+Hurry Up Tomorrow: Além dos Holofotes 4K (2025)	dub=20:330416,21:330416
+Hush - A Morte Ouve (2016)	dub=18:376570,20:64384,21:64384,22:49214	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=376570&versao=leg
+Hustlers Legendado	leg=20:31745,21:31745,22:74804
+HUZ Desenhando a Vida	dub=20:392770,21:392770	leg=22:312555
 Hypnos - Passaporte para a Loucura	dub=18:19936
-Hypnotic (2021)	dub=18:864873,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56263.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26798.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74824.mp4
-Hypnotic Ameaça Invisível (2023)	dub=18:536437,https://embedplayer2.xyz/cdn/hls/99a0db131679e5c73d738e60dda9a3e4/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44681.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74819.mp4
-Hysteria	leg=18:1399696.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311923.mp4
-Häxan: A Feitiçaria Através dos Tempos	dub=18:57283	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=57283&versao=leg
-Hércules	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4120.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11970&versao=leg
-Hércules (1997)	dub=18:11970,18:378135,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9670.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11970&versao=leg
-Hércules (2014)	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300820.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11970&versao=leg
-Hércules e as Amazonas	dub=18:37404,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253764.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253825.mp4
-Hércules e o Círculo de Fogo	dub=18:75822,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253765.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253826.mp4
-Hércules e o Labirinto do Minotauro	dub=18:70811	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70811&versao=leg
-Hércules e o Reino Perdido	dub=18:75826	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75826&versao=leg
-Hércules no Mundo dos Mortos	dub=18:75834,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253766.mp4	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=75834&versao=leg
-Hércules, Sansão e Ulisses (1963)	dub=18:44457	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=44457&versao=leg
-Hércules: A Lenda Começa	dub=18:188207
-Híbrido	dub=18:69270	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=69270&versao=leg
-Hölmö nuori sydän	dub=18:476651
+Hypnotic (2021)	dub=18:864873,20:134589,20:134588,21:134589,21:134588,22:56263,22:26798	leg=22:74824
+Hypnotic 4K (2021)	dub=20:190978,21:190978
+Hypnotic Ameaça Invisível (2023)	dub=18:536437,20:233526,20:233525,21:233526,21:233525,https://embedplayer2.xyz/cdn/hls/99a0db131679e5c73d738e60dda9a3e4/master.txt,22:44681	leg=22:74819
+Hysteria	dub=20:392313,21:392313	leg=18:1399696.mp4?lang=leg,22:311923
+O Homem-Cão 4K (2025)	dub=20:318106,21:318106
+O Homem da Califórnia (1992)	dub=20:400868,21:400868
+O Homem de Toronto 4K (2022)	dub=20:297460,21:297460
+O Homem do Saco 4K (2024)	dub=20:313298,21:313298
+O Homem dos Sonhos 4K (2023)	dub=20:261692,21:261692
+O Homem Invisível 4K	dub=20:48202,21:48202
+O Homem que Sussurra 4K (2026)	dub=20:394598,21:394598
+Os Heróis de Telemark (1965)	dub=20:401997,21:401997
