@@ -1,89 +1,90 @@
 #EXTM3U name="Canais Adultos +18 (Restrito)"
+# Lista restrita protegida por controle parental
 
 #EXTINF:-1 tvg-chno="1" tvg-name="[+18] Playboy 4K" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy 4K (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103483.ts
-#EXTINF:-1 tvg-chno="1" tvg-name="[+18] Playboy 4K" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy 4K (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/103483.ts
+#EXTINF:-1 tvg-chno="1" tvg-name="[+18] Playboy 4K" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy 4K (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103483.ts
 #EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/72221.ts
-#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 2)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72224.ts
-#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 3)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72222.ts
-#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 4)
+#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/72222.ts
-#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 5)
-http://4t75eg.cloud/live/fernando935/mcPT62/72224.ts
-#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 6)
+#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 3)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72221.ts
+#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 4)
+http://4t75eg.cloud/live/fernando935/mcPT62/72224.ts
+#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 5)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72224.ts
+#EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 6)
+http://4t75eg.cloud/live/fernando935/mcPT62/72221.ts
 #EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 7)
 http://4t75eg.cloud/live/fernando935/mcPT62/72223.ts
 #EXTINF:-1 tvg-chno="2" tvg-name="[+18] Playboy TV FHD" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy TV FHD (Opção 8)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72223.ts
 #EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180154.ts
-#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 2)
-http://4t75eg.cloud/live/fernando935/mcPT62/180153.ts
-#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 3)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180156.ts
-#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 4)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180153.ts
+#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180154.ts
+#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 3)
+http://4t75eg.cloud/live/fernando935/mcPT62/180156.ts
+#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 4)
+http://4t75eg.cloud/live/fernando935/mcPT62/180154.ts
 #EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 5)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180157.ts
 #EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 6)
-http://4t75eg.cloud/live/fernando935/mcPT62/180156.ts
-#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 7)
 http://4t75eg.cloud/live/fernando935/mcPT62/180157.ts
+#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 7)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180156.ts
 #EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 8)
-http://4t75eg.cloud/live/fernando935/mcPT62/180154.ts
+http://4t75eg.cloud/live/fernando935/mcPT62/180153.ts
 #EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 9)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72310.ts
-#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 10)
 http://4t75eg.cloud/live/fernando935/mcPT62/72310.ts
+#EXTINF:-1 tvg-chno="3" tvg-name="[+18] Sexy Hot 4K" tvg-type="live" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Sexy Hot 4K (Opção 10)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72310.ts
 #EXTINF:-1 tvg-chno="4" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 01] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/140487.ts
-#EXTINF:-1 tvg-chno="4" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 01] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140487.ts
+#EXTINF:-1 tvg-chno="4" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 01] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/140487.ts
 #EXTINF:-1 tvg-chno="5" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 02] (Opção 1)
 http://4t75eg.cloud/live/fernando935/mcPT62/140488.ts
 #EXTINF:-1 tvg-chno="5" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 02] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140488.ts
 #EXTINF:-1 tvg-chno="6" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 03] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140489.ts
-#EXTINF:-1 tvg-chno="6" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 03] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/140489.ts
+#EXTINF:-1 tvg-chno="6" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 03] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140489.ts
 #EXTINF:-1 tvg-chno="7" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 04]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 04] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/140490.ts
-#EXTINF:-1 tvg-chno="7" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 04]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 04] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140490.ts
+#EXTINF:-1 tvg-chno="7" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 04]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 04] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/140490.ts
 #EXTINF:-1 tvg-chno="8" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 05]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 05] (Opção 1)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140491.ts
 #EXTINF:-1 tvg-chno="8" tvg-name="[24H] [+18] A Casa das Brasileirinhas [Pack 05]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] A Casa das Brasileirinhas [Pack 05] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/140491.ts
 #EXTINF:-1 tvg-chno="9" tvg-name="[24H] [+18] All Anal [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 01] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/166035.ts
-#EXTINF:-1 tvg-chno="9" tvg-name="[24H] [+18] All Anal [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 01] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166035.ts
+#EXTINF:-1 tvg-chno="9" tvg-name="[24H] [+18] All Anal [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 01] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/166035.ts
 #EXTINF:-1 tvg-chno="10" tvg-name="[24H] [+18] All Anal [Pack 02]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 02] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/166036.ts
-#EXTINF:-1 tvg-chno="10" tvg-name="[24H] [+18] All Anal [Pack 02]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 02] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166036.ts
+#EXTINF:-1 tvg-chno="10" tvg-name="[24H] [+18] All Anal [Pack 02]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 02] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/166036.ts
 #EXTINF:-1 tvg-chno="11" tvg-name="[24H] [+18] All Anal [Pack 03]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 03] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/166037.ts
-#EXTINF:-1 tvg-chno="11" tvg-name="[24H] [+18] All Anal [Pack 03]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 03] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166037.ts
+#EXTINF:-1 tvg-chno="11" tvg-name="[24H] [+18] All Anal [Pack 03]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 03] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/166037.ts
 #EXTINF:-1 tvg-chno="12" tvg-name="[24H] [+18] All Anal [Pack 04]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 04] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166038.ts
-#EXTINF:-1 tvg-chno="12" tvg-name="[24H] [+18] All Anal [Pack 04]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 04] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/166038.ts
+#EXTINF:-1 tvg-chno="12" tvg-name="[24H] [+18] All Anal [Pack 04]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 04] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166038.ts
 #EXTINF:-1 tvg-chno="13" tvg-name="[24H] [+18] All Anal [Pack 05]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 05] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166039.ts
-#EXTINF:-1 tvg-chno="13" tvg-name="[24H] [+18] All Anal [Pack 05]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 05] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/166039.ts
+#EXTINF:-1 tvg-chno="13" tvg-name="[24H] [+18] All Anal [Pack 05]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 05] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166039.ts
 #EXTINF:-1 tvg-chno="14" tvg-name="[24H] [+18] All Anal [Pack 06]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 06] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/166040.ts
-#EXTINF:-1 tvg-chno="14" tvg-name="[24H] [+18] All Anal [Pack 06]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 06] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166040.ts
+#EXTINF:-1 tvg-chno="14" tvg-name="[24H] [+18] All Anal [Pack 06]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 06] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/166040.ts
 #EXTINF:-1 tvg-chno="15" tvg-name="[24H] [+18] All Anal [Pack 07]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 07] (Opção 1)
 http://4t75eg.cloud/live/fernando935/mcPT62/166041.ts
 #EXTINF:-1 tvg-chno="15" tvg-name="[24H] [+18] All Anal [Pack 07]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] All Anal [Pack 07] (Opção 2)
@@ -97,17 +98,17 @@ http://4t75eg.cloud/live/fernando935/mcPT62/140536.ts
 #EXTINF:-1 tvg-chno="17" tvg-name="[24H] [+18] Filmes Adultos [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 01] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140536.ts
 #EXTINF:-1 tvg-chno="18" tvg-name="[24H] [+18] Filmes Adultos [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 02] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/140537.ts
-#EXTINF:-1 tvg-chno="18" tvg-name="[24H] [+18] Filmes Adultos [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 02] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140537.ts
+#EXTINF:-1 tvg-chno="18" tvg-name="[24H] [+18] Filmes Adultos [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 02] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/140537.ts
 #EXTINF:-1 tvg-chno="19" tvg-name="[24H] [+18] Filmes Adultos [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 03] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140538.ts
-#EXTINF:-1 tvg-chno="19" tvg-name="[24H] [+18] Filmes Adultos [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 03] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/140538.ts
+#EXTINF:-1 tvg-chno="19" tvg-name="[24H] [+18] Filmes Adultos [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 03] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140538.ts
 #EXTINF:-1 tvg-chno="20" tvg-name="[24H] [+18] Filmes Adultos [Pack 04]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 04] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140539.ts
-#EXTINF:-1 tvg-chno="20" tvg-name="[24H] [+18] Filmes Adultos [Pack 04]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 04] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/140539.ts
+#EXTINF:-1 tvg-chno="20" tvg-name="[24H] [+18] Filmes Adultos [Pack 04]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 04] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140539.ts
 #EXTINF:-1 tvg-chno="21" tvg-name="[24H] [+18] Filmes Adultos [Pack 05]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 05] (Opção 1)
 http://4t75eg.cloud/live/fernando935/mcPT62/140540.ts
 #EXTINF:-1 tvg-chno="21" tvg-name="[24H] [+18] Filmes Adultos [Pack 05]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 05] (Opção 2)
@@ -117,33 +118,33 @@ http://4t75eg.cloud/live/fernando935/mcPT62/149545.ts
 #EXTINF:-1 tvg-chno="22" tvg-name="[24H] [+18] Filmes Adultos [Pack 06]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 06] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149545.ts
 #EXTINF:-1 tvg-chno="23" tvg-name="[24H] [+18] Filmes Adultos [Pack 07]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 07] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150115.ts
-#EXTINF:-1 tvg-chno="23" tvg-name="[24H] [+18] Filmes Adultos [Pack 07]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 07] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/150115.ts
+#EXTINF:-1 tvg-chno="23" tvg-name="[24H] [+18] Filmes Adultos [Pack 07]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 07] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150115.ts
 #EXTINF:-1 tvg-chno="24" tvg-name="[24H] [+18] Filmes Adultos [Pack 08]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 08] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/150116.ts
-#EXTINF:-1 tvg-chno="24" tvg-name="[24H] [+18] Filmes Adultos [Pack 08]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 08] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150116.ts
+#EXTINF:-1 tvg-chno="24" tvg-name="[24H] [+18] Filmes Adultos [Pack 08]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 08] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/150116.ts
 #EXTINF:-1 tvg-chno="25" tvg-name="[24H] [+18] Filmes Adultos [Pack 09]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 09] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/150492.ts
-#EXTINF:-1 tvg-chno="25" tvg-name="[24H] [+18] Filmes Adultos [Pack 09]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 09] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150492.ts
+#EXTINF:-1 tvg-chno="25" tvg-name="[24H] [+18] Filmes Adultos [Pack 09]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 09] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/150492.ts
 #EXTINF:-1 tvg-chno="26" tvg-name="[24H] [+18] Filmes Adultos [Pack 10]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 10] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/150493.ts
-#EXTINF:-1 tvg-chno="26" tvg-name="[24H] [+18] Filmes Adultos [Pack 10]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 10] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150493.ts
+#EXTINF:-1 tvg-chno="26" tvg-name="[24H] [+18] Filmes Adultos [Pack 10]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 10] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/150493.ts
 #EXTINF:-1 tvg-chno="27" tvg-name="[24H] [+18] Filmes Adultos [Pack 11]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 11] (Opção 1)
 http://4t75eg.cloud/live/fernando935/mcPT62/155424.ts
 #EXTINF:-1 tvg-chno="27" tvg-name="[24H] [+18] Filmes Adultos [Pack 11]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 11] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155424.ts
 #EXTINF:-1 tvg-chno="28" tvg-name="[24H] [+18] Filmes Adultos [Pack 12]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 12] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155425.ts
-#EXTINF:-1 tvg-chno="28" tvg-name="[24H] [+18] Filmes Adultos [Pack 12]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 12] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/155425.ts
+#EXTINF:-1 tvg-chno="28" tvg-name="[24H] [+18] Filmes Adultos [Pack 12]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 12] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155425.ts
 #EXTINF:-1 tvg-chno="29" tvg-name="[24H] [+18] Filmes Adultos [Pack 13]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 13] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/155426.ts
-#EXTINF:-1 tvg-chno="29" tvg-name="[24H] [+18] Filmes Adultos [Pack 13]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 13] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155426.ts
+#EXTINF:-1 tvg-chno="29" tvg-name="[24H] [+18] Filmes Adultos [Pack 13]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 13] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/155426.ts
 #EXTINF:-1 tvg-chno="30" tvg-name="[24H] [+18] Filmes Adultos [Pack 14]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 14] (Opção 1)
 http://4t75eg.cloud/live/fernando935/mcPT62/155427.ts
 #EXTINF:-1 tvg-chno="30" tvg-name="[24H] [+18] Filmes Adultos [Pack 14]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 14] (Opção 2)
@@ -165,25 +166,25 @@ http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169087.ts
 #EXTINF:-1 tvg-chno="34" tvg-name="[24H] [+18] Fuck Studies [Pack 03]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Fuck Studies [Pack 03] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/169087.ts
 #EXTINF:-1 tvg-chno="35" tvg-name="[24H] [+18] Interesseiras" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Interesseiras (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/149606.ts
-#EXTINF:-1 tvg-chno="35" tvg-name="[24H] [+18] Interesseiras" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Interesseiras (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149606.ts
+#EXTINF:-1 tvg-chno="35" tvg-name="[24H] [+18] Interesseiras" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Interesseiras (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/149606.ts
 #EXTINF:-1 tvg-chno="36" tvg-name="[24H] [+18] Lets Try Anal [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Lets Try Anal [Pack 01] (Opção 1)
 http://4t75eg.cloud/live/fernando935/mcPT62/140760.ts
 #EXTINF:-1 tvg-chno="36" tvg-name="[24H] [+18] Lets Try Anal [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Lets Try Anal [Pack 01] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140760.ts
 #EXTINF:-1 tvg-chno="37" tvg-name="[24H] [+18] Lets Try Anal [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Lets Try Anal [Pack 02] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141499.ts
-#EXTINF:-1 tvg-chno="37" tvg-name="[24H] [+18] Lets Try Anal [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Lets Try Anal [Pack 02] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/141499.ts
+#EXTINF:-1 tvg-chno="37" tvg-name="[24H] [+18] Lets Try Anal [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Lets Try Anal [Pack 02] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141499.ts
 #EXTINF:-1 tvg-chno="38" tvg-name="[24H] [+18] Lets Try Anal [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Lets Try Anal [Pack 03] (Opção 1)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141500.ts
 #EXTINF:-1 tvg-chno="38" tvg-name="[24H] [+18] Lets Try Anal [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Lets Try Anal [Pack 03] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/141500.ts
 #EXTINF:-1 tvg-chno="39" tvg-name="[24H] [+18] MissaX [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 01] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169088.ts
-#EXTINF:-1 tvg-chno="39" tvg-name="[24H] [+18] MissaX [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 01] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/169088.ts
+#EXTINF:-1 tvg-chno="39" tvg-name="[24H] [+18] MissaX [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 01] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169088.ts
 #EXTINF:-1 tvg-chno="40" tvg-name="[24H] [+18] MissaX [Pack 02]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 02] (Opção 1)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169089.ts
 #EXTINF:-1 tvg-chno="40" tvg-name="[24H] [+18] MissaX [Pack 02]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 02] (Opção 2)
@@ -205,13 +206,13 @@ http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169093.ts
 #EXTINF:-1 tvg-chno="44" tvg-name="[24H] [+18] MissaX [Pack 06]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 06] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/169093.ts
 #EXTINF:-1 tvg-chno="45" tvg-name="[24H] [+18] MissaX [Pack 07]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 07] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169094.ts
-#EXTINF:-1 tvg-chno="45" tvg-name="[24H] [+18] MissaX [Pack 07]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 07] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/169094.ts
+#EXTINF:-1 tvg-chno="45" tvg-name="[24H] [+18] MissaX [Pack 07]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 07] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169094.ts
 #EXTINF:-1 tvg-chno="46" tvg-name="[24H] [+18] MissaX [Pack 08]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 08] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169095.ts
-#EXTINF:-1 tvg-chno="46" tvg-name="[24H] [+18] MissaX [Pack 08]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 08] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/169095.ts
+#EXTINF:-1 tvg-chno="46" tvg-name="[24H] [+18] MissaX [Pack 08]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 08] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169095.ts
 #EXTINF:-1 tvg-chno="47" tvg-name="[24H] [+18] MissaX [Pack 09]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 09] (Opção 1)
 http://4t75eg.cloud/live/fernando935/mcPT62/169096.ts
 #EXTINF:-1 tvg-chno="47" tvg-name="[24H] [+18] MissaX [Pack 09]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] MissaX [Pack 09] (Opção 2)
@@ -221,33 +222,33 @@ http://4t75eg.cloud/live/fernando935/mcPT62/149548.ts
 #EXTINF:-1 tvg-chno="48" tvg-name="[24H] [+18] Pornhub Yinyleon" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Pornhub Yinyleon (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149548.ts
 #EXTINF:-1 tvg-chno="49" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 01] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140761.ts
-#EXTINF:-1 tvg-chno="49" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 01] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/140761.ts
+#EXTINF:-1 tvg-chno="49" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 01]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 01] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140761.ts
 #EXTINF:-1 tvg-chno="50" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 02] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/140762.ts
-#EXTINF:-1 tvg-chno="50" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 02] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140762.ts
+#EXTINF:-1 tvg-chno="50" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 02]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 02] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/140762.ts
 #EXTINF:-1 tvg-chno="51" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 03] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/145384.ts
-#EXTINF:-1 tvg-chno="51" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 03] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/145384.ts
+#EXTINF:-1 tvg-chno="51" tvg-name="[24H] [+18] Teste de Fudelidade [Pack 03]" tvg-type="live" tvg-logo="http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Teste de Fudelidade [Pack 03] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/145384.ts
 #EXTINF:-1 tvg-chno="52" tvg-name="[24H] [+18] Tweetney [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Tweetney [Pack 01] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169097.ts
-#EXTINF:-1 tvg-chno="52" tvg-name="[24H] [+18] Tweetney [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Tweetney [Pack 01] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/169097.ts
+#EXTINF:-1 tvg-chno="52" tvg-name="[24H] [+18] Tweetney [Pack 01]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Tweetney [Pack 01] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169097.ts
 #EXTINF:-1 tvg-chno="53" tvg-name="[24H] [+18] Filmes Adultos [Pack 33]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 33] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/225349.ts
-#EXTINF:-1 tvg-chno="53" tvg-name="[24H] [+18] Filmes Adultos [Pack 33]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 33] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225349.ts
+#EXTINF:-1 tvg-chno="53" tvg-name="[24H] [+18] Filmes Adultos [Pack 33]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 33] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/225349.ts
 #EXTINF:-1 tvg-chno="54" tvg-name="[24H] [+18] Filmes Adultos [Pack 32]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 32] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225348.ts
-#EXTINF:-1 tvg-chno="54" tvg-name="[24H] [+18] Filmes Adultos [Pack 32]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 32] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/225348.ts
+#EXTINF:-1 tvg-chno="54" tvg-name="[24H] [+18] Filmes Adultos [Pack 32]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 32] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225348.ts
 #EXTINF:-1 tvg-chno="55" tvg-name="[24H] [+18] Filmes Adultos [Pack 31]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 31] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225347.ts
-#EXTINF:-1 tvg-chno="55" tvg-name="[24H] [+18] Filmes Adultos [Pack 31]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 31] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/225347.ts
+#EXTINF:-1 tvg-chno="55" tvg-name="[24H] [+18] Filmes Adultos [Pack 31]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 31] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225347.ts
 #EXTINF:-1 tvg-chno="56" tvg-name="[24H] [+18] Filmes Adultos [Pack 30]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 30] (Opção 1)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225346.ts
 #EXTINF:-1 tvg-chno="56" tvg-name="[24H] [+18] Filmes Adultos [Pack 30]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 30] (Opção 2)
@@ -273,17 +274,17 @@ http://4t75eg.cloud/live/fernando935/mcPT62/225341.ts
 #EXTINF:-1 tvg-chno="61" tvg-name="[24H] [+18] Filmes Adultos [Pack 25]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 25] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225341.ts
 #EXTINF:-1 tvg-chno="62" tvg-name="[24H] [+18] Filmes Adultos [Pack 24]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 24] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/225340.ts
-#EXTINF:-1 tvg-chno="62" tvg-name="[24H] [+18] Filmes Adultos [Pack 24]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 24] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225340.ts
+#EXTINF:-1 tvg-chno="62" tvg-name="[24H] [+18] Filmes Adultos [Pack 24]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 24] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/225340.ts
 #EXTINF:-1 tvg-chno="63" tvg-name="[24H] [+18] Filmes Adultos [Pack 23]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 23] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225339.ts
-#EXTINF:-1 tvg-chno="63" tvg-name="[24H] [+18] Filmes Adultos [Pack 23]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 23] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/225339.ts
+#EXTINF:-1 tvg-chno="63" tvg-name="[24H] [+18] Filmes Adultos [Pack 23]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 23] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225339.ts
 #EXTINF:-1 tvg-chno="64" tvg-name="[24H] [+18] Filmes Adultos [Pack 22]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 22] (Opção 1)
-http://4t75eg.cloud/live/fernando935/mcPT62/225338.ts
-#EXTINF:-1 tvg-chno="64" tvg-name="[24H] [+18] Filmes Adultos [Pack 22]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 22] (Opção 2)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225338.ts
+#EXTINF:-1 tvg-chno="64" tvg-name="[24H] [+18] Filmes Adultos [Pack 22]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 22] (Opção 2)
+http://4t75eg.cloud/live/fernando935/mcPT62/225338.ts
 #EXTINF:-1 tvg-chno="65" tvg-name="[24H] [+18] Filmes Adultos [Pack 21]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 21] (Opção 1)
 http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225337.ts
 #EXTINF:-1 tvg-chno="65" tvg-name="[24H] [+18] Filmes Adultos [Pack 21]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 21] (Opção 2)
@@ -297,9 +298,9 @@ http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225335.ts
 #EXTINF:-1 tvg-chno="67" tvg-name="[24H] [+18] Filmes Adultos [Pack 19]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 19] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/225335.ts
 #EXTINF:-1 tvg-chno="68" tvg-name="[24H] [+18] Filmes Adultos [Pack 18]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 18] (Opção 1)
-http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225334.ts
-#EXTINF:-1 tvg-chno="68" tvg-name="[24H] [+18] Filmes Adultos [Pack 18]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 18] (Opção 2)
 http://4t75eg.cloud/live/fernando935/mcPT62/225334.ts
+#EXTINF:-1 tvg-chno="68" tvg-name="[24H] [+18] Filmes Adultos [Pack 18]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 18] (Opção 2)
+http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225334.ts
 #EXTINF:-1 tvg-chno="69" tvg-name="[24H] [+18] Filmes Adultos [Pack 17]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 17] (Opção 1)
 http://4t75eg.cloud/live/fernando935/mcPT62/225333.ts
 #EXTINF:-1 tvg-chno="69" tvg-name="[24H] [+18] Filmes Adultos [Pack 17]" tvg-type="live" tvg-logo="http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg" group-title="Adulto" http-user-agent="Mozilla/5.0",[24H] [+18] Filmes Adultos [Pack 17] (Opção 2)

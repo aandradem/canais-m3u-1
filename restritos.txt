@@ -1,26 +1,18 @@
 canal: [+18] Playboy 4K
 categoria: Adulto
 logo: http://4t75eg.cloud/static/logos/canais/playboy.png
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103483.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103483.ts
-qualidade: 4K
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103483.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/103483.ts
+qualidade: 4K
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103483.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103483.ts
 qualidade: 4K
 agente: Mozilla/5.0
 
 canal: [+18] Playboy TV FHD
 categoria: Adulto
 logo: http://4t75eg.cloud/static/logos/canais/playboy.png
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72221.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/72221.ts
-qualidade: FHD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72224.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72224.ts
-qualidade: FHD
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72222.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72222.ts
 qualidade: HD
@@ -29,12 +21,20 @@ fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72222.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/72222.ts
 qualidade: HD
 agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72221.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72221.ts
+qualidade: FHD
+agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72224.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/72224.ts
 qualidade: FHD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72221.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72221.ts
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72224.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72224.ts
+qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72221.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/72221.ts
 qualidade: FHD
 agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72223.ts
@@ -48,55 +48,55 @@ agente: Mozilla/5.0
 
 canal: [+18] Sexy Hot 4K
 categoria: Adulto
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180154.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180154.ts
-qualidade: HD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180153.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/180153.ts
-qualidade: FHD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180156.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180156.ts
-qualidade: FHD
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180153.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180153.ts
 qualidade: FHD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180157.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180157.ts
-qualidade: 4K
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180154.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180154.ts
+qualidade: HD
 agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180156.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/180156.ts
 qualidade: FHD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180157.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/180157.ts
-qualidade: 4K
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180154.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/180154.ts
 qualidade: HD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72310.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72310.ts
-qualidade: SD
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180157.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180157.ts
+qualidade: 4K
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180157.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/180157.ts
+qualidade: 4K
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180156.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180156.ts
+qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180153.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/180153.ts
+qualidade: FHD
 agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72310.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/72310.ts
+qualidade: SD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72310.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72310.ts
 qualidade: SD
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 01]
 categoria: Adulto
 logo: http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140487.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140487.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140487.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140487.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140487.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140487.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 02]
@@ -112,21 +112,21 @@ agente: Mozilla/5.0
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 03]
 categoria: Adulto
 logo: http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140489.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140489.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140489.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/140489.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140489.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140489.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 04]
 categoria: Adulto
 logo: http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140490.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140490.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140490.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140490.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140490.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140490.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 05]
@@ -142,61 +142,61 @@ agente: Mozilla/5.0
 canal: [24H] [+18] All Anal [Pack 01]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166035.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166035.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166035.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166035.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166035.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166035.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 02]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166036.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166036.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166036.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166036.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166036.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166036.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 03]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166037.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166037.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166037.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166037.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166037.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166037.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 04]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166038.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166038.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166038.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/166038.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166038.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166038.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 05]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166039.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166039.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166039.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/166039.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166039.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166039.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 06]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166040.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166040.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166040.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166040.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166040.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166040.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 07]
@@ -232,31 +232,31 @@ agente: Mozilla/5.0
 canal: [24H] [+18] Filmes Adultos [Pack 02]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140537.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140537.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140537.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140537.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140537.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140537.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 03]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140538.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140538.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140538.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/140538.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140538.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140538.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 04]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140539.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140539.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140539.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/140539.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140539.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140539.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 05]
@@ -282,41 +282,41 @@ agente: Mozilla/5.0
 canal: [24H] [+18] Filmes Adultos [Pack 07]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150115.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150115.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150115.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/150115.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150115.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150115.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 08]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150116.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/150116.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150116.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150116.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150116.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/150116.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 09]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150492.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/150492.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150492.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150492.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150492.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/150492.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 10]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150493.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/150493.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150493.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150493.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150493.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/150493.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 11]
@@ -332,21 +332,21 @@ agente: Mozilla/5.0
 canal: [24H] [+18] Filmes Adultos [Pack 12]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155425.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155425.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155425.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/155425.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155425.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155425.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 13]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155426.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/155426.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155426.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155426.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155426.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/155426.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 14]
@@ -402,11 +402,11 @@ agente: Mozilla/5.0
 canal: [24H] [+18] Interesseiras
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149606.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/149606.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149606.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149606.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149606.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/149606.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Lets Try Anal [Pack 01]
@@ -422,11 +422,11 @@ agente: Mozilla/5.0
 canal: [24H] [+18] Lets Try Anal [Pack 02]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141499.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141499.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/141499.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/141499.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141499.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141499.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Lets Try Anal [Pack 03]
@@ -442,11 +442,11 @@ agente: Mozilla/5.0
 canal: [24H] [+18] MissaX [Pack 01]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169088.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169088.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169088.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/169088.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169088.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169088.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 02]
@@ -502,21 +502,21 @@ agente: Mozilla/5.0
 canal: [24H] [+18] MissaX [Pack 07]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169094.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169094.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169094.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/169094.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169094.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169094.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 08]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169095.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169095.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169095.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/169095.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169095.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169095.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 09]
@@ -542,71 +542,71 @@ agente: Mozilla/5.0
 canal: [24H] [+18] Teste de Fudelidade [Pack 01]
 categoria: Adulto
 logo: http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140761.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140761.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140761.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/140761.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140761.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140761.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Teste de Fudelidade [Pack 02]
 categoria: Adulto
 logo: http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140762.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140762.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140762.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140762.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140762.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140762.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Teste de Fudelidade [Pack 03]
 categoria: Adulto
 logo: http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/145384.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/145384.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/145384.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/145384.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/145384.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/145384.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Tweetney [Pack 01]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169097.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169097.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169097.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/169097.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169097.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169097.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 33]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225349.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225349.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225349.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225349.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225349.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225349.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 32]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225348.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225348.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225348.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/225348.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225348.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225348.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 31]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225347.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225347.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225347.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/225347.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225347.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225347.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 30]
@@ -672,31 +672,31 @@ agente: Mozilla/5.0
 canal: [24H] [+18] Filmes Adultos [Pack 24]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225340.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225340.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225340.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225340.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225340.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225340.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 23]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225339.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225339.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225339.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/225339.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225339.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225339.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 22]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225338.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225338.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225338.ts
 url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225338.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225338.ts
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225338.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 21]
@@ -732,11 +732,11 @@ agente: Mozilla/5.0
 canal: [24H] [+18] Filmes Adultos [Pack 18]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225334.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225334.ts
-agente: Mozilla/5.0
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225334.ts
 url: http://4t75eg.cloud/live/fernando935/mcPT62/225334.ts
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225334.ts
+url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225334.ts
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 17]
