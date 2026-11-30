@@ -1,14 +1,14 @@
 {
-  "tag": "v4.2.1",
-  "versao": "4.2.1",
-  "codigo": 40201,
-  "data": "2026-11-29",
-  "notas": "TV & Filmes v4.2.1: Fim definitivo dos engasgos e travamentos em canais e filmes. Decodificação 100% acelerada por hardware (MediaCodec puro sem fallback de software), AudioTrack nativo sem sobrecarga de CPU, catálogo de canais ao vivo saneado com streams CDN oficiais de alta velocidade (padrão Saimo) e DNS 1.1.1.1 otimizado com chaveamento instantâneo.",
+  "tag": "v4.2.2",
+  "versao": "4.2.2",
+  "codigo": 40202,
+  "data": "2026-11-30",
+  "notas": "TV & Filmes v4.2.2: Adicionado atalho nativo para espelhar a tela do celular Android na Smart TV (Cast / Smart View) no player, canais ao vivo e ajustes. Substituição do antigo Connect em Ajustes pela tela de adicionar lista de filmes e séries pelo celular com QR Code direto para o painel web.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4037959,
-      "sha256": "a99f53c5a15537855140cb480d221385213d414011802c2a5d1130e49875aeaf"
+      "bytes": 4038238,
+      "sha256": "d0d023c52e2fa2e14f33730f541c3ce936bd1ee5a7e3a5833d020f36d2ace706"
     }
   }
 }
