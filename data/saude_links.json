@@ -1,7 +1,7 @@
 {
-  "data": "2026-11-30T19:27:42.893162+00:00",
-  "links_testados": 7302,
-  "links_ativos": 7302,
-  "links_caidos": 0,
+  "data": "2026-11-30T20:52:11.515187+00:00",
+  "links_testados": 4460,
+  "links_ativos": 3240,
+  "links_caidos": 1220,
   "canais_removidos": 0
 }
