@@ -1,14 +1,14 @@
 {
-  "tag": "v4.2.2",
-  "versao": "4.2.2",
-  "codigo": 40202,
+  "tag": "v4.2.3",
+  "versao": "4.2.3",
+  "codigo": 40203,
   "data": "2026-11-30",
-  "notas": "TV & Filmes v4.2.2: Adicionado atalho nativo para espelhar a tela do celular Android na Smart TV (Cast / Smart View) no player, canais ao vivo e ajustes. Substituição do antigo Connect em Ajustes pela tela de adicionar lista de filmes e séries pelo celular com QR Code direto para o painel web.",
+  "notas": "TV & Filmes v4.2.3: Guia de programação (EPG) sincronizado e corrigido com suporte a emissoras regionais (Globo, Record, SBT e Band) e fallback em feeds XMLTV. Catálogo de TV ao vivo 100% puro com servidores oficiais do Saimo e categoria 24 Horas otimizada exclusivamente com desenhos e animações ativos.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4038238,
-      "sha256": "d0d023c52e2fa2e14f33730f541c3ce936bd1ee5a7e3a5833d020f36d2ace706"
+      "bytes": 4038453,
+      "sha256": "71613bba72eb2a0d9d9a50e2eb7318af76cb9f5c5a0285bdf7aeaf73d11a3882"
     }
   }
 }

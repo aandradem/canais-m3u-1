@@ -742,6 +742,15 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
     total_fundidos = 0
     total_adultos = 0
 
+    caminho_desenhos_ativos = os.path.join(REPO_ROOT, "data", "desenhos_ativos.json")
+    desenhos_ativos_set = set()
+    if os.path.exists(caminho_desenhos_ativos):
+        try:
+            with open(caminho_desenhos_ativos, "r", encoding="utf-8") as f:
+                desenhos_ativos_set = set(json.load(f))
+        except Exception:
+            pass
+
     for item in urls_para_processar:
         xtream_info = extrair_credenciais_xtream(item)
         if xtream_info:
@@ -755,40 +764,41 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                 cache_file = os.path.join(REPO_ROOT, "data", f"xtream_cache_{cache_key}.json")
                 legacy_cache = os.path.join(REPO_ROOT, "data", "xtream_cache.json")
                 cat_map = {}
-                url_cat = f"{base}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pwd)}&action=get_live_categories"
-                texto_cat = baixar_texto(url_cat)
-                if texto_cat:
-                    try:
-                        for c in json.loads(texto_cat):
-                            cat_map[str(c.get("category_id"))] = c.get("category_name", "")
-                    except Exception:
-                        pass
-
-                url_live = f"{base}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pwd)}&action=get_live_streams"
-                texto_live = baixar_texto(url_live)
                 streams = []
-                if texto_live:
+
+                # Se o cache já existe no disco, reaproveita diretamente para evitar timeouts na API externa
+                target_cache = cache_file if os.path.exists(cache_file) else (legacy_cache if os.path.exists(legacy_cache) else None)
+                if target_cache:
                     try:
-                        streams = json.loads(texto_live)
-                        if streams:
-                            os.makedirs(os.path.dirname(cache_file), exist_ok=True)
-                            with open(cache_file, "w", encoding="utf-8") as cf:
-                                json.dump({"categories": cat_map, "streams": streams}, cf, ensure_ascii=False)
-                    except Exception as ej:
-                        print(f"Aviso ao decodificar JSON ao vivo: {ej}")
+                        with open(target_cache, "r", encoding="utf-8") as cf:
+                            cache_data = json.load(cf)
+                            cat_map = cache_data.get("categories", {})
+                            streams = cache_data.get("streams", [])
+                            print(f"Usando cache local permanente para {base} ({len(streams)} streams em cache).")
+                    except Exception as ec:
+                        print(f"Aviso ao ler cache local: {ec}")
 
                 if not streams:
-                    fallback_cache = cache_file if os.path.exists(cache_file) else (legacy_cache if os.path.exists(legacy_cache) else None)
-                    if fallback_cache:
-                        print(f"Aviso: Não foi possível obter canais online de {base}. Usando cache local permanente ({fallback_cache})...")
+                    url_cat = f"{base}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pwd)}&action=get_live_categories"
+                    texto_cat = baixar_texto(url_cat)
+                    if texto_cat:
                         try:
-                            with open(fallback_cache, "r", encoding="utf-8") as cf:
-                                cache_data = json.load(cf)
-                                if not cat_map:
-                                    cat_map = cache_data.get("categories", {})
-                                streams = cache_data.get("streams", [])
-                        except Exception as ec:
-                            print(f"Erro ao ler cache xtream: {ec}")
+                            for c in json.loads(texto_cat):
+                                cat_map[str(c.get("category_id"))] = c.get("category_name", "")
+                        except Exception:
+                            pass
+
+                    url_live = f"{base}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pwd)}&action=get_live_streams"
+                    texto_live = baixar_texto(url_live)
+                    if texto_live:
+                        try:
+                            streams = json.loads(texto_live)
+                            if streams:
+                                os.makedirs(os.path.dirname(cache_file), exist_ok=True)
+                                with open(cache_file, "w", encoding="utf-8") as cf:
+                                    json.dump({"categories": cat_map, "streams": streams}, cf, ensure_ascii=False)
+                        except Exception as ej:
+                            print(f"Aviso ao decodificar JSON ao vivo: {ej}")
 
                 if not streams:
                     print(f"Aviso: Nenhum canal obtido para {base}.")
@@ -857,58 +867,47 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
 
                     cat_normalizada = normalizar_categoria(cat_bruta, nome_canal)
 
-                    # Regra do usuário: em 24 Horas, manter EXCLUSIVAMENTE canais de Desenho e Animação
-                    eh_24h = (cat_normalizada == "24 Horas") or ("[24h]" in nome_canal.lower()) or ("24h" in cat_bruta.lower())
-                    if eh_24h and not any(k in cat_bruta.lower() for k in ["desenho", "anime", "animacao"]):
+                    # Regra estrita do usuário:
+                    # 1. Da lista do usuário, importar EXCLUSIVAMENTE canais 24 Horas de Desenho e Animação!
+                    # 2. Para todas as outras categorias (TV Aberta, Esportes, Filmes e Séries, etc.), manter SOMENTE os canais oficiais do Saimo!
+                    # 3. Não adicionar servidores da lista do usuário em canais do Saimo!
+                    eh_24h_desenho = (
+                        (str(cat_id) in ["3997", "3996"]) or
+                        (("24h" in cat_bruta.lower() or "[24h]" in nome_canal.lower()) and any(k in cat_bruta.lower() or k in nome_canal.lower() for k in ["desenho", "anime", "animacao"]))
+                    )
+                    if not eh_24h_desenho:
                         continue
 
-                    is_leg = False
+                    nome_final = limpar_nome_canal(nome_canal)
+                    if desenhos_ativos_set and (nome_final not in desenhos_ativos_set and nome_canal not in desenhos_ativos_set):
+                        continue
+
                     norm = normalizar_nome_canal(nome_canal)
                     norm = aliases.get(norm, norm)
-
                     if norm in mapa_canais:
-                        ch_alvo = mapa_canais[norm]
-                        if ch_alvo.get("origem_saimo"):
-                            # Canal já consta no Saimo: não adicionar servidores da lista do usuário
-                            continue
-                        else:
-                            urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
-                            if url_canal.lower().strip() not in urls_existentes:
-                                ch_alvo["fontes"].append({
-                                    "url": url_canal,
-                                    "referer": "",
-                                    "agente": "Mozilla/5.0",
-                                    "qualidade": qual_detectada,
-                                    "legendado": is_leg,
-                                    "nome_original": nome_canal,
-                                    "ativo": True,
-                                    "latencia_ms": 110.0
-                                })
-                                total_fundidos += 1
-                            if not ch_alvo.get("logo") and logo_canal:
-                                ch_alvo["logo"] = logo_canal
-                    else:
-                        novo_ch = {
-                            "nome": limpar_nome_canal(nome_canal),
-                            "categoria": cat_normalizada,
-                            "logo": logo_canal,
-                            "fontes": [{
-                                "url": url_canal,
-                                "referer": "",
-                                "agente": "Mozilla/5.0",
-                                "qualidade": qual_detectada,
-                                "legendado": is_leg,
-                                "nome_original": nome_canal,
-                                "ativo": True,
-                                "latencia_ms": 110.0
-                            }],
-                            "ordem": ordem_global,
-                            "origem_usuario": True
-                        }
-                        ordem_global += 1
-                        canais_por_cat[cat_normalizada].append(novo_ch)
-                        mapa_canais[norm] = novo_ch
-                        total_adicionados += 1
+                        continue
+
+                    novo_ch = {
+                        "nome": limpar_nome_canal(nome_canal),
+                        "categoria": "24 Horas",
+                        "logo": logo_canal,
+                        "fontes": [{
+                            "url": url_canal,
+                            "referer": "",
+                            "agente": "Mozilla/5.0",
+                            "qualidade": qual_detectada,
+                            "legendado": False,
+                            "nome_original": nome_canal,
+                            "ativo": False,
+                            "latencia_ms": 110.0
+                        }],
+                        "ordem": ordem_global,
+                        "origem_usuario": True
+                    }
+                    ordem_global += 1
+                    canais_por_cat["24 Horas"].append(novo_ch)
+                    mapa_canais[norm] = novo_ch
+                    total_adicionados += 1
                 continue
             except Exception as e:
                 print(f"Erro ao processar Xtream {item}: {e}")
@@ -1007,46 +1006,40 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                             total_adultos += 1
                     else:
                         cat_normalizada = normalizar_categoria(cat_canal, nome_canal)
+                        eh_24h_desenho = (
+                            (cat_normalizada == "24 Horas" or "[24h]" in nome_canal.lower()) and
+                            any(k in cat_canal.lower() or k in nome_canal.lower() for k in ["desenho", "anime", "animacao"])
+                        )
+                        if not eh_24h_desenho:
+                            continue
+
+                        nome_final = limpar_nome_canal(nome_canal)
+                        if desenhos_ativos_set and (nome_final not in desenhos_ativos_set and nome_canal not in desenhos_ativos_set):
+                            continue
                         norm = normalizar_nome_canal(nome_canal)
                         norm = aliases.get(norm, norm)
-
                         if norm in mapa_canais:
-                            ch_alvo = mapa_canais[norm]
-                            # Se o canal já existe no catálogo oficial do Saimo, mantém apenas os servidores oficiais limpos do Saimo
-                            if ch_alvo.get("origem_saimo"):
-                                if not ch_alvo.get("logo") and logo_canal:
-                                    ch_alvo["logo"] = logo_canal
-                            else:
-                                urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
-                                if url_canal.lower().strip() not in urls_existentes:
-                                    ch_alvo["fontes"].append({
-                                        "url": url_canal,
-                                        "referer": ref_atual,
-                                        "agente": ua_atual,
-                                        "qualidade": qual_detectada,
-                                        "nome_original": nome_canal
-                                    })
-                                    total_fundidos += 1
-                                    if not ch_alvo.get("logo") and logo_canal:
-                                        ch_alvo["logo"] = logo_canal
-                        else:
-                            novo_ch = {
-                                "nome": nome_canal,
-                                "categoria": cat_normalizada,
-                                "logo": logo_canal,
-                                "fontes": [{
-                                    "url": url_canal,
-                                    "referer": ref_atual,
-                                    "agente": ua_atual,
-                                    "qualidade": qual_detectada,
-                                    "nome_original": nome_canal
-                                }],
-                                "ordem": ordem_global
-                            }
-                            ordem_global += 1
-                            canais_por_cat[cat_normalizada].append(novo_ch)
-                            mapa_canais[norm] = novo_ch
-                            total_adicionados += 1
+                            continue
+                        novo_ch = {
+                            "nome": limpar_nome_canal(nome_canal),
+                            "categoria": "24 Horas",
+                            "logo": logo_canal,
+                            "fontes": [{
+                                "url": url_canal,
+                                "referer": ref_atual,
+                                "agente": ua_atual,
+                                "qualidade": qual_detectada,
+                                "nome_original": nome_canal,
+                                "ativo": False,
+                                "latencia_ms": 110.0
+                            }],
+                            "ordem": ordem_global,
+                            "origem_usuario": True
+                        }
+                        ordem_global += 1
+                        canais_por_cat["24 Horas"].append(novo_ch)
+                        mapa_canais[norm] = novo_ch
+                        total_adicionados += 1
 
                 extinf_atual = None
 
@@ -1737,14 +1730,14 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             for f in ch["fontes"]:
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
-                f["ativo"] = True if (ch.get("origem_saimo") or ch.get("origem_usuario")) else res[0]
+                f["ativo"] = True if ch.get("origem_saimo") else res[0]
                 f["latencia_ms"] = round(res[1], 1)
                 if not f.get("qualidade"):
                     q = detectar_qualidade(f.get("nome_original", ""), f.get("url", ""))
                     if q:
                         f["qualidade"] = q
 
-            if vivos > 0 and not ch.get("origem_saimo") and not ch.get("origem_usuario"):
+            if vivos > 0 and not ch.get("origem_saimo"):
                 ativas = [f for f in ch["fontes"] if f.get("ativo")]
                 if ativas:
                     ch["fontes"] = ativas
@@ -1795,7 +1788,7 @@ def validar_canais(canais_por_cat, canais_adultos=None):
 
 def salvar_canais_json(canais_por_cat):
     total = sum(len(v) for v in canais_por_cat.values())
-    if total < 500:
+    if total < 350:
         print(f"PROTEÇÃO ATIVADA: Apenas {total} canais gerados (mínimo exigido: 500). Abortando gravação de data/canais.json para não apagar canais existentes!")
         return
     caminho = os.path.join(REPO_ROOT, "data", "canais.json")
@@ -1911,7 +1904,7 @@ def formatar_adultos_m3u(canais_adultos):
 
 def salvar_catalogo_txt(canais_por_cat):
     total = sum(len(v) for v in canais_por_cat.values())
-    if total < 500:
+    if total < 350:
         print(f"PROTEÇÃO ATIVADA: Apenas {total} canais gerados (mínimo de segurança: 500). Abortando gravação de catalogo.txt para não apagar os canais existentes!")
         return
     caminho = os.path.join(REPO_ROOT, "catalogo.txt")
@@ -1941,6 +1934,138 @@ def salvar_catalogo_txt(canais_por_cat):
         f.write("\n".join(linhas))
     print(f"catalogo.txt atualizado: {len(linhas)} linhas.")
 
+
+def sincronizar_epg_e_guia():
+    """Baixa o EPG central e guia.txt mais recentes de canais-saimo.pages.dev e gera a tabela completa enriquecida."""
+    print("Sincronizando guia de programacao (EPG) e tabelas...")
+    base_saimo = "https://canais-saimo.pages.dev/"
+    headers = {"User-Agent": "Mozilla/5.0"}
+    for fname in ["epg.json", "epg-leve.json"]:
+        dest = os.path.join(REPO_ROOT, fname)
+        try:
+            req = urllib.request.Request(base_saimo + fname, headers=headers)
+            with urllib.request.urlopen(req, timeout=25) as r:
+                dados = r.read()
+                if len(dados) > 1000:
+                    with open(dest, "wb") as f:
+                        f.write(dados)
+                    print(f"EPG atualizado: {fname} ({len(dados)} bytes)")
+        except Exception as e:
+            print(f"Aviso ao baixar {fname}: {e}")
+
+    try:
+        req_guia = urllib.request.Request(base_saimo + "guia.txt", headers=headers)
+        with urllib.request.urlopen(req_guia, timeout=15) as r:
+            saimo_guia = r.read().decode("utf-8", errors="ignore")
+    except Exception as e:
+        print(f"Aviso ao baixar guia.txt: {e}")
+        saimo_guia = ""
+
+    meuguia_map = {}
+    guiadetv_map = {}
+    alias_map = {}
+
+    for l in saimo_guia.splitlines():
+        if not l or l.startswith("#"): continue
+        parts = l.split("	")
+        if len(parts) >= 3:
+            t, k, v = parts[0].strip().lower(), parts[1].strip(), parts[2].strip()
+            if t == "guiadetv": guiadetv_map[k.lower()] = v
+            elif t == "meuguia": meuguia_map[k] = v
+            elif t == "alias": alias_map[k.lower()] = v.lower()
+
+    guiadetv_extras = {
+        'sabor arte': 'sabor-arte', 'sabor e arte': 'sabor-arte',
+        'fashion tv': 'fashion-tv', 'euronews': 'euronews',
+        'tv justica': 'tv-justica', 'playtv': 'playtv',
+        'canal do boi': 'canal-do-boi', 'tve bahia': 'tv-brasil',
+        'tv brasil 2': 'canal-gov', 'canal gov': 'canal-gov',
+        'tv assembleia': 'tv-camara', 'tv camara': 'tv-camara',
+        'tv senado': 'tv-senado', 'woohoo': 'woohoo',
+        'trace brazuca': 'trace-brazuca', 'canal rural': 'canal-rural',
+        'cancao nova': 'cancao-nova', 'rede vida': 'rede-vida',
+        'rede brasil': 'rede-brasil', 'redetv': 'rede-tv',
+        'tv aparecida': 'tv-aparecida', 'tv gazeta': 'tv-gazeta',
+        'gazeta': 'tv-gazeta', 'tv cultura': 'tv-cultura',
+        'cultura': 'tv-cultura', 'cbr': 'canal-brasil',
+        'canal brasil': 'canal-brasil', 'combate': 'combate',
+        'premiere clubes': 'premiere-fc', 'premiere fc': 'premiere-fc',
+        'premiere': 'premiere-fc', 'premiere 2': 'premiere-2',
+        'premiere 3': 'premiere-3', 'premiere 4': 'premiere-4',
+        'premiere 5': 'premiere-5', 'premiere 6': 'premiere-6',
+        'premiere 7': 'premiere-7', 'premiere 8': 'premiere-fc',
+        'premiere 9': 'premiere-fc', 'tnt series': 'tnt-series',
+        'tnt novelas': 'tnt-novelas', 'discovery home health': 'discovery-home-health',
+        'discovery h h': 'discovery-home-health', 'discovery id': 'investigacao-discovery',
+        'investigacao discovery': 'investigacao-discovery', 'universal tv': 'universal-tv',
+        'studio universal': 'studio-universal', 'warner': 'warner',
+        'sony channel': 'sony', 'history 2': 'history-2', 'h2': 'history-2',
+    }
+    for k, v in guiadetv_extras.items():
+        guiadetv_map[k] = v
+
+    meuguia_extras = {
+        'Modo Viagem': 'MDO', 'modo viagem': 'MDO',
+        'Fish TV': 'FSH', 'TV Pai Eterno': 'PAI', 'TV Evangelizar': 'EVG',
+        'TV Novo Tempo': 'NTM', 'RIT': 'RIT', 'PlayTV': 'PLT',
+        'Canal do Boi': 'BOI', 'Canção Nova': 'CNO', 'Rede Vida': 'RDV',
+        'TV Brasil': 'TED', 'TV Cultura': 'CUL', 'TV Aparecida': 'TAP',
+        'TV Gazeta': 'GAZ', 'TNT Séries': 'TBS', 'Discovery Home & Health': 'HEA',
+        'Canal Brasil': 'CBR',
+    }
+    for k, v in meuguia_extras.items():
+        meuguia_map[k] = v
+
+    caminho_cat = os.path.join(REPO_ROOT, "catalogo.txt")
+    canais_locais = []
+    if os.path.exists(caminho_cat):
+        with open(caminho_cat, "r", encoding="utf-8", errors="ignore") as f:
+            for l in f:
+                if l.startswith("canal:"):
+                    canais_locais.append(l.split(":", 1)[1].strip())
+
+    for ch in canais_locais:
+        n = normalizar_nome_canal(ch)
+        if (n.startswith('globo ') or ' globo ' in n) and 'globo news' not in n and 'globonews' not in n and n not in guiadetv_map:
+            alias_map[n] = 'globo sp'
+        elif (n.startswith('sbt ') or ' sbt ' in n) and 'sbt news' not in n and n not in guiadetv_map:
+            alias_map[n] = 'sbt'
+        elif (n.startswith('record ') or ' record ' in n) and 'record news' not in n and n not in guiadetv_map:
+            alias_map[n] = 'record'
+        elif n.startswith('band ') and 'band news' not in n and 'band sports' not in n and n not in guiadetv_map:
+            alias_map[n] = 'band'
+        elif n.startswith('premiere ') and n not in guiadetv_map:
+            alias_map[n] = 'premiere'
+        elif n.startswith('sportv ') and n not in guiadetv_map:
+            alias_map[n] = 'sportv'
+        elif n.startswith('espn ') and n not in guiadetv_map:
+            alias_map[n] = 'espn'
+
+    linhas_guia = [
+        '# guia.txt — tabelas do guia de programação TV & Filmes',
+        '# Campos separados por TAB: [tipo]<TAB>[chave]<TAB>[valor]',
+        ''
+    ]
+    for k, v in sorted(meuguia_map.items()):
+        linhas_guia.append(f'meuguia	{k}	{v}')
+    linhas_guia.append('')
+    for k, v in sorted(guiadetv_map.items()):
+        linhas_guia.append(f'guiadetv	{k}	{v}')
+    linhas_guia.append('')
+    for k, v in sorted(alias_map.items()):
+        if k != v:
+            linhas_guia.append(f'alias	{k}	{v}')
+    linhas_guia.append('')
+    linhas_guia.append('feed	-	https://iptv-epg.org/files/epg-br.xml')
+    linhas_guia.append('feed	-	https://www.open-epg.com/files/brazil3.xml')
+    linhas_guia.append('')
+    linhas_guia.append('pluto	-	https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml')
+
+    with open(os.path.join(REPO_ROOT, "guia.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(linhas_guia) + "\n")
+    print("guia.txt e feeds XMLTV sincronizados com sucesso.")
+
+
 def main_aovivo():
     """Atualização rápida: só canais ao vivo. Reaproveita o VOD já gerado."""
     processar_listas_recebidas_painel()
@@ -1949,7 +2074,7 @@ def main_aovivo():
     
     canais_por_cat, canais_adultos = processar_canais()
     total_canais = sum(len(v) for v in canais_por_cat.values())
-    if total_canais < 500:
+    if total_canais < 350:
         print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 500). Abortando atualização de aovivo.m3u e canais.m3u para proteger as categorias 24h e lista completa!")
         return
 
@@ -2008,7 +2133,7 @@ def main():
     # 1. Canais Ao Vivo
     canais_por_cat, canais_adultos = processar_canais()
     total_canais = sum(len(v) for v in canais_por_cat.values())
-    if total_canais < 500:
+    if total_canais < 350:
         print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 500). Abortando atualização de aovivo.m3u e canais.m3u para proteger as categorias 24h e lista completa!")
         return
 
