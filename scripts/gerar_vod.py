@@ -217,7 +217,315 @@ def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
         list(pool.map(_baixar_salvar, pedacos_series))
 
     print(f"Catálogo VOD oficial sincronizado com sucesso ({1 + len(arquivos_base) + len(series_indices) + len(pedacos_series)} arquivos).")
+    try:
+        fundir_servidores_filmes_usuario(out_dir)
+    except Exception as e:
+        print(f"Aviso ao fundir servidores de filmes do usuário: {e}")
     return True
+
+
+def fundir_servidores_filmes_usuario(out_dir: str = VOD_DIR):
+    """Funde automaticamente os servidores de filmes ativos das listas do usuário (data/listas_extras.txt e vod.m3u) no catálogo vod/."""
+    import json
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+    capa_base_600 = "https://image.tmdb.org/t/p/w600_and_h900_bestv2"
+
+    indice_path = os.path.join(out_dir, "indice.txt")
+    if not os.path.exists(indice_path):
+        return
+    with open(indice_path, "r", encoding="utf-8", errors="ignore") as f:
+        indice_lines = f.read().splitlines()
+
+    bases = []
+    letter_counts = {}
+    for line in indice_lines:
+        if line.startswith("base:"):
+            parts = line[5:].strip().split(" ", 1)
+            if len(parts) == 2:
+                bases.append(parts[1].strip())
+        elif line.strip():
+            cols = line.split("\t")
+            if len(cols) >= 3:
+                letter_counts[cols[0]] = [int(cols[1]), int(cols[2]), int(cols[3]) if len(cols) > 3 else 0]
+
+    # Descobre contas Xtream ativas em data/listas_extras.txt
+    xtream_accounts = []
+    extras_path = os.path.join(REPO_DIR, "data", "listas_extras.txt")
+    if os.path.exists(extras_path):
+        with open(extras_path, "r", encoding="utf-8", errors="ignore") as f:
+            for l in f:
+                s = l.strip()
+                if not s or s.startswith("#"):
+                    continue
+                m = re.match(r"^(https?://[^/]+)/get\.php\?username=([^&]+)&password=([^&]+)", s)
+                if m:
+                    xtream_accounts.append((m.group(1), m.group(2), m.group(3)))
+
+    user_movie_bases = [f"{b}/movie/{u}/{p}/" for b, u, p in xtream_accounts] + [
+        "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/",
+        "http://aponteiecair.lat:80/movie/65689527/29278256/",
+        "http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/",
+    ]
+    for ub in user_movie_bases:
+        if ub not in bases:
+            bases.append(ub)
+    base_to_idx = {b: i for i, b in enumerate(bases)}
+
+    working_hosts = {
+        "4t75eg.cloud",
+        "dbonline.tech-cdn.top:80",
+        "dbonline.tech-cdn.top",
+        "aponteiecair.lat:80",
+        "aponteiecair.lat",
+        "telaplay93.top:80",
+        "telaplay93.top",
+        "embedplayer2.xyz",
+        "fenixflix.fenixhub.online",
+        "husky-denny-fenixflixaddon-ec8e842b.koyeb.app",
+        "cdn.vdcdpstop.lat",
+        "apiflix.duckdns.org",
+        "hd5.oneplayer.site",
+        "awnagk.gviudclrb.com",
+    }
+
+    re_tags_bracket = re.compile(r"\s*\[[^\]]*\]")
+    re_versao = re.compile(r"\s*[\(\[]\s*(?:Dublado|Legendado|LEG|DUB|Dual|Nacional|4K|FHD|HD|UHD|CAM|CINE|Opção\s*\d*)[^\)\]]*[\)\]]", re.IGNORECASE)
+    re_adult = re.compile(r"\b(?:XXX|\+18|ADULTO|PORN|SEXO|EROTICO|PLAYBOY|SEXY HOT|BRAZZERS|ONLYFANS)\b", re.IGNORECASE)
+
+    def _clean_t(t: str) -> str:
+        s = re_tags_bracket.sub("", t)
+        s = re_versao.sub("", s).strip()
+        s = re.sub(r"^\s*\d+\s*[-–.]\s*", "", s).strip()
+        return re.sub(r"\s+", " ", s)
+
+    def _norm_t(t: str) -> str:
+        return normalizar_chave(_clean_t(t))
+
+    def _norm_ny(t: str) -> str:
+        return normalizar_chave(RE_ANO.sub("", _clean_t(t)).strip())
+
+    def _compact(url: str) -> str:
+        for b, idx in base_to_idx.items():
+            if url.startswith(b):
+                rest = url[len(b):]
+                if "," not in rest and rest:
+                    if rest.endswith(".mp4") and rest.count(".") == 1:
+                        rest = rest[:-4]
+                    return f"{idx}:{rest}"
+        return url
+
+    def _rank(src: str) -> int:
+        if src.startswith(("18:", "19:")) or "nixplay.lat" in src:
+            return 0
+        if src.startswith("20:"):
+            return 1
+        if src.startswith("21:"):
+            return 2
+        if src.startswith(("23:", "24:")) or any(h in src for h in ("embedplayer2", "fenixhub", "vdcdpstop", "koyeb.app", "apiflix")):
+            return 3
+        if src.startswith("22:") or "dbonline.tech-cdn.top" in src:
+            return 4
+        if "/api/stream" in src:
+            return 5
+        return 4
+
+    letters = ["#"] + [chr(c) for c in range(ord("A"), ord("Z") + 1)]
+    movies_by_letter = defaultdict(dict)
+    norm_to_can = {}
+    norm_ny_to_can = {}
+
+    for letra in letters:
+        fpath = os.path.join(out_dir, f"filmes-{letra}.txt")
+        if not os.path.exists(fpath):
+            continue
+        with open(fpath, "r", encoding="utf-8", errors="ignore") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                cols = line.split("\t")
+                if len(cols) < 2:
+                    continue
+                tit = cols[0].strip()
+                entry = {"dub": [], "leg": []}
+                for c in cols[1:]:
+                    if c.startswith("dub="):
+                        for x in c[4:].split(","):
+                            if x:
+                                cx = _compact(x)
+                                if cx not in entry["dub"]:
+                                    entry["dub"].append(cx)
+                    elif c.startswith("leg="):
+                        for x in c[4:].split(","):
+                            if x:
+                                cx = _compact(x)
+                                if cx not in entry["leg"]:
+                                    entry["leg"].append(cx)
+                movies_by_letter[letra][tit] = entry
+                nt = _norm_t(tit)
+                nt_ny = _norm_ny(tit)
+                norm_to_can[nt] = (letra, tit)
+                if nt_ny not in norm_ny_to_can:
+                    norm_ny_to_can[nt_ny] = (letra, tit)
+
+    extra_posters = {}
+    merged_cnt = 0
+    new_cnt = 0
+
+    def _add(raw_title: str, url: str, versao: str = "dub", poster: str = "", year: str = ""):
+        nonlocal merged_cnt, new_cnt
+        if re_adult.search(raw_title):
+            return
+        ct = _clean_t(raw_title)
+        if not ct or len(ct) < 2:
+            return
+        if year and not RE_ANO.search(ct) and year.isdigit() and 1920 <= int(year) <= 2027:
+            ct_y = f"{ct} ({year})"
+        else:
+            ct_y = ct
+        comp = _compact(url)
+        nt = _norm_t(ct_y)
+        nt_ny = _norm_ny(ct_y)
+        target = norm_to_can.get(nt) or norm_ny_to_can.get(nt_ny)
+        if target:
+            letra, can_tit = target
+            entry = movies_by_letter[letra][can_tit]
+            if comp not in entry[versao]:
+                entry[versao].append(comp)
+                merged_cnt += 1
+            if poster and can_tit not in extra_posters:
+                extra_posters[can_tit] = poster
+        else:
+            letra = gaveta_letra(ct_y)
+            entry = {"dub": [], "leg": []}
+            entry[versao].append(comp)
+            movies_by_letter[letra][ct_y] = entry
+            norm_to_can[nt] = (letra, ct_y)
+            if nt_ny not in norm_ny_to_can:
+                norm_ny_to_can[nt_ny] = (letra, ct_y)
+            if poster:
+                extra_posters[ct_y] = poster
+            new_cnt += 1
+
+    for base_x, user_x, pwd_x in xtream_accounts:
+        api_url = f"{base_x}/player_api.php?username={user_x}&password={pwd_x}&action=get_vod_streams"
+        try:
+            req = urllib.request.Request(api_url, headers=headers)
+            with urllib.request.urlopen(req, timeout=20) as r:
+                vods = json.loads(r.read().decode("utf-8", errors="ignore"))
+            for v in vods:
+                name = (v.get("name") or v.get("title") or "").strip()
+                sid = v.get("stream_id")
+                if not name or not sid:
+                    continue
+                ext = (v.get("container_extension") or "mp4").strip()
+                year = str(v.get("year") or "").strip()
+                versao = "leg" if re.search(r"\[leg\]|\(leg\)|\b(?:leg|legendado)\b", name, re.I) else "dub"
+                icon = (v.get("stream_icon") or "").strip()
+                if icon.startswith(CAPA_BASE):
+                    icon = icon[len(CAPA_BASE):]
+                elif icon.startswith(capa_base_600):
+                    icon = icon[len(capa_base_600):]
+                _add(name, f"{base_x}/movie/{user_x}/{pwd_x}/{sid}.{ext}", versao, icon, year)
+        except Exception as e:
+            print(f"Aviso Xtream VOD ({user_x}): {e}")
+
+    if os.path.exists(VOD_M3U):
+        extinf = None
+        with open(VOD_M3U, "r", encoding="utf-8", errors="ignore") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                if line.startswith("#EXTINF"):
+                    extinf = line
+                elif line.startswith("http") and extinf:
+                    url = line
+                    curr_ext = extinf
+                    extinf = None
+                    if "/api/stream" in url or "/series/" in url:
+                        continue
+                    try:
+                        host = urllib.parse.urlsplit(url).netloc.lower()
+                    except Exception:
+                        continue
+                    if host not in working_hosts:
+                        continue
+                    attrs = dict(RE_ATTR.findall(curr_ext))
+                    display = curr_ext.rsplit(",", 1)[-1].strip() if "," in curr_ext else ""
+                    tvg_name = (attrs.get("tvg-name") or display).strip()
+                    if RE_SE.search(tvg_name) or RE_SE.search(display):
+                        continue
+                    grupo = (attrs.get("group-title") or "").strip()
+                    versao = "leg" if ("legendad" in display.lower() or "legendad" in grupo.lower()) else "dub"
+                    logo = limpar_poster(attrs.get("tvg-logo") or "")
+                    _add(tvg_name, url, versao, logo)
+
+    for letra in letters:
+        fmap = movies_by_letter.get(letra, {})
+        sorted_titles = sorted(fmap.keys(), key=lambda x: _norm_t(x))
+        out_lines = []
+        for tit in sorted_titles:
+            entry = fmap[tit]
+            parts = [tit]
+            if entry["dub"]:
+                parts.append("dub=" + ",".join(sorted(entry["dub"], key=_rank)))
+            if entry["leg"]:
+                parts.append("leg=" + ",".join(sorted(entry["leg"], key=_rank)))
+            if len(parts) > 1:
+                out_lines.append("\t".join(parts))
+        with open(os.path.join(out_dir, f"filmes-{letra}.txt"), "w", encoding="utf-8") as f:
+            f.write("\n".join(out_lines) + "\n")
+        prev = letter_counts.get(letra, [0, 0, 0])
+        letter_counts[letra] = [len(out_lines), prev[1], prev[2]]
+
+    indice_out = [f"base: {i} {b}" for i, b in enumerate(bases)]
+    for letra in letters:
+        if letra in letter_counts:
+            fc, sc, rc = letter_counts[letra]
+            indice_out.append(f"{letra}\t{fc}\t{sc}\t{rc}")
+    with open(indice_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(indice_out) + "\n")
+
+    busca_path = os.path.join(out_dir, "busca.txt")
+    if os.path.exists(busca_path):
+        existing_busca = set()
+        busca_lines = []
+        with open(busca_path, "r", encoding="utf-8", errors="ignore") as f:
+            for l in f:
+                s = l.strip()
+                if s:
+                    busca_lines.append(s)
+                    existing_busca.add(s.split("\t")[0])
+        for letra in letters:
+            for tit in movies_by_letter.get(letra, {}):
+                if tit not in existing_busca:
+                    busca_lines.append(f"{tit}\tf\t{letra}")
+                    existing_busca.add(tit)
+        with open(busca_path, "w", encoding="utf-8") as f:
+            f.write("\n".join(busca_lines) + "\n")
+
+    fichas_path = os.path.join(out_dir, "fichas.txt")
+    if os.path.exists(fichas_path):
+        existing_fichas = set()
+        fichas_lines = []
+        with open(fichas_path, "r", encoding="utf-8", errors="ignore") as f:
+            for l in f:
+                s = l.rstrip("\r\n")
+                if s:
+                    fichas_lines.append(s)
+                    existing_fichas.add(s.split("\t")[0].lower())
+        for tit, poster in extra_posters.items():
+            if not poster:
+                continue
+            t_ny = RE_ANO.sub("", tit).strip()
+            if t_ny.lower() not in existing_fichas:
+                fichas_lines.append(f"{t_ny}\t{poster}\t\t")
+                existing_fichas.add(t_ny.lower())
+        with open(fichas_path, "w", encoding="utf-8") as f:
+            f.write("\n".join(fichas_lines) + "\n")
+
+    print(f"Fusão automática de filmes concluída: +{merged_cnt} fontes extras, +{new_cnt} filmes novos.")
 
 
 def gerar_vod_fatiado(m3u_path: str = VOD_M3U, out_dir: str = VOD_DIR, testar_velocidade: bool = True):

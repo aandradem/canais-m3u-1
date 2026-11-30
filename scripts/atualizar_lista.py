@@ -845,19 +845,24 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
 
                     if norm in mapa_canais:
                         ch_alvo = mapa_canais[norm]
-                        urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
-                        if url_canal.lower().strip() not in urls_existentes:
-                            ch_alvo["fontes"].append({
-                                "url": url_canal,
-                                "referer": "",
-                                "agente": "Mozilla/5.0",
-                                "qualidade": qual_detectada,
-                                "legendado": is_leg,
-                                "nome_original": nome_canal
-                            })
-                            total_fundidos += 1
+                        # Se o canal já existe no catálogo oficial do Saimo, mantém apenas os servidores oficiais limpos do Saimo
+                        if ch_alvo.get("origem_saimo"):
                             if not ch_alvo.get("logo") and logo_canal:
                                 ch_alvo["logo"] = logo_canal
+                        else:
+                            urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
+                            if url_canal.lower().strip() not in urls_existentes:
+                                ch_alvo["fontes"].append({
+                                    "url": url_canal,
+                                    "referer": "",
+                                    "agente": "Mozilla/5.0",
+                                    "qualidade": qual_detectada,
+                                    "legendado": is_leg,
+                                    "nome_original": nome_canal
+                                })
+                                total_fundidos += 1
+                                if not ch_alvo.get("logo") and logo_canal:
+                                    ch_alvo["logo"] = logo_canal
                     else:
                         novo_ch = {
                             "nome": nome_canal,
@@ -1700,14 +1705,14 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             for f in ch["fontes"]:
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
-                f["ativo"] = res[0]
+                f["ativo"] = True if ch.get("origem_saimo") else res[0]
                 f["latencia_ms"] = round(res[1], 1)
                 if not f.get("qualidade"):
                     q = detectar_qualidade(f.get("nome_original", ""), f.get("url", ""))
                     if q:
                         f["qualidade"] = q
 
-            if vivos > 0:
+            if vivos > 0 and not ch.get("origem_saimo"):
                 ativas = [f for f in ch["fontes"] if f.get("ativo")]
                 if ativas:
                     ch["fontes"] = ativas
@@ -1717,14 +1722,14 @@ def validar_canais(canais_por_cat, canais_adultos=None):
 
     ordenar_lista(canais_adultos)
 
-    # Remover canais 100% fora do ar (0 links ativos) quando a rede estiver saudável
+    # Remover canais 100% fora do ar (0 links ativos) quando a rede estiver saudável (preservando sempre todos os canais oficiais do Saimo)
     removidos_mortos = 0
     if vivos > 0 and taxa >= 0.25:
         for cat in list(canais_por_cat.keys()):
             antes = len(canais_por_cat[cat])
             canais_por_cat[cat] = [
                 ch for ch in canais_por_cat[cat]
-                if any(f.get("ativo") for f in ch.get("fontes", []))
+                if ch.get("origem_saimo") or any(f.get("ativo") for f in ch.get("fontes", []))
             ]
             removidos_mortos += antes - len(canais_por_cat[cat])
         antes_ad = len(canais_adultos)
