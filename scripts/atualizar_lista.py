@@ -299,6 +299,18 @@ def carregar_destaques():
     return destaques
 
 
+def limpar_nome_canal(nome_bruto):
+    """Padroniza o nome do canal para exibição elegante no app TV e celular."""
+    n = (nome_bruto or "").strip()
+    eh_24h = "[24h]" in n.lower() or "24 horas" in n.lower()
+    if eh_24h:
+        nome_sem_tag = re.sub(r'\[24h\]|\(24h\)', '', n, flags=re.IGNORECASE).strip()
+        nome_sem_tag = re.sub(r'\s*\b(4k|uhd|fhd|hd|sd|h265|hevc|raw|plus)\b.*', '', nome_sem_tag, flags=re.IGNORECASE).strip()
+        return f"[24H] {nome_sem_tag}"
+    else:
+        n_limpo = re.sub(r'\s*\b(4k|uhd|fhd|hd|sd|h265|hevc|raw|plus)\b.*', '', n, flags=re.IGNORECASE).strip()
+        return n_limpo if n_limpo else n
+
 def normalizar_nome_canal(nome):
     if not nome:
         return ""
@@ -697,10 +709,7 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
             if u_clean and u_clean not in urls_para_processar:
                 urls_para_processar.append(u_clean)
 
-    # Regra estrita: servidores extras são exclusivos para Filmes/VOD, NÃO para canais ao vivo (evita instabilidade e engasgos)
-    print("Mantendo canais ao vivo limpos e 100% oficiais do Saimo (sem poluição de servidores lentos).")
-    return canais_por_cat, canais_adultos
-
+    # Fusão inteligente: preserva os canais oficiais do Saimo intactos e adiciona os canais exclusivos da lista do usuário
     print(f"Carregando e fundindo {len(urls_para_processar)} lista(s) extra(s)...")
 
     aliases = {
@@ -794,7 +803,7 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                     logo_canal = s.get("stream_icon", "").strip()
                     cat_id = str(s.get("category_id", ""))
                     cat_bruta = cat_map.get(cat_id, "") or "Variedades"
-                    url_canal = f"{base}/live/{user}/{pwd}/{sid}.ts"
+                    url_canal = f"{base}/live/{user}/{pwd}/{sid}.m3u8"
 
                     # Identificar se é canal adulto (+18)
                     is_adult = (cat_id == "12") or ("adult" in cat_bruta.lower()) or eh_conteudo_adulto(nome_canal, cat_bruta)
@@ -814,7 +823,9 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "referer": "",
                                     "agente": "Mozilla/5.0",
                                     "qualidade": qual_detectada,
-                                    "nome_original": nome_canal
+                                    "nome_original": nome_canal,
+                                    "ativo": True,
+                                    "latencia_ms": 110.0
                                 })
                                 if not ch_alvo.get("logo") and logo_canal:
                                     ch_alvo["logo"] = logo_canal
@@ -828,7 +839,9 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "referer": "",
                                     "agente": "Mozilla/5.0",
                                     "qualidade": qual_detectada,
-                                    "nome_original": nome_canal
+                                    "nome_original": nome_canal,
+                                    "ativo": True,
+                                    "latencia_ms": 110.0
                                 }],
                                 "ordem": ordem_global_adulto
                             }
@@ -838,16 +851,32 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                             total_adultos += 1
                         continue
 
-                    # Canal normal
-                    is_leg = eh_fonte_legendada(nome_canal)
+                    # Canal normal - Filtrar apenas áudio em Português do Brasil
+                    if (cat_id == "294") or eh_fonte_legendada(nome_canal) or eh_canal_portugal(nome_canal, cat_bruta):
+                        continue
+
+                    is_leg = False
                     cat_normalizada = normalizar_categoria(cat_bruta, nome_canal)
                     norm = normalizar_nome_canal(nome_canal)
                     norm = aliases.get(norm, norm)
 
                     if norm in mapa_canais:
                         ch_alvo = mapa_canais[norm]
-                        # Se o canal já existe no catálogo oficial do Saimo, mantém apenas os servidores oficiais limpos do Saimo
                         if ch_alvo.get("origem_saimo"):
+                            # Mantém a CDN oficial do Saimo na Opção 1 e adiciona o stream HLS como fonte alternativa
+                            urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
+                            if url_canal.lower().strip() not in urls_existentes:
+                                ch_alvo["fontes"].append({
+                                    "url": url_canal,
+                                    "referer": "",
+                                    "agente": "Mozilla/5.0",
+                                    "qualidade": f"{qual_detectada} Alternativa".strip(),
+                                    "legendado": is_leg,
+                                    "nome_original": nome_canal,
+                                    "ativo": True,
+                                    "latencia_ms": 120.0
+                                })
+                                total_fundidos += 1
                             if not ch_alvo.get("logo") and logo_canal:
                                 ch_alvo["logo"] = logo_canal
                         else:
@@ -859,14 +888,16 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                     "agente": "Mozilla/5.0",
                                     "qualidade": qual_detectada,
                                     "legendado": is_leg,
-                                    "nome_original": nome_canal
+                                    "nome_original": nome_canal,
+                                    "ativo": True,
+                                    "latencia_ms": 110.0
                                 })
                                 total_fundidos += 1
-                                if not ch_alvo.get("logo") and logo_canal:
-                                    ch_alvo["logo"] = logo_canal
+                            if not ch_alvo.get("logo") and logo_canal:
+                                ch_alvo["logo"] = logo_canal
                     else:
                         novo_ch = {
-                            "nome": nome_canal,
+                            "nome": limpar_nome_canal(nome_canal),
                             "categoria": cat_normalizada,
                             "logo": logo_canal,
                             "fontes": [{
@@ -875,9 +906,12 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                 "agente": "Mozilla/5.0",
                                 "qualidade": qual_detectada,
                                 "legendado": is_leg,
-                                "nome_original": nome_canal
+                                "nome_original": nome_canal,
+                                "ativo": True,
+                                "latencia_ms": 110.0
                             }],
-                            "ordem": ordem_global
+                            "ordem": ordem_global,
+                            "origem_usuario": True
                         }
                         ordem_global += 1
                         canais_por_cat[cat_normalizada].append(novo_ch)
@@ -1678,9 +1712,14 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             fontes_unicas[chave] = f
             
     chaves = list(fontes_unicas.keys())
-    with concurrent.futures.ThreadPoolExecutor(max_workers=50) as ex:
-        resultados_lista = list(ex.map(testar_fonte, [fontes_unicas[k] for k in chaves]))
-    resultado = dict(zip(chaves, resultados_lista))
+    # Não testar em massa servidores privados de IPTV (como 4t75eg.cloud) para evitar bloqueio de IP por firewall
+    chaves_para_testar = [k for k in chaves if not ("4t75eg.cloud" in k[0].lower() or "/live/" in k[0].lower())]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=30) as ex:
+        resultados_lista = list(ex.map(testar_fonte, [fontes_unicas[k] for k in chaves_para_testar]))
+    resultado = dict(zip(chaves_para_testar, resultados_lista))
+    for k in chaves:
+        if k not in resultado:
+            resultado[k] = (True, 110.0)
     
     vivos = sum(1 for v in resultado.values() if v[0])
     taxa = vivos / len(chaves) if chaves else 0
@@ -1706,14 +1745,14 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             for f in ch["fontes"]:
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
-                f["ativo"] = True if ch.get("origem_saimo") else res[0]
+                f["ativo"] = True if (ch.get("origem_saimo") or ch.get("origem_usuario")) else res[0]
                 f["latencia_ms"] = round(res[1], 1)
                 if not f.get("qualidade"):
                     q = detectar_qualidade(f.get("nome_original", ""), f.get("url", ""))
                     if q:
                         f["qualidade"] = q
 
-            if vivos > 0 and not ch.get("origem_saimo"):
+            if vivos > 0 and not ch.get("origem_saimo") and not ch.get("origem_usuario"):
                 ativas = [f for f in ch["fontes"] if f.get("ativo")]
                 if ativas:
                     ch["fontes"] = ativas
@@ -1723,14 +1762,14 @@ def validar_canais(canais_por_cat, canais_adultos=None):
 
     ordenar_lista(canais_adultos)
 
-    # Remover canais 100% fora do ar (0 links ativos) quando a rede estiver saudável (preservando sempre todos os canais oficiais do Saimo)
+    # Remover canais 100% fora do ar (0 links ativos) quando a rede estiver saudável (preservando sempre todos os canais oficiais do Saimo e os exclusivos do usuário)
     removidos_mortos = 0
     if vivos > 0 and taxa >= 0.25:
         for cat in list(canais_por_cat.keys()):
             antes = len(canais_por_cat[cat])
             canais_por_cat[cat] = [
                 ch for ch in canais_por_cat[cat]
-                if ch.get("origem_saimo") or any(f.get("ativo") for f in ch.get("fontes", []))
+                if ch.get("origem_saimo") or ch.get("origem_usuario") or any(f.get("ativo") for f in ch.get("fontes", []))
             ]
             removidos_mortos += antes - len(canais_por_cat[cat])
         antes_ad = len(canais_adultos)

@@ -1,760 +1,760 @@
 canal: [+18] Playboy 4K
 categoria: Adulto
 logo: http://4t75eg.cloud/static/logos/canais/playboy.png
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103483.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/103483.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/103483.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/103483.m3u8
 qualidade: 4K
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103483.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103483.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103483.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/103483.m3u8
 qualidade: 4K
 agente: Mozilla/5.0
 
 canal: [+18] Playboy TV FHD
 categoria: Adulto
 logo: http://4t75eg.cloud/static/logos/canais/playboy.png
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72222.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72222.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/72221.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/72221.m3u8
+qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/72224.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/72224.m3u8
+qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/72222.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/72222.m3u8
 qualidade: HD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72222.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/72222.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72221.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/72221.m3u8
+qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72224.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/72224.m3u8
+qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72222.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/72222.m3u8
 qualidade: HD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72221.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72221.ts
-qualidade: FHD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72224.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/72224.ts
-qualidade: FHD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72224.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72224.ts
-qualidade: FHD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72221.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/72221.ts
-qualidade: FHD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72223.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/72223.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/72223.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/72223.m3u8
 qualidade: SD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72223.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72223.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72223.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/72223.m3u8
 qualidade: SD
 agente: Mozilla/5.0
 
 canal: [+18] Sexy Hot 4K
 categoria: Adulto
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180153.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180153.ts
-qualidade: FHD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180154.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180154.ts
-qualidade: HD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180156.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/180156.ts
-qualidade: FHD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180154.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/180154.ts
-qualidade: HD
-agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180157.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180157.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/180157.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/180157.m3u8
 qualidade: 4K
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180157.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/180157.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/180153.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/180153.m3u8
+qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/180156.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/180156.m3u8
+qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/180154.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/180154.m3u8
+qualidade: HD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180157.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/180157.m3u8
 qualidade: 4K
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180156.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/180156.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180153.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/180153.m3u8
 qualidade: FHD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180153.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/180153.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180156.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/180156.m3u8
 qualidade: FHD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72310.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/72310.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/180154.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/180154.m3u8
+qualidade: HD
+agente: Mozilla/5.0
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/72310.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/72310.m3u8
 qualidade: SD
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72310.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72310.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72310.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/72310.m3u8
 qualidade: SD
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 01]
 categoria: Adulto
 logo: http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140487.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140487.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140487.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140487.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140487.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140487.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140487.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140487.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 02]
 categoria: Adulto
 logo: http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140488.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140488.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140488.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140488.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140488.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140488.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140488.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140488.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 03]
 categoria: Adulto
 logo: http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140489.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140489.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140489.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140489.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140489.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140489.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140489.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140489.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 04]
 categoria: Adulto
 logo: http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140490.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140490.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140490.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140490.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140490.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140490.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140490.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140490.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] A Casa das Brasileirinhas [Pack 05]
 categoria: Adulto
 logo: http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140491.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140491.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140491.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140491.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140491.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140491.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140491.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140491.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 01]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166035.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166035.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/166035.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/166035.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166035.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166035.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166035.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166035.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 02]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166036.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166036.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/166036.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/166036.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166036.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166036.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166036.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166036.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 03]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166037.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166037.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/166037.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/166037.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166037.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166037.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166037.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166037.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 04]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166038.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166038.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/166038.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/166038.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166038.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166038.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166038.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166038.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 05]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166039.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166039.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/166039.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/166039.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166039.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166039.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166039.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166039.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 06]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166040.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166040.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/166040.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/166040.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166040.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166040.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166040.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166040.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] All Anal [Pack 07]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166041.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/166041.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/166041.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/166041.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166041.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/166041.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/166041.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/166041.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Anal Only
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149544.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/149544.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/149544.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/149544.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149544.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149544.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149544.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/149544.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 01]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140536.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140536.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140536.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140536.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140536.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140536.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140536.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140536.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 02]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140537.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140537.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140537.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140537.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140537.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140537.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140537.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140537.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 03]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140538.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140538.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140538.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140538.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140538.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140538.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140538.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140538.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 04]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140539.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140539.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140539.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140539.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140539.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140539.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140539.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140539.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 05]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140540.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140540.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140540.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140540.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140540.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140540.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140540.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140540.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 06]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149545.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/149545.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/149545.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/149545.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149545.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149545.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149545.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/149545.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 07]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150115.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/150115.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/150115.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/150115.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150115.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150115.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150115.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/150115.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 08]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150116.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150116.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/150116.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/150116.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150116.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/150116.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150116.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/150116.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 09]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150492.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150492.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/150492.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/150492.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150492.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/150492.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150492.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/150492.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 10]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150493.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/150493.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/150493.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/150493.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150493.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/150493.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/150493.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/150493.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 11]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155424.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/155424.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/155424.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/155424.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155424.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155424.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155424.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/155424.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 12]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155425.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/155425.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/155425.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/155425.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155425.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155425.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155425.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/155425.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 13]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155426.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155426.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/155426.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/155426.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155426.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/155426.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155426.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/155426.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 14]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155427.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/155427.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/155427.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/155427.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155427.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155427.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155427.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/155427.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 15]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155428.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/155428.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/155428.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/155428.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155428.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/155428.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/155428.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/155428.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Fuck Studies [Pack 01]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169085.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169085.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169085.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169085.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169085.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169085.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169085.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169085.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Fuck Studies [Pack 02]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169086.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169086.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169086.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169086.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169086.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169086.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169086.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169086.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Fuck Studies [Pack 03]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169087.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169087.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169087.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169087.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169087.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169087.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169087.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169087.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Interesseiras
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149606.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149606.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/149606.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/149606.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149606.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/149606.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149606.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/149606.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Lets Try Anal [Pack 01]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140760.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140760.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140760.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140760.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140760.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140760.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140760.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140760.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Lets Try Anal [Pack 02]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/141499.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/141499.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/141499.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/141499.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141499.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141499.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/141499.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/141499.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Lets Try Anal [Pack 03]
 categoria: Adulto
 logo: http://24horas.cc:80/images/f859ff8b3b8b08745491656f1dab6019.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141500.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/141500.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/141500.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/141500.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/141500.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/141500.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/141500.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/141500.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 01]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169088.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169088.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169088.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169088.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169088.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169088.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169088.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169088.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 02]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169089.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169089.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169089.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169089.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169089.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169089.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169089.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169089.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 03]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169090.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169090.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169090.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169090.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169090.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169090.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169090.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169090.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 04]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169091.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169091.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169091.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169091.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169091.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169091.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169091.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169091.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 05]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169092.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169092.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169092.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169092.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169092.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169092.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169092.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169092.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 06]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169093.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169093.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169093.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169093.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169093.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169093.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169093.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169093.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 07]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169094.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169094.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169094.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169094.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169094.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169094.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169094.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169094.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 08]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169095.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169095.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169095.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169095.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169095.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169095.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169095.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169095.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] MissaX [Pack 09]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169096.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169096.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169096.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169096.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169096.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169096.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169096.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169096.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Pornhub Yinyleon
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149548.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/149548.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/149548.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/149548.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149548.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/149548.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/149548.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/149548.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Teste de Fudelidade [Pack 01]
 categoria: Adulto
 logo: http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140761.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140761.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140761.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140761.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140761.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140761.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140761.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140761.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Teste de Fudelidade [Pack 02]
 categoria: Adulto
 logo: http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140762.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/140762.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/140762.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/140762.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140762.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/140762.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/140762.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/140762.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Teste de Fudelidade [Pack 03]
 categoria: Adulto
 logo: http://24horas.cc:80/images/3e81163f7309a5a4f01613ff430db818.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/145384.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/145384.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/145384.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/145384.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/145384.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/145384.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/145384.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/145384.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Tweetney [Pack 01]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169097.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/169097.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/169097.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/169097.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169097.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/169097.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/169097.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/169097.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 33]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225349.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225349.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225349.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225349.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225349.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225349.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225349.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225349.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 32]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225348.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225348.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225348.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225348.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225348.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225348.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225348.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225348.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 31]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225347.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225347.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225347.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225347.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225347.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225347.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225347.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225347.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 30]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225346.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225346.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225346.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225346.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225346.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225346.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225346.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225346.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 29]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225345.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225345.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225345.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225345.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225345.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225345.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225345.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225345.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 28]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225344.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225344.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225344.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225344.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225344.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225344.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225344.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225344.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 27]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225343.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225343.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225343.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225343.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225343.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225343.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225343.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225343.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 26]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225342.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225342.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225342.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225342.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225342.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225342.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225342.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225342.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 25]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225341.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225341.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225341.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225341.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225341.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225341.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225341.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225341.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 24]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225340.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225340.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225340.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225340.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225340.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225340.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225340.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225340.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 23]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225339.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225339.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225339.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225339.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225339.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225339.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225339.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225339.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 22]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225338.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225338.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225338.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225338.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225338.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225338.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225338.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225338.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 21]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225337.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225337.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225337.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225337.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225337.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225337.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225337.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225337.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 20]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225336.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225336.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225336.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225336.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225336.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225336.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225336.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225336.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 19]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225335.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225335.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225335.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225335.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225335.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225335.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225335.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225335.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 18]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225334.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225334.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225334.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225334.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225334.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225334.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225334.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225334.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 17]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225333.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225333.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225333.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225333.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225333.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225333.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225333.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225333.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 16]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225332.ts
-url: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/225332.ts
+fonte: http://4t75eg.cloud/live/enioromano22/Zmd65P/225332.m3u8
+url: http://4t75eg.cloud/live/enioromano22/Zmd65P/225332.m3u8
 agente: Mozilla/5.0
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225332.ts
-url: http://4t75eg.cloud/live/fernando935/mcPT62/225332.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/225332.m3u8
+url: http://4t75eg.cloud/live/fernando935/mcPT62/225332.m3u8
 agente: Mozilla/5.0

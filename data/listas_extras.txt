@@ -3,19 +3,12 @@
 # =====================================================================
 # Cole aqui links de listas IPTV extras (um por linha).
 # O robô do GitHub Actions irá automaticamente:
-# 1. Conectar e baixar os canais em alta velocidade (suporte nativo Xtream Codes e M3U).
-# 2. Fundir canais repetidos como fontes alternativas (Opção 1, 2, 3...).
-# 3. Testar a velocidade real (latência/ping) de cada link.
-# 4. Colocar o link MAIS RÁPIDO em 1º lugar (Opção 1) para cada canal.
-# 5. Descartar ou jogar para o fim os links que estiverem fora do ar.
-# 6. Separar filmes e séries automaticamente para o catálogo VOD (Opção A).
-# 6. Separar filmes e séries automaticamente para o catálogo VOD (Opção A).
-#
-# Formatos aceitos:
-# - Link M3U direto: https://meuservidor.com/lista.m3u
-# - Link Xtream Codes: http://servidor.com:8080/get.php?username=XXX&password=YYY&type=m3u_plus
-# - Arquivo local dentro do repositório: data/minha_lista.m3u
+# 1. Preservar todos os canais oficiais do Saimo em 1º lugar (Opção 1) via CDN ultrarrápida.
+# 2. Adicionar os canais exclusivos da sua lista com áudio em português (24 Horas, Globos Regionais, etc.).
+# 3. Filtrar conteúdos com áudio original/legendados ou de fora do Brasil.
+# 4. Fornecer streams HLS (.m3u8) com conta principal e backup.
 # =====================================================================
 
-http://4t75eg.cloud/get.php?username=frc-561250&password=Yrwa1z&type=m3u_plus&output=ts
-http://4t75eg.cloud/get.php?username=fernando935&password=mcPT62&type=m3u_plus&output=ts
+http://4t75eg.cloud/get.php?username=enioromano22&password=Zmd65P&type=m3u_plus&output=m3u8
+http://4t75eg.cloud/get.php?username=frc-561250&password=Yrwa1z&type=m3u_plus&output=m3u8
+http://4t75eg.cloud/get.php?username=fernando935&password=mcPT62&type=m3u_plus&output=m3u8
