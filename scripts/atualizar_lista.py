@@ -697,8 +697,9 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
             if u_clean and u_clean not in urls_para_processar:
                 urls_para_processar.append(u_clean)
 
-    if not urls_para_processar:
-        return canais_por_cat, canais_adultos
+    # Regra estrita: servidores extras são exclusivos para Filmes/VOD, NÃO para canais ao vivo (evita instabilidade e engasgos)
+    print("Mantendo canais ao vivo limpos e 100% oficiais do Saimo (sem poluição de servidores lentos).")
+    return canais_por_cat, canais_adultos
 
     print(f"Carregando e fundindo {len(urls_para_processar)} lista(s) extra(s)...")
 
