@@ -855,30 +855,22 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                     if (cat_id == "294") or eh_fonte_legendada(nome_canal) or eh_canal_portugal(nome_canal, cat_bruta):
                         continue
 
-                    is_leg = False
                     cat_normalizada = normalizar_categoria(cat_bruta, nome_canal)
+
+                    # Regra do usuário: em 24 Horas, manter EXCLUSIVAMENTE canais de Desenho e Animação
+                    eh_24h = (cat_normalizada == "24 Horas") or ("[24h]" in nome_canal.lower()) or ("24h" in cat_bruta.lower())
+                    if eh_24h and not any(k in cat_bruta.lower() for k in ["desenho", "anime", "animacao"]):
+                        continue
+
+                    is_leg = False
                     norm = normalizar_nome_canal(nome_canal)
                     norm = aliases.get(norm, norm)
 
                     if norm in mapa_canais:
                         ch_alvo = mapa_canais[norm]
                         if ch_alvo.get("origem_saimo"):
-                            # Mantém a CDN oficial do Saimo na Opção 1 e adiciona o stream HLS como fonte alternativa
-                            urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
-                            if url_canal.lower().strip() not in urls_existentes:
-                                ch_alvo["fontes"].append({
-                                    "url": url_canal,
-                                    "referer": "",
-                                    "agente": "Mozilla/5.0",
-                                    "qualidade": f"{qual_detectada} Alternativa".strip(),
-                                    "legendado": is_leg,
-                                    "nome_original": nome_canal,
-                                    "ativo": True,
-                                    "latencia_ms": 120.0
-                                })
-                                total_fundidos += 1
-                            if not ch_alvo.get("logo") and logo_canal:
-                                ch_alvo["logo"] = logo_canal
+                            # Canal já consta no Saimo: não adicionar servidores da lista do usuário
+                            continue
                         else:
                             urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
                             if url_canal.lower().strip() not in urls_existentes:
