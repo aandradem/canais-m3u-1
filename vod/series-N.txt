@@ -1,306 +1,347 @@
-NASCAR Velocidade Maxima		0	20
-NBA: 5 em Quadra	2024	0	18
-NCIS Havaí: Investigações Criminais	2021	0	54
-NCIS Tony e Ziva		0	10
-NCIS: Investigação Naval	2003	0	550
-NCIS: Los Angeles	2009	0	322
-NCIS: New York (2026)		0	6
-NCIS: Nova Orleans	2014	0	155
-NCIS: Origins	2024	0	44
-NCIS: Sydney	2023	0	38
-NCIS: Tony &amp; Ziva		0	20
-NEEDY GIRL OVERDOSE	2026	0	26
-NIPPON SANGOKU: A Guerra das Três Nações	2026	0	12
-NOS4A2		0	40
-NOUR		0	10
-NY Ink		0	38
-Na Cama com Pitanda		0	20
-Na Cola dos Assassinos		0	18
-Na Direção Do Amor		0	16
+Na Cama com Meu Cunhado		0	1
+Na Cama com Pitanda		0	10
+Na Cola dos Assassinos		0	9
+Na Direção do Amor		0	16
 Na Estrada com o Ex	2024	0	6
-Na Fazenda com Jeremy Clarkson		0	64
-Na Lama		0	24
-Na Linha De Frente		0	13
-Na Luta		0	20
-Na Mira do Fogo		0	20
-Na Mira do Juri		0	32
+Na Fazenda com Jeremy Clarkson		0	32
+Na Lama		0	16
+Na Linha de Frente		0	13
+Na Luta		0	10
+Na Mira do Fogo		0	10
+Na Mira do Júri		0	16
+Na Mira do Juri Apresenta Cenas dos Bastidores de um Retiro Corporativo (2026)		0	10
 Na Mira do Júri: Retiro Corporativo	2026	0	8
-Na Mira dos Sequestradores		0	16
-Na Piscina, Com Fê Paes Leme		0	19
-Na Ponta da Faca Buscando Estrelas Michelin		0	32
+Na Mira dos Sequestradores		0	8
+Na Pele de um Assassino (2026)		0	2
+Na Piscina Com Fe Paes Leme		0	19
+Na Ponta da Faca Buscando Estrelas Michelin		0	16
 Na Rota do Ouro	2024	0	6
 Na Rota do Taco		0	9
 Na Sua Carne		0	8
-Na Sua Melhor Fase		0	24
-Na Trilha dos Elefantes		0	6
+Na Sua Melhor Fase		0	12
+Na Trilha dos Elefantes		0	3
 Nabari no Ou		0	26
 Nacho	2023	0	8
 Nada Acontece Duas Vezes		0	4
-Nada Ortodoxa		0	8
-Nada Suspeitos		0	18
+Nada de Bandeja		0	6
+Nada descoberto		0	16
+Nada é o que Parece: O Caso Cassez-Vallarta		0	5
+Nada é o que Parece Ser		0	6
+Nada Oculto		0	16
+Nada Ortodoxa		0	4
+Nada para Ver Aqui		0	16
+Nada Suspeitos		0	9
 Nada Vai Acontecer Conosco - Bize Bisey Olmaz		0	8
 Nada Vai Acontecer Conosco - Nada nos acontecera - Bize Bisey Olmaz		0	8
-Nada de Bandeja		0	12
-Nada descoberto		0	32
-Nada para Ver Aqui		0	32
-Nada é o que Parece Ser		0	12
-Nada é o que Parece: O Caso Cassez-Vallarta		0	5
-Nagatoro-san		0	48
+Nagatoro-san		0	24
 Nagi no Asukara Calmaria do Mar		0	26
-Nahir o Segredo de um Crime		0	4
-Naked Attraction		0	106
-Naked Attraction Os Mais Atrevidos		0	10
+Nahir: O Segredo de um Crime		0	2
+Naked Attraction		0	53
+Naked Attraction Os Mais Atrevidos		0	5
 Naked Fireman		0	4
 Namib		0	12
-Namorado de Natal		0	40
-Namorado por Assinatura		0	20
+Namorado de Natal		0	20
+Namorado por Assinatura		0	10
 Namorico	2026	0	6
+Namoro,Amizade... Ou Adeus?		0	12
+Namoro de 4 Semanas		0	10
 Namoro na Cozinha		0	24
-Namoro no Sigilo		0	20
-Namoro,Amizade... Ou Adeus?		0	24
-Nana		0	94
-Nanatsu no Taizai	2014	0	192
-Nancy Drew	2019	0	71
-Nani ka		0	48
+Namoro no Sigilo		0	10
+Nana		0	47
+Nanatsu no Taizai	2014	0	96
+Nancy Drew	2019	0	62
+Nani ka		0	24
 Nao Atenda o Telefone		0	3
-Nao Consigo Te Alcancar		0	8
-Nao Diga Nao	2024	0	24
-Nao E Bem Assim		0	16
-Nao Me Abandone Jamais		0	12
+Não chore Istambul - Sen Ağlama İstanbul		0	8
+Não Confie na P--- do Apartamento 23		0	7
+Não Consigo Te Alcançar		0	8
+Não Conte a Ninguém		0	5
+Nao Desafie a Senhora Bilionaria		0	39
+Não Despertem o Dragão Dormindo		0	69
+Não Diga Nada	2024	0	12
+Nao Diga Nao	2024	0	12
+Não É Bem Assim		0	8
+Não é uma Caixa		0	8
+Não Estou Morta!	2023	0	23
+Não Fale com Estranhos		0	13
+Não Foi Minha Culpa: Brasil		0	10
+Não Foi Minha Culpa: México		0	10
+Não Fui Eu		0	28
+Nao Ha Segunda Chance		0	5
+Não Me Abandone Jamais		0	12
 Nao Me Chame de Senhora		0	12
-Nao e uma Caixa		0	16
+Nao Me Esquecerei de Voce		0	8
+Nao Mexa com Os Pais de Um Bilionário		0	1
+Não nos Calaremos	2024	0	8
+Não Provoque	2019	0	10
+Não se Apaixone - Kaderimin Yazıldığı Gün		0	50
+Não solte a minha Mão - Elimi Bırakma		0	59
+Não Sou um Robô		0	16
+Não Tem Dinheiro que Pague	2026	0	8
 Nao tenha Medo Estou Aqui com Voce - Korkma Ben Yanindayim		0	7
-Naomi		0	26
+Não Tenho Medo		0	6
+Não Volte para Casa	2024	0	6
+Não vou segurar sua mão - Vermem Seni Ellere		0	9
+Naomi		0	13
 Naquela Noite	2026	0	6
-Narciso Negro		0	6
-Narco Circus		0	8
-Narco-Santos		0	12
-Narcoamerica		0	8
+Narciso Negro		0	3
+Narco Circus		0	4
+Narco Hack (2026)		0	3
+Narco-Santos		0	6
+Narcoamérica		0	4
 Narcos	2015	0	30
 Narcos: México	2018	0	30
-Narcoworld: Histórias do Tráfico		0	8
-Narrativas Negras Não Contadas		0	22
-Narue No Sekai		0	24
-Naruto	2002	0	515
-Naruto Clássico	2002	0	515
-Naruto Shippuden	2007	0	1992
-Nas Montanhas da Coruja		0	32
-Nasce Uma Rainha		0	6
-Nascidos de Novo		0	32
-Nascidos para Viralizar A Vida Real dos Influencers Mirins		0	12
-Nasdrovia	2020	0	12
-Nashville: No Ritmo da Fama		0	248
-Natal em 3 por 4		0	3
-National Geographic As Varias Faces da Terra		0	10
-Natsu No Arashi		0	26
-Natsuiro Kiseki		0	24
-Natsuyuki Rendezvous		0	22
-Navillera		0	24
-Nazotokine		0	12
-NeXt		0	20
-Neagley: Detetive Particular	2026	0	8
-Neanderthal Apocalypse		0	4
-Necaxa		0	20
-Necronomico and the Cosmic Horror Show		0	11
-Needless		0	48
-Negative Positive Angler		0	12
-Negociador	2023	0	8
-Nehir Presa do Amor		0	198
-Nehir Presa do Amor - Barragem - Baraj		0	39
-Nekopara		0	24
-Nell, a Renegada	2024	0	8
-Nem Tão Perfeitos Assim	2023	0	26
-Nemesis		0	16
-Nichijou - My Ordinary Life		0	52
-Noble Reincarnation Born Blessed So I ll Obtain Ultimate Power		0	7
-Nobunaga Teachers Young Bride		0	12
-Neo Yokio		1	12
-Neon	1995	1	52
-Neon Genesis Evangelion	1995	1	52
+Narcosatanica		0	3
+Narcoworld: Histórias do Tráfico		0	4
+Narrativas Negras Não Contadas		0	11
+Narue No Sekai		0	12
+Naruto	2002	0	295
+Naruto Clássico	2002	0	295
+Naruto Shippuden	2007	0	1462
+Nas Brechas da Lei (2024)		1	16
+Nas Montanhas da Coruja		1	16
+NASCAR: Velocidade Máxima		1	10
+Nasce Uma Rainha		1	6
+Nascidos de Novo		1	32
+Nascidos para Viralizar A Vida Real dos Influencers Mirins		1	6
+Nasdrovia	2020	1	12
+Nashville: No Ritmo da Fama		1	124
+Natal com Donna Hay		1	4
+Natal em 3 por 4		1	3
+Nathan for You		1	32
+National Geographic: As Várias Faces da Terra		1	5
+Natsu No Arashi		1	13
+Natsuiro Kiseki		1	12
+Natsuyuki Rendezvous		1	11
+Nattryttarna		1	8
+Navillera		1	12
+Nazotokine		1	12
+NBA: 5 em Quadra	2024	1	18
+NCIS Havaí: Investigações Criminais	2021	1	54
+NCIS: Investigação Naval	2003	1	506
+NCIS: Los Angeles	2009	1	322
+NCIS: New York (2026)		1	3
+NCIS: Nova Orleans	2014	1	155
+NCIS: Origins	2024	1	40
+NCIS: Sydney	2023	1	38
+NCIS: Tony &amp; Ziva		1	10
+NCIS Tony e Ziva		1	10
+Neagley: Detetive Particular	2026	1	8
+Neanderthal Apocalypse		1	2
+Necaxa		1	10
+Necronomico and the Cosmic Horror Show		1	12
+Necrópolis		1	8
+Needless		1	24
+NEEDY GIRL OVERDOSE	2026	1	33
+Neemias		1	7
+Negative Positive Angler		1	12
+Negociador	2023	1	8
+Negocio de Amor da Sra Bilionaria		1	1
+Nehir Presa do Amor		1	99
+Nehir Presa do Amor - Barragem - Baraj		1	39
+Nekopara		1	12
+Nell, a Renegada	2024	1	8
+Nem Tão Perfeitos Assim	2023	1	26
+Nêmesis		1	8
+Neo Yokio		1	7
+Neon	1995	1	26
+Neon Genesis Evangelion	1995	1	26
 Neon Genesis Evangelion: Platinum Edition (Renewal of Evangelion		1	26
-Nerd of the Dead		1	8
-Nesha e Jaz Contra o Peso		1	12
-Nevasca de Natal		1	12
+Nerd of the Dead		1	4
+Néro	2025	1	8
+Nesha e Jaz Contra o Peso		1	8
+Nesse Canto Eu Conto		1	5
+Neuland		1	6
+Nevasca de Natal		1	6
 Nevenka Quebrando o Silêncio		1	3
-New Girl		1	292
-New Kids in the Wild		1	10
-New Mexico		1	104
-New PANTY & STOCKING with GARTERBELT	2025	1	24
-New Saga		1	24
+New Girl		1	146
+New Kids in the Wild		1	5
+New Mexico		1	52
+New PANTY & STOCKING with GARTERBELT	2025	1	12
+New Saga		1	12
 News Anchor		1	10
 Newtopia	2025	1	8
-Next in Fashion		1	40
-Neymar: O Caos Perfeito		1	6
+NeXt		1	10
+Next Gen NYC		1	3
+Next in Fashion		1	20
+Neymar: O Caos Perfeito		1	3
 Ni Hao, Kai-Lan		1	19
-Nicky, Ricky, Dicky e Dawn		1	164
-NieR:Automata Ver1.1a	2023	1	37
-Night Head 2041	2041	1	24
-Night Stalker: Tortura e Terror		1	8
+Nian Wushuang		1	14
+Nichijou - My Ordinary Life		1	26
+Nick e Aaron Carter A Queda dos Idolos		1	4
+Nicky, Ricky, Dicky e Dawn		1	83
+NieR:Automata Ver1.1a	2023	1	24
+Night Head 2041	2041	1	12
+Night Stalker: Tortura e Terror		1	4
 Night Tales		1	24
-Nightflyers		1	20
+Nightflyers		1	10
 Nightsleeper	2024	1	6
-Nijuu Mensou No Musume		1	44
-Nikita	2010	1	169
+Nijiyon Animation		1	24
+Nijuu Mensou No Musume		1	22
+Nikita	2010	1	97
 Niko e a Espada da Luz	2017	1	23
-Nilba e os Desastronautas		1	78
-Nina		1	18
-Nina e os Guardiões		1	52
-Nina the Starry Bride		1	24
-Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World		1	22
-Ninguem Como Tu		1	40
-Ninguém Mandou		1	20
-Ninguém Mandou Se Meter com a Gente		1	16
-Ninguém Pode Ouvir Seu Grito		1	12
-Ninguém Pode Saber		1	16
-Ninguém Quer	2024	1	30
-Ninguém Tá Olhando		1	16
-Ninguém Vai Sentir Nossa Falta		1	32
+Nilba e os Desastronautas		1	39
+Nina		1	9
+Nina e os Guardiões		1	26
+Nina the Starry Bride		1	12
+Ningen Fushin- Adventurers Who Don't Believe in Humanity Will Save the World		1	12
+Ninguém Como Tu		1	20
+Ninguém Mandou		1	10
+Ninguém Mandou Se Meter com a Gente		1	8
 Ninguém nos Viu Partir	2025	1	5
+Ninguém Pode Ouvir Seu Grito		1	6
+Ninguém Pode Saber		1	8
+Ninguém Quer	2024	1	30
+Ninguém Tá Olhando		1	8
+Ninguém Vai Sentir Nossa Falta		1	16
 Ninin ga Shinobuden		1	12
-Ninja Kamui	2024	1	26
-Ninja Slayer From Animation		1	14
-Ninja Vs Gokudo		1	24
-Ninjago Legends: Monstrosity	2025	1	1
-Ninjago: Ascensão dos Dragões	2023	1	80
-Ninjago: Mestres do Spinjitzu	2012	1	98
-Nip Tuck		1	213
-Nivis: Amigos de Outro Mundo		1	84
-No - Nó - Dugum		1	8
-No 1 Sentai Gozyuger		1	48
-No Activity		1	8
-No Ano Que Vem	2024	1	5
-No Caminho		1	15
-No Caminho da Vida - Hayat Yolunda		1	13
-No Corre: Partiu Entrega		1	35
-No Escuro	2019	1	49
-No Fogo Com Bronze		1	20
-No Game, No Life		1	24
-No Limite		1	42
-No Limite da Lei		1	16
-No Man's Land		1	16
-No Mans Land		1	16
-No Mundo Novamente		1	40
-No Mundo da Luna		1	20
-No Olho da Tempestade	2024	1	16
-No Olho da Tempestade: Caçadores de Tornados		1	12
-No Rancho Fundo		1	342
-No Return		1	2
-No Ritmo		1	156
-No Xadrez		1	12
-No mundo inteiro, só você se conectou a mim		1	12
-No mundo inteiro,só você se conectou a mim (2026)		1	24
-No te puedes esconder		1	10
-No.6		1	20
-Nobel - Peace at Any Cost		1	8
-Noble My Love		1	7
-Nobody Knows		1	16
-Nobunagun		1	13
-Nodame Cantabile		1	22
-Nogizaka Haruka No Himitsu		1	24
-Nois na Firma		1	36
-Noite Adentro		1	24
-Noite Na Terra Em Cores		1	12
-Noite de Paz		1	1
-Noite de Verao		1	10
-Noite e Dia		1	20
-Noites de Corrida em Bowman Gray		1	16
-Noiva Renegada		1	1
-Noiva por Vingança		1	32
-Noivado Real		1	26
-Noivas em Fuga - Kaçak Gelinler		1	29
-Nomade 7		1	18
-Non Non Biyori		1	24
-Non Uccidere		1	14
-NooBees		1	240
-Noona O Amor Nao Tem Idade		1	15
-Noragami		1	58
-Normal		1	24
-Normal People		1	24
-Norsemen		1	15
-Norte Sul - Kuzey Guney		1	80
-North Sea Connection		1	6
-Noruega O Retorno Que Promete		1	4
-Nos Bons e nos maus Dias		1	6
-Nos Campos Do Holocausto		1	22
-Nos Eramos Reis		1	12
-Nos Os Filhos da Estacao Zoo		1	16
-Nos Somos a Onda		1	12
-Nos Tempos do Imperador		1	308
-Nossa Bandeira é a Morte		1	36
-Nossa Cidade		1	16
-Nossa Cidade - Kasaba		2	16
+Ninja Kamui	2024	1	13
+Ninja Slayer From Animation		1	7
+Ninja Vs Gokudo		1	12
+Ninjago: Ascensão dos Dragões	2023	2	80
+Ninjago Legends: Monstrosity	2025	2	1
+Ninjago: Mestres do Spinjitzu	2012	2	98
+Nip Tuck		2	104
+NIPPON SANGOKU: A Guerra das Três Nações	2026	2	12
+Nivea Soares -DVDs & Shows		2	29
+Nível Secreto	2024	2	15
+Nivis: Amigos de Outro Mundo		2	42
+No 1 Sentai Gozyuger		2	49
+No.6		2	10
+No Activity		2	8
+No Ano Que Vem	2024	2	5
+No Caminho		2	14
+No Caminho da Vida - Hayat Yolunda		2	13
+No Corre Partiu Entrega		2	35
+No Escape		2	7
+No Escuro	2019	2	49
+No Fogo Com Bronze		2	10
+No Game, No Life		2	12
+No Limite		2	42
+No Limite da Lei		2	8
+No Man's Land		2	8
+No Mans Land		2	8
+No Mundo da Luna		2	10
+No mundo inteiro,só você se conectou a mim (2026)		2	12
+No Mundo, Novamente		2	40
+No - Nó - Dugum		2	8
+No Olho da Tempestade	2024	2	19
+No Olho da Tempestade: Caçadores de Tornados		2	6
+No Rancho Fundo		2	171
+No Return		2	2
+No Ritmo		2	78
+No te puedes esconder		2	10
+No Xadrez		2	6
+Nobel - Peace at Any Cost		2	8
+Noble My Love		2	7
+Noble Reincarnation Born Blessed So I ll Obtain Ultimate Power		2	12
+Nobody Knows		2	16
+Nobunaga Teachers Young Bride		2	12
+Nobunagun		2	13
+Nodame Cantabile		2	11
+Nogizaka Haruka No Himitsu		2	12
+Nois na Firma		2	18
+Noite Adentro		2	12
+Noite de Paz		2	1
+Noite de Verão		2	5
+Noite e Dia		2	20
+Noite na Terra em Cores		2	12
+Noites de Corrida em Bowman Gray		2	8
+Noiva por Vingança		2	16
+Noiva Renegada		2	1
+Noivado Real		2	25
+Noivas em Fuga - Kaçak Gelinler		2	29
+Nomade 7		2	9
+Non Non Biyori		2	12
+Non Uccidere		2	14
+NooBees		2	120
+Noona O Amor Nao Tem Idade		2	15
+Noragami		2	29
+Normal		2	12
+Normal People		2	12
+Norsemen		2	18
+Norte Sul - Kuzey Guney		2	80
+North Sea Connection		2	6
+North Shore		2	6
+Noruega: O Retorno Que Promete		2	2
+Nos amaremos novamente		2	1
+Nos Bons e nos maus Dias		2	6
+Nos Campos Do Holocausto		2	11
+Nós Éramos Reis		2	6
+Nós, Os Filhos da Estação Zoo		2	8
+Nos Seus Sonhos		2	6
+Nós Somos a Onda		2	6
+Nos Tempos do Imperador		2	154
+NOS4A2		2	20
+Nossa Bandeira é a Morte		2	18
+Nossa Cidade		2	8
+Nossa Cidade - Kasaba		2	8
+Nossa Geracao		2	24
 Nossa Historia - Bizim Hikaye		2	70
 Nosso Destino	2023	2	16
-Nosso Eterno Verão		2	32
-Nosso Interprete		2	63
-Nosso Jeito de Ser		2	16
+Nosso Eterno Verão		2	16
+Nosso Hakone Ekiden (2026)		2	4
+Nosso Intérprete		2	36
+Nosso Jeito de Ser		2	8
 Nosso Planeta	2019	2	12
-Nosso Segredo		2	8
-Nosso Universo		2	12
+Nosso Segredo		2	4
 Nosso segredo - İkimizin Sırrı		2	10
-Nossos Dias Deslumbrantes		2	66
-Nossos Dias Dourados		2	100
-Nossos Momentos de Chocolate		2	2
-Nossos Oceanos		2	10
+Nosso Universo		2	12
+Nossos Dias Deslumbrantes		2	36
+Nossos Dias Dourados		2	50
+Nossos dias Felizes		2	122
+Nossos momentos de chocolate		2	2
+Nossos Oceanos		2	5
 Nossos Rastros no Vaticano - Vatikandaki Izlerimiz		2	8
-Nossos dias Felizes		2	39
-Nostradamus: Fim dos Dias		2	16
+Nostradamus: Fim dos Dias		2	8
+Not Going Out		2	6
 Not Others		2	12
-Not Yours		2	16
-Notas da Última Fila		2	12
-Notorious		2	6
-Notre-Dame: Catedral em Chamas		2	12
-Noturno		2	6
-Noturnos		2	12
-Nourin		2	24
-Nova Cena		2	12
-Nova York Contra John Gotti		2	6
-Nova York Contra a Máfia		2	6
-Nova York Contra o Crime		2	477
-Novamente Apaixonados		2	462
-Nove Corpos em um Necrotério Mexicano	2025	2	6
-Nove Desconhecidos	2021	2	16
-Nove Místicos		2	20
-Nove Pecas		2	22
-Novela	2023	2	8
-Novo Mundo		2	320
-Novo Rico, Novo Pobre		2	62
-Now Apocalypse		2	20
-Now and Then: O Segredo que Nos Une		2	16
-Nox		2	6
-Nua Na Rede A Verdade Sobre Rose Leonel		2	10
-Nua e Crua		2	16
-Nua e Crua - Ciplak		2	16
-Nudes		2	20
-Nukitashi the Animation	2025	2	10
-Numero 309		2	402
-Nunca	2020	2	40
-Nunca Diga Jamais com Jeff Jenkins		2	16
-Nunca o Deixei Partir Investigando um Assassinato		2	8
-Nurse Jackie		2	160
-Nurses: Plantão Enfermagem	2020	2	34
-Nutri Ventures - Em Busca dos 7 Reinos	2012	2	40
-Nyaight of the Living Cat		2	24
-Nyanko Days		2	15
-Não Confie na P--- do Apartamento 23		2	7
-Não Conte a Ninguém		2	10
-Não Despertem o Dragão Dormindo		2	1
-Não Diga Nada	2024	2	24
-Não Estou Morta!	2023	2	23
-Não Fale com Estranhos		2	21
-Não Foi Minha Culpa: Brasil		2	20
-Não Foi Minha Culpa: México		2	20
-Não Fui Eu		2	28
-Não Há Segunda Chance		2	4
-Não Provoque	2019	2	10
-Não Sou um Robô		2	32
-Não Tem Dinheiro que Pague	2026	2	8
-Não Tenho Medo		2	12
-Não Volte para Casa	2024	2	6
-Não chore Istambul - Sen Ağlama İstanbul		2	8
-Não nos Calaremos	2024	2	8
-Não se Apaixone - Kaderimin Yazıldığı Gün		2	50
-Não solte a minha Mão - Elimi Bırakma		2	59
-Não vou segurar sua mão - Vermem Seni Ellere		2	9
-Néro	2025	2	8
-Nível Secreto	2024	2	15
+Not Yours		2	10
+Notas da Última Fila		2	6
+Notorious		3	6
+Notre-Dame: Catedral em Chamas		3	6
+Noturno		3	6
+Noturnos		3	6
+NOUR		3	10
+Nourin		3	12
+Nova Cena		3	6
+Nova York Contra a Máfia		3	3
+Nova York Contra John Gotti		3	3
+Nova York Contra o Crime		3	259
+Novamente Apaixonados		3	170
+Nove Corpos em um Necrotério Mexicano	2025	3	6
+Nove Desconhecidos	2021	3	16
+Nove Místicos		3	23
+Nove Peças		3	11
+Novela	2023	3	8
+NOVELA DAS FRUTAS		3	15
+Novo Mundo		3	160
+Novo Rico, Novo Pobre		3	62
+Now and Then: O Segredo que Nos Une		3	8
+Now Apocalypse		3	10
+Now or Never FC Montfermeil		3	5
+Nox		3	6
+Nua e Crua		3	8
+Nua e Crua - Ciplak		3	8
+Nua na Rede: A Verdade Sobre Rose Leonel		3	5
+Nuances		3	6
+Nudes		3	10
+Nukitashi the Animation	2025	3	15
+Numb3rs	2005	3	13
+Numbers		3	12
+Numero 309		3	305
+Numero 309 - Versão Prolongada		3	65
+Números		3	12
+Nunca	2020	3	40
+Nunca Diga Jamais com Jeff Jenkins		3	8
+Nunca o Deixei Partir Investigando um Assassinato		3	4
+Nurse Jackie		3	80
+Nurses: Plantão Enfermagem	2020	3	20
+Nutri Ventures - Em Busca dos 7 Reinos	2012	3	40
+NY Ink		3	19
+Nyaight of the Living Cat		3	12
+Nyanko Days		3	12
+O Nome e Felicidade		3	2
+O NOVATO MAIS FORTE DO MUNDO		3	10
+The Never Ending Murder		3	2
+The North Water		3	5

@@ -1,48 +1,58 @@
-Y2K (2024)	dub=18:1094274,20:305587,21:305587,https://embedplayer2.xyz/cdn/hls/d8622f05b9e1eb0a76dc65e844c00e78/master.txt	leg=22:96219
-Y2K: Bomba-Relógio (2023)	dub=18:1088233,20:246972,21:246972,https://embedplayer2.xyz/cdn/hls/7fb75098a132e4a1dfdd60fc9831cacc/master.txt	leg=22:96230
-Y2K O Bug do Milênio	dub=20:320777,20:320776,21:320777,21:320776,https://embedplayer2.xyz/cdn/hls/d8622f05b9e1eb0a76dc65e844c00e78/master.txt,22:20956	leg=22:96225
-Y2K: O Bug do Milênio 4K (2024)	dub=20:401314,21:401314
-Ya no quedan junglas	dub=22:307237,22:307360	leg=22:307316
-Yaksha: Operação Implacável (2022)	dub=18:606402,20:157430,20:157424,21:157430,21:157424,https://embedplayer2.xyz/cdn/hls/102761ac73d74aa0adcfbcb3d8b396d4/master.txt,22:8243	leg=22:96242
-Yannick	dub=18:1110358,20:256858,21:256858	leg=22:96243
-Yaõkwa - Imagem e Memória	dub=18:768220,20:281523,21:281523,23:1866162	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=768220&versao=leg
-Yara (2021)	dub=18:747688,20:136800,20:136773,21:136800,21:136773,https://embedplayer2.xyz/cdn/hls/fe9f25cbe0266d9862d80c7d0d116379/master.txt,22:33267	leg=22:96248
-Year 10	dub=18:1312841	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1312841&versao=leg
-Yellow Cat	dub=18:728145	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=728145&versao=leg
-Yellow Mirror	dub=20:394261,20:394260,21:394261,21:394260,22:313704,22:313748	leg=22:313728
-Yellow Mirror A Realidade Paralela de Homer (2026)	dub=18:1729723	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1729723&versao=leg
-Yellowbird O Pequeno Herói (2014)	dub=18:292795	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=292795&versao=leg
-Yes Mr Knight	leg=22:302990
-Yesterday	dub=18:515195,20:30528,21:30528,22:20951	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=515195&versao=leg
-Yesterday Legendado	leg=20:29642,21:29642,22:96264
-YET LOVED BY HIM	leg=22:302151
-Yiya Murano: Morte na Hora do Chá (2026)	dub=23:2360832
-Yiya Murano Muerte a la hora del té	dub=18:1661439,20:375719,20:375718,21:375719,21:375718,22:253398,22:254856	leg=22:253689
-Yo Yo Honey Singh Famous	dub=18:1252467,20:300144,21:300144	leg=18:1252467.mp4?lang=leg,22:96253
+A Young Man With High Potential - (2019)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2070837.mp4
+A Young Man With High Potential Legendado - 2019	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1877266.mp4
+The Yin Yang Master (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1827404.mp4
+Y2K (2024)	dub=18:1094274,20:305587,24:305587,22:305587,30:96219,https://embedplayer2.xyz/cdn/hls/d8622f05b9e1eb0a76dc65e844c00e78/master.txt,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707168.mp4	leg=30:96219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794198.mp4
+Y2K: Bomba-Relógio (2023)	dub=18:1088233,20:246972,24:246972,22:246972,30:96230,https://embedplayer2.xyz/cdn/hls/7fb75098a132e4a1dfdd60fc9831cacc/master.txt,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707170.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1867254.mp4	leg=30:96230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794254.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832078.mp4
+Y2K O Bug do Milênio	dub=20:320777,20:320776,24:320777,24:320776,22:320777,22:320776,30:20956,30:96225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802618.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777353.mp4	leg=30:96225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794227.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847362.mp4
+Y2K: O Bug do Milênio 4K	dub=20:401314,24:401314,22:401314,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6387434.mp4
+Y2K: O Bug do Milênio 4K (2024) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387402.mp4
+Ya no quedan junglas	dub=30:307237,30:307360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799547.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805024.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5466787.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5466861.mp4	leg=30:307316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799551.mp4
+Yaksha: Operação Implacável (2022)	dub=18:606402,20:157430,20:157424,24:157430,24:157424,22:157430,22:157424,30:8243,30:96242,https://embedplayer2.xyz/cdn/hls/102761ac73d74aa0adcfbcb3d8b396d4/master.txt	leg=30:96242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794284.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831404.mp4
+Yan Pagodyando (1957)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387772.mp4
+Yannick	dub=18:1110358,20:256858,24:256858,22:256858,30:96243,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707172.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1811101.mp4	leg=30:96243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793733.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830590.mp4
+Yaõkwa - Imagem e Memória	dub=18:768220,20:281523,24:281523,22:281523,http://minhamelhordns.vip:80/movie/65689527/29278256/1866162.mp4
+Yara (2021)	dub=18:747688,20:136800,20:136773,24:136800,24:136773,22:136800,22:136773,30:33267,30:96248,https://embedplayer2.xyz/cdn/hls/fe9f25cbe0266d9862d80c7d0d116379/master.txt	leg=30:96248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793799.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843461.mp4
+Year 10	dub=18:1312841
+Yellow Cat	dub=18:728145,http://minhamelhordns.vip:80/movie/65689527/29278256/1808864.mp4
+Yellow Mirror	dub=20:394261,20:394260,24:394261,24:394260,22:394261,22:394260,30:313704,30:313748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801056.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801074.mp4	leg=30:313728,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800915.mp4
+Yellow Mirror A Realidade Paralela de Homer (2026)	dub=18:1729723,http://minhamelhordns.vip:80/movie/65689527/29278256/2361382.mp4
+Yellowbird O Pequeno Herói (2014)	dub=18:292795
+Yes Mr Knight	dub=30:302990,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460453.mp4	leg=30:302990,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799058.mp4
+Yesterday	dub=18:515195,20:30528,24:30528,22:30528,30:20951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777327.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4426029.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2070916.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2070824.mp4
+Yesterday Legendado	leg=20:29642,24:29642,22:29642,30:96264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793764.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707173.mp4
+Yesterday Legendado - 2019	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1887600.mp4
+Yiya Murano: Morte na Hora do Chá (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2360832.mp4
+Yiya Murano Muerte a la hora del té	dub=18:1661439,20:375719,20:375718,24:375719,24:375718,22:375719,22:375718,30:253398,30:254856,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796416.mp4	leg=30:253689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795603.mp4
+Yo Yo Honey Singh Famous	dub=18:1252467,20:300144,24:300144,22:300144,30:96253,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707175.mp4	leg=18:1252467.mp4?lang=leg,30:96253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793832.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847656.mp4
+Yo Yo Honey Singh Famous -2024 (L) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887335.mp4
 Yoga Teacher Killer: The Kaitlin Armstrong Story (2024)	dub=18:1300110,https://embedplayer2.xyz/cdn/hls/06bd9d9977277464f9c6479c9c580c6a/master.txt	leg=https://embedplayer2.xyz/cdn/hls/b542d473ddadc7a3409cc532a1f2ac45/master.txt
 Yoko	dub=18:129357
-YOLO O Destino de Le Ying	dub=18:1229349,20:284055,20:284054,21:284055,21:284054,22:33262	leg=22:96270
-Yonlu	dub=18:480252,20:22112,21:22112,22:39633	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=480252&versao=leg
-Yorimatã	dub=18:392657,20:371964,21:371964,22:250511	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=392657&versao=leg
-Yoroï (2025)	dub=20:402257,21:402257
-You, Always (2026)	dub=20:391150,21:391150
-You Can't Escape Me (2023)	dub=20:194207,21:194207
-You Hurt My Feelings	dub=20:202575,21:202575,https://embedplayer2.xyz/cdn/hls/99fac680e8e64ca078a9f04d348d0dc6/master.txt	leg=22:96259
-You'll Never Find Me (2023)	dub=18:1117321,20:255027,21:255027,https://embedplayer2.xyz/cdn/hls/e721cb7cf69f851e30cdf5d97a98fa02/master.txt	leg=22:96281
-You're a Good Sport, Charlie Brown	dub=18:40483,20:324021,20:324020,21:324021,21:324020	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40483&versao=leg
-You Should Have Left	dub=20:48234,21:48234	leg=22:96275,22:52688
-You Tubers (2020)	dub=18:738739,20:353687,21:353687,https://embedplayer2.xyz/cdn/hls/94f84b472427e0e45533d815b6d0c5f7/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=738739&versao=leg
-Youngblood	dub=20:378250,21:378250	leg=24:4428903,22:255470
-Your Lucky Day	dub=20:246965,21:246965,https://embedplayer2.xyz/cdn/hls/caf31470d484bc7ec830989130412f46/master.txt	leg=22:96297
-Your Mother Your Mother Your Mother	dub=20:402814,21:402814	leg=18:1437396.mp4?lang=leg
-Your Name (2016)	dub=18:372058,https://embedplayer2.xyz/cdn/hls/40356c7004dec9597eb6c47b0ca00cf9/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=372058&versao=leg
-Your Name Engraved Herein	dub=20:90758,21:90758	leg=22:96286
-Youth	dub=20:389681,21:389681	leg=22:310633
-Yu-Gi-Oh! O Filme: Piramide de Luz (2004)	dub=18:11052,20:375064,21:375064,https://embedplayer2.xyz/cdn/hls/04d62f1312ce08f0043f4e82adf358dc/master.txt,22:253329	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11052&versao=leg
-Yu-Gi-Oh! O Lado Negro das Dimensões (2016)	dub=18:366170	leg=https://embedplayer2.xyz/cdn/hls/7a52357c8a9818964bc392b9d0e44696/master.txt
-Yu-Gi-Oh! Vínculos Além do Tempo (2010)	dub=18:72013,https://embedplayer2.xyz/cdn/hls/2329cb3bb1254fc5a84628e3ed8401ef/master.txt	leg=https://embedplayer2.xyz/cdn/hls/c107b5f972f23f4ea7878662a51e7e59/master.txt
-Yu Yu Hakusho: Invasores do Inferno (1994)	dub=18:45279,https://embedplayer2.xyz/cdn/hls/449c8690f4e664a45c53a0fdecddac5a/master.txt	leg=https://embedplayer2.xyz/cdn/hls/468d27954cd8f688dcb1a62980bfce93/master.txt
-Yucatán	dub=18:517324,20:76921,21:76921,22:20957	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=517324&versao=leg
-Yummy	dub=20:68473,21:68473	leg=22:96292
-Yuri Marçal Ledo Engano	dub=18:979522,20:161982,21:161982,22:20961	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=979522&versao=leg
-Yves Saint Laurent	dub=18:245775,20:285096,21:285096	leg=18:245775.mp4?lang=leg,22:96303
+YOLO O Destino de Le Ying	dub=18:1229349,20:284055,20:284054,24:284055,24:284054,22:284055,22:284054,30:33262,30:96270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780260.mp4	leg=30:96270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793912.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845863.mp4
+Yonlu	dub=18:480252,20:22112,24:22112,22:22112,30:39633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781694.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430463.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818694.mp4
+Yorimatã	dub=18:392657,20:371964,24:371964,22:371964,30:250511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794858.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4708146.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053345.mp4
+Yoroï	dub=20:402257,24:402257,22:402257,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6389786.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802613.mp4
+You, Always	dub=20:391150,24:391150,22:391150
+You and Me and Me (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1819619.mp4
+You Are Not My Mother (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1870740.mp4
+You Can't Escape Me	dub=20:194207,24:194207,22:194207,http://minhamelhordns.vip:80/movie/65689527/29278256/1821708.mp4
+You Hurt My Feelings	dub=20:202575,24:202575,22:202575,30:96259,https://embedplayer2.xyz/cdn/hls/99fac680e8e64ca078a9f04d348d0dc6/master.txt,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707176.mp4	leg=30:96259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793867.mp4
+You'll Never Find Me (2023)	dub=18:1117321,20:255027,24:255027,22:255027,30:96281,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707179.mp4	leg=30:96281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793954.mp4
+You're a Good Sport, Charlie Brown	dub=18:40483,20:324021,20:324020,24:324021,24:324020,22:324021,22:324020,http://minhamelhordns.vip:80/movie/65689527/29278256/1822962.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1847830.mp4
+You Should Have Left	dub=20:48234,24:48234,22:48234,30:96275,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707178.mp4	leg=30:96275,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793934.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831831.mp4
+You Tubers (2020)	dub=18:738739,20:353687,24:353687,22:353687,https://embedplayer2.xyz/cdn/hls/94f84b472427e0e45533d815b6d0c5f7/master.txt,http://minhamelhordns.vip:80/movie/65689527/29278256/1864993.mp4
+Young Hearts (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1819777.mp4
+Youngblood	dub=20:378250,24:378250,22:378250,30:255470,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4732958.mp4	leg=30:255470,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796276.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2325782.mp4
+Your Lucky Day	dub=20:246965,24:246965,22:246965,30:96297,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707180.mp4	leg=30:96297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793971.mp4
+Your Mother Your Mother Your Mother	dub=20:402814,24:402814,22:402814,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6389889.mp4	leg=18:1437396.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802876.mp4
+Your Name (2016)	dub=18:372058,https://embedplayer2.xyz/cdn/hls/40356c7004dec9597eb6c47b0ca00cf9/master.txt
+Your Name Engraved Herein	dub=20:90758,24:90758,22:90758,30:96286,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707181.mp4	leg=30:96286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793990.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835348.mp4
+Youth	dub=20:389681,24:389681,22:389681,30:310633,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6001301.mp4	leg=30:310633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800269.mp4
+Yu-Gi-Oh! O Filme: Piramide de Luz (2004)	dub=18:11052,20:375064,24:375064,22:375064,30:253329,https://embedplayer2.xyz/cdn/hls/04d62f1312ce08f0043f4e82adf358dc/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795257.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6024426.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857728.mp4
+Yu-Gi-Oh! O Lado Negro das Dimensões (2016)	dub=18:366170,http://minhamelhordns.vip:80/movie/65689527/29278256/1825896.mp4	leg=https://embedplayer2.xyz/cdn/hls/7a52357c8a9818964bc392b9d0e44696/master.txt
+Yu-Gi-Oh! Vínculos Além do Tempo (2010)	dub=18:72013,https://embedplayer2.xyz/cdn/hls/2329cb3bb1254fc5a84628e3ed8401ef/master.txt,http://minhamelhordns.vip:80/movie/65689527/29278256/1857499.mp4	leg=https://embedplayer2.xyz/cdn/hls/c107b5f972f23f4ea7878662a51e7e59/master.txt
+Yu Yu Hakusho: Invasores do Inferno (1994)	dub=18:45279,https://embedplayer2.xyz/cdn/hls/449c8690f4e664a45c53a0fdecddac5a/master.txt,http://minhamelhordns.vip:80/movie/65689527/29278256/1824741.mp4	leg=https://embedplayer2.xyz/cdn/hls/468d27954cd8f688dcb1a62980bfce93/master.txt,https://cdn-sv01.maximaimg.online/stream/y/yu-yu-hakusho-the-movie-poltergeist-report/01.mp4/index.m3u8
+Yucatán	dub=18:517324,20:76921,24:76921,22:76921,30:20957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777025.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4426031.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810584.mp4
+Yummy	dub=20:68473,24:68473,22:68473,30:96292,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707182.mp4	leg=30:96292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794014.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849729.mp4
+Yuni (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1816232.mp4
+Yuri Marçal Ledo Engano	dub=18:979522,20:161982,24:161982,22:161982,30:20961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777054.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4426032.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1809908.mp4
+Yves Saint Laurent	dub=18:245775,20:285096,24:285096,22:285096,30:96303,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707183.mp4	leg=18:245775.mp4?lang=leg,30:96303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794039.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832334.mp4

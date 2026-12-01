@@ -1,126 +1,163 @@
-#I&#039;m Looking for a Zombie		0	2
-#I'm Looking for a Zombie		0	2
-#blackAF		0	16
-'Til Death		0	22
-(Des)encanto	2018	0	60
-007 Estrada para o Milhao		0	8
+百日成王	2026	0	96
+007 Estrada para o Milhao		0	16
+011ZE: Nova Geração		0	20
 009-1		0	13
-011ZE Nova Geracao		0	40
+9-1-1	2018	0	142
+9-1-1: Lone Star	2020	0	72
+9-1-1: Nashville	2025	0	22
 1 Contra Todos	2016	0	32
-100 Code		0	24
+1% de Alguma Coisa		0	16
+1: Lone Star		0	72
+도깨비 10주년 여행		0	3
+100 Code		0	12
 100 Coisas para Fazer Antes de Virar Zumbi	2023	0	12
-100 Days Wild		0	16
-100 Dias de Mentiras		0	28
-100 Dias para Morar: Começando do Zero		0	58
-100 Humanos		0	16
-100 Memorias		0	24
-100 Namoradas Que Te Amam Muuuuuito	2023	0	56
+100 Days Wild		0	8
+100% Destinada Ao Amor		0	1
+100 Dias de Mentiras		0	16
+100 días para enamorarse		0	41
+100 Dias para Morar Começando do Zero		0	58
 100 dias para se apaixonar		0	83
-100 días para enamorarse		0	82
+100 Humanos		0	8
 100% Lobo: A Lenda da Pedra da Lua		0	52
-100-man No Inochi No Ue Ni Ore Wa Tatteiru		0	48
-100-man no Inochi no Ue ni Ore wa Tatte Iru		0	48
-11 Tiros		0	22
-11 de Setembro: Em Retrospectiva		0	6
-11.22.63		0	16
-12 12 12		0	3
+100 Memórias		0	12
+100 Namoradas Que Te Amam Muuuuuito	2023	0	68
+101 Dálmatas: A Série		0	20
+11 de Setembro: Em Retrospectiva		0	3
+11 Tiros		0	11
+12 12 12		0	4
 12 Monkeys	2015	0	47
-12-sai.: Chiccha na Mune no Tokimeki		0	24
 13 Reasons Why	2017	0	49
-16 and Recovering		0	4
 1600 Penn		0	13
-1670		0	48
-18 Outra Vez		0	32
-1883	2021	0	6
+1670		0	24
+16bit Sensation: Another Layer		0	13
+18 Outra Vez		0	16
+1883	2021	0	10
 1899	2022	0	8
-19-2		0	76
-190 O Assassino Ligou ?		0	6
-190: Inteligência Contra o Crime		0	15
+190: Inteligência Contra o Crime		0	8
+190: O Assassino Ligou		0	7
 1923	2022	0	15
-1971 O ano em que a música mudou o mundo		0	8
-1992		0	20
-1995 No Tempo dos Bad Boys		0	6
-2 Cachorros Bobos		0	52
-2 Garotas em Apuros		0	276
+1968: O Despertar		0	4
+1971: O Ano em Que a Música Mudou o Mundo		0	8
+1983		0	8
+1985		0	8
+1992		0	10
+1995: No Tempo dos Bad Boys		0	3
+19-2		0	38
+2 Cachorros Bobos		0	26
+2 Dope Queens		0	8
+2 Garotas em Apuros		0	138
+20/20 Britain's Most Notorious Crime Investigations		0	3
 20 Dakika		0	11
-2002 Uma Historia Marcante		0	6
-2020 - Japão Submerso	2020	0	10
+20000 Lguas Submarinas		0	6
+2002: Uma História Marcante		0	3
+2023		0	167
 20th Century Boy and Girl		0	32
 21 Thunder		0	8
+11.22.63		0	8
 22 7		0	12
-220 Volts		0	104
-23.5		0	24
+22 Kids and Counting		0	1
+220 Volts		0	52
+24 em 24: O Último Chef de Pé	2024	0	26
 24 Horas	2001	0	204
-24 Horas pra Redecorar		0	74
-24 Horas: O Legado		0	24
-24 em 24: O Último Chef de Pé	2024	0	17
-25 Anos de Você		0	20
-28 Dias Assombrados		0	12
+24 Horas: O Legado		0	12
+24 Horas pra Redecorar		0	37
+24 Hours in A&E		0	1
+24 Hours in Police Custody		0	1
+25 Anos de Você		0	10
+28 Dias Assombrados		0	6
+2gether: The Series		0	18
+3%		0	34
+3% 2016		0	33
 3 Caminhos		0	8
-3 Palavrinhas		0	60
+3 Palavrinhas		0	30
 3 Tonelada$: Assalto ao Banco Central	2022	0	3
 3 Toneladas Assalto ao Banco Central		0	3
-3%		0	68
-30 Anos Congelada, 3 Irmãos se Arrependem		0	1
-30 Moedas		0	32
-30 Monedas		0	32
-30 Segundos		0	10
+30 ANOS CONGELADA 3 IRMAOS SE ARREPENDEM		0	8
+30 dias ate eu me casar com o inimigo do meu marido		0	1
+30 Moedas		0	16
+30 Segundos		0	5
 32 Horas - Seddülbahir 32 Saat		0	4
-365 Days To The Wedding		0	24
+365 Days To The Wedding		0	12
 365 Repita o Ano		0	24
-3D Kanojo: Real Girl		0	22
-3Hz		0	26
-3x Ártico: O Alerta do Gelo		0	3
-4 Blocks		0	18
-4 Blocks Zero		0	16
+3D Kanojo: Real Girl		0	11
+3Hz		0	13
+3x Artico O Alerta do Gelo		0	3
+4 Blocks		0	9
+4 Blocks Zero		0	8
 4 Contra o Apocalipse	2019	0	31
+4 Cut Hero		0	10
 4 Elements The Water		0	16
 4 Minutes		0	2
-4 Mulheres e 1 Marido		0	527
-40m		0	8
-42 Dias de Escuridão		0	12
-44 Gatos		0	104
-45 rpm		0	26
-4x20: Quick Hits		0	8
-4x4 Sob Medida		0	40
-50 Segundos: O Caso Fernando Báez Sosa		0	6
-50 States Of Fright		0	14
-50M		0	16
-56 Dias	2026	0	8
-5x Comédia		0	20
-60 Dias Infiltrados na Prisão		0	28
-666 Park Avenue		0	13
-68 Whiskey		0	9
-7 Chances Para...		0	40
-7 Seeds		0	60
-72 Animais Perigosos - America Latina		0	24
-7O3X Fastest Finger First		0	24
-7Seeds		0	60
-8 Days		0	16
-8 Dias		0	16
-8 Regrinhas Basicas... para Namorar Minhas Filhas Adolescentes		0	104
-8 em Istambul		0	16
-8 em Istambul - Bir Baskadir		0	16
-86		0	276
-86 EIGHTY-SIX	2021	0	24
-9-1-1	2018	0	142
-9-1-1: Lone Star	2020	0	102
-9-1-1: Nashville	2025	0	26
-90 Dias Na Cama To na Caca		0	30
-90 Dias Para Casar		0	331
-90 Dias Para Casar - Reino Unido		0	50
-90 Dias Para Casar Seguindo Jorge e Anfisa		0	20
-90 Dias Para Casar: A Última Chance		0	34
-90 Dias Para Ficar Milionario		1	48
-90 Dias To na Caca		1	30
-90 Dias na Cozinha		1	12
-90 Dias para Casar Do Outro Lado		1	309
-90 Dias para Casar: Antes dos 90 Dias		1	99
-90 Minutos		1	20
-90 dias de volta pra pista		1	16
-900 Dias Sem Anabel		1	6
-911 Nashville	2025	1	26
+4 Mulheres e 1 Marido		0	261
+40m		0	4
+42 Dias de Escuridão		0	6
+44 Gatos		0	52
+45 rpm		0	13
+4Ever		0	5
+4x20: Quick Hits		0	4
+4x4 Sob Medida		0	20
+23.5		0	12
+50 Segundos: O Caso Fernando Báez Sosa		0	3
+50 States of Fright		1	20
+50M		1	8
+548 Dias: Capturada por uma Seita		1	3
+56 Dias	2026	1	8
+5x Comédia		1	10
+60 Dias Infiltrados na Prisão		1	14
+60 Minutes		1	4
+63		1	8
+666 Park Avenue		1	13
+68 Whiskey		1	9
+7 Chances Para...		1	20
+7 Seeds		1	36
+72 Animais Perigosos - America Latina		1	12
+7O3X Fastest Finger First		1	12
+7Seeds		1	36
+7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!		1	12
+8 Days		1	8
+8 Dias		1	8
+8 em Istambul		1	8
+8 em Istambul - Bir Baskadir		1	8
+8 Regrinhas Básicas... para Namorar Minhas Filhas Adolescentes		1	52
+86		1	138
+86 EIGHTY-SIX	2021	1	12
+9 Anos de Você		1	9
+9 Years of You		1	9
+90 Dias: De Volta Pra Pista		1	29
+90 Dias Na Cama: Tô na Caça		1	15
+90 Dias na Cozinha		1	6
+90 Dias Para Casar		1	166
+90 Dias Para Casar: A Última Chance		1	36
+90 Dias para Casar Antes dos 90 Dias		1	107
+90 Dias para Casar: Do Outro Lado		1	156
+90 Dias Para Casar Reino Unido		1	50
+90 Dias Para Casar: Seguindo Jorge e Anfisa		1	10
+90 Dias Para Ficar Milionário		1	24
+90 Dias: Tô na Caça!		1	15
+90 Minutos		1	10
+900 Dias Sem Anabel		1	3
+911 Nashville	2025	1	22
+99 9 Advogado Criminal		1	20
+999: On the Front Line		1	1
+999: What Happened Next		1	2
 9JKL		1	16
-9mm São Paulo		1	40
-百日成王	2026	1	120
-＜JUNG KOOK: I AM STILL＞ THE ORIGINAL		1	6
+9mm: São Paulo		1	20
+À Beira de um Desastre		1	6
+(A)mar		1	90
+À Minha Ladra Querida (2026)		1	16
+Álbuns de Fadas (2020)		1	48
+#blackAF		1	8
+#COMPASS2.0 ANIMATION PROJECT		1	12
+(Des)encanto	2018	1	60
+大空港～GATE24～		1	1
+#I&#039;m Looking for a Zombie		1	1
+#I'm Looking for a Zombie		1	1
+2020 - Japão Submerso	2020	1	10
+＜JUNG KOOK: I AM STILL＞ THE ORIGINAL		1	3
+100-man no Inochi no Ue ni Ore wa Tatte Iru		1	24
+100-man No Inochi No Ue Ni Ore Wa Tatteiru		1	24
+O Último Juramento		1	9
+Os 24 Estratagemas de Changan		1	28
+ヤマトよ永遠に REBEL3199		1	4
+12-sai.: Chiccha na Mune no Tokimeki		1	12
+'Til Death		1	22

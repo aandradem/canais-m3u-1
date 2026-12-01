@@ -1,256 +1,295 @@
-K-9 D.P. Um Policial Bom pra Cachorro	dub=18:47354,20:127453,21:127453,22:4467	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=47354&versao=leg
-K-9: Um Policial Bom pra Cachorro	dub=18:10345,23:1860925	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10345&versao=leg
-K-911: Um Policial Bom pra Cachorro 2	dub=18:41586	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=41586&versao=leg
-K-I-S-S-I-N-G	dub=18:1565619	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1565619&versao=leg
-K.O. (2025)	dub=18:1450599,20:325901,20:325900,21:325901,21:325900,22:300827,22:56524,22:4474	leg=22:76204
-K.O. 4K (2025)	dub=20:327563,21:327563
-K-Pops. (2026)	dub=18:972232,20:380676,20:380675,21:380676,21:380675,22:301382,22:290727,22:290818	leg=22:290768
-K19 (2002)	dub=18:8665	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8665&versao=leg
-K2 - O Desafio Final	dub=18:1596303,20:399367,21:399367	leg=18:1596303.mp4?lang=leg
-Kaali Khuhi	dub=18:744876,20:85151,21:85151	leg=18:744876.mp4?lang=leg,23:1872826,22:76215
-Kaamelott Parte 1	dub=18:577242,20:169669,20:169629,21:169669,21:169629,22:11991	leg=22:76223
+K-1 Star Wars 96	dub=18:528694
+K-19: The Widowmaker (2002)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1889534.mp4
+K-9 1 - Um Policial Bom pra Cachorro (1989)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1860925.mp4
+K-9 2 - K-911: Um Policial Bom Pra Cachorro 2 (2000)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880045.mp4
+K-9 D.P. Um Policial Bom pra Cachorro	dub=18:47354,20:127453,24:127453,22:127453,30:4467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803791.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442316.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857953.mp4
+K-9: Um Policial Bom pra Cachorro	dub=18:10345
+K-911: Um Policial Bom pra Cachorro 2	dub=18:41586
+K-I-S-S-I-N-G	dub=18:1565619
+K.O. (2025)	dub=18:1450599,20:325901,20:325900,24:325901,24:325900,22:325901,22:325900,30:300827,30:56524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805218.mp4	leg=30:76204,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789925.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846006.mp4
+K.O. 4K	dub=20:327563,24:327563,22:327563,30:56524,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434309.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1852758.mp4
+K-PAX - O Caminho da Luz (2001)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1883239.mp4
+K-Pops. (2026)	dub=18:972232,20:380676,20:380675,24:380676,24:380675,22:380676,22:380675,30:301382,30:290727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797293.mp4	leg=30:290768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796834.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2329320.mp4
+K19 (2002)	dub=18:8665
+K2 - O Desafio Final	dub=18:1596303,20:399367,24:399367,22:399367,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6250045.mp4	leg=18:1596303.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802135.mp4
+Kaali Khuhi	dub=18:744876,20:85151,24:85151,22:85151,30:76215,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438594.mp4	leg=18:744876.mp4?lang=leg,30:76215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789524.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848171.mp4
+Kaamelott Parte 1	dub=18:577242,20:169669,20:169629,24:169669,24:169629,22:169669,22:169629,30:11991,30:76223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774902.mp4	leg=30:76223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789585.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829732.mp4
 Kabali	dub=18:366080
-Kabuki (2024)	dub=20:406207,21:406207
-Kadaver	dub=18:640971,20:79306,21:79306,22:27181	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=692969&versao=leg
-Kagemusha,a Sombra do Samurai	dub=18:11953	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11953&versao=leg
-Kaguya A Princesa Espacial (2026)	dub=18:1575337,20:363493,20:363492,21:363493,21:363492,https://embedplayer2.xyz/cdn/hls/1d1c4a8cf28d9c56560f46af5980b03b/master.txt,22:53508	leg=18:1575337.mp4?lang=leg,22:76212
-Kahit Ayaw Mo Na (2018)	dub=20:194178,21:194178
-Kaiju No. 8 Missão de Reconhecimento	dub=18:1326106,20:334862,20:334861,21:334862,21:334861,https://embedplayer2.xyz/cdn/hls/741c93c40e5473f61c97f7b5e39fbd62/master.txt,22:9723	leg=22:76220
-Kaiju No. 8: Missão de Reconhecimento	dub=18:1326106,https://embedplayer2.xyz/cdn/hls/741c93c40e5473f61c97f7b5e39fbd62/master.txt,22:9723	leg=22:76220
+Kabuki	dub=20:406207,24:406207,22:406207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084952.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085039.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6494274.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6494341.mp4
+Kadaver	dub=18:640971,20:79306,24:79306,22:79306,30:27181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778724.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4427514.mp4
+Kagemusha,a Sombra do Samurai	dub=18:11953
+Kaguya A Princesa Espacial (2026)	dub=18:1575337,20:363493,20:363492,24:363493,24:363492,22:363493,22:363492,30:53508,30:76212,https://embedplayer2.xyz/cdn/hls/1d1c4a8cf28d9c56560f46af5980b03b/master.txt	leg=18:1575337.mp4?lang=leg,30:76212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789493.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839798.mp4
+Kahit Ayaw Mo Na	dub=20:194178,24:194178,22:194178,http://minhamelhordns.vip:80/movie/65689527/29278256/1818891.mp4
+Kaiju No. 8 Missão de Reconhecimento	dub=18:1326106,30:9723,https://embedplayer2.xyz/cdn/hls/741c93c40e5473f61c97f7b5e39fbd62/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774463.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438595.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1822899.mp4	leg=30:76220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789554.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829222.mp4
+Kaiju No. 8: Missão de Reconhecimento	dub=18:1326106,20:334862,20:334861,24:334862,24:334861,22:334862,22:334861,30:9723,30:76220,https://embedplayer2.xyz/cdn/hls/741c93c40e5473f61c97f7b5e39fbd62/master.txt	leg=30:76220
+Kaikki oikein (2018)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2367256.mp4
 Kairo	dub=18:27324	leg=18:27324.mp4?lang=leg
-Kaiser: O Jogador De Futebol Que Nunca Jogou	dub=18:520330,20:185820,21:185820,23:1864269	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=520330&versao=leg
-Kakegurui	dub=18:564251	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=564251&versao=leg
-Kalashnikov	dub=18:399621,20:82498,21:82498,https://embedplayer2.xyz/cdn/hls/155f9edb8af96fb01b7d9685e323168b/master.txt	leg=22:76226
-Kaleb - O Cão Herói	dub=18:718235	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=718235&versao=leg
-Kali Anjo Vingador (2024)	dub=18:1108354,20:263726,20:263724,21:263726,21:263724,22:56533,22:4475	leg=22:76237
-Kali Anjo Vingador 4K (2024)	dub=20:263725,21:263725
-Kalifornia: Uma Viagem ao Inferno (1993)	dub=18:10909,20:100432,21:100432,22:44766	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10909&versao=leg
-Kalinda	dub=18:859468,23:1875208,22:27186	leg=22:76231
+Kaiser: O Jogador De Futebol Que Nunca Jogou	dub=18:520330,20:185820,24:185820,22:185820,http://minhamelhordns.vip:80/movie/65689527/29278256/1864269.mp4
+Kakegurui	dub=18:564251
+Kalashnikov	dub=18:399621,20:82498,24:82498,22:82498,30:76226,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438597.mp4	leg=30:76226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789616.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831662.mp4
+Kaleb - O Cão Herói	dub=18:718235
+Kalevala: Kullervon tarina (2026)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2330688.mp4
+Kali Anjo Vingador (2024)	dub=18:1108354,20:263726,20:263724,24:263726,24:263724,22:263726,22:263724,30:56533,30:4475,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785320.mp4	leg=30:76237,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789677.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836046.mp4
+Kali Anjo Vingador 4K	dub=20:263725,24:263725,22:263725,30:56533,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434311.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1852611.mp4
+Kalifornia: Uma Viagem ao Inferno (1993)	dub=18:10909,20:100432,24:100432,22:100432,30:44766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782723.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431619.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879040.mp4
+Kalinda	dub=18:859468,30:27186,30:76231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778747.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4427515.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438598.mp4	leg=30:76231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789648.mp4
 Kalinka	dub=18:381262
-Kalki 2898 A.D. (Hindi) (2024)	dub=18:801688	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=801688&versao=leg
-Kalki 2898-AD	dub=20:312349,21:312349	leg=22:76242
-Kally&#039;s Mashup! Um Aniversário Muito Kally! (2021)	dub=22:310658
-Kally's Mashup! Um Aniversário Muito Kally!	dub=18:788647,20:390148,21:390148,22:310658	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=788647&versao=leg
-Kam motýli nelétají	dub=20:390295,21:390295	leg=22:311014
-Kamen Rider Faiz: Paraíso Reconquistado (2024)	dub=18:1122715,20:251172,21:251172	leg=18:1122715.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/03f30225a54609a95834f1a2b5bdabe4/master.txt,22:76247
-Kamen Rider Gavv Guilty Parfait	dub=20:383215,21:383215	leg=22:307292
-Kamen Rider Gavv Os Invasores da Casa dos Doces	dub=18:1418817,20:359060,21:359060	leg=22:76253
-Kamen Rider Gotchard GRADUATIONS	dub=18:1362569,20:345111,21:345111	leg=23:1881657,22:76259
-Kamen Rider Gotchard The Future Daybreak	dub=18:1278036,20:303575,21:303575	leg=18:1278036.mp4?lang=leg,22:76256
-Kamen Rider Zero-One: Real×Time	dub=18:756982	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=756982&versao=leg
-Kami Histeria	dub=18:255261	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=255261&versao=leg
-Kamp Holland	dub=18:391773,20:42910,21:42910,22:27196	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=391773&versao=leg
-Kanakaraju Coreano (2026)	dub=20:399006,21:399006
-Kandasamys: A Viagem (2021)	dub=18:834500,20:109205,21:109205,https://embedplayer2.xyz/cdn/hls/2be7ae61fb3d4ebcefd86b9c4ab3535d/master.txt,22:15868	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=834500&versao=leg
-Kandasamys: O Bebê (2023)	dub=18:1181545,20:221642,20:221641,21:221642,21:221641,https://embedplayer2.xyz/cdn/hls/a10f61f4878809e17be8418242ee903f/master.txt,22:15877	leg=22:76264
-Kandisha Invocação ao Demônio	dub=18:607365,20:311228,20:311227,21:311228,21:311227,https://embedplayer2.xyz/cdn/hls/8aa33af3364e074d2c21f430e56b08f7/master.txt,22:49476	leg=22:76271
-Kangaroo Uma Aventura na Australia (2025)	dub=18:1214028,20:395368,20:395367,21:395368,21:395367,22:314418,22:314660	leg=22:314517
-Kangaroo Valley (2022)	dub=20:182644,21:182644,23:1864154
-Karate Kid 2 - A Hora da Verdade Continua (1986)	dub=18:8856,20:93613,21:93613,22:4500	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8856&versao=leg
-Karate Kid (2010)	dub=18:38575,20:93616,21:93616,22:4483	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=38575&versao=leg
-Karatê Kid 3: O Desafio Final (1989)	dub=18:10495,20:93614,21:93614,22:4495	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10495&versao=leg
-Karate Kid 4 A Nova Aventura (1994)	dub=18:11231,20:93615,21:93615,https://embedplayer2.xyz/cdn/hls/45cb301baa6a1b4948d2f7d1b3cf259f/master.txt,22:4479	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11231&versao=leg
-Karate Kid - A Hora da Verdade (1984)	dub=18:1885,20:93612,21:93612,22:4487	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1885&versao=leg
-Karate Kid: Lendas (2025)	dub=18:1011477,20:335224,20:335223,21:335224,21:335223,https://embedplayer2.xyz/cdn/hls/24b277ad04ab26c92d3d40cb8fdd7b63/master.txt,22:56528,22:4491	leg=22:76267
-Karatê Kid: Lendas 4K (2025)	dub=20:335222,21:335222
-Kardec	dub=18:600335,20:28268,21:28268,22:27191	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=600335&versao=leg
-Karen	dub=18:735981	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=735981&versao=leg
-Karim, O Infiltrado	dub=18:762687,20:233496,20:233491,21:233496,21:233491	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=762687&versao=leg
-Karla (2025)	dub=18:1480424,20:395862,20:395861,21:395862,21:395861,22:315672,22:315721	leg=22:315687
+Kalki 2898 A.D. (Hindi) (2024)	dub=18:801688
+Kalki 2898-AD	dub=20:312349,24:312349,22:312349,30:76242,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438600.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856068.mp4	leg=30:76242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789705.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834266.mp4
+Kally's Mashup! Um Aniversário Muito Kally!	dub=18:788647,20:390148,24:390148,22:390148,30:310658,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800343.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6001269.mp4
+Kally's Mashup! Um Aniversário Muito Kally! (2021) (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387189.mp4
+Kam motýli nelétají	dub=20:390295,24:390295,22:390295,30:311014,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6002660.mp4	leg=30:311014,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800530.mp4
+Kamen Rider Faiz: Paraíso Reconquistado (2024)	dub=18:1122715,20:251172,24:251172,22:251172,30:76247,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438601.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881547.mp4	leg=18:1122715.mp4?lang=leg,30:76247,https://embedplayer2.xyz/cdn/hls/03f30225a54609a95834f1a2b5bdabe4/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789727.mp4
+Kamen Rider Gavv Guilty Parfait	dub=20:383215,24:383215,22:383215,30:307292,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5466838.mp4	leg=30:307292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799723.mp4
+Kamen Rider Gavv Os Invasores da Casa dos Doces	dub=18:1418817,20:359060,24:359060,22:359060,30:76253,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438602.mp4	leg=30:76253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789752.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839341.mp4
+Kamen Rider Gotchard GRADUATIONS	dub=18:1362569,20:345111,24:345111,22:345111,30:76259,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438604.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881657.mp4	leg=30:76259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789814.mp4
+Kamen Rider Gotchard The Future Daybreak	dub=18:1278036,20:303575,24:303575,22:303575,30:76256,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438603.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826177.mp4	leg=18:1278036.mp4?lang=leg,30:76256,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789781.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832396.mp4
+Kamen Rider THE WINTER MOVIE Gotchard e Geats Strongest Chemy Great Gotcha Operation (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1827706.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2330694.mp4
+Kamen Rider Zero-One: Real×Time	dub=18:756982
+Kamen Rider Zero-One The Movie: REAL × TIME (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1881550.mp4
+Kami Histeria	dub=18:255261
+Kamp Holland	dub=18:391773,20:42910,24:42910,22:42910,30:27196,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778843.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4427518.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889896.mp4
+Kanakaraju Coreano	dub=20:399006,24:399006,22:399006,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6246743.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801907.mp4
+Kandasamys: A Viagem (2021)	dub=18:834500,20:109205,24:109205,22:109205,30:15868,https://embedplayer2.xyz/cdn/hls/2be7ae61fb3d4ebcefd86b9c4ab3535d/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775792.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4424802.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818581.mp4
+Kandasamys: O Bebê (2023)	dub=18:1181545,20:221642,20:221641,24:221642,24:221641,22:221642,22:221641,30:15877,30:76264,https://embedplayer2.xyz/cdn/hls/a10f61f4878809e17be8418242ee903f/master.txt	leg=30:76264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789847.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837302.mp4
+Kandisha Invocação ao Demônio	dub=18:607365,20:311228,20:311227,24:311228,24:311227,22:311228,22:311227,30:49476,30:76271,https://embedplayer2.xyz/cdn/hls/8aa33af3364e074d2c21f430e56b08f7/master.txt	leg=30:76271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789464.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847476.mp4
+Kangaroo Uma Aventura na Australia (2025)	dub=18:1214028,20:395368,20:395367,24:395368,24:395367,22:395368,22:395367,30:314418,30:314660,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801361.mp4	leg=30:314517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801398.mp4
+Kangaroo Valley	dub=20:182644,24:182644,22:182644,http://minhamelhordns.vip:80/movie/65689527/29278256/1864154.mp4
+Karate Kid 2 - A Hora da Verdade Continua (1986)	dub=18:8856,20:93613,24:93613,22:93613,30:4500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803623.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442325.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1861281.mp4
+Karate Kid (2010)	dub=18:38575,20:93616,24:93616,22:93616,30:4483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803488.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442321.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863529.mp4
+Karatê Kid 3: O Desafio Final (1989)	dub=18:10495,20:93614,24:93614,22:93614,30:4495,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803589.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442324.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863549.mp4
+Karate Kid 4 A Nova Aventura (1994)	dub=18:11231,20:93615,24:93615,22:93615,30:4479,https://embedplayer2.xyz/cdn/hls/45cb301baa6a1b4948d2f7d1b3cf259f/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803922.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442320.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1862413.mp4
+Karate Kid - A Hora da Verdade (1984)	dub=18:1885,20:93612,24:93612,22:93612,30:4487,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803518.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442322.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863192.mp4
+Karate Kid: Lendas (2025)	dub=18:1011477,20:335224,20:335223,24:335224,24:335223,22:335224,22:335223,30:56528,30:4491,https://embedplayer2.xyz/cdn/hls/24b277ad04ab26c92d3d40cb8fdd7b63/master.txt	leg=30:76267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789879.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836390.mp4
+Karatê Kid: Lendas 4K	dub=20:335222,24:335222,22:335222,30:56528,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434310.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1854047.mp4
+Kardec	dub=18:600335,20:28268,24:28268,22:28268,30:27191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778792.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4427516.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1876385.mp4
+Karen	dub=18:735981
+Karim, O Infiltrado	dub=18:762687,20:233496,20:233491,24:233496,24:233491,22:233496,22:233491,http://minhamelhordns.vip:80/movie/65689527/29278256/1858401.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1849338.mp4
+Karla (2025)	dub=18:1480424,20:395862,20:395861,24:395862,24:395861,22:395862,22:395861,30:315672,30:315721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801617.mp4	leg=30:315687,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801610.mp4
 Karla: Paixão Assassina	dub=18:9695
-Karma: Aqui se Faz,Aqui se Paga (2018)	dub=18:553928,20:26146,21:26146,22:49481	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=553928&versao=leg
-Karsmênia	dub=18:1109782,20:291323,21:291323,https://embedplayer2.xyz/cdn/hls/5e43048d42cfafc98d5c1df4e87bc0db/master.txt,22:38408	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1109782&versao=leg
-Kart Nervoso (2020)	dub=18:520765,22:256200	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=520765&versao=leg
+Karma: Aqui se Faz,Aqui se Paga (2018)	dub=18:553928,20:26146,24:26146,22:26146,30:49481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783813.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4432695.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1868229.mp4
+Karsmênia	dub=18:1109782,20:291323,24:291323,22:291323,30:38408,https://embedplayer2.xyz/cdn/hls/5e43048d42cfafc98d5c1df4e87bc0db/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781254.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430176.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826610.mp4
+Kart Nervoso (2020)	dub=18:520765,30:256200,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796691.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4733561.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1862383.mp4
 Kart Racer: Alta Velocidade	dub=18:54243
-Karv	dub=18:597605,22:47914	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=597605&versao=leg
-Kasa Branca	dub=18:1256620,20:322812,21:322812,22:38433	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1256620&versao=leg
-Kate	dub=18:597891,20:127431,20:127407,21:127431,21:127407,22:56538,22:4504	leg=22:76276
-Kate 4K (2021)	dub=20:190988,21:190988
-Kate & Leopold	dub=18:11232,20:20642,21:20642,22:15882	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11232&versao=leg
-Kathal: O Caso das Jacas Perdidas (2023)	dub=18:946025	leg=https://embedplayer2.xyz/cdn/hls/b249331fd55a33581297cf780b6e61f3/master.txt
-KATSEYE: Wild Hearts (2026)	dub=20:400665,21:400665
-Katt Williams The Last Report	dub=18:1628484,20:366333,21:366333	leg=22:97279
-Katy Perry: Night of a Lifetime	dub=20:404527,21:404527	leg=18:1399431.mp4?lang=leg
-Katyn	dub=18:13614,20:370342,20:370341,21:370342,21:370341,22:249189	leg=22:249224
-Kayara - A Princesa Inca	dub=18:666154,20:321082,20:321081,21:321082,21:321081,https://embedplayer2.xyz/cdn/hls/678aa2a4da4136b9ea633ddef1726aec/master.txt,22:9727	leg=22:76278
-Kazaam	dub=18:11511	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11511&versao=leg
-Keanu Cadê Meu Gato!	dub=18:342521,20:350905,21:350905,22:4519
-Keanu Reeves The One and Only	dub=18:1376913,20:292863,21:292863	leg=18:1376913.mp4?lang=leg,22:76282
-Keily	leg=22:303248
-Keith	dub=18:14859	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14859&versao=leg
-Kelly & Cal	dub=18:253270	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=253270&versao=leg
-Kenia Os A OG	dub=18:1411865,20:343560,21:343560	leg=23:1888556,22:76298
-Kentucky em Chamas	dub=18:576111,20:320896,20:320895,21:320896,21:320895,22:44771	leg=22:76293
-Keoma	dub=18:6609,23:1891308	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6609&versao=leg
-Keruak, o Exterminador de Aço (1986)	dub=20:377234,21:377234
+Karv	dub=18:597605
+Kasa Branca	dub=18:1256620,20:322812,24:322812,22:322812,30:38433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781388.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430182.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1807955.mp4
+Kate	dub=18:597891,20:127431,20:127407,24:127431,24:127407,22:127431,22:127407,30:56538,30:4504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785348.mp4	leg=30:76276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789494.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841414.mp4
+Kate 4K	dub=20:190988,24:190988,22:190988,30:56538,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434312.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1852485.mp4
+Kate & Leopold	dub=18:11232,20:20642,24:20642,22:20642,30:15882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775948.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4424805.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856850.mp4
+Kathal: O Caso das Jacas Perdidas (2023)	dub=18:946025,http://minhamelhordns.vip:80/movie/65689527/29278256/1886252.mp4	leg=https://embedplayer2.xyz/cdn/hls/b249331fd55a33581297cf780b6e61f3/master.txt
+KATSEYE Wild Hearts	dub=20:400665,24:400665,22:400665,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6376902.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802475.mp4
+Katt Williams The Last Report	dub=18:1628484,20:366333,24:366333,22:366333,30:97279,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707392.mp4	leg=30:97279,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794366.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840105.mp4
+Katy Perry Night of a Lifetime	dub=20:404527,24:404527,22:404527,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6393263.mp4	leg=18:1399431.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806561.mp4
+Katy Perry Rock in Rio (2015)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887348.mp4
+Katyn	dub=18:13614,20:370342,20:370341,24:370342,24:370341,22:370342,22:370341,30:249189,30:249224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794848.mp4	leg=30:249224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794580.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839464.mp4
+Kayara - A Princesa Inca	dub=18:666154,20:321082,20:321081,24:321082,24:321081,22:321082,22:321081,30:9727,30:76278,https://embedplayer2.xyz/cdn/hls/678aa2a4da4136b9ea633ddef1726aec/master.txt	leg=30:76278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789525.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842962.mp4
+Kazaam	dub=18:11511
+Keanu Cadê Meu Gato!	dub=18:342521,20:350905,24:350905,22:350905,30:4519,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803792.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442330.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858778.mp4
+Keanu Reeves The One and Only	dub=18:1376913,20:292863,24:292863,22:292863,30:76282,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438610.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1864834.mp4	leg=18:1376913.mp4?lang=leg,30:76282,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789576.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847691.mp4
+Keily	dub=30:303248,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460707.mp4	leg=30:303248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799225.mp4
+Keith	dub=18:14859
+Kelly & Cal	dub=18:253270
+Kenia Os A OG	dub=18:1411865,20:343560,24:343560,22:343560,30:76298,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438613.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1888556.mp4	leg=30:76298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789674.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828142.mp4
+Kentucky em Chamas	dub=18:576111,20:320896,20:320895,24:320896,24:320895,22:320896,22:320895,30:44771,30:76293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782754.mp4	leg=30:76293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789642.mp4
+Kentucky em Chamas (2019) (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387452.mp4
+Keoma	dub=18:6609,http://minhamelhordns.vip:80/movie/65689527/29278256/1891308.mp4
+Keruak, o Exterminador de Aço	dub=20:377234,24:377234,22:377234,http://minhamelhordns.vip:80/movie/65689527/29278256/2325255.mp4
 Ketenpere: Dalavere	dub=18:1075797
-Kettle - A Vida em Ebulição	dub=18:577053	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=577053&versao=leg
-Kevin	dub=18:789070,20:395692,21:395692	leg=18:789070.mp4?lang=leg,22:314518,22:30760
-Kevin Costner apresenta O Primeiro Natal	dub=18:1585476,20:359061,21:359061	leg=22:76287
-Kevin Hart Acting My Age	dub=20:354023,21:354023	leg=22:76318
-Kevin Hart e Chris Rock Só os Headliners	dub=18:1193125,20:246423,21:246423	leg=22:76303
-Kevin Hart's - Guide to Black History (2019)	dub=18:580001	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=580001&versao=leg
-Kevin Harts Black History	dub=20:24392,21:24392,22:15891	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=580001&versao=leg
-Kevin James Irregardless	dub=18:1220290,20:246205,21:246205	leg=22:76308
-Khali: O Assassino (2017)	dub=18:483205	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=483205&versao=leg
-Khanzab	dub=20:352662,21:352662	leg=23:1871077,22:76314
-Khuda Haafiz	dub=20:69944,21:69944	leg=22:76323
-Khumba (2013)	dub=20:403813,20:403812,21:403813,21:403812
-Khun Pan 3	dub=18:938553,23:1857582	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=938553&versao=leg
-Khutulun - A Princesa Guerreira	dub=18:960481,20:212952,20:212950,21:212952,21:212950,22:4507	leg=22:76329
-Kick Ass 2 (2013)	dub=18:59859,20:133089,21:133089,22:4511	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=59859&versao=leg
-Kick Ass: Quebrando Tudo (2010)	dub=18:23483,20:133076,21:133076,22:4515	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=23483&versao=leg
-Kickboxer	dub=18:962496	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=962496&versao=leg
-Kickboxer 1	dub=20:20072,21:20072,23:1861045,22:4523	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=110830&versao=leg
-Kickboxer 2	dub=20:20073,21:20073,22:4528	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24993&versao=leg
-Kickboxer 2: A Vingança do Dragão (1991)	dub=18:24993	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24993&versao=leg
-Kickboxer 3	dub=18:39027,20:20074,21:20074,22:4532	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=39027&versao=leg
-Kickboxer 3 - A Arte da Guerra	dub=20:339937,21:339937	leg=22:76334
-Kickboxer 4	dub=18:50346,20:20075,21:20075,22:4540	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50346&versao=leg
-Kickboxer 4 - O Agressor	dub=20:340140,21:340140	leg=22:76350
-Kickboxer 5	dub=20:20076,21:20076,22:4536	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40661&versao=leg
-Kickboxer 5: O Desafio Final (1995)	dub=18:40661	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=40661&versao=leg
-Kickboxer 6	dub=18:86523,20:20077,21:20077,22:4544	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=86523&versao=leg
-Kickboxer 7	dub=20:20078,21:20078,22:4548	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=967474&versao=leg
-Kickboxer: A Retaliação	dub=18:447665	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=447665&versao=leg
-Kickboxer O Desafio do Dragão	dub=18:10222,20:210676,21:210676,22:4551	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10222&versao=leg
-Kicks: Defendendo o Que é Seu	dub=18:385736	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=385736&versao=leg
+Kettle - A Vida em Ebulição	dub=18:577053
+Kevin	dub=18:789070,20:395692,24:395692,22:395692,30:314518,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6071551.mp4	leg=18:789070.mp4?lang=leg,30:314518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801427.mp4
+Kevin Costner apresenta O Primeiro Natal	dub=18:1585476,20:359061,24:359061,22:359061,30:76287,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438611.mp4	leg=30:76287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789609.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839248.mp4
+Kevin Costner Presents The First Christmas - 2025 (L) (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1865228.mp4
+Kevin Hart Acting My Age	dub=20:354023,24:354023,22:354023,30:76318,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438617.mp4	leg=30:76318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789779.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838317.mp4
+Kevin Hart e Chris Rock Só os Headliners	dub=18:1193125,20:246423,24:246423,22:246423,30:76303,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438614.mp4	leg=30:76303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789700.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829744.mp4
+Kevin Hart: Let Me Explain (2013)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1865265.mp4
+Kevin Hart's - Guide to Black History (2019)	dub=18:580001
+Kevin Harts Black History	dub=20:24392,24:24392,22:24392,30:15891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775981.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4424807.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810401.mp4
+Kevin James Irregardless	dub=18:1220290,20:246205,24:246205,22:246205,30:76308,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438615.mp4	leg=30:76308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789723.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830438.mp4
+Khali: O Assassino (2017)	dub=18:483205
+Khanzab	dub=20:352662,24:352662,22:352662,30:76314,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438616.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871077.mp4	leg=30:76314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789748.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837783.mp4
+Khuda Haafiz	dub=20:69944,24:69944,22:69944,30:76323,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438618.mp4	leg=30:76323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789812.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850610.mp4
+Khumba	dub=20:403813,20:403812,24:403813,24:403812,22:403813,22:403812,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805942.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6390472.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6390539.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827576.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806008.mp4
+Khun Pan 3	dub=18:938553,http://minhamelhordns.vip:80/movie/65689527/29278256/1857582.mp4
+Khutulun - A Princesa Guerreira	dub=18:960481,20:212952,20:212950,24:212952,24:212950,22:212952,22:212950,30:4507,30:76329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803690.mp4	leg=30:76329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789845.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833231.mp4
+Kick Ass 2 (2013)	dub=18:59859,20:133089,24:133089,22:133089,30:4511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803722.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442328.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826751.mp4
+Kick Ass: Quebrando Tudo (2010)	dub=18:23483,20:133076,24:133076,22:133076,30:4515,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803757.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442329.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1877769.mp4
+Kickboxer	dub=18:962496
+Kickboxer 1	dub=20:20072,24:20072,22:20072,30:4523,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803824.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442331.mp4
+Kickboxer 2	dub=20:20073,24:20073,22:20073,30:4528,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803857.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442332.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826515.mp4
+Kickboxer 2: A Vingança do Dragão (1991)	dub=18:24993
+Kickboxer 3	dub=18:39027,20:20074,24:20074,22:20074,30:4532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803891.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442333.mp4
+Kickboxer 3 - A Arte da Guerra	dub=20:339937,24:339937,22:339937,30:76334,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438620.mp4	leg=30:76334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789877.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829500.mp4
+Kickboxer 4	dub=18:50346,20:20075,24:20075,22:20075,30:4540,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803942.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442335.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859536.mp4
+Kickboxer 4 - O Agressor	dub=20:340140,24:340140,22:340140,30:76350,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438624.mp4	leg=30:76350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789706.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834383.mp4
+Kickboxer 5	dub=20:20076,24:20076,22:20076,30:4536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803921.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442334.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858303.mp4
+Kickboxer 5: O Desafio Final (1995)	dub=18:40661
+Kickboxer 6	dub=18:86523,20:20077,24:20077,22:20077,30:4544,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803481.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442336.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858466.mp4
+Kickboxer 7	dub=20:20078,24:20078,22:20078,30:4548,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803511.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442337.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860202.mp4
+Kickboxer: A Retaliação	dub=18:447665
+Kickboxer - A Vinganca do Dragao (2016)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1859094.mp4
+Kickboxer O Desafio do Dragão	dub=18:10222,20:210676,24:210676,22:210676,30:4551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803544.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442338.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860002.mp4
+Kicks: Defendendo o Que é Seu	dub=18:385736
 Kids	dub=18:9344
-Kids Are Growing Up: A Story About a Kid Named Laroi (2024)	dub=18:1247793,20:282089,20:251173,21:282089,21:251173,https://embedplayer2.xyz/cdn/hls/0161d5ee4fa6e744485e44a24224f911/master.txt	leg=18:1247793.mp4?lang=leg,22:76337
-Kikoriki - Agência de Viagens Deja-Vu (2018)	dub=18:506752,20:48189,21:48189,22:9732	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=506752&versao=leg
-Kill	dub=20:278677,21:278677	leg=18:716309.mp4?lang=leg,22:76345
-Kill Bill Volume 1	dub=20:170836,21:170836,22:4553	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24&versao=leg
-Kill Bill Volume 2	dub=18:393,20:170837,21:170837,22:4557	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=393&versao=leg
-Kill Boksoon (2023)	dub=18:849869,20:190642,20:190641,21:190642,21:190641,22:4561	leg=22:76340
-Kill Boksoon 4K (2023)	dub=20:403349,21:403349
+Kids Are Growing Up: A Story About a Kid Named Laroi (2024)	dub=18:1247793,20:282089,20:251173,24:282089,24:251173,22:282089,22:251173,30:76337,https://embedplayer2.xyz/cdn/hls/0161d5ee4fa6e744485e44a24224f911/master.txt,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438621.mp4	leg=18:1247793.mp4?lang=leg,30:76337,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789909.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844059.mp4
+Kikoriki - Agência de Viagens Deja-Vu (2018)	dub=18:506752,20:48189,24:48189,22:48189,30:9732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774467.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6024206.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1861302.mp4
+Kill	dub=20:278677,24:278677,22:278677,30:76345,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438623.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1874598.mp4	leg=18:716309.mp4?lang=leg,30:76345,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789680.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845484.mp4
+Kill Bill Volume 1	dub=20:170836,24:170836,22:170836,30:4553,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803579.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442339.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860089.mp4
+Kill Bill Volume 2	dub=18:393,20:170837,24:170837,22:170837,30:4557,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803613.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442340.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858291.mp4
+Kill Boksoon (2023)	dub=18:849869,20:190642,20:190641,24:190642,24:190641,22:190642,22:190641,30:4561,30:76340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085648.mp4	leg=30:76340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789465.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832208.mp4
+Kill Boksoon 4K	dub=20:403349,24:403349,22:403349,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6390595.mp4
+Kill Her Goats (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1869039.mp4
 Kill Mode - Modo de Destruição	dub=18:526120	leg=18:526120.mp4?lang=leg
-KILL O Massacre no Trem	dub=18:1160018,20:293215,20:293214,21:293215,21:293214,22:56543,22:4565	leg=22:76360
-Kill: O Massacre no Trem 4K (2024)	dub=20:294987,21:294987
-Kill Shot (2023)	dub=18:1134055	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1134055&versao=leg
-Kill the Jockey	dub=18:1104937,20:302727,21:302727	leg=18:1104937.mp4?lang=leg,22:76382
-Kill Tony Kill or Be Killed	dub=20:321083,21:321083	leg=22:76371
-Killer	dub=22:251251,22:249263	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1058710&versao=leg
-Killer Bean – O Super Herói	dub=18:24528	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=24528&versao=leg
+Kill O Massacre no Trem	dub=18:1160018,20:293215,20:293214,24:293215,24:293214,22:293215,22:293214,30:56543,30:4565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785380.mp4	leg=30:76360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789754.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832241.mp4
+Kill: O Massacre no Trem 4K	dub=20:294987,24:294987,22:294987,30:56543,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434313.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1852848.mp4
+Kill Plan (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1872555.mp4
+Kill Shot (2023)	dub=18:1134055
+Kill the Jockey	dub=18:1104937,20:302727,24:302727,22:302727,30:76382,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438630.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1880038.mp4	leg=18:1104937.mp4?lang=leg,30:76382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789887.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843084.mp4
+Kill Tony Kill or Be Killed	dub=20:321083,24:321083,22:321083,30:76371,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438628.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1811614.mp4	leg=30:76371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789823.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850797.mp4
+Killer	dub=30:251251,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795358.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4708351.mp4
+Killer Bean – O Super Herói	dub=18:24528
+Killer Bean – O Super Heroi (2008) (2008)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393604.mp4
 Killer Body Count (2024)	dub=18:1290409,https://embedplayer2.xyz/cdn/hls/b15971a0f88ceba7fabb6a41ae2470db/master.txt	leg=https://embedplayer2.xyz/cdn/hls/15980d4dc49931b7ded281fa69ca772c/master.txt
-Killer Ex (2024)	dub=18:1247366,https://embedplayer2.xyz/cdn/hls/3de131b5e067611326d97476ebbded10/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1247366&versao=leg
-Killer Joe: Matador de Aluguel (2012)	dub=18:73567,20:405798,20:405797,21:405798,21:405797,22:310329	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=73567&versao=leg
-Killer Kid	dub=18:154406,22:310329	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=154406&versao=leg
-Killer Sofa Legendado	leg=20:30539,21:30539,22:76355
-Killer Weekend	dub=18:610069,20:343040,20:343039,21:343040,21:343039,22:49486	leg=18:610069.mp4?lang=leg,22:76365
-Killerman	dub=20:33983,21:33983	leg=22:76376
-Killing Faith	dub=20:380264,21:380264	leg=22:289942
-Killing for Extra Credit	dub=18:1191665,23:1822285	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1191665&versao=leg
-Killing Lionel	dub=18:674678,23:1878316	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=674678&versao=leg
-Kim Jong-un: Uma Biografia Não Autorizada	dub=18:417483,23:1876614	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=417483&versao=leg
+Killer Ex (2024)	dub=18:1247366,https://embedplayer2.xyz/cdn/hls/3de131b5e067611326d97476ebbded10/master.txt
+Killer Joe: Matador de Aluguel (2012)	dub=18:73567,20:405798,20:405797,24:405798,24:405797,22:405798,22:405797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084941.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6494255.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6494294.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084964.mp4
+Killer Kid	dub=18:154406
+Killer Sofa - (2019)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2070770.mp4
+Killer Sofa Legendado	leg=20:30539,24:30539,22:30539,30:76355,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789728.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438625.mp4
+Killer Sofa Legendado - 2019	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1867826.mp4
+Killer Weekend	dub=18:610069,20:343040,20:343039,24:343040,24:343039,22:343040,22:343039,30:49486,30:76365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784013.mp4	leg=18:610069.mp4?lang=leg,30:76365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789789.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830624.mp4
+Killerman	dub=20:33983,24:33983,22:33983,30:76376,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438629.mp4	leg=30:76376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789855.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837971.mp4
+Killing Faith	dub=20:380264,24:380264,22:380264,30:289942,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4769020.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890718.mp4	leg=30:289942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796588.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328568.mp4
+Killing for Extra Credit	dub=18:1191665,http://minhamelhordns.vip:80/movie/65689527/29278256/1822285.mp4
+Killing Lionel	dub=18:674678,http://minhamelhordns.vip:80/movie/65689527/29278256/1878316.mp4
+Killing Your Daughter (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1822352.mp4
+Kim Jong-un: Uma Biografia Não Autorizada	dub=18:417483,http://minhamelhordns.vip:80/movie/65689527/29278256/1876614.mp4
 Kim Possible	dub=18:520720
 Kim Possible: O Drama do Amor	dub=18:20771
-Kimetsu No Yaiba Mugen Ressha Hen	dub=20:110251,21:110251	leg=22:76391,22:3198
-Kimi Alguém Está Escutando	dub=18:800510,20:149597,20:149592,21:149597,21:149592,22:56548,22:4581	leg=22:76399
-Kimi: Alguém Está Escutando 4K (2022)	dub=20:155512,21:155512
-Kin (2018)	dub=18:425505,20:321269,20:22031,21:321269,21:22031,22:4569	leg=22:76387
+Kimetsu No Yaiba Mugen Ressha Hen	dub=20:110251,24:110251,22:110251,30:76391,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438632.mp4	leg=30:76391,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789944.mp4
+Kimi Alguém Está Escutando	dub=18:800510,20:149597,20:149592,24:149597,24:149592,22:149597,22:149592,30:56548,30:4581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785412.mp4	leg=30:76399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790003.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848941.mp4
+Kimi: Alguém Está Escutando 4K	dub=20:155512,24:155512,22:155512,30:56548,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434314.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1852827.mp4
+Kin (2018)	dub=18:425505,20:321269,20:22031,24:321269,24:22031,22:321269,22:22031,30:4569,30:76387,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803715.mp4	leg=30:76387,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789918.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845701.mp4
 King Cobra	dub=18:40833
-King Gnu Live at TOKYO DOME (2023)	dub=20:403277,21:403277
-King Ivory Vício das Ruas	dub=18:1155324,20:387279,20:387278,21:387279,21:387278,22:308966,22:308974	leg=22:308969
-King Kong	dub=20:100421,21:100421,22:27193	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=254&versao=leg
-King Kong (1933)	dub=18:10730,18:244	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=244&versao=leg
-King Kong (2005)	dub=18:254	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=254&versao=leg
-King - Meu Melhor Amigo	dub=18:892527,20:161493,20:161492,21:161493,21:161492,22:11995	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=892527&versao=leg
-King of Dallas (2024)	dub=18:1358819,https://embedplayer2.xyz/cdn/hls/faef8076982e19638fef8793905c239e/master.txt	leg=https://embedplayer2.xyz/cdn/hls/5c46c0f4e39398dbb0e72e8c71acbf89/master.txt
-King of Fighters: A Batalha Final	dub=18:44571,22:7500	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=44571&versao=leg
-King of the Apocalypse	dub=18:1416765,20:317090,21:317090	leg=22:76396
-King Richard: Criando Campeas (2021)	dub=18:614917,20:161509,20:144387,21:161509,21:144387,https://embedplayer2.xyz/cdn/hls/91bca006163a5876e9e20201e114c25e/master.txt,22:27212	leg=22:76407
-King's Man: A Origem (2021)	dub=18:476669,20:349757,20:349756,20:149572,20:149555,21:349757,21:349756,21:149572,21:149555,https://embedplayer2.xyz/cdn/hls/abf96020f81b8a05daab40baeae968af/master.txt,22:56553,22:4577	leg=22:76402
-King's Man: A Origem 4K (2021)	dub=20:155514,21:155514
-Kingdom (2025)	dub=18:554805,18:83666,20:344530,21:344530	leg=18:554805.mp4?lang=leg,22:76412
-Kingdom 3: A Chama do Destino (2023)	dub=18:1061181,20:251926,21:251926	leg=18:1061181.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/d7c335a069ffc72a3ecbe325354e9393/master.txt,22:76417
-Kingdom: Ashin of the North (2021)	dub=18:845222	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845222&versao=leg
-Kingdom IV Return of the Great General	dub=18:1241320,20:305221,21:305221	leg=22:76422
-Kingdom Reino Ashin do Norte	dub=20:113024,21:113024,22:27203	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=845222&versao=leg
-Kings Los Angeles em Chamas (2017)	dub=18:408873,20:30538,21:30538,22:42127	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=408873&versao=leg
-Kingsglaive Final Fantasy XV (2016)	dub=18:390734,20:382655,20:382654,20:320898,20:320897,21:382655,21:382654,21:320898,21:320897,https://embedplayer2.xyz/cdn/hls/f43533060dfa61f274e238fca03a6632/master.txt,22:36004	leg=22:301125,22:76428
-Kingsman O Círculo Dourado	dub=20:109089,21:109089,22:4573	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=343668&versao=leg
-Kingsman: Servico Secreto (2015)	dub=18:207703,20:96856,21:96856,https://embedplayer2.xyz/cdn/hls/9a0d034ffd00b15ab849a315aa521828/master.txt,22:4634	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=207703&versao=leg
-Kinjite: Desejos Proibidos	dub=18:59201	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=59201&versao=leg
-Kipchoge - Correndo Rumo à História	dub=18:852390	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=852390&versao=leg
-Kiriku – Os Animais Selvagens	dub=18:13679	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13679&versao=leg
-Kiriku - Os Homens e as Mulheres	dub=18:139649	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=139649&versao=leg
-Kissufim	dub=18:1225950,20:282090,21:282090	leg=18:1225950.mp4?lang=leg,22:76432
-KIZUMONOGATARI -Koyomi Vamp-	dub=18:1189199,20:299622,21:299622	leg=18:1189199.mp4?lang=leg,22:76439
-Klaus	dub=18:508965,20:30651,21:30651,22:9745	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=508965&versao=leg
-Klondike - A Guerra na Ucrânia	dub=18:913760,23:1889434	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=913760&versao=leg
+King Gnu Live at TOKYO DOME	dub=20:403277,24:403277,22:403277,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6390296.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802767.mp4
+King Ivory Vício das Ruas	dub=18:1155324,20:387279,20:387278,24:387279,24:387278,22:387279,22:387278,30:308966,30:308974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799967.mp4	leg=30:308969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800383.mp4
+King Kong	dub=20:100421,24:100421,22:100421,30:27193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778817.mp4
+King Kong (1933)	dub=18:10730,18:244,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4427517.mp4
+King Kong (2005)	dub=18:254,http://minhamelhordns.vip:80/movie/65689527/29278256/1827018.mp4
+King Kong vs. Godzilla (1962)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1827651.mp4
+King - Meu Melhor Amigo	dub=18:892527,20:161493,20:161492,24:161493,24:161492,22:161493,22:161492,30:11995,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774935.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4423814.mp4
+King of Dallas (2024)	dub=18:1358819,https://embedplayer2.xyz/cdn/hls/faef8076982e19638fef8793905c239e/master.txt,http://minhamelhordns.vip:80/movie/65689527/29278256/1815516.mp4	leg=https://embedplayer2.xyz/cdn/hls/5c46c0f4e39398dbb0e72e8c71acbf89/master.txt
+King of Fighters: A Batalha Final	dub=18:44571
+King of the Apocalypse	dub=18:1416765,20:317090,24:317090,22:317090,30:76396,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438633.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1867141.mp4	leg=30:76396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789969.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830112.mp4
+King Richard: Criando Campeas (2021)	dub=18:614917,20:161509,20:144387,24:161509,24:144387,22:161509,22:144387,30:27212,30:76407,https://embedplayer2.xyz/cdn/hls/91bca006163a5876e9e20201e114c25e/master.txt	leg=30:76407,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790059.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850879.mp4
+King's Man: A Origem (2021)	dub=18:476669,20:349757,20:349756,24:349757,24:349756,22:349757,22:349756,30:56553,30:4577,https://embedplayer2.xyz/cdn/hls/abf96020f81b8a05daab40baeae968af/master.txt	leg=30:76402,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790030.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846318.mp4
+King's Man: A Origem 4K	dub=20:155514,24:155514,22:155514,30:56553,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434315.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1852706.mp4
+Kingdom (2025)	dub=18:554805,18:83666,20:344530,24:344530,22:344530,30:76412,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438637.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890357.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1874274.mp4	leg=18:554805.mp4?lang=leg,30:76412,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789467.mp4
+Kingdom 3: A Chama do Destino (2023)	dub=18:1061181,20:251926,24:251926,22:251926,30:76417,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438638.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889443.mp4	leg=18:1061181.mp4?lang=leg,30:76417,https://embedplayer2.xyz/cdn/hls/d7c335a069ffc72a3ecbe325354e9393/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789496.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837221.mp4
+Kingdom: Ashin of the North (2021)	dub=18:845222
+Kingdom II Far and Away (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1889492.mp4
+Kingdom IV Return of the Great General	dub=18:1241320,20:305221,24:305221,22:305221,30:76422,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438639.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827586.mp4	leg=30:76422,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789527.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849917.mp4
+Kingdom Reino Ashin do Norte	dub=20:113024,24:113024,22:113024,30:27203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778871.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4427519.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855343.mp4
+Kings Los Angeles em Chamas (2017)	dub=18:408873,20:30538,24:30538,22:30538,30:42127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782009.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431033.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879064.mp4
+Kings of Leon - Rock Am Ring (2014)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887413.mp4
+Kingsglaive Final Fantasy XV (2016)	dub=18:390734,20:382655,20:382654,24:382655,24:382654,22:382655,22:382654,30:36004,30:76428,https://embedplayer2.xyz/cdn/hls/f43533060dfa61f274e238fca03a6632/master.txt	leg=30:301125,30:76428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797000.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789559.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850403.mp4
+Kingsman O Círculo Dourado	dub=20:109089,24:109089,22:109089,30:4573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803751.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442344.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827199.mp4
+Kingsman: Servico Secreto (2015)	dub=18:207703,20:96856,24:96856,22:96856,30:4634,https://embedplayer2.xyz/cdn/hls/9a0d034ffd00b15ab849a315aa521828/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803749.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442360.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825258.mp4
+Kinjite: Desejos Proibidos	dub=18:59201
+Kipchoge - Correndo Rumo à História	dub=18:852390
+Kipchoge: The Last Milestone (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1867381.mp4
+Kiriku e a Feiticeira (1998)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2335189.mp4
+Kiriku – Os Animais Selvagens	dub=18:13679
+Kiriku - Os Homens e as Mulheres	dub=18:139649
+KISS - Live in Japan 2013 - 0	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1891478.mp4
+Kiss the Cook (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1822282.mp4
+Kissufim	dub=18:1225950,20:282090,24:282090,22:282090,30:76432,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438641.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1815498.mp4	leg=18:1225950.mp4?lang=leg,30:76432,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789592.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842791.mp4
+KIZUMONOGATARI -Koyomi Vamp-	dub=18:1189199,20:299622,24:299622,22:299622,30:76439,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438643.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825050.mp4	leg=18:1189199.mp4?lang=leg,30:76439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789658.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846719.mp4
+Klaus	dub=18:508965,20:30651,24:30651,22:30651,30:9745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773997.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6023576.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863469.mp4
+Klondike - A Guerra na Ucrânia	dub=18:913760,http://minhamelhordns.vip:80/movie/65689527/29278256/1889434.mp4
 Klute, O Passado Condena	dub=18:466
-KM17	dub=18:1321549,20:311098,21:311098	leg=22:76434
-Kneecap Música e Liberdade	dub=18:1180629,20:297278,20:297277,21:297278,21:297277,22:15895	leg=22:76444
-Knifecorp	dub=18:636908	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=636908&versao=leg
-Knights of Newgate	dub=18:817864	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=817864&versao=leg
-Knives And Skin	dub=20:63079,21:63079	leg=22:76446
-Knives Out	dub=20:35948,21:35948	leg=22:76450,22:14930
-Knochen und Namen	dub=20:394592,21:394592	leg=22:313941
-Knocking	dub=18:776565	leg=18:776565.mp4?lang=leg
-Knuckleball	dub=18:111174,20:138837,21:138837,22:44776	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=466174&versao=leg
-KO (2025)	dub=https://embedplayer2.xyz/cdn/hls/3a7f1d0a986e25002f38ae60bbdf117f/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1450599&versao=leg
-Kóblic	dub=18:391617	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=391617&versao=leg
-Kobra Auto Retrato	dub=18:1030580,20:226990,21:226990,23:1866482	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1030580&versao=leg
-Koko Di Koko Da	dub=20:76691,21:76691	leg=22:76455
-Kokuho O Preço da Perfeição	dub=20:377100,21:377100	leg=22:254231
-Kolya	dub=18:784,20:129341,21:129341,22:27207	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=784&versao=leg
-Koma	dub=20:63106,21:63106	leg=22:76459
-Kompromat: O Dossiê Russo (2022)	dub=18:852427,20:185248,20:185246,21:185248,21:185246,22:44780	leg=22:76462
-Kong A Ilha da Caveira	dub=18:293167,20:382411,20:382410,20:20081,21:382411,21:382410,21:20081,22:4586	leg=18:293167.mp4?lang=leg,22:301127
-KonoSuba God's Blessing on This Wonderful World! - Legend of Crimson	dub=20:373824,21:373824,22:253569	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=532067&versao=leg
-KonoSuba: God's Blessing on This Wonderful World! - Legend of Crimson	dub=22:253569
-Konsumiert	dub=18:1246826	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1246826&versao=leg
-Kontinental '25	dub=18:1410189,20:368927,20:368911,21:368927,21:368911	leg=22:99276
-Kraken (2026)	dub=18:1110034,20:394996,20:394995,20:377698,21:394996,21:394995,21:377698,https://embedplayer2.xyz/cdn/hls/0ff251f6933900ca67d43a92387e766c/master.txt,22:314465,22:314661	leg=18:1110034.mp4?lang=leg,22:254298
-Kraken - Os Tentáculos das Profundezas	dub=18:42905	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=42905&versao=leg
-Kraken Terror no Mar (2025)	dub=18:1258151	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1258151&versao=leg
-Kramer vs. Kramer	dub=18:12102,23:2381070	leg=18:12102.mp4?lang=leg
+KM17	dub=18:1321549,20:311098,24:311098,22:311098,30:76434,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438642.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1884880.mp4	leg=30:76434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789625.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845600.mp4
+Kneecap Música e Liberdade	dub=18:1180629,20:297278,20:297277,24:297278,24:297277,22:297278,22:297277,30:15895,30:76444,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775991.mp4	leg=30:76444,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789687.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846438.mp4
+Knifecorp	dub=18:636908
+Knights of Newgate	dub=18:817864
+Knives And Skin	dub=20:63079,24:63079,22:63079,30:76446,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438645.mp4	leg=30:76446,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789713.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849059.mp4
+Knives Out	dub=20:35948,24:35948,22:35948,30:76450,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438646.mp4	leg=30:76450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789734.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848777.mp4
+Knochen und Namen	dub=20:394592,24:394592,22:394592,30:313941,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6010036.mp4	leg=30:313941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800934.mp4
+Knocking	dub=18:776565,http://minhamelhordns.vip:80/movie/65689527/29278256/1872520.mp4	leg=18:776565.mp4?lang=leg
+Knuckle Girl (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1860836.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2330628.mp4
+Knuckleball	dub=18:111174,20:138837,24:138837,22:138837,30:44776,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782785.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431621.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870600.mp4
+KO (2025)	dub=https://embedplayer2.xyz/cdn/hls/3a7f1d0a986e25002f38ae60bbdf117f/master.txt
+Kóblic	dub=18:391617
+Kobra Auto Retrato	dub=18:1030580,20:226990,24:226990,22:226990,http://minhamelhordns.vip:80/movie/65689527/29278256/1866482.mp4
+Koirat eivät käytä housuja (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1813240.mp4
+Koko Di Koko Da	dub=20:76691,24:76691,22:76691,30:76455,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438647.mp4	leg=30:76455,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789761.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843189.mp4
+Kokuho O Preço da Perfeição	dub=20:377100,24:377100,22:377100,30:254231,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4729584.mp4	leg=30:254231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796075.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2323950.mp4
+Kokuho: O Preço da Perfeição Legendado (2025)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2325304.mp4
+Kolya	dub=18:784,20:129341,24:129341,22:129341,30:27207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778491.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4427520.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808595.mp4
+Koma	dub=20:63106,24:63106,22:63106,30:76459,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438648.mp4	leg=30:76459,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789791.mp4
+Komodo vs. Cobra (2005) (2005)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387203.mp4
+Kompromat: O Dossiê Russo (2022)	dub=18:852427,20:185248,20:185246,24:185248,24:185246,22:185248,22:185246,30:44780,30:76462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782815.mp4	leg=30:76462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789825.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849979.mp4
+Kong A Ilha da Caveira	dub=18:293167,20:382411,20:382410,24:382411,24:382410,22:382411,22:382410,30:4586,30:301127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803850.mp4	leg=18:293167.mp4?lang=leg,30:301127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797053.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2330560.mp4
+KonoSuba God's Blessing on This Wonderful World! - Legend of Crimson	dub=30:253569,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795294.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2055470.mp4
+KonoSuba: God's Blessing on This Wonderful World! - Legend of Crimson	dub=20:373824,24:373824,22:373824,30:253569,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6024408.mp4
+Konsumiert	dub=18:1246826
+Kontinental '25	dub=18:1410189,20:368927,20:368911,24:368927,24:368911,22:368927,22:368911,30:99276,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707734.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2069359.mp4	leg=30:99276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794481.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851097.mp4
+Kraken (2026)	dub=18:1110034,20:394996,20:394995,24:394996,24:394995,22:394996,22:394995,30:314465,30:314661,https://embedplayer2.xyz/cdn/hls/0ff251f6933900ca67d43a92387e766c/master.txt	leg=18:1110034.mp4?lang=leg,30:254298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796178.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2323971.mp4
+Kraken O Terror das Profundezas	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2362756.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2361490.mp4
+Kraken - Os Tentáculos das Profundezas	dub=18:42905
+Kraken Terror no Mar (2025)	dub=18:1258151,http://minhamelhordns.vip:80/movie/65689527/29278256/2365326.mp4
+Kramer vs. Kramer	dub=18:12102,http://minhamelhordns.vip:80/movie/65689527/29278256/2381070.mp4	leg=18:12102.mp4?lang=leg
 Krampus: 12 Mortes no Natal	dub=18:477623
-Krampus 2: O Retorno do Demônio (2016)	dub=18:419548	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=419548&versao=leg
-Krampus: O Acordo (2015)	dub=18:366551	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=366551&versao=leg
-Krampus: O Terror do Natal (2015)	dub=18:287903,20:382828,20:382827,21:382828,21:382827,22:301358	leg=22:301126
-Kratt (2020)	dub=18:766720,https://embedplayer2.xyz/cdn/hls/1e0e0d22dabe5037f3b676967b7b1a3d/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=766720&versao=leg
-Kraven O Caçador (2024)	dub=18:539972,20:303055,20:303053,21:303055,21:303053,https://embedplayer2.xyz/cdn/hls/b73d4c98a18c36f3a32d408331abc4d0/master.txt,22:56558,22:4588	leg=22:76463
-Kraven: O Caçador 4K (2024)	dub=20:303054,21:303054
-Krazy House	dub=18:607338,20:360148,20:360147,21:360148,21:360147,https://embedplayer2.xyz/cdn/hls/8fd581caf0b274e52008fa1430b89b45/master.txt,22:610	leg=22:76488
-Krishnamurti A Revolução do Silêncio	dub=18:1453928,20:375946,20:375945,21:375946,21:375945,22:253694,22:254764	leg=22:253685
-Krispr (2023)	dub=20:405343,20:405342,21:405343,21:405342
-Kristy	dub=18:146229,20:404781,20:404780,21:404781,21:404780	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=146229&versao=leg
-Kronos: O Fim Da Humanidade? (2017)	dub=18:484886,20:30405,21:30405,22:34119	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=484886&versao=leg
-Krull	dub=18:849,20:388463,20:388462,21:388463,21:388462,22:309813	leg=22:309828
-Krwawe trofeum	dub=20:338424,21:338424	leg=22:76473,22:58941
-Kryptic	dub=20:356852,20:356851,21:356852,21:356851,https://embedplayer2.xyz/cdn/hls/56e54deaf9e9dfb20c3a67020df1816e/master.txt,22:618	leg=22:76483
-Kryptonita	dub=18:365002	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=365002&versao=leg
-Kubo e as Cordas Mágicas	dub=18:313297,20:128570,21:128570,22:9736	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=313297&versao=leg
-Kuffs: Um Tira Por Acaso	dub=18:14603	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=14603&versao=leg
-Kung Fu Futebol Clube (2001)	dub=18:11770,20:399153,20:399152,20:20643,21:399153,21:399152,21:20643,https://embedplayer2.xyz/cdn/hls/8b61fc656990b7a718cfbd7211ae59b2/master.txt,22:15900	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11770&versao=leg
-Kung Fu Mortal	dub=18:290864,23:1826022	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=290864&versao=leg
-Kung Fu Mulan	dub=18:664345	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=664345&versao=leg
-Kung Fu Panda 1	dub=18:325854,20:20378,21:20378,https://embedplayer2.xyz/cdn/hls/b38b0e4282e2d1bdf73080d9b7e49ee2/master.txt,22:9753	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=325854&versao=leg
-Kung Fu Panda 2 (2011)	dub=18:49444,20:20379,21:20379,https://embedplayer2.xyz/cdn/hls/50e0a99da3afcfabdcd68cd2ca28da76/master.txt,22:9740	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49444&versao=leg
-Kung Fu Panda (2008)	dub=18:9502,https://embedplayer2.xyz/cdn/hls/b38b0e4282e2d1bdf73080d9b7e49ee2/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9502&versao=leg
-Kung Fu Panda 3 (2016)	dub=18:140300,20:20380,21:20380,https://embedplayer2.xyz/cdn/hls/1ef74b22f943a3242f9fd297f48ff3eb/master.txt,22:9749	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=140300&versao=leg
-Kung Fu Panda 4 (2024)	dub=18:1011985,20:258425,20:256850,21:258425,21:256850,https://embedplayer2.xyz/cdn/hls/b5347f896111ba8a86f2d4c61cfd0e01/master.txt,22:56563,22:9757	leg=22:76498
-Kung Fu Panda 4 4K (2024)	dub=20:258426,21:258426
-Kung Fu Panda Especial de Natal	dub=18:50393,20:133763,21:133763,22:9762	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50393&versao=leg
-Kung Fu Panda: Os Segredos dos Cinco Furiosos	dub=18:15854	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15854&versao=leg
-Kung Fu Panda Os Segredos dos Mestres	dub=18:81003,20:391905,20:391904,21:391905,21:391904,22:311831	leg=22:311878
-Kung Fu Panda: Segredos do Pergaminho (2016)	dub=18:381693,https://embedplayer2.xyz/cdn/hls/675692f918fabfe3c43d025630e9d853/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=381693&versao=leg
+Krampus 2: O Retorno do Demônio (2016)	dub=18:419548
+Krampus: O Acordo (2015)	dub=18:366551
+Krampus: O Terror do Natal (2015)	dub=18:287903,20:382828,20:382827,24:382828,24:382827,22:382828,22:382827,30:301358,30:301126,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797362.mp4	leg=30:301126,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797023.mp4
+Kratt (2020)	dub=18:766720,https://embedplayer2.xyz/cdn/hls/1e0e0d22dabe5037f3b676967b7b1a3d/master.txt
+Kraven O Caçador (2024)	dub=18:539972,20:303055,20:303053,24:303055,24:303053,22:303055,22:303053,30:56558,30:4588,https://embedplayer2.xyz/cdn/hls/b73d4c98a18c36f3a32d408331abc4d0/master.txt	leg=30:76463,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789857.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831185.mp4
+Kraven: O Caçador 4K	dub=20:303054,24:303054,22:303054,30:56558,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434316.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1854354.mp4
+Krazy House	dub=18:607338,20:360148,20:360147,24:360148,24:360147,22:360148,22:360147,30:610,30:76488,https://embedplayer2.xyz/cdn/hls/8fd581caf0b274e52008fa1430b89b45/master.txt	leg=30:76488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789578.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839481.mp4
+Krishnamurti A Revolução do Silêncio	dub=18:1453928,20:375946,20:375945,24:375946,24:375945,22:375946,22:375945,30:253694,30:254764,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796325.mp4	leg=30:253685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795587.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2068096.mp4
+Krispr	dub=20:405343,20:405342,24:405343,24:405342,22:405343,22:405342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084600.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084608.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6491563.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6491564.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084611.mp4
+Kristy	dub=18:146229,20:404781,20:404780,24:404781,24:404780,22:404781,22:404780,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806790.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6396055.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6396072.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806804.mp4
+Kronos: O Fim Da Humanidade? (2017)	dub=18:484886,20:30405,24:30405,22:30405,30:34119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780486.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4429170.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1880891.mp4
+Krull	dub=18:849,20:388463,20:388462,24:388463,24:388462,22:388463,22:388462,30:309813,30:309828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805029.mp4	leg=30:309828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800371.mp4
+Krwawe trofeum	dub=20:338424,24:338424,22:338424,30:76473,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4438652.mp4	leg=30:76473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789474.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830374.mp4
+Kryptic	dub=20:356852,20:356851,24:356852,24:356851,22:356852,22:356851,30:618,30:76483,https://embedplayer2.xyz/cdn/hls/56e54deaf9e9dfb20c3a67020df1816e/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796246.mp4	leg=30:76483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789547.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838871.mp4
+Kryptonita	dub=18:365002
+Kubo e as Cordas Mágicas	dub=18:313297,20:128570,24:128570,22:128570,30:9736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774468.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6024218.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1824319.mp4
+Kuffs: Um Tira Por Acaso	dub=18:14603
+Kung Fu Futebol Clube (2001)	dub=18:11770,20:399153,20:399152,24:399153,24:399152,22:399153,22:399152,30:15900,https://embedplayer2.xyz/cdn/hls/8b61fc656990b7a718cfbd7211ae59b2/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776000.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801937.mp4
+Kung Fu Mortal	dub=18:290864,http://minhamelhordns.vip:80/movie/65689527/29278256/1826022.mp4
+Kung Fu Mulan	dub=18:664345
+Kung Fu Panda 1	dub=18:325854,20:20378,24:20378,22:20378,30:9753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774066.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6023640.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2386671.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1824080.mp4
+Kung Fu Panda 2 (2011)	dub=18:49444,20:20379,24:20379,22:20379,30:9740,https://embedplayer2.xyz/cdn/hls/50e0a99da3afcfabdcd68cd2ca28da76/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773963.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6024230.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387412.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1823502.mp4
+Kung Fu Panda (2008)	dub=18:9502,https://embedplayer2.xyz/cdn/hls/b38b0e4282e2d1bdf73080d9b7e49ee2/master.txt
+Kung Fu Panda 3 (2016)	dub=18:140300,20:20380,24:20380,22:20380,30:9749,https://embedplayer2.xyz/cdn/hls/1ef74b22f943a3242f9fd297f48ff3eb/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774032.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6023604.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387114.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1824174.mp4
+Kung Fu Panda 4 (2024)	dub=18:1011985,20:258425,20:256850,24:258425,24:256850,22:258425,22:256850,30:56563,30:9757,https://embedplayer2.xyz/cdn/hls/b5347f896111ba8a86f2d4c61cfd0e01/master.txt	leg=30:76498,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789641.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837083.mp4
+Kung Fu Panda 4 4K	dub=20:258426,24:258426,22:258426,30:56563,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434317.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1853261.mp4
+Kung Fu Panda Especial de Natal	dub=18:50393,20:133763,24:133763,22:133763,30:9762,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774134.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6023690.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821714.mp4
+Kung Fu Panda: Os Segredos dos Cinco Furiosos	dub=18:15854
+Kung Fu Panda Os Segredos dos Mestres	dub=18:81003,20:391905,20:391904,24:391905,24:391904,22:391905,22:391904,30:311831,30:311878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800789.mp4	leg=30:311878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800853.mp4
+Kung Fu Panda: Segredos do Pergaminho (2016)	dub=18:381693,https://embedplayer2.xyz/cdn/hls/675692f918fabfe3c43d025630e9d853/master.txt
 Kung Fu: The Way of the Tiger, the Sign of the Dragon	dub=18:370843
-Kung Fu Yoga	dub=18:383785,20:22528,21:22528,22:4594	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=383785&versao=leg
-Kung-Fusao (2004)	dub=18:9470,20:20644,21:20644,https://embedplayer2.xyz/cdn/hls/640dd218fc55db20359ffedd502f196a/master.txt,22:15908	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9470&versao=leg
-Kung Pow - O Mestre da Kung Fu Sao	dub=18:11891,20:111592,20:20082,21:111592,21:20082,22:4590,22:4598	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11891&versao=leg
+Kung Fu Yoga	dub=18:383785,20:22528,24:22528,22:22528,30:4594,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803939.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442350.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863068.mp4
+Kung Fury (CURTA) (2015)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387918.mp4
+Kung-Fusao (2004)	dub=18:9470,20:20644,24:20644,22:20644,30:15908,https://embedplayer2.xyz/cdn/hls/640dd218fc55db20359ffedd502f196a/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776016.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4424811.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857283.mp4
+Kung Pow O Mestre da Kung-Fu-São	dub=18:11891,20:111592,20:20082,24:111592,24:20082,22:111592,22:20082,30:4590,30:4598,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803457.mp4
 Kuntilanak: Espelho do Mal	dub=18:524736
-Kursk: A Ultima Missao (2018)	dub=20:288518,20:288517,21:288518,21:288517,https://embedplayer2.xyz/cdn/hls/e3ab51bea5c243ab9e24b5d0ecd3a3e7/master.txt,22:27217	leg=22:76468
+Kuramerukagari (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1823508.mp4
+Kuroko's Basketball: O Último Jogo (2017) (2017)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393657.mp4
+Kursk: A Ultima Missao (2018)	dub=20:288518,20:288517,24:288518,24:288517,22:288518,22:288517,30:27217,30:76468,https://embedplayer2.xyz/cdn/hls/e3ab51bea5c243ab9e24b5d0ecd3a3e7/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778544.mp4	leg=30:76468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789888.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850270.mp4
 Kurtlar Vadisi: Irak	dub=18:11818
-Kuwaresma	dub=18:601343,20:307306,20:307305,21:307306,21:307305,https://embedplayer2.xyz/cdn/hls/138515d43bf85060d0470f461c86f7e1/master.txt,22:49491	leg=22:76493
-KV1 – Almas de Ferro	dub=18:556018,20:385013,20:385012,20:35949,21:385013,21:385012,21:35949,22:27222,22:307671	leg=22:307676
+Kuttey (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1878196.mp4
+Kuwaresma	dub=18:601343,20:307306,20:307305,24:307306,24:307305,22:307306,22:307305,30:49491,30:76493,https://embedplayer2.xyz/cdn/hls/138515d43bf85060d0470f461c86f7e1/master.txt	leg=30:76493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789608.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835502.mp4
+KV1 – Almas de Ferro	dub=18:556018,20:385013,20:385012,24:385013,24:385012,22:385013,22:385012,30:27222,30:307671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778571.mp4	leg=30:307676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799706.mp4
 Kvitebjørn Kong Valemon	dub=18:37866
-Kwento (2025)	dub=18:1534741,https://embedplayer2.xyz/cdn/hls/9427a49ca07f37c6d06fb3f877c75d7e/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1534741&versao=leg
-Kyle Larson e o Double	dub=20:379421,21:379421	leg=22:256480
-Kylie: Tension Tour Live	dub=18:1535130	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1535130&versao=leg
-Kyochuu Rettou Movie	dub=18:658558,20:364618,21:364618,22:53669	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=658558&versao=leg
-The Kill Room 4K (2023)	dub=20:237982,21:237982
-The Killer 4K (2024)	dub=20:282122,21:282122
-The Kitchen 4K (2023)	dub=20:247291,21:247291
-The Kujus Again (2023)	dub=20:398989,21:398989
+Kwento (2025)	dub=18:1534741,https://embedplayer2.xyz/cdn/hls/9427a49ca07f37c6d06fb3f877c75d7e/master.txt
+Kyle Larson e o Double	dub=20:379421,24:379421,22:379421,30:256480,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4735264.mp4	leg=30:256480,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796454.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328513.mp4
+Kylie: Tension Tour Live	dub=18:1535130
+Kyochuu Rettou Movie	dub=18:658558,20:364618,24:364618,22:364618,30:53669,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784763.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6024364.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1823429.mp4
+The Kashmir Files (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1876707.mp4
+The Kid Legendado - 2019	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1890408.mp4
+The Kill Room 4K	dub=20:237982,24:237982,22:237982,30:58749,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434808.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851713.mp4
+The Killer 4K	dub=20:282122,24:282122,22:282122,30:58755,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434810.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1854144.mp4
+The Killing of Two Lovers (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1872647.mp4
+The Kingdom (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1879861.mp4
+The Kitchen 4K	dub=20:247291,24:247291,22:247291,30:58766,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434813.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851290.mp4

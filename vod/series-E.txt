@@ -1,378 +1,434 @@
-E Agora		0	286
-E Agora - Bizden Olur Mu		0	20
-E Minha Luz		0	72
+A Escolhida O Canto do Passaro		0	326
+a Estranha		0	8
+E Agora?		0	143
+E Agora - Bizden Olur Mu		0	10
+É Amor ou Falsidade		0	8
+É Minha Luz		0	36
+É o Amor: Família Camargo		0	5
+e o Bebê!		0	8
+É Ouro! O Brilho do Brasil em Tóquio		0	8
 E Se voce Amar Demais - Ya Çok Seversen		0	13
-E Tudo Meu		0	32
-E.T. Edu e Tata		0	20
-EDENS ZERO		0	25
-EF - A Tale of Memories		0	24
-ELES	2021	0	28
-ER: Plantão Médico	1994	0	410
-ESPN Jeopardy!		0	20
-EU LOVE ARLO		0	19
-EUA: A Luta pela Liberdade		0	12
-Earth At Night In Color		0	23
+É Sério Que Eu Sou o Mais Forte?		0	12
+E.T. Edu e Tata		0	10
+É Tudo Meu		0	16
+Earth At Night In Color		0	12
+Earth Odyssey with Dylan Dreyer		0	1
 East New York: Uma Nova Lei	2022	0	21
-Easy		0	51
-Easygoing Territory Defense by the Optimistic Lord		0	2
+Easy		0	25
+Easygoing Territory Defense by the Optimistic Lord		0	12
 Echo 3	2022	0	10
-Echoes		0	14
+Echo of a Letter (2026)		0	14
+Echoes		0	7
 Echoes of a Thousand Moons		0	24
-Eco		0	10
+Eco		0	8
+Eco de Uma Carta		0	14
 Eco Mao Invisivel - Yanki Gorunmez El		0	10
 Eco Segundo Ato - Ecos Ato II - Yanki Ikinci Perde		0	23
-Eco de Uma Carta		0	28
-Economia Doméstica		0	58
-Ecos de um Pesadelo		0	16
-Ed Kemper: A Mente de um Monstro		0	6
-Ed Sheeran: A Soma de Tudo		0	8
-Ed Stafford Contra Todos		0	38
-Ed Stafford Rituais Extremos		0	12
-Ed Stafford Vida de Cigano		0	4
-Ed Stafford o Sobrevivente		0	52
-Ed Stafford: Rumo ao Desconhecido		0	6
-Eden		0	16
-Eden of the East		0	2
+Ecommerce Puro Gabriel Bollico		0	340
+Economia Doméstica		0	29
+Ecos de um Pesadelo		0	8
+Ed Kemper: A Mente de um Monstro		0	3
+Ed Sheeran: A Soma de Tudo		0	4
+Ed Stafford Contra Todos		0	19
+Ed Stafford: O Sobrevivente		0	26
+Ed Stafford Rituais Extremos		0	6
+Ed Stafford Rumo ao Desconhecido		0	6
+Ed Stafford: Vida de Cigano		0	2
+Eden		0	8
+Eden of the East		0	1
+Edens Zero		0	25
 Edha		0	10
-Edição de Amanhã		0	180
-Educando Através da Música		0	12
-Efeitos Colaterais		0	20
+Edição de Amanhã		0	90
+Educando Através da Música		0	6
+EF - A Tale of Memories		0	12
+Efeito Carbonaro		0	115
+Efeitos Colaterais		0	10
 Ego		0	13
 Ei Arnold!	1996	0	178
-Eikyuu Shounen: Eternal Boys		0	32
-Einstein		0	66
-Eizouken ni wa Te wo Dasu na!		0	24
+Eikyuu Shounen: Eternal Boys		0	16
+Einstein		0	33
+Eizouken ni wa Te wo Dasu na		0	12
+El C.I.D		0	10
 El Candidato		0	10
 El Chapo	2017	0	34
-El Chema		0	168
-El Cid		0	20
+El Chema		0	84
+El Cid		0	10
 El Club		0	25
-El Presidente		0	28
-El Turco		0	12
 El corazón de Sergio Ramos		0	8
-El final del paraíso		0	30
-El juicio		0	16
-Ela Caminha Sozinha		0	20
-Ela Dança, Eu Danço		0	60
-Ela Era Bonita		0	32
-Ela Quer Tudo		0	38
+El final del paraíso		0	15
+El juicio		0	8
+El Presidente		0	14
+El Turco		0	6
+Ela Caminha Sozinha		0	10
+Ela Dança, Eu Danço		0	30
+Ela Era Bonita		0	16
+Ela Quer Tudo		0	19
 Elas e Eu		0	88
-Elas no Singular		0	8
-Elas por Elas		0	344
-Ele Não		0	24
-Electric Bloom A Melhor Banda do Mundo		0	34
-Elegant Yokai Apartment Life		0	2
-Eleita		0	14
-Elementary	2012	0	154
+Elas No Singular		0	8
+Elas Por Elas		0	171
+elDLIVE		0	1
+Eldorado Em Busca da Cidade de Ouro		0	2
+Ele Insiste Em Mimar		0	1
+Ele Não		0	12
+Electric Bloom A Melhor Banda do Mundo		0	17
+Elegant Yokai Apartment Life		0	1
+Eleita		0	7
 Elementaríssimo	2012	0	22
-Elena de Avalor	2016	0	46
-Elfos		0	12
+Elementary	2012	0	154
+Elena de Avalor	2016	0	34
+ELES	2021	0	18
+Elfos		0	6
 Eli Roth's History of Horror		0	18
 Elite	2018	0	64
-Elite Histórias Breves: Carla Samuel		0	6
-Elite Histórias Breves: Guzmán Caye Rebe		0	6
-Elite Histórias Breves: Nadia Guzmán		0	6
-Elite Histórias Breves: Omar Ander Alexis		0	6
-Elite Histórias Breves: Phillipe Caye Felipe		0	6
-Elize Matsunaga: Era uma Vez um Crime		0	8
-Elkhorn		0	20
+Elite Histórias Breves: Carla Samuel		0	3
+Elite Histórias Breves: Guzmán Caye Rebe		0	3
+Elite Histórias Breves: Nadia Guzmán		0	3
+Elite Histórias Breves: Omar Ander Alexis		0	3
+Élite Historias Breves: Patrick		0	3
+Elite Histórias Breves: Phillipe Caye Felipe		0	3
+Élite Historias Breves- Samuel Omar		0	3
+Elize Matsunaga: Era uma Vez um Crime		0	4
+Elkhorn		0	10
 Ella, a Menina das Estrelas	2022	0	52
 Elle: Legalmente Loira	2026	0	8
-Elliott, O Terráqueo		0	32
-Elza & Mané: Amor em Linhas Tortas		0	8
-Em Busca da Casa Perfeita: Comediantes Sem Filtro		0	20
-Em Busca das Luzes do Norte		0	12
+Elliott, O Terráqueo		0	16
+Elsbeth		0	51
+Elza & Mané- Amor em Linhas Tortas		0	4
+Em Busca da Casa Perfeita		0	7
+Em Busca da Casa Perfeita: Comediantes Sem Filtro		0	10
+Em Busca das Luzes do Norte		0	6
 Em Busca de Atlantida	2021	0	6
-Em Busca de Jade		0	80
-Em Busca de Vingança		0	24
-Em Busca de um Chefe		0	24
-Em Busca do Amor		0	16
-Em Busca do Sonho		0	10
-Em Busca do Unicornio		0	10
-Em Casa com Tyson Fury		0	38
-Em Casa com os Gil	2022	0	11
-Em Coma		0	100
-Em Defesa De Jacob		0	8
-Em Família		0	286
-Em Meio a Uma Nevasca de Amor		0	30
-Em Meio à Tempestade		0	10
-Em Movimento	2023	0	20
-Em Má Companhia		0	20
-Em Nome da Fé: Uma Traição Sagrada		0	16
-Em Nome de Deus		0	12
-Em Nome do Céu		0	14
-Em Prantos		0	4
-Em Ritmo de Vinganca		0	60
-Em Tempos Bons e Ruins - Ivi Gunde Kotu Gunde		0	6
-Em que lugar da Terra esta Carmen Sandiego		0	78
-Emagreci e Agora?		0	33
-Emergence		0	13
-Emergência - Berlim	2025	0	8
-Emergência 53		0	20
-Emergência Animal		0	12
-Emergência Radioativa	2026	0	5
-Emergência: Nova York		0	16
-Emily em Paris	2020	0	50
-Eu Nao Gosto Nem um Pouco do Meu Maninho		0	13
-Even Given the Worthless		0	2
-É Sério Que Eu Sou o Mais Forte?		0	12
+Em Busca de Jade		1	40
+Em Busca De Jade - Por Você		1	40
+Em Busca de um Chefe		1	12
+Em Busca de Vingança		1	12
+Em Busca do Amor		1	8
+Em Busca do Sonho		1	10
+Em Busca do Unicórnio		1	10
+Em Casa com os Gil	2022	1	11
+Em Casa com Tyson Fury		1	19
+Em Coma		1	50
+Em Defesa de Jacob		1	8
+Em Família		1	143
+Em Má Companhia		1	10
+Em Meio à Nevasca de Amor		1	30
+Em Meio à Tempestade		1	10
+Em Meio a Uma Nevasca de Amor		1	30
+Em Movimento	2023	1	20
+Em Nome da Fé: Uma Traição Sagrada		1	8
+Em Nome de Deus		1	6
+Em Nome do Céu		1	7
+Em Prantos		1	4
+Em que lugar da Terra está Carmen Sandiego		1	39
+Em Ritmo de Vinganca		1	30
+Em Tempos Bons e Ruins - Ivi Gunde Kotu Gunde		1	6
+Emagreci, e Agora?		1	33
+Emanet		1	599
+Emergence		1	13
+Emergência 53		1	10
+Emergência Animal		1	6
+Emergência - Berlim	2025	1	8
+Emergência: Nova York		1	8
+Emergência Radioativa	2026	1	5
+Emergency 24/7		1	1
+Emily em Paris	2020	1	50
+Empathie		1	10
 Empire: Fama e Poder	2015	1	102
 Empregadas Domesticas - Hizmetçiler		1	3
 En of Love		1	11
-Encantado's		1	70
+Encantado's		1	35
+encanto	2018	1	60
 Enchantimals: Histórias de Everwilde		1	43
 Encontrados	2023	1	35
+Encontrei um Marido Bilionario e Sem teto para o Natal		1	35
+Encontrei um Marido Multimilionario Sem teto para o Natal		1	1
+Encontro		1	16
+Encontro com Meu Amigo		1	8
 Encontro Inesperado - Darısı Başımıza		1	5
-Encontro Selvagem com Coyote Peterson		1	36
-Encontro com Meu Amigo		1	16
-Encontros Extraterrestres	2023	1	4
+Encontro Irracional		1	24
+Encontro Selvagem com Coyote Peterson		1	18
 Encontros com Extraterrestres: Fato ou Ficção?	2024	1	7
+Encontros Extraterrestres	2023	1	4
+Encontros Secretos Amor ou Contatinho		1	10
 Endeavour, o Jovem Morse		1	11
 Endlings		1	12
-Endride		1	40
+Endride		1	20
 Enemies With Benefits		1	10
-Enfermeira		1	8
-Enfermeira Exorcista		1	12
-Enfermeiros Uma Nova Era		1	48
+Enemigo Intimo		1	113
+Enfermeira		1	4
+Enfermeira Exorcista		1	6
+Enfermeiros Uma Nova Era		1	24
 Engana-me Se Puder	2009	1	48
 Enganos e Mentiras		1	16
-Engenharia Extrema		1	12
-Engenheiros de Hitler Construindo o Terceiro Reich		1	12
-Engracadinha Seus Amores e Seus Pecados		1	36
-Enigma do Palco Negro		1	8
-Enigmas da Historia		1	24
-Enigmas do Universo		1	12
-Enloqueciendo Contigo		1	40
-Enquanto Voce Dormia		1	16
-Enredos da Liberdade - O Grito do Samba pela Democracia		1	5
-Ensemble Stars!		1	48
+Engenharia Extrema		1	6
+Engenheiros de Hitler: Construindo o Terceiro Reich		1	6
+Engracadinha Seus Amores e Seus Pecados		1	18
+Enigma do Palco Negro		1	5
+Enigmas da História		1	12
+Enigmas do Universo		1	6
+Enloqueciendo Contigo		1	20
+Enquanto Você Dormia		1	16
+Enredos da Liberdade O Grito do Samba pela Democracia		1	5
+Ensemble Stars!		1	24
+Então é Amor?		1	51
+Então Eu Me Casei Com a Minha Anti-Fã		1	16
 Entendeu ou precisa desenhar?		1	20
-Entrapped		1	40
-Entre Casamentos		1	16
-Entre Dois Mundos		1	23
-Entre Ele e Ela		1	12
-Entre Estranhos	2023	1	10
-Entre Homens		1	8
-Entre Laços		1	34
-Entre Lobos		1	6
-Entre Pai e Filho		1	40
-Entre Paredes		1	20
+Entourage: Fama e Amizade		1	96
+Entrapped		1	20
 Entre a Amizade e o Amor		1	8
 Entre a Lei e a Justica		1	11
 Entre a Razao e a Emocao		1	35
-Entre a Vida e a Morte		1	12
+Entre a Vida e a Morte		1	6
+Entre Casamentos		1	8
 Entre dois amores - Fatih Harbiye		1	50
+Entre Dois Mundos		1	11
+Entre Ele e Ela		1	12
+Entre Estranhos	2023	1	10
+Entre Homens		1	13
+Entre Laços		1	17
+Entre Lobos		1	3
 Entre o Inverno e a Primavera		1	5
-Entre os Nossos Passos		1	24
+Entre os Nossos Passos		1	12
+Entre Pai e Filho		1	20
+Entre Paredes		1	10
+Entre Segredos E Mentiras		1	1
 Entrelinhas Pontilhadas	2021	1	6
-Entrevista com o Vampiro	2022	1	22
 Entrevías	2022	1	33
-Enxame		1	14
-Epitáfios		1	52
-Equinox		1	12
-Equipe de Emergência		1	24
-Equipe de Resgate	2022	1	61
-Equipe do Pavor		1	40
-Era Uma Vez	2011	1	200
-Era Uma Vez Amor		1	9
-Era uma Vez em Istambul - Bir Zamanlar Istanbul		1	16
-Era uma Vez no País das Maravilhas		1	18
-Era uma vez em Chipre -Bir Zamanlar Kıbrıs		1	21
-Erementar Gerad		1	52
-Eren the Southpaw		1	20
-Eric		1	12
-Eric Hollenbeck: O Mestre da Restauração		1	10
-Erin & Aaron		1	26
-Erin e Aaron		1	13
-Ernesto O Exterminador de Seres Monstruosos e Outras Porcarias		1	26
-Erros Epicos		1	16
-Erros Médicos: Vidas Alteradas		1	20
-Ershan Kuneri: Um Produtor Atrevido		1	16
-Escandalo na Realeza		1	6
-Escape at Dannemora	2018	1	8
-Escola Minerva		1	16
-Escola de Magia		1	130
-Escola do Rock		1	90
-Escola dos Romances Proibidos	2024	1	8
-Escolhendo o Destino		1	23
-Esconda se		1	12
-Escondi Você no Meu Coração		1	7
-Escondida - Annemizi Saklarken		1	8
-Escorpiao - Akrep		1	19
-Escrava Mãe		1	318
-Escravos da Fe Os Arautos do Evangelho		1	6
-Escrito nas Estrelas		1	286
-Escândalo Bem Britânico	2021	1	6
-Escândalo e Intriga		1	16
-Escândalos e Assassinatos na Família Murdaugh		1	6
-Esgotado por Voce		1	12
-Esmeralda		1	388
-Esmeralda - Zumruduanka		1	26
-Espada e Amores		1	84
-Espadas e Poder	2020	1	28
-Especial Papado		1	10
-Espelho da Vida		1	320
-Esperando o Sol - Gunesi Beklerken		1	54
-Esperando pelo sol		1	9
-Esperança		1	220
-Espere um segundo, Harutora-kun		1	5
-Espere um segundo,Harutora-kun (2026)		1	16
-Esportes pelo Mundo		1	12
-Espécies Raras		1	6
-Espíritos na Escola	2023	1	24
-Esquadrao Resgate		1	186
-Esquadrao Ufo		1	20
-Esquadrilha Parafuso	1990	1	65
-Esquadrão Especial Winspector		1	98
-Esquadrão Marte		1	13
-Esquadrão Relâmpago Changeman		1	110
-Esquadrão Suicida: Isekai	2024	1	10
-Esquadrão de Cavaleiros		1	29
-Esquadrão de Confeiteiros		1	32
+Entrevista com o Vampiro	2022	1	22
+Enxame		1	7
+Eons: Life and Death on Pangea		1	1
+Epitáfios		1	26
+Equal		2	4
+Equinox		2	6
+Equipe de Emergência		2	12
+Equipe de Resgate	2022	2	61
+Equipe do Pavor		2	20
+ER: Caught On Camera		2	3
+ER: Plantão Médico	1994	2	332
+Era Uma Vez	2011	2	200
+Era Uma Vez Amor		2	12
+Era uma vez em Chipre -Bir Zamanlar Kıbrıs		2	21
+Era uma Vez em Istambul - Bir Zamanlar Istanbul		2	16
+Era uma Vez no País das Maravilhas		2	9
+Éramos Seis		2	154
+ERASED		2	12
+Erementar Gerad		2	26
+Eren the Southpaw		2	13
+Eric		2	6
+Eric Hollenbeck: O Mestre da Restauração		2	5
+Erin & Aaron		2	13
+Erin e Aaron		2	13
+Ernesto O Exterminador de Seres Monstruosos e Outras Porcarias		2	13
+Erros Épicos		2	8
+Erros Médicos: Vidas Alteradas		2	10
+Ershan Kuneri: Um Produtor Atrevido		2	16
+Ertugrul Ghazi Urdu		2	1
+Esaret		2	557
+Escalada No Artico com Alex Honnold		2	3
+Escândalo Bem Britânico	2021	2	3
+Escândalo e Intriga		2	8
+Escândalo na Realeza		2	3
+Escândalo no Parlamento Inglês		2	3
+Escândalos e Assassinatos na Família Murdaugh		2	3
+Escape at Dannemora	2018	2	8
+Escola de Magia		2	65
+Escola do Rock		2	45
+Escola dos Romances Proibidos	2024	2	8
+Escola Minerva		2	8
+Escolhendo o Destino		2	23
+Escolinha do Professor Raimundo Nova Geracao		2	80
+Esconda-se		2	12
+Escondi Você no Meu Coração		2	7
+Escondida - Annemizi Saklarken		2	8
+Escorpiao - Akrep		2	19
+Escrava Mãe		2	159
+Escravos da Fé - Os Arautos do Evangelho		2	3
+Escrito Nas Estrelas		2	143
+Escrito no DNA		2	14
+Esgotado por Voce		2	12
+Esmeralda		2	289
+Esmeralda - Zumruduanka		2	26
+Espada e Amores		2	42
+Espada e Fada		2	36
+Espadas e Poder	2020	2	20
+Espartanos Uma Historia Real		2	8
+Especial Papado		2	5
+Especies Raras		2	6
+Espelho Da Vida		2	160
+Esperando o Sol - Gunesi Beklerken		2	54
+Esperando pelo sol		2	9
+Espere um segundo,Harutora-kun (2026)		2	8
+Espíritos na Escola	2023	2	24
+ESPN Jeopardy!		2	10
+Esportes pelo Mundo		2	6
+Esposa em Tempo Integral		2	11
+Esquadrão Bizarro		2	40
+Esquadrão das Cem Feras Gaoranger		2	2
+Esquadrão de Cavaleiros		2	29
+Esquadrão de Confeiteiros		2	16
 Esquadrão de Heróis	2009	2	52
-Esquece Isso!		2	26
-Esquemas da FIFA		2	8
-Esqueça-me se Puder		2	107
+Esquadrão Especial Winspector		2	49
+Esquadrão Marte		2	4
+Esquadrão Relâmpago Changeman		2	55
+Esquadrao Resgate		2	93
+Esquadrão Suicida: Isekai	2024	2	10
+Esquadrao Ufo		2	10
+Esquadrilha Parafuso	1990	2	65
+Esqueca me se Puder		2	107
+Esquece Isso!		2	13
+Esquemas da FIFA		2	4
 Esquiando para o Amor		2	23
-Esquilo Sem Grilo		2	52
+Esquilo Sem Grilo		2	26
+Esref Ruya		2	70
 Essas Mulheres		2	149
 Esse Amor e Para Voce		2	12
-Estacao Temple		2	24
-Estado Civil Complicado - Iliski Durumu Karisik		2	40
-Estado Crítico Vida ou Morte		2	6
-Estado Profundo no Imperio Otomano - Osmanlı'da Derin Devlet		2	30
-Estado Zero		2	12
-Estado de Furia	2026	2	23
-Estado de União		2	10
-Estados Unidos Do Al		2	35
+Esta E para Voce		2	107
 Estação 19	2018	2	106
-Estação Onze		2	20
-Este Mundo Não Vai me Derrubar		2	12
-Este Tonto		2	20
+Estação Onze		2	10
+Estacao Temple		2	12
+Estado Civil Complicado - Iliski Durumu Karisik		2	40
+Estado Crítico: Vida ou Morte		2	6
+Estado de Furia	2026	2	16
+Estado de União		2	10
+Estado Profundo no Imperio Otomano - Osmanlı'da Derin Devlet		2	30
+Estado Zero		2	6
+Estados Unidos Contra o Mundo Quatro Anos Com a Selecao Masculina de Futebol (2026)		2	5
+Estados Unidos do Al		2	35
+Este Mundo Não Vai me Derrubar		2	6
+Este Tonto		2	10
+Estética		2	104
 Estilhaços	2026	2	9
-Estilo à Beira da Estrada		2	12
-Estocolmo Estacao Central		2	3
-Estrada das Lágrimas		2	8
-Estrada de Sangue	2014	2	12
-Estrada para a Felicidade		2	16
-Estrada sem Saída		2	12
-Estranho Amor		2	10
-Estranho Poder		2	164
-Estranho: Contos de Junji Ito para Noites Intranquilas		2	16
-Estrela Distante - Yildizlar Bana Uzak		2	4
-Estrela da Casa		2	229
-Estrela do Pastor - Coban Yildiz		2	16
-Estrela fascinante Patrine		2	104
-Estrela-Guia		2	166
-Estrelas da Música		2	16
-Estrelas no Altar: Anele & Buzza		2	4
-Estética		2	213
-Eta Mundo Melhor		2	442
-Eternal Yesterday		2	8
-Eternamente Apaixonados		2	240
-Ethan o Caminhão Basculante	2017	2	26
-Etiqueta pelo Mundo		2	12
-Etoile a Danca das Estrelas		2	16
-Eu		2	20
-Eu Conheci Jesus		2	8
-Eu Danço		2	60
-Eu Estava La		2	24
-Eu Gordon Ramsay		2	12
-Eu Matei Meu Pai		2	6
-Eu Mato Você		2	12
-Eu Morrerei Neste Amor - Ishq Mein Marjawan		2	160
-Eu Nunca...	2020	2	40
-Eu Não Sou Mendoza		2	40
-Eu Odeio Natal		2	24
-Eu Posso Amar Você		2	26
-Eu Preciso de Romance		2	32
-Eu Queimei Navios - Ne Gemiler Yaktım		2	8
-Eu S2 Arlo	2021	2	19
-Eu Sei O Que Vocês Fizeram No Verão Passado		2	8
-Eu Serei o Amor de Alguém		2	24
-Eu Sou Aquele		2	16
-Eu Sou Franky		2	320
-Eu Sou Groot		2	15
-Eu Sou Stalker		2	8
-Eu Sou a Mae Dela - Ben Onun Annesiyim		2	4
-Eu Sou o Máximo	1997	2	9
-Eu Tenho Um Problema - Bir Derdim Var		2	6
-Eu Terei Sumido na Escuridão		2	14
-Eu Vi		2	36
-Eu Vi: América Latina		2	24
-Eu Vou Te Encontrar	2026	2	8
-Eu e Mickey	2022	2	80
-Eu e o Universo		2	1
-Eu e o Ursinho Pooh		2	50
-Eu meu Pai e um Bebe		2	12
-Eu sou Mae - Sandık Kokusu		2	50
-Eu sou o Conde Mais Bonito		2	12
-Eu, Tu e Ela		2	45
-Eu, Viciado		2	6
-Eu, Você e Toda uma Vida		2	15
-Eu, a Patroa e as Crianças	2001	2	123
-Eu, a Vó e a Boi		2	12
-Euphoria	2019	2	26
-Eureka		2	134
-Eva a Coruja		2	18
-Even a Replica Can Fall in Love		2	2
-Even the Student Council Has Its Holes!		2	12
-Everlasting Longing		2	30
-Everwood: Uma Segunda Chance	2002	2	177
-Everyone Is Doing Great	2021	2	8
-Everything Sucks!	2018	2	10
-Evil By Design: Surviving Nygård		2	6
-Evil: Contatos Sobrenaturais	2019	2	51
-Evilside		2	12
-ExArm		2	24
-Exagerado		2	64
-Exame de Consciência		2	3
-Exclusive Love		2	12
-Exhumed		2	40
-Exilados - Surgunler		2	10
-Exilio em Azul - Maviye Sürgün		2	21
-Exorcista de Aluguel		2	26
-Expatriadas	2024	2	6
-Expedicao Cicloturismo A Vida em Movimento		2	14
-Expedicoes Secretas dos Nazistas		2	12
-Expedição Amazônia	2024	2	5
-Expedição Extrema		2	12
-Explicando		2	51
-Explicando O Sexo		2	10
-Explicando... O Coronavírus		2	6
-Explicando: A Mente		2	5
-Explode Coração		2	310
-Exploding Kittens		3	18
-Explosivos		3	16
-Exposta		3	14
-Express		3	32
-Expresso Sicilia		3	10
-Expresso do Amanhã	2020	3	30
-Expresso do Amanhã	2020	3	30
-Expresso do Amanhã	None	3	30
-Expurgo		3	12
-Extant		3	52
-Exterminadores do Além		3	20
-Extinct		3	10
-Extinto ou Nao		3	16
-Extracurricular		3	20
-Extraordinaria Voce		3	64
-Extraordinária		3	32
-Extrapolations - Um Futuro Inquietante		3	16
-Extreme Hearts		3	16
-Eye Candy		3	9
-Eyeshield 21		3	290
-Eyewitness		3	10
-Ezel		3	427
-e o Bebê!		3	16
-elDLIVE		3	2
-encanto	2018	3	60
-exception	2022	3	8
-extremistas.br		3	16
-É Amor ou Falsidade?		3	16
-É Ouro! O Brilho do Brasil em Tóquio		3	16
-É o Amor: Família Camargo		3	10
-Élite Historias Breves: Patrick		3	3
-Élite Historias Breves: Samuel Omar		3	6
-Éramos Seis		3	308
+Estilo à Beira da Estrada		3	6
+Estocolmo Estacao Central		3	3
+Estou Gravida Vamos Terminar!		3	1
+Estrada das Lágrimas		3	8
+Estrada de Sangue	2014	3	12
+Estrada para a Felicidade		3	8
+Estrada sem Saída		3	6
+Estranho Amor		3	5
+Estranho: Contos de Junji Ito para Noites Intranquilas		3	9
+Estranho Poder		3	82
+Estrela da Casa		3	124
+Estrela Distante - Yildizlar Bana Uzak		3	4
+Estrela do Pastor - Coban Yildiz		3	16
+Estrela fascinante Patrine		3	52
+Estrela-Guia		3	83
+Estrelas da Música		3	8
+Estrelas no Altar: Anele & Buzza		3	4
+Estudos Sociais Crescendo na Era Digital		3	5
 Êta Mundo Bom!		3	100
+Eta Mundo Melhor		3	221
+Eternal Yesterday		3	8
+Eternamente Apaixonados		3	120
+Ethan o Caminhão Basculante	2017	3	26
+Etiqueta pelo Mundo		3	6
+Étoile: a Dança das Estrelas		3	8
+Etterglod		3	7
+Eu		3	10
+Eu, a Patroa e as Crianças	2001	3	123
+Eu, a Vó e a Boi		3	6
+Eu Conheci Jesus		3	8
+Eu Danço		3	30
+Eu e Mickey	2022	3	80
+Eu e o Universo		3	1
+Eu e o Ursinho Pooh		3	25
+Eu Estava Lá		3	12
+Eu, Gordon Ramsay		3	6
+Eu Love Arlo		3	19
+Eu Matei Meu Pai		3	3
+Eu Mato Você		3	6
+Eu, meu Pai e um Bebê		3	6
+Eu Morrerei Neste Amor - Ishq Mein Marjawan		3	160
+Eu Nao Gosto Nem um Pouco do Meu Maninho		3	13
+Eu Não Sou Mendoza		3	40
+Eu Nunca...	2020	3	40
+Eu Odeio Natal		3	12
+Eu Posso Amar Você		3	13
+Eu Preciso de Romance		3	16
+Eu Queimei Navios - Ne Gemiler Yaktım		3	8
+Eu S2 Arlo	2021	3	19
+Eu Sei o Que Vocês Fizeram no Verão Passado		3	8
+Eu Serei o Amor de Alguém		3	12
+Eu Sou a Mae Dela - Ben Onun Annesiyim		3	4
+Eu Sou Aquele		3	8
+Eu Sou Franky		3	160
+Eu Sou Groot		3	10
+Eu sou Mae - Sandık Kokusu		3	50
+Eu sou o Conde Mais Bonito		3	13
+Eu Sou o Máximo	1997	3	9
+Eu Sou Stalker		3	8
+Eu Te Amo, Agora Morra: O Caso de Michelle Carter		3	2
+Eu Tenho Um Problema - Bir Derdim Var		3	6
+Eu Terei Sumido na Escuridão		3	7
+Eu, Tu e Ela		3	50
+Eu Vi		3	18
+Eu Vi: América Latina		3	12
+Eu Viciado		3	6
+Eu, Você, e o Bebê!		3	8
+Eu, Você e Toda uma Vida		3	15
+Eu Vou Te Encontrar	2026	3	8
+EUA: A Luta pela Liberdade		3	6
+Euphoria	2019	3	26
+Eureka		3	70
+Eva, a Coruja		3	9
+Eva Longoria Em busca do Mexico		3	6
+Even a Replica Can Fall in Love		3	13
+Even Given the Worthless		3	1
+Even Given the Worthless Appraiser Class Im Actually the Strongest		3	12
+Even the Student Council Has Its Holes!		3	6
+Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé (2026)		3	1
+Ever After High		3	17
+Everlasting Longing		3	30
+Everwood: Uma Segunda Chance	2002	3	89
+Everyone Is Doing Great	2021	3	8
+Everything Sucks!	2018	3	10
+Everythings Gonna Be Okay		3	10
+Evil By Design- Surviving Nygård		3	3
+Evil: Contatos Sobrenaturais	2019	3	50
+Evilside		3	6
+Ex-Arm (2021)		3	12
+Ex Esposa de Face Dupla		3	1
+Exagerado		3	32
+Exame de Consciência		3	3
+ExArm		3	12
+exception	2022	3	8
+Exclusive Love		3	12
+Exhumed		3	20
+Exilados - Surgunler		3	10
+Exilio em Azul - Maviye Sürgün		3	21
+Exorcista de Aluguel		3	26
+Expatriadas	2024	3	6
+Expedição Amazônia	2024	4	5
+Expedicao Cicloturismo A Vida em Movimento		4	7
+Expedição Extrema		4	6
+Expedições Secretas dos Nazistas		4	6
+Explicando		4	32
+Explicando: A Mente		4	5
+Explicando... Dinheiro		4	5
+Explicando... O Coronavírus		4	3
+Explicando O Sexo		4	5
+Explode Coração		4	155
+Exploding Kittens		4	9
+Explosivos		4	8
+Exposta		4	7
+Exposure		4	6
+Express		4	16
+Expresso do Amanhã	2020	4	30
+Expresso do Amanhã	None	4	30
+Expresso Sicília		4	5
+Expurgo		4	6
+Extant		4	26
+Exterminadores do Além		4	10
+Extinct		4	10
+Extinto ou Não?		4	8
+Extracurricular		4	10
+Extraordinária		4	16
+Extraordinária Você		4	32
+Extraordinary Attorney Minami	2026	4	7
+Extrapolations: Um Futuro Inquietante		4	8
+Extreme Hearts		4	8
+Extremistas.br		4	8
+Eye Candy		4	9
+Eyeshield 21		4	145
+Eyewitness		4	10
+Ezel		4	215

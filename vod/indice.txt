@@ -18,35 +18,42 @@ base: 16 http://corruptx.org:80/movie/hfp5ejnrey/zq0u3kzads/
 base: 17 http://corruptx.org:80/series/hfp5ejnrey/zq0u3kzads/
 base: 18 https://nixplay.lat/movie/saimo-vods/221097/
 base: 19 https://nixplay.lat/series/saimo-vods/221097/
-base: 20 http://4t75eg.cloud/movie/frc-561250/Yrwa1z/
-base: 21 http://4t75eg.cloud/movie/fernando935/mcPT62/
-base: 22 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
-base: 23 http://aponteiecair.lat:80/movie/65689527/29278256/
-base: 24 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
-#	463	126	0
-A	4804	1504	0
-B	1258	524	0
-C	2175	806	0
-D	1583	594	0
-E	1356	378	0
-F	1046	328	0
-G	634	303	0
-H	657	315	0
-I	598	265	0
-J	588	177	0
-K	256	190	0
-L	863	362	0
-M	2140	844	0
-N	951	306	0
-O	4020	1031	0
-P	1588	527	0
-Q	356	106	0
-R	947	381	0
-S	1887	876	0
-T	1681	883	0
-U	1387	219	0
-V	705	237	0
-W	197	131	0
-X	52	14	0
-Y	48	80	0
-Z	114	38	0
+base: 20 http://4t75eg.cloud/movie/enioromano22/Zmd65P/
+base: 21 http://4t75eg.cloud/series/enioromano22/Zmd65P/
+base: 22 http://4t75eg.cloud/movie/frc-561250/Yrwa1z/
+base: 23 http://4t75eg.cloud/series/frc-561250/Yrwa1z/
+base: 24 http://4t75eg.cloud/movie/fernando935/mcPT62/
+base: 25 http://4t75eg.cloud/series/fernando935/mcPT62/
+base: 26 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
+base: 27 http://telaplay93.top:80/series/LuizDavi@/fBkvnKe5Mq/
+base: 28 http://aponteiecair.lat:80/movie/65689527/29278256/
+base: 29 http://aponteiecair.lat:80/series/65689527/29278256/
+base: 30 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
+base: 31 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/
+#	567	163	0
+A	5167	1670	0
+B	1392	617	0
+C	2467	963	0
+D	1789	683	0
+E	1468	434	0
+F	1190	390	0
+G	746	372	0
+H	774	393	0
+I	670	326	0
+J	661	205	0
+K	295	237	0
+L	982	431	0
+M	2365	1005	0
+N	1064	347	0
+O	4105	1125	0
+P	1789	604	0
+Q	390	122	0
+R	1051	471	0
+S	2157	1021	0
+T	1857	1000	0
+U	1498	254	0
+V	792	283	0
+W	233	176	0
+X	56	17	0
+Y	58	99	0
+Z	119	45	0

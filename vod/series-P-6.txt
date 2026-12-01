@@ -1,0 +1,37 @@
+@Putin: A Russian Spy Story
+1	1	dub	21:155585,25:155585,23:155585,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6464994.mp4
+1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3015517.mp4,http://minhamelhordns.vip:80/series/65689527/29278256/1903752.mp4
+1	2	dub	21:155586,25:155586,23:155586,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6464996.mp4
+1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3015518.mp4,http://minhamelhordns.vip:80/series/65689527/29278256/1903753.mp4
+1	3	dub	21:155587,25:155587,23:155587,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6464999.mp4
+1	3	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3015519.mp4,http://minhamelhordns.vip:80/series/65689527/29278256/1903754.mp4
+@The Pendragon Cycle Rise of the Merlin
+1	1	dub	21:363683,25:363683,23:363683,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472619.mp4
+1	1	leg	http://minhamelhordns.vip:80/series/65689527/29278256/2047135.mp4
+1	2	dub	21:365105,25:365105,23:365105,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472621.mp4
+1	2	leg	http://minhamelhordns.vip:80/series/65689527/29278256/2047136.mp4
+1	3	dub	21:365954,25:365954,23:365954,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472623.mp4
+1	3	leg	http://minhamelhordns.vip:80/series/65689527/29278256/2047137.mp4
+1	4	dub	21:366504,25:366504,23:366504,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472625.mp4
+1	4	leg	http://minhamelhordns.vip:80/series/65689527/29278256/2047138.mp4
+1	5	dub	21:371082,25:371082,23:371082,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472627.mp4
+1	5	leg	http://minhamelhordns.vip:80/series/65689527/29278256/2047139.mp4
+1	6	dub	21:371329,25:371329,23:371329,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472628.mp4
+1	6	leg	http://minhamelhordns.vip:80/series/65689527/29278256/2052397.mp4
+1	7	dub	21:372628,25:372628,23:372628,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472629.mp4
+1	7	leg	http://minhamelhordns.vip:80/series/65689527/29278256/2053711.mp4
+@The Pirate Bay (2024)
+1	1	dub	21:392159,25:392159,23:392159,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472105.mp4
+1	1	leg	http://minhamelhordns.vip:80/series/65689527/29278256/2346619.mp4
+1	2	dub	21:392639,25:392639,23:392639,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472107.mp4
+1	3	dub	21:393458,25:393458,23:393458,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472111.mp4
+1	4	dub	21:393776,25:393776,23:393776,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472113.mp4
+1	5	dub	21:394222,25:394222,23:394222,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472115.mp4
+1	6	dub	21:394391,25:394391,23:394391,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472117.mp4
+@The Pushover (2025)
+1	1	dub	21:372653,25:372653,23:372653,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472335.mp4
+1	2	dub	21:372704,25:372704,23:372704,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472338.mp4
+1	3	dub	21:372705,25:372705,23:372705,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472341.mp4
+1	4	dub	21:374470,25:374470,23:374470,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472344.mp4
+1	5	dub	21:374471,25:374471,23:374471,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472347.mp4
+1	6	dub	21:375226,25:375226,23:375226,http://newx2.top:80/series/LuizDavi@/fBkvnKe5Mq/6472349.mp4

@@ -1,17 +1,45 @@
 {
-  "data": "2026-11-29T14:59:28.982734+00:00",
-  "servidores_testados": 32,
-  "servidores_ativos": 23,
-  "servidores_caidos": 9,
-  "hosts_caidos": [
-    "aponteiecair.lat:80",
-    "comprarebom.xyz",
-    "dry-frost-f2e2.gin4uxm3xv9o.workers.dev",
-    "husky-denny-fenixflixaddon-ec8e842b.koyeb.app",
-    "muddy-art-490f.playerscdnns.workers.dev",
-    "nsrv1.appanimeplus.tk",
-    "sparkling-art-6d5f.playerscdnn.workers.dev",
-    "streaming-de-2.flyfile.app",
-    "zunderflix.lat"
+  "data": "2026-12-01T09:59:29.603537+00:00",
+  "servidores_testados": 6,
+  "servidores_ativos": 6,
+  "servidores_caidos": 0,
+  "hosts_caidos": [],
+  "detalhes": [
+    {
+      "servidor": "4t75eg.cloud (enioromano22)",
+      "ativo": true,
+      "ms": 780,
+      "status": "Active"
+    },
+    {
+      "servidor": "4t75eg.cloud (frc-561250)",
+      "ativo": true,
+      "ms": 546,
+      "status": "Active"
+    },
+    {
+      "servidor": "4t75eg.cloud (fernando935)",
+      "ativo": true,
+      "ms": 671,
+      "status": "Active"
+    },
+    {
+      "servidor": "telaplay93.top:80 (LuizDavi@)",
+      "ativo": true,
+      "ms": 358,
+      "status": "Active"
+    },
+    {
+      "servidor": "aponteiecair.lat:80 (65689527)",
+      "ativo": true,
+      "ms": 77,
+      "status": "Active"
+    },
+    {
+      "servidor": "dbonline.tech-cdn.top:80 (ke-vin-0928392083)",
+      "ativo": true,
+      "ms": 358,
+      "status": "Active"
+    }
   ]
 }

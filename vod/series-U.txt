@@ -1,219 +1,254 @@
-UFO		0	8
-UFO Princess Valkyrie		0	12
-UNDER NINJA		0	12
-Uchi no Maid ga Uzasugiru!		0	26
-Uchi no Shishou wa Shippo ga Nai		0	16
-Udon no Kuni no Kiniro Kemari		0	24
+The Ultimate Fighter		0	1
+The Unseen (2026)		0	24
+Übel Blatt	2025	0	12
+Üç Kuruş		0	28
+Uchi no Maid ga Uzasugiru!		0	13
+Uchi no Shishou wa Shippo ga Nai		0	8
+Udon no Kuni no Kiniro Kemari		0	12
 Ueno san wa Bukiyou		0	12
-Uga-Uga		0	442
+UFO		0	4
+UFO Princess Valkyrie		0	12
+Uga-Uga		0	221
 Ugly Americans		0	31
-Ugly Betty		0	170
-Ultima Coisa que Diria a Voce		0	22
-Ultima Hora		0	12
-Ultimate Beastmaster Brasil		0	58
+Ugly Betty		0	85
+Uglymug, Epicfighter		0	12
+Última Coisa que Diria a Você		0	11
+Ultima Hora		0	6
+Últimas Férias	2023	0	8
+Ultimate Beastmaster Brasil		0	29
 Ultimate Homem-Aranha	2012	0	104
+Último Ato	2024	0	7
+Ultimo Dia dos Nazis		0	6
 Ultimo Quadro - Ultima Foto - Son Kare		0	7
-Ultra Violeta e o Escorpião Negro		0	32
-Ultraman		0	62
-Ultraman Blazar		0	50
+Ultra Violeta e o Escorpião Negro		0	16
+Ultraman		0	31
+Ultraman Blazar		0	25
+Ultraman Omega		0	8
+Ultraman Teo (2026)		0	20
 Ultramarine Magmell		0	13
-Ultras: Paixão e Morte		0	6
-Ulysses: Jeanne d'Arc and the Alchemist Knight		0	24
-Um Advogado por um Dólar		0	24
-Um Amor Diferente do Seu		0	28
-Um Amor Impossível! Ou não...	2025	0	32
-Um Amor Que Ilumina		0	20
-Um Amor Tao Bom		0	26
-Um Amor Tão Lindo		0	48
+Ultras: Paixão e Morte		0	3
+Ulysses: Jeanne d'Arc and the Alchemist Knight		0	12
+Um Advogado Fora da Lei		0	16
+Um Advogado por um Dólar		0	12
+Um Amor Arriscado Demais para Resistir		0	39
 Um Amor de Cinema	2025	0	10
-Um Amor de Familia		0	366
-Um Amor no Paraiso		0	24
+Um Amor de Familia		0	183
+Um Amor Diferente do Seu		0	14
+Um Amor Impossível! Ou não...	2025	0	16
+Um Amor no Paraíso		0	12
+Um Amor Que Ilumina		0	10
+Um Amor Tao Bom		0	26
+Um Amor Tão Lindo		0	24
 Um Anjo Caiu do Céu		0	140
-Um Anjo Dos Infernos		0	13
-Um Assassino Entre Amigos		0	12
-Um Assunto Privado		0	16
-Um Beijo do Gordo		0	8
+Um Anjo dos Infernos		0	13
+Um Arremesso Overtime Elite		0	12
+Um Artista Polemico (2026)		0	6
+Um Assassino Entre Amigos		0	7
+Um Assunto Privado		0	8
+Um Beijo do Gordo		0	4
 Um Belo Dia		0	32
-Um Belo Dia para Morrer		0	32
+Um Belo Dia para morrer		0	32
 Um Bom Dia para Ser um Cachorro		0	14
-Um Bom Garoto		0	32
-Um Bom Homem		0	1
-Um Caminho Para o Destino		0	135
-Um Caozinho Genial		0	25
-Um Capitão		0	12
+Um Bom Garoto		0	16
+Um Bom Homem		0	14
+Um Caminho Para o Destino		0	134
+Um Cãozinho Genial		0	25
+Um Capitão		0	6
+um Cara Comum	2023	0	19
 Um Casamento Feliz		0	9
 Um Cavalheiro em Moscou	2024	0	8
-Um Choque de Amor		0	20
+Um Choque de Amor		0	10
 Um Contador no Mundo do Crime	2024	0	9
-Um Conto Sombrio dos Grimm	2021	0	10
 Um Conto de Duas Cidades	2026	0	4
-Um Conto de Fadas Perfeito		0	10
-Um Conto de Uma Noite - Bir Gece Masali		0	35
-Um Corpo que Gera		0	16
-Um Crush de Primeira		0	20
-Um Date com o Diabo		0	6
-Um Dia		0	28
-Um Dia Qualquer		0	22
-Um Dia de Cada Vez		0	84
-Um Dia de Chef		0	104
-Um Dia em Família com a Disney		0	60
-Um Distrito do Alem		0	12
-Um Drink no Inferno		0	60
-Um Espião Entre Amigos	2022	0	12
-Um Espião Infiltrado	2024	0	8
-Um Galo para Escapulário		0	13
-Um Genio Chamado Jo		0	41
-Um Grude de Amor		0	24
-Um Homem Sem Filtros	2024	0	12
-Um Homem da Flórida		0	14
-Um Homem por Inteiro		0	12
-Um Inferno Para Voce		0	11
-Um Lar na Natureza		0	8
-Um Litro de Lagrimas - Bir Litre Gözyaşı		0	15
-Um Lobo como Eu		0	26
-Um Lugar ao Sol		0	238
-Um Maluco No Pedaço		0	148
-Um Maluco na TV		0	276
-Um Milagre		0	406
-Um Milhao de Vezes Amor		0	10
-Um Milhão de Coisas	2018	0	97
-Um Monstro Como Nunca se Viu		0	12
-Um Mundo Diferente		0	20
-Um Natal Nada Normal		0	3
-Um Novo Corpo Uma Nova Vida		0	6
-Um Ombro Para Chorar		0	7
-Um Passo de Cada Vez		0	20
-Um Pedaco da Sua Mente		0	12
-Um Pesadelo Americano	2024	0	3
-Um Pesadelo de Casamento		0	24
-Um Planeta Perfeito		0	10
-Um Pouco Grande Demais	2018	0	13
-Um Pouco de Luz do Sol		0	35
-Um Rapaz Adequado		0	12
-Um Refúgio para o Amor		0	124
-Um Romance Sem Igual		0	12
-Um Sonho até Você		0	24
-Um Só Coração		0	53
-Um Tanto Familiar		0	16
-Um Trabalho do Inferno		0	16
-Um Trem para o Qatar		0	16
-Um Trilhao de Dolares		0	12
-Um Vento Louco - Bir Deli Ruzgar		0	6
-Um Yakuza Genial: Tatsu Imortal		0	20
 Um conto de fadas		0	13
+Um Conto de Fadas Perfeito		0	5
+Um Conto de Uma Noite		0	2
+Um Conto de Uma Noite - Bir Gece Masali		0	35
+Um Conto Sombrio dos Grimm	2021	0	10
+Um Corpo que Gera		0	8
+Um Crush de Primeira		0	20
+Um Date com o Diabo		0	3
+Um de Nós Está Mentindo		0	16
 Um de Nós - İçimizden Biri		0	6
-Um de Nós Está Mentindo		0	32
-Uma Advogada Extraordinária		0	32
-Uma Alma, duas caras		0	129
-Uma Bela Impostora		0	101
-Uma Carta para Eva		0	5
-Uma Casa na Pradaria	2026	0	8
-Uma Chamada para a Esperança		0	19
-Uma Conspiração Sueca		0	12
-Uma Dose Diaria de Sol		0	24
-Uma Equipe Muito Especial		0	16
-Uma Escolha do Coracao		0	152
-Uma Esposa em Miniatura	2026	0	10
-Uma Estrela Mais Radiante Que o Sol	2025	0	12
-Uma Familia Perfeita		0	20
-Undead Murder Farce		0	13
-Ushio e Tora		0	52
-Uma Familia Quase Perfeita		1	12
-Uma Família Exemplar		1	20
+Um Dia		0	14
+Um Dia de Cada Vez		0	39
+Um Dia de Chef		0	52
+Um Dia em Família com a Disney		0	30
+Um Dia Qualquer		0	11
+Um Diabo na Familia O Caso de Ruby Franke		0	3
+Um Distrito do Além		0	6
+Um dos Garotos		0	4
+Um dos Nossos David Chase e a Familia Soprano		0	2
+Um Drink no Inferno		0	30
+Um Encontro as cegas com o meu destino		0	36
+Um Espião Entre Amigos	2022	0	6
+Um Espião Infiltrado	2024	0	16
+Um Galo para Escapulário		0	13
+Um Genio Chamado Jo		0	5
+Um Grude de Amor		0	12
+Um Herói do Coração		0	6
+Um Homem Chamado Coruja		0	10
+Um Homem da Flórida		0	7
+Um Homem Decente		0	6
+Um Homem por Inteiro		0	6
+Um Homem Sem Filtros	2024	0	12
+Um Inferno Para Voce		0	11
+Um Lar na Natureza		0	4
+Um Litro de Lagrimas - Bir Litre Gözyaşı		0	15
+Um Lobo como Eu		0	13
+Um Lugar ao Sol		0	119
+Um Maluco na TV		0	138
+Um Maluco no Pedaço		1	148
+Um Milagre		1	203
+Um Milhão de Coisas	2018	1	87
+Um Milhao de Vezes Amor		1	10
+Um Monstro Como Nunca se Viu		1	6
+Um Mundo Diferente		1	144
+Um Natal Filipino		1	4
+Um Natal Nada Normal		1	3
+Um Novo Corpo, Uma Nova Vida		1	3
+Um Ombro Para Chorar		1	7
+Um Passo de Cada Vez		1	10
+Um Pedaco da Sua Mente		1	12
+Um Pesadelo Americano	2024	1	6
+Um Pesadelo de Casamento		1	12
+Um Planeta Perfeito		1	5
+Um Pouco de Luz do Sol		1	35
+Um Pouco Grande Demais	2018	1	13
+Um Rapaz Adequado		1	6
+Um Refúgio Para o Amor		1	127
+Um Romance Sem Igual		1	8
+Um So Golpe Modo Deus		1	23
+Um Sonho até Você		1	12
+Um Tanto Familiar		1	8
+Um Trabalho do Inferno		1	8
+Um Trem para o Apocalipse		1	10
+Um Trem para o Qatar		1	8
+Um Trilhão de Dólares		1	6
+Um Vento Louco - Bir Deli Ruzgar		1	6
+Um Yakuza Genial: Tatsu Imortal		1	10
+Uma Advogada Extraordinária		1	16
+Uma Alma, Duas Caras		1	129
+Uma Bela Impostora		1	101
+Uma Carta para Eva		1	5
+Uma Casa de Familia		1	11
+Uma Casa na Pradaria	2026	1	8
+Uma Chamada para a Esperança		1	11
+Uma Conspiração Sueca		1	6
+Uma Dose Diária de Sol		1	12
+Uma Equipe Muito Especial		1	8
+Uma Escolha do Coração		1	76
+Uma Esposa em Miniatura	2026	1	10
+Uma Estrela Mais Radiante Que o Sol	2025	1	12
+Uma Família da Pesada	1999	1	637
+Uma Família de Peso		1	14
+Uma Família Exemplar		1	10
 Uma Família Inusitada	2024	1	12
-Uma Família da Pesada	1999	1	636
-Uma Fazenda de Flores		1	8
-Uma Fortuna Qualquer		1	22
-Uma Historia de Amor - Bir Ask Hikayesi		1	170
-Uma História de Amor		1	170
-Uma Imensidão de Erros: O Caso de Jeffrey MacDonald		1	10
-Uma Loja Para Assassinos		1	32
+Uma Família Perfeita		1	8
+Uma Família Quase Perfeita		1	6
+Uma Fazenda de Flores		1	4
+Uma Fortuna Qualquer		1	11
+Uma História de Amor		1	85
+Uma Historia de Amor - Bir Ask Hikayesi		1	85
+Uma Imensidão de Erros: O Caso de Jeffrey MacDonald		1	5
+Uma Loja Para Assassinos		1	16
+Uma Mãe Perfeita		1	4
 Uma Maldição de Família	2023	1	20
-Uma Mente Excepcional	2024	1	32
-Uma Morte em Vermelho		1	8
-Uma Mãe Perfeita		1	8
-Uma Noite De Crime		1	40
-Uma Noite em Idaho Os Assassinatos na Faculdade		1	8
-Uma Nova Mulher		1	48
-Uma Nova Mulher - Zeytin Agaci		1	48
-Uma Nova Vida		1	66
-Uma Nova Vida - Yeni Hayat		1	26
-Uma Odisséia Coreana		1	40
-Uma Pitada de Magia		1	104
-Uma Pitada de Magia: Cidade Misteriosa		1	20
+Uma Mente Excepcional	2024	1	31
+Uma Morte em Vermelho		1	4
+Uma Mulher de Substancia		1	3
+Uma Noite de Crime		1	20
+Uma Noite de Primavera		1	16
+Uma Noite em Idaho Os Assassinatos na Faculdade		1	4
+Uma Nova Mulher		1	24
+Uma Nova Mulher - Zeytin Agaci		1	24
+Uma Nova Vida		1	33
+Uma Nova Vida - Yeni Hayat		1	13
+Uma Odisséia Coreana		1	20
+Uma Pitada de Magia		1	52
+Uma Pitada de Magia: Cidade Misteriosa		1	10
 Uma Questão de Química	2023	1	8
-Uma Rosa Com Amor		1	290
-Uma Salva de Palmas - Kuvvetli Bir Alkis		1	12
-Uma Seul Desconhecida		1	24
+Uma Rosa com Amor		1	145
+Uma Salva de Palmas - Kuvvetli Bir Alkis		1	6
+Uma Segunda Chance com Minha Amante Secreta		1	10
+Uma semana para Amelia		1	5
+Uma Seul Desconhecida		1	12
 Uma Só Voz Cantando	2022	1	15
-Uma Turma Genial		1	20
-Uma Verdadeira Vida de Inseto		1	20
-Uma Vida Nova		1	66
-Uma Vizinha de Outro Mundo		1	24
-Uma semana para Amelia		1	10
+Uma Turma Genial		1	10
+Uma Verdadeira Vida de Inseto		1	10
+Uma Vida Nova		1	65
+Uma Vizinha de Outro Mundo		1	12
 Umamusume: Cinderella Gray	2025	1	23
-Umamusume: Cinderella Gray		1	23
+Umamusume: Pretty Derby		1	39
 Umayon		1	10
-Umthetho		1	14
-Un Buen Divorcio		1	20
+Umthetho		1	7
+Un buen divorcio		1	10
 Un Extraño Enemigo		1	14
-UnREAL		1	78
-Unbreakable Kimmy Schmidt		1	102
-Unbroken: Nada A Perder		1	12
+Un-Go		1	13
+Unbreakable Kimmy Schmidt		1	51
+Unbroken: Nada A Perder		1	6
 Uncle's Obsession with Cute Things		1	1
-Uncoupled		1	16
+Uncoupled		1	8
 Undead Girl Murder Farce		1	13
-Undead Unluck	2023	1	48
-Under Salt Marsh		1	12
+Undead Murder Farce		1	13
+Undead Unluck	2023	1	24
+UNDER NINJA		1	12
+Under Salt Marsh		1	6
 Under The Dome	2013	1	39
-Underdogs Coadjuvantes Selvagens		1	10
-Underground - Uma História De Resistência		1	20
-Undone	2019	1	16
-Unexpectedly Naughty Fukami		1	3
-Unfamiliar	2026	1	6
-Unforgettable	2011	1	61
-Unforgotten		1	16
-Unge lovende		1	10
-Unicorn: Warriors Eternal	2023	1	10
-Unicornio Implacavel		1	14
-Unidade 42		1	20
-Unidade Básica		1	48
-Unidade de Elite GIGN		1	12
-Unidos pelo Destino - Purgatorio - Limbo - Arafta - Bound by Fate		1	97
-Unidos: Manchester City Tricampeão		1	12
-Unigata		1	206
-United We Fall		1	8
-Unitopia		1	4
-Universal Basic Guys		1	26
-Universo Ashley Garcia		1	16
-Universos Paralelos		1	12
-União de Sangue		1	8
-Unknown		1	290
-Unlucky Bae		1	20
-Unmasked		1	6
-Unnamed Memory		1	24
-Unsolved		1	20
-Unspeakable		1	8
-Until I Kill You		1	2
-Untold: Entre o Campo e o Crime		1	8
-Upload		1	58
-Upright	2019	1	16
-Urara Meirochou		1	24
-Urgente		1	98
-Ursinhos Carinhosos Libere a Magia		1	12
-Ursinhos Carinhosos e Seus Primos		1	18
-Ursinhos em Curso		1	146
-Ursos Sem Curso	2015	1	120
-Us		1	212
-Usagi Drop		1	11
-Use Sua Voz	2023	1	3
-Ushinawareta Mirai Wo Motomete		1	26
-Utawarerumono		1	64
-Utopia		1	22
-Utopia Falls		1	9
-Uzaki-chan wa Asobitai!		1	50
-um Cara Comum	2023	1	19
-Últimas Férias	2023	1	8
-Último Ato	2024	1	7
-Übel Blatt	2025	1	24
-Üç Kuruş		1	28
+Undercover High School		1	12
+Underdogs: Coadjuvantes Selvagens		1	5
+Underground - Uma História de Resistência		1	20
+Undone	2019	2	16
+Unexpectedly Naughty Fukami		2	3
+Unfamiliar	2026	2	6
+Unforgettable	2011	2	61
+Unforgotten		2	16
+Unge lovende		2	10
+União de Sangue		2	4
+Unicorn: Warriors Eternal	2023	2	10
+Unicórnio Implacável		2	7
+Unidade 42		2	10
+Unidade Básica		2	24
+Unidade de Elite GIGN		2	6
+Unidentified with Demi Lovato		2	4
+Unidos: Manchester City Tricampeão		2	6
+Unidos pelo Destino - Purgatorio - Limbo - Arafta - Bound by Fate		2	97
+Unigata		2	103
+United We Fall		2	8
+UniteUp!		2	27
+Unitopia		2	2
+Universal Basic Guys		2	13
+Universo Ashley Garcia		2	8
+Universos Paralelos		2	6
+Unknown		2	145
+Unknown Serial Killers of America		2	3
+Unlucky Bae		2	10
+Unmasked		2	3
+Unnamed Memory		2	36
+UnREAL		2	39
+Unsolved		2	10
+Unspeakable		2	8
+Until I Kill You		2	2
+Untold: Entre o Campo e o Crime		2	4
+Upload		2	29
+Upright	2019	2	16
+Urara Meirochou		2	12
+Urgent Landing		2	49
+Urgente		2	49
+Ursinhos Carinhosos e Seus Primos		2	6
+Ursinhos Carinhosos: Libere a Magia		2	6
+Ursinhos em Curso		2	73
+Ursos Sem Curso	2015	2	96
+Us		2	106
+Usagi Drop		2	11
+Use Sua Voz	2023	2	3
+Ushinawareta Mirai Wo Motomete		2	13
+Ushio e Tora		2	26
+Utan filter – längdlandslaget mot OS		2	32
+Utawarerumono		2	32
+Utopia		2	14
+Utopia Falls		2	9
+Uzak Sehir		2	70
+Uzaki-chan wa Asobitai!		2	25
+Uzaki Sehir Cidade		2	50
+Uzumaki		2	4

@@ -1,356 +1,390 @@
-A Queda 4k (2022)	dub=20:182584,21:182584
-A Química que Há Entre Nós 4K (2020)	dub=20:282067,21:282067
-As Quatro Estações do Amor 4K (2024)	dub=20:319544,21:319544
-O Quarto ao Lado 4K (2024)	dub=20:318441,21:318441
-O Que é uma Mulher? (2022)	dub=20:403770,20:403769,21:403770,21:403769
-O Que Eu Vi, O Que Nós Veremos (1973)	dub=20:336850,21:336850
-O Que Fica por Dizer	dub=24:6246643
-O Que Fica por Dizer 4K (2026)	dub=20:399001,21:399001
-O Que Tiver Que Ser 4K (2024)	dub=20:295719,21:295719
-O Quebra Nozes e os Quatro Reinos 4K	dub=20:22515,21:22515
-O Quiosque 4K (2024)	dub=20:284556,20:284042,21:284556,21:284042
-Os Quebra-Nozes 4K (2024)	dub=20:299287,21:299287
-Q & A - Sem Lei,Sem Justiça	dub=18:31598	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=31598&versao=leg
-Quad Gods	dub=18:1275790,20:282114,21:282114	leg=18:1275790.mp4?lang=leg,22:87212
-QUADRIGEMEOS DO TIO DO MEU EX	dub=22:303069
-Quadrilha de Sádicos 2	dub=18:18477,20:359756,20:359755,21:359756,21:359755,22:51551	leg=18:18477.mp4?lang=leg,22:87207
-Quadrilha Maldita	dub=18:37481,20:368248,21:368248,22:98927	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=37481&versao=leg
-Qual Seu Numero? (2011)	dub=18:63492,20:344572,20:344571,21:344572,21:344571,22:18936	leg=22:87218
-Qualquer Gato Vira-Lata	dub=18:74053,20:82572.avi,21:82572.avi,22:39161	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=74053&versao=leg
-Qualquer Gato Vira-Lata 2 (2015)	dub=18:322977,20:82576,21:82576,https://embedplayer2.xyz/cdn/hls/180213015bee6f11bae113beebfc9404/master.txt,22:39146	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=322977&versao=leg
-Quand vient lautomne	dub=20:372720,21:372720	leg=22:251113
-Quando a Festa Acabar (1993)	dub=18:102408	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=102408&versao=leg
-Quando a Guerra Acabar (2023)	dub=18:1120543,20:275518,20:275517,21:275518,21:275517,https://embedplayer2.xyz/cdn/hls/279412e7fe8d2de8afce7d3ee91bafa2/master.txt,22:37146	leg=22:87213
-QUANDO A JUSTICA VOLTA DA MORTE	leg=22:302782
-Quando a Luz Arrebenta	dub=20:369226,21:369226	leg=22:99636
-Quando a Morte Chega (2022)	dub=18:934641,20:348329,20:348328,21:348329,21:348328,22:45818	leg=22:87223
-Quando a Morte Sussurra	dub=18:1134433,20:309865,20:309864,21:309865,21:309864,22:51557	leg=22:87228
-Quando a Morte Sussurra 2 (2024)	dub=18:1247019,20:309867,20:309866,21:309867,21:309866,https://embedplayer2.xyz/cdn/hls/c39922979523d095522370fec6a435d0/master.txt,22:51567	leg=22:87259
-Quando a Morte Sussurra 3	dub=18:1410399,20:366328,20:366327,21:366328,21:366327,https://embedplayer2.xyz/cdn/hls/cbe5a57c3fcd45d4df65afeb458e09a9/master.txt,22:97343	leg=22:97285
-Quando a Sorte Acaba	dub=18:678585,23:1861833,22:18939	leg=22:87266
-Quando A Verdade Veio A Tona Um Amor Ardente	leg=22:303364
-Quando a Vida Acontece (2020)	dub=18:754800,20:87171,21:87171,https://embedplayer2.xyz/cdn/hls/565770bf40a6c822f59f40a76d4aaee5/master.txt,22:30861	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=754800&versao=leg
-Quando Anjos Cantam	dub=18:57210,20:31585,21:31585,22:18941	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=57210&versao=leg
-Quando as Luzes se Apagam (2016)	dub=18:345911,20:21827,21:21827,https://embedplayer2.xyz/cdn/hls/2ecfd08eb6206dd6c56c6342a4fb77a5/master.txt,22:51562	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=345911&versao=leg
-Quando as Metralhadoras Cospem	dub=18:8446,20:64462,21:64462,22:30867	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8446&versao=leg
-Quando as Mulheres Querem Provas	dub=20:379483,21:379483,22:256505	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=184158&versao=leg
-Quando Brota o Amor	dub=18:48207,20:359758,20:359757,21:359758,21:359757,22:42704	leg=22:87233
+A Queda 4k	dub=20:182584,24:182584,22:182584,30:54272,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433799.mp4
+A Queda do Japao na Segunda Guerra Mundial (2015)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1866937.mp4
+A Química que Há Entre Nós 4K	dub=20:282067,24:282067,22:282067,30:54277,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433800.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851883.mp4
+As Quatro Estações do Amor 4K	dub=20:319544,24:319544,22:319544,30:54674,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433893.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851986.mp4
+O Quarto ao Lado 4K	dub=20:318441,24:318441,22:318441,30:57644,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434562.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851717.mp4
+O Que é uma Mulher? (2022) (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387712.mp4
+O Que Eu Vi, O Que Nós Veremos	dub=20:336850,24:336850,22:336850,http://minhamelhordns.vip:80/movie/65689527/29278256/1864806.mp4
+O Que Fica por Dizer 4K	dub=20:399001,24:399001,22:399001,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6246643.mp4
+O Que Fica por Dizer 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393603.mp4
+O Que Mais Pode Acontecer (2001)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1877948.mp4
+O Que Tiver Que Ser 4K	dub=20:295719,24:295719,22:295719,30:57649,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434563.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851799.mp4
+O Quebra Nozes e os Quatro Reinos 4K	dub=20:22515,24:22515,22:22515,http://minhamelhordns.vip:80/movie/65689527/29278256/1852107.mp4
+O Quebra Nozes Versao Hip Hop (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887301.mp4
+O Quiosque 4K	dub=20:284556,20:284042,24:284556,24:284042,22:284556,22:284042,30:57659,30:300784,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434565.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5455351.mp4
+Os Quatro 1 (2012)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1855736.mp4
+Os Quatro da Ave Maria (1968) (1968)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387790.mp4
+Os Quebra-Nozes 4K	dub=20:299287,24:299287,22:299287,30:57927,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434624.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1853161.mp4
+Q & A - Sem Lei,Sem Justiça	dub=18:31598
+Quad Gods	dub=18:1275790,20:282114,24:282114,22:282114,30:87212,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441035.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1867031.mp4	leg=18:1275790.mp4?lang=leg,30:87212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791990.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831413.mp4
+QUADRIGEMEOS DO TIO DO MEU EX	dub=30:303069,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799224.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460532.mp4
+Quadrilha de Sádicos 2	dub=18:18477,20:359756,20:359755,24:359756,24:359755,22:359756,22:359755,30:51551,30:87207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784187.mp4	leg=18:18477.mp4?lang=leg,30:87207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791967.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839434.mp4
+Quadrilha Maldita	dub=18:37481,20:368248,24:368248,22:368248,30:98927,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794668.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707669.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890748.mp4
+Qual Seu Numero? (2011)	dub=18:63492,20:344572,20:344571,24:344572,24:344571,22:344572,22:344571,30:18936,30:87218,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776541.mp4	leg=30:87218,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792008.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828571.mp4
+Qualquer Gato Vira-Lata	dub=18:74053,20:82572.avi,24:82572.avi,22:82572.avi,30:39161,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781681.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818975.mp4
+Qualquer Gato Vira-Lata 2 (2015)	dub=18:322977,20:82576,24:82576,22:82576,30:39146,https://embedplayer2.xyz/cdn/hls/180213015bee6f11bae113beebfc9404/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781584.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430357.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819095.mp4
+Quand vient lautomne	dub=20:372720,24:372720,22:372720,30:251113,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4708285.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6392444.mp4	leg=30:251113,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794930.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806571.mp4
+Quando a Festa Acabar (1993)	dub=18:102408
+Quando a Guerra Acabar (2023)	dub=18:1120543,20:275518,20:275517,24:275518,24:275517,22:275518,22:275517,30:37146,30:87213,https://embedplayer2.xyz/cdn/hls/279412e7fe8d2de8afce7d3ee91bafa2/master.txt	leg=30:87213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792035.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848928.mp4
+QUANDO A JUSTICA VOLTA DA MORTE	dub=30:302782,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460250.mp4	leg=30:302782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798898.mp4
+Quando a Luz Arrebenta	dub=20:369226,24:369226,22:369226,30:99636,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707803.mp4	leg=30:99636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794968.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850966.mp4
+Quando a Morte Chega (2022)	dub=18:934641,20:348329,20:348328,24:348329,24:348328,22:348329,22:348328,30:45818,30:87223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782835.mp4	leg=30:87223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792078.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836649.mp4
+Quando a Morte Sussurra	dub=18:1134433,20:309865,20:309864,24:309865,24:309864,22:309865,22:309864,30:51557,30:87228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784241.mp4	leg=30:87228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792141.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837205.mp4
+Quando a Morte Sussurra 2 (2024)	dub=18:1247019,20:309867,20:309866,24:309867,24:309866,22:309867,22:309866,30:51567,30:87259,https://embedplayer2.xyz/cdn/hls/c39922979523d095522370fec6a435d0/master.txt	leg=30:87259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792111.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846781.mp4
+Quando a Morte Sussurra 3	dub=18:1410399,20:366328,20:366327,24:366328,24:366327,22:366328,22:366327,30:97343,30:97285,https://embedplayer2.xyz/cdn/hls/cbe5a57c3fcd45d4df65afeb458e09a9/master.txt	leg=30:97285,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794395.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840111.mp4
+Quando a Sorte Acaba	dub=18:678585,30:18939,30:87266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776557.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425530.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441041.mp4	leg=30:87266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792172.mp4
+Quando A Verdade Veio A Tona Um Amor Ardente	dub=30:303364,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460819.mp4	leg=30:303364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799169.mp4
+Quando a Vida Acontece (2020)	dub=18:754800,20:87171,24:87171,22:87171,30:30861,https://embedplayer2.xyz/cdn/hls/565770bf40a6c822f59f40a76d4aaee5/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779702.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428383.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1813042.mp4
+Quando Anjos Cantam	dub=18:57210,20:31585,24:31585,22:31585,30:18941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776574.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425531.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863162.mp4
+Quando as Luzes se Apagam (2016)	dub=18:345911,20:21827,24:21827,22:21827,30:51562,https://embedplayer2.xyz/cdn/hls/2ecfd08eb6206dd6c56c6342a4fb77a5/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784297.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433170.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1869855.mp4
+Quando as Metralhadoras Cospem	dub=18:8446,20:64462,24:64462,22:64462,30:30867,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779326.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428385.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1888169.mp4
+Quando as Mulheres Querem Provas	dub=20:379483,24:379483,22:379483,30:256505,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796750.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4735289.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328471.mp4
+Quando Bangladesh Chorou (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1858985.mp4
+Quando Brota o Amor	dub=18:48207,20:359758,20:359757,24:359758,24:359757,22:359758,22:359757,30:42704,30:87233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782265.mp4	leg=30:87233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792203.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839425.mp4
 Quando Chama o Coração	dub=18:229749
-Quando Chega a Calmaria	dub=18:748412,20:164215,20:164204,21:164215,21:164204,22:36429	leg=22:87234
-Quando dois mundos colidem	dub=18:373442,23:1865112	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=373442&versao=leg
+Quando Chega a Calmaria	dub=18:748412,20:164215,20:164204,24:164215,24:164204,22:164215,22:164204,30:36429,30:87234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780844.mp4	leg=30:87234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792230.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844327.mp4
+Quando dois mundos colidem	dub=18:373442,http://minhamelhordns.vip:80/movie/65689527/29278256/1865112.mp4
 Quando Duas Mulheres Pecam	dub=18:797
-QUANDO ELA ACORDAR	leg=22:301798
-QUANDO ELA DESAPARECEU	dub=22:301659
-Quando em Roma (2010)	dub=18:13477,20:20797,21:20797,22:18944	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13477&versao=leg
-Quando Encontrei Você	dub=20:355758,20:355757,21:355758,21:355757,22:42709	leg=22:87239
-Quando Eu Me Encontrar (2024)	dub=18:1136603,20:395342,20:395341,21:395342,21:395341,22:314631,22:314672	leg=22:314563
-Quando Eu Penso no Natal (2022)	dub=18:1028543,20:227029,20:227000,21:227029,21:227000,22:40241	leg=22:87244
-Quando Explode a Vingança	dub=18:336,20:343054,20:106840,21:343054,21:106840,22:35232	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=336&versao=leg
-Quando Hitler Roubou o Coelho Cor-de-Rosa (2019)	dub=18:581518,20:202250,20:202249,21:202250,21:202249,22:30878	leg=22:87249
-Quando Lembro de Chico	dub=18:568029	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=568029&versao=leg
-QUANDO MEUS GEMEOS ENCONTRAM SEU PAI	leg=22:302706
-Quando Meus Gêmeos Encontraram Seu Pai	leg=22:303375
-Quando Meus Pais Salvaram a Terra	dub=18:27295,20:133074,21:133074,22:18946	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=27295&versao=leg
-Quando Nasce o Amor (2023)	dub=18:1067821,https://embedplayer2.xyz/cdn/hls/aa214a3b6726dbfdcd5ea593cb4a0942/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1067821&versao=leg
-Quando Nos Conhecemos (2018)	dub=18:433310,20:20798,21:20798,https://embedplayer2.xyz/cdn/hls/b3b575ace60baad14cba2c36e290259b/master.txt,22:18950	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=433310&versao=leg
-Quando o Amor Acontece (1998)	dub=18:9715,20:111598,21:111598,22:42713	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9715&versao=leg
-Quando o Amor Acontece (2020)	dub=18:672852	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=672852&versao=leg
-Quando O Amor Chega	dub=20:389633,21:389633
-Quando o amor Chega Tarde Demais	leg=22:303153
-QUANDO O AMOR DE REPENTE ACONTECE (2020)	leg=22:301775
-QUANDO O AMOR NAO BASTA	leg=22:302321
-Quando o Amor Não É Suficiente	dub=20:352421,21:352421,22:30873
-QUANDO O AMOR SE FOI	dub=22:301774
-QUANDO O AMOR SE FOI (2024)	leg=22:302287
-QUANDO O AMOR SECOU	leg=22:302788
-QUANDO O AMOR VIRA TRAICAO	dub=22:301660	leg=22:301742
-Quando o Ceu se Engana (2025)	dub=18:1114967,20:352708,20:352707,21:352708,21:352707,https://embedplayer2.xyz/cdn/hls/222fa510297ab4054d07d528ec3dc631/master.txt,22:58218,22:1052	leg=22:87278
-Quando o Céu se Engana 4K (2025)	dub=20:355675,21:355675
-Quando O Coracao Bate Mais Forte 2 (2022)	dub=18:826680,20:210539,20:210538,21:210539,21:210538,22:30881	leg=22:87254
-Quando o Demônio Chama	dub=18:752721,20:169662,20:169637,21:169662,21:169637,22:51569	leg=22:87273
-Quando O Destino Atinge O Amor	dub=20:389634,21:389634
-Quando o Galo Cantar Pela Terceira Vez Renegarás Tua Mãe	dub=18:488582,23:1874427	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=488582&versao=leg
-QUANDO O GUARDA VIROU AMOR	dub=22:301652
-Quando O Jogo Esta Alto	dub=18:232679,20:388705,20:388704,20:27651,21:388705,21:388704,21:27651,22:30884	leg=22:310037
-Quando o Mal Chega	dub=20:229153,21:229153,https://embedplayer2.xyz/cdn/hls/e908c6ab307ad84c9a1ea2da77e602ac/master.txt	leg=22:87264
-Quando o Mal Desperta	dub=18:1301122,20:375237,20:375236,21:375237,21:375236,22:253663,22:254819	leg=22:253661
-QUANDO O SANGUE VIROU VENENO	dub=22:301657
-Quando o Sol se Põe	dub=18:697806,20:196295,20:64425,21:196295,21:64425,22:30895	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=697806&versao=leg
-Quando o Tempo Cair	dub=18:676777,20:338642,21:338642,22:39156	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=676777&versao=leg
-Quando os Anjos Dormem	dub=18:533992,20:21137,21:21137,22:30888	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=533992&versao=leg
-Quando os Anjos Falam	dub=18:50225,20:138877,21:138877,22:30893	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=50225&versao=leg
-Quando os Bravos se Calam	dub=18:13935,20:345504,20:345503,21:345504,21:345503,22:37141	leg=22:87284
+QUANDO ELA ACORDAR	dub=30:301798,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459296.mp4	leg=30:301798,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797447.mp4
+QUANDO ELA DESAPARECEU	dub=30:301659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797492.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459166.mp4
+Quando em Roma (2010)	dub=18:13477,20:20797,24:20797,22:20797,30:18944,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776600.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425532.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856960.mp4
+Quando Encontrei Você	dub=20:355758,20:355757,24:355758,24:355757,22:355758,22:355757,30:42709,30:87239,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782324.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431170.mp4	leg=30:87239,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792258.mp4
+Quando Eu Me Encontrar (2024)	dub=18:1136603,20:395342,20:395341,24:395342,24:395341,22:395342,22:395341,30:314631,30:314672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801339.mp4	leg=30:314563,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801518.mp4
+Quando Eu Me Encontrar (2024) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393690.mp4
+Quando Eu Penso no Natal (2022)	dub=18:1028543,20:227029,20:227000,24:227029,24:227000,22:227029,22:227000,30:40241,30:87244,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781889.mp4	leg=30:87244,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791848.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833642.mp4
+Quando Explode a Vingança	dub=18:336,20:343054,20:106840,24:343054,24:106840,22:343054,22:106840,30:35232,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780622.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4429446.mp4
+Quando Frank Conheceu Carlitos (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887343.mp4
+Quando Hitler Roubou o Coelho Cor-de-Rosa (2019)	dub=18:581518,20:202250,20:202249,24:202250,24:202249,22:202250,22:202249,30:30878,30:87249,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779371.mp4	leg=30:87249,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791879.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834130.mp4
+Quando Lembro de Chico	dub=18:568029
+QUANDO MEUS GEMEOS ENCONTRAM SEU PAI	dub=30:302706,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460174.mp4	leg=30:302706,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798774.mp4
+Quando Meus Gêmeos Encontraram Seu Pai	dub=30:303375,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460830.mp4	leg=30:303375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799027.mp4
+Quando Meus Pais Salvaram a Terra	dub=18:27295,20:133074,24:133074,22:133074,30:18946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776632.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425533.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825824.mp4
+Quando Nasce o Amor (2023)	dub=18:1067821,https://embedplayer2.xyz/cdn/hls/aa214a3b6726dbfdcd5ea593cb4a0942/master.txt
+Quando Nos Conhecemos (2018)	dub=18:433310,20:20798,24:20798,22:20798,30:18950,https://embedplayer2.xyz/cdn/hls/b3b575ace60baad14cba2c36e290259b/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776658.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425534.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856179.mp4
+Quando o Amor Acontece	dub=20:111598,24:111598,22:111598,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806559.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6392467.mp4
+Quando o Amor Acontece (1998)	dub=18:9715,30:42713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782354.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431171.mp4
+Quando o Amor Acontece (1998) (1998)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1819340.mp4
+Quando o Amor Acontece (2020)	dub=18:672852
+Quando O Amor Chega	dub=20:389633,24:389633,22:389633
+Quando o amor Chega Tarde Demais	dub=30:303153,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460614.mp4	leg=30:303153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799073.mp4
+QUANDO O AMOR DE REPENTE ACONTECE (2020)	dub=30:301775,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459273.mp4	leg=30:301775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797679.mp4
+QUANDO O AMOR NAO BASTA	dub=30:302321,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459807.mp4	leg=30:302321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798014.mp4
+Quando o Amor Não É Suficiente	dub=20:352421,24:352421,22:352421,30:30873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779347.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428386.mp4
+QUANDO O AMOR SE FOI	dub=30:301774,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797649.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459272.mp4
+QUANDO O AMOR SE FOI (2024)	dub=30:302287,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459773.mp4	leg=30:302287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798363.mp4
+QUANDO O AMOR SECOU	dub=30:302788,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460256.mp4	leg=30:302788,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798610.mp4
+Quando o Amor Toca (2009)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387144.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2339480.mp4
+QUANDO O AMOR VIRA TRAICAO	dub=30:301660,30:301742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797527.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459167.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459245.mp4	leg=30:301742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797723.mp4
+Quando o Ceu se Engana (2025)	dub=18:1114967,20:352708,20:352707,24:352708,24:352707,22:352708,22:352707,30:58218,30:1052,https://embedplayer2.xyz/cdn/hls/222fa510297ab4054d07d528ec3dc631/master.txt	leg=30:87278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791992.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837893.mp4
+Quando o Céu se Engana 4K	dub=20:355675,24:355675,22:355675,30:58218,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434687.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1853696.mp4
+Quando O Coracao Bate Mais Forte 2 (2022)	dub=18:826680,20:210539,20:210538,24:210539,24:210538,22:210539,22:210538,30:30881,30:87254,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779400.mp4	leg=30:87254,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791909.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837324.mp4
+Quando o Demônio Chama	dub=18:752721,20:169662,20:169637,24:169662,24:169637,22:169662,22:169637,30:51569,30:87273,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784354.mp4	leg=30:87273,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791969.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834026.mp4
+Quando O Destino Atinge O Amor	dub=20:389634,24:389634,22:389634
+Quando o Galo Cantar Pela Terceira Vez Renegarás Tua Mãe	dub=18:488582,http://minhamelhordns.vip:80/movie/65689527/29278256/1874427.mp4
+QUANDO O GUARDA VIROU AMOR	dub=30:301652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797744.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459159.mp4
+Quando O Jogo Esta Alto	dub=18:232679,20:388705,20:388704,24:388705,24:388704,22:388705,22:388704,30:30884,30:310037,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779426.mp4	leg=30:310037,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800309.mp4
+Quando o Mal Chega	dub=20:229153,24:229153,22:229153,30:87264,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441048.mp4	leg=30:87264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791940.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843244.mp4
+Quando o Mal Desperta	dub=18:1301122,20:375237,20:375236,24:375237,24:375236,22:375237,22:375236,30:253663,30:254819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795534.mp4	leg=30:253661,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795359.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2056274.mp4
+QUANDO O SANGUE VIROU VENENO	dub=30:301657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797425.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459164.mp4
+Quando o Sol se Põe	dub=18:697806,20:196295,20:64425,24:196295,24:64425,22:196295,22:64425,30:30895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779510.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428392.mp4
+Quando o Tempo Cair	dub=18:676777,20:338642,24:338642,22:338642,30:39156,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781655.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430360.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814640.mp4
+Quando os Anjos Dormem	dub=18:533992,20:21137,24:21137,22:21137,30:30888,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779456.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428390.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879571.mp4
+Quando os Anjos Falam	dub=18:50225,20:138877,24:138877,22:138877,30:30893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779482.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428391.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814602.mp4
+Quando os Bravos se Calam	dub=18:13935,20:345504,20:345503,24:345504,24:345503,22:345504,22:345503,30:37141,30:87284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780966.mp4	leg=30:87284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792011.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840970.mp4
 Quando os Dinossauros Reinavam na Terra	dub=18:62261
-Quando Os Gritos Começam	dub=18:853094,20:379485,20:379484,21:379485,21:379484,22:256514	leg=22:256490
-Quando os Sinos Tocam (2022)	dub=18:1039571,20:280618,20:280617,20:270568,20:270567,21:280618,21:280617,21:270568,21:270567,22:34640	leg=22:87286
-QUANDO PAREI DE TE SALVAR	dub=22:301654
+Quando Os Gritos Começam	dub=18:853094,20:379485,20:379484,24:379485,24:379484,22:379485,22:379484,30:256514,30:256490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796643.mp4	leg=30:256490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796757.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328558.mp4
+Quando os Sinos Tocam (2022)	dub=18:1039571,20:280618,20:280617,24:280618,24:280617,22:280618,22:280617,30:34640,30:87286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780339.mp4	leg=30:87286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792043.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830218.mp4
+QUANDO PAREI DE TE SALVAR	dub=30:301654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797319.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459161.mp4
 Quando Paris Alucina	dub=18:22829
-QUANDO SUAS MENTIRAS BATERAM NO LIMITE	dub=22:301463
-Quando Te Conheci	dub=18:301875	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=301875&versao=leg
-QUANDO TE ENCONTREI	dub=20:389635,21:389635	leg=22:302319,22:302323
-Quando Te Encontrei - Love In Time	dub=22:302932
-Quando Tudo Parece Perdido	dub=18:465032	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=465032&versao=leg
-Quando um Estranho Chama	dub=18:10053,18:45964,20:128591,21:128591,22:51575	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=45964&versao=leg
-Quando um Homem Ama uma Mulher	dub=18:10449,20:128838,21:128838,22:30898	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10449&versao=leg
-Quando Um Homem É Homem	dub=18:15263,23:2334981	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15263&versao=leg
-Quando Você Chegou (2018)	dub=18:375785,20:405853,20:405852,20:88688,21:405853,21:405852,21:88688,22:18960	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=375785&versao=leg
-Quando Voce Menos Espera (2019)	dub=18:565326,18:343369,20:45039,21:45039,22:18955	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=565326&versao=leg
-Quando Você Terminar de Salvar o Mundo	dub=18:691422,20:205542,20:205540,21:205542,21:205540,22:30906	leg=22:87292
-Quanto Mais Idiota Melhor	dub=18:8872,23:1811553	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8872&versao=leg
-Quanto Mais Idiota Melhor 2	dub=18:8873,23:1811389	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8873&versao=leg
-Quanto Mais Quente Melhor	dub=18:239	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=239&versao=leg
-Quanto vale	dub=18:649394,20:125986,20:125978,21:125986,21:125978,22:58209,22:30901	leg=22:87297
-Quanto Vale? 4K (2021)	dub=20:297472,21:297472
-Quantos Dias Quantas Noites	dub=18:1174335,20:340156,21:340156,23:1865704	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1174335&versao=leg
-Quarentão	dub=18:949270,20:159827,20:159817,21:159827,21:159817,22:51586	leg=22:87303
-Quarentena 2 (2011)	dub=18:59115,20:41843,21:41843,22:51579	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=59115&versao=leg
-Quarentena (2008)	dub=18:876920,18:13812,20:399692,20:399691,20:262606,21:399692,21:399691,21:262606,https://embedplayer2.xyz/cdn/hls/2db05ef6fcb595aa26b291d6574a70df/master.txt,22:51573	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=13812&versao=leg
-Quarentena Pra Quem?	dub=18:861750,23:1867512	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=861750&versao=leg
-Quarta Série	dub=18:857446,20:158971,20:158970,21:158971,21:158970,22:30914	leg=22:87313
-Quarteto Amigo	dub=18:510334,20:392804,20:392803,20:22493,21:392804,21:392803,21:22493,22:18956	leg=22:312559
-Quarteto Fantastico 1	dub=20:20199,21:20199,22:6703
-Quarteto Fantastico 2	dub=20:20200,21:20200,22:6710	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1979&versao=leg
-Quarteto Fantástico (2005)	dub=18:9738	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9738&versao=leg
-Quarteto Fantastico (2015)	dub=18:166424	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=166424&versao=leg
-Quarteto Fantastico 3	dub=20:20201,21:20201,22:6706
-Quarteto Fantastico e o Surfista Prateado (2007)	dub=18:1979,24:6377547	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1979&versao=leg
-Quarteto Fantastico Primeiros Passos (2025)	dub=18:617126,20:351562,20:351561,21:351562,21:351561,https://embedplayer2.xyz/cdn/hls/ee842c7919fc5d185935dfae94b5396e/master.txt	leg=22:87308
-Quarto 212 (2019)	dub=https://embedplayer2.xyz/cdn/hls/d66610f0fd72d3c0bf655f90bd35d6dd/master.txt
-Quarto de Guerra (2015)	dub=18:323272,20:21538,21:21538,22:41001	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=323272&versao=leg
-Quarto do Pânico	dub=18:1404023,20:366729,21:366729,22:97354	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1404023&versao=leg
-Quartos Vazios	dub=18:1525091,20:354166,20:354165,21:354166,21:354165,22:97484,22:1054	leg=22:87346
-Quartos Vazios 4K (2025)	dub=20:402541,20:366510,21:402541,21:366510
-Quase 18 (2016)	dub=18:376660,20:20799,21:20799,https://embedplayer2.xyz/cdn/hls/e3d0fcb09c80aa517818de85584e27b1/master.txt,22:18965	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=376660&versao=leg
-Quase Amigos	dub=18:436459,20:21138,21:21138,22:30924	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=436459&versao=leg
-QUASE AMOR	dub=22:302771	leg=22:302318
-Quase Apaixonados	dub=18:1270003,20:343221,20:343220,21:343221,21:343220,22:42715	leg=22:87360
-Quase Casados	dub=18:588717	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=588717&versao=leg
-Quase Deserto	dub=18:1540605,20:372421,20:372420,21:372421,21:372420,22:250950,22:254820	leg=18:1540605.mp4?lang=leg,22:250936
-Quase Deuses	dub=18:20544,20:97205,21:97205,22:30911	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=20544&versao=leg
-Quase Dois Irmãos	dub=18:49449,20:138857,21:138857,22:30928	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=49449&versao=leg
-Quase Famosos	leg=22:87318
-Quase Famosos (2000)	dub=18:786,20:112995,21:112995,22:30919	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=786&versao=leg
-Quase Famosos (2019)	dub=18:641004,20:202005,20:202004,21:202005,21:202004,22:18983	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=641004&versao=leg
-Quase Humanos: A Revolução dos Macacos (2022)	dub=20:401525,20:401524,21:401525,21:401524
-Quase Igual aos Outros	dub=18:24548,20:395294,20:395293,21:395294,21:395293,22:314436	leg=22:314564
-Quase Ilegal	dub=18:15276	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=15276&versao=leg
-Quase Irmãos (2008)	dub=23:1811608
-Quase Morta (2023)	dub=18:791295,20:212687,20:212686,21:212687,21:212686,https://embedplayer2.xyz/cdn/hls/805412546289d6c500135ae8bb5d0573/master.txt,22:58221,22:18974	leg=22:87323
-Quase Morta 4K (2023)	dub=20:266029,21:266029
-Quase o Paraíso	dub=18:1232732,20:295724,21:295724	leg=18:1232732.mp4?lang=leg,22:87328
-Quase Trinta - Em Busca do Amor	dub=18:1160124,20:366898,20:366897,21:366898,21:366897,https://embedplayer2.xyz/cdn/hls/c004f1560dbd67edd287b36dcd430361/master.txt,22:97562	leg=22:97595
-Quase Uma Noiva (2024)	dub=18:1148745,https://embedplayer2.xyz/cdn/hls/66d197705b4fd719036a0b66e30fffd1/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1148745&versao=leg
-Quase uma Rockstar (2020)	dub=18:615466,20:69905,21:69905,https://embedplayer2.xyz/cdn/hls/5e7e2c2e486532fc687a17b89065433f/master.txt,22:30933	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=615466&versao=leg
-Quase Virgem	dub=18:19109	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=19109&versao=leg
-Quasimodo (2023)	dub=18:893752,20:192600,20:192599,21:192600,21:192599,22:58223,22:18969	leg=22:87334
-Quasimodo 4K (2023)	dub=20:193263,21:193263
-Quasímodo: A Alma de Paris (2026)	dub=20:406367,20:406363,21:406367,21:406363
-Quasímodo: A Alma de Paris 4K (2026)	dub=20:406486,21:406486
-Quatro Amigas e um Casamento	dub=18:84174,20:330407,20:330406,21:330407,21:330406,22:18979	leg=22:87387
-Quatro Amigas e um Jeans Viajante	dub=18:9779,20:131063,21:131063,22:30939	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9779&versao=leg
-Quatro Amigas e um Jeans Viajante 2 (2008)	dub=18:10188,20:131069,21:131069,https://embedplayer2.xyz/cdn/hls/792d51e75228bc1667e9cdec8b58631b/master.txt,22:30937	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=10188&versao=leg
-Quatro Amigas Numa Fria (2022)	dub=18:884571,20:312365,20:312364,21:312365,21:312364,22:18992	leg=22:87340
-QUATRO BEBES DO REGENTE	dub=22:301782
-Quatro Casamentos e um Funeral (1994)	dub=18:712	leg=18:712.mp4?lang=leg
-Quatro Cavaleiros do Apocalipse (2022)	dub=18:969686,20:261656,20:261655,21:261656,21:261655,22:51584,22:37127	leg=22:87399
-Quatro Dias com Eduardo (2019)	dub=20:378700,21:378700,23:2325816
-Quatro Dias com Ela (2021)	dub=18:641960,22:26255	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=641960&versao=leg
-Quatro Gerações	dub=18:1026822,20:178578,20:178547,21:178578,21:178547,22:30944	leg=22:87349
-Quatro Histórias de Desejo 2 (2023)	dub=18:1136736,20:200578,20:200577,21:200578,21:200577,22:30953	leg=22:87370
-Quatro Histórias de Desejo (2018)	dub=18:530154,20:200751,20:200750,21:200751,21:200750,https://embedplayer2.xyz/cdn/hls/0b48d542c7f507f602e7706ec6f77b8d/master.txt,22:30948	leg=22:87335
-Quatro Histórias de Desejo 3	dub=18:1451944,20:397872,20:397871,21:397872,21:397871,24:6075555	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1451944&versao=leg
-Quatro Histórias de Desejo 3 4K (2026)	dub=20:398360,21:398360
-Quatro Historias de Fantasmas (2020)	dub=18:601643,20:33405,21:33405,https://embedplayer2.xyz/cdn/hls/3122b5241005d96600962ee373d2d98c/master.txt,22:51593	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=601643&versao=leg
-Quatro Irmãos	dub=18:8292,20:367055,21:367055,23:1859146,22:97836	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8292&versao=leg
-QUATRO IRMAS IMPLORAM-ME PARA IR PARA CASA	dub=20:389636,21:389636	leg=22:302711
-Quatro Leões (2010)	dub=20:400875,21:400875
-Quatro Mães	dub=18:1081196,20:377818,20:377817,21:377818,21:377817,22:254305,22:254825	leg=22:254662
-Quatro Mulheres, Duas Rodas (2023)	dub=20:246453,21:246453
-Quatro Mulheres e Um Destino	dub=18:11853,22:56697	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11853&versao=leg
+QUANDO SUAS MENTIRAS BATERAM NO LIMITE	dub=30:301463,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797696.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5458979.mp4
+Quando Te Conheci	dub=18:301875
+QUANDO TE ENCONTREI	dub=20:389635,24:389635,22:389635,30:302319,30:302323,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459805.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459809.mp4	leg=30:302319,30:302323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797946.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798082.mp4
+Quando Te Encontrei - Love In Time	dub=30:302932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799101.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460396.mp4
+Quando Tudo Parece Perdido	dub=18:465032,http://minhamelhordns.vip:80/movie/65689527/29278256/1813524.mp4
+Quando um Estranho Chama	dub=18:10053,18:45964,20:128591,24:128591,22:128591,30:51575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784414.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433174.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885442.mp4
+Quando um Homem Ama uma Mulher	dub=18:10449,20:128838,24:128838,22:128838,30:30898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779537.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428393.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819429.mp4
+Quando Um Homem É Homem	dub=18:15263,http://minhamelhordns.vip:80/movie/65689527/29278256/2334981.mp4
+Quando Você Chegou (2018)	dub=18:375785,20:405853,20:405852,24:405853,24:405852,22:405853,22:405852,30:18960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776737.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425537.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085000.mp4
+Quando Voce Menos Espera (2019)	dub=18:565326,18:343369,20:45039,24:45039,22:45039,30:18955,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776689.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425535.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387601.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1807949.mp4
+Quando Você Terminar de Salvar o Mundo	dub=18:691422,20:205542,20:205540,24:205542,24:205540,22:205542,22:205540,30:30906,30:87292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779594.mp4	leg=30:87292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792075.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831240.mp4
+Quanto Mais Grana Melhor (1992)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880367.mp4
+Quanto Mais Idiota Melhor	dub=18:8872,http://minhamelhordns.vip:80/movie/65689527/29278256/1811553.mp4
+Quanto Mais Idiota Melhor 2	dub=18:8873,http://minhamelhordns.vip:80/movie/65689527/29278256/1811389.mp4
+Quanto Mais Quente Melhor	dub=18:239
+Quanto vale	dub=18:649394,20:125986,20:125978,24:125986,24:125978,22:125986,22:125978,30:58209,30:30901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785724.mp4	leg=30:87297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792105.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833992.mp4
+Quanto Vale? 4K	dub=20:297472,24:297472,22:297472,30:58209,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434685.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1854672.mp4
+Quantos Dias Quantas Noites	dub=18:1174335,20:340156,24:340156,22:340156,http://minhamelhordns.vip:80/movie/65689527/29278256/1865704.mp4
+Quarantine Girl (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1870964.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2332132.mp4
+Quarentão	dub=18:949270,20:159827,20:159817,24:159827,24:159817,22:159827,22:159817,30:51586,30:87303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784070.mp4	leg=30:87303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792135.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845702.mp4
+Quarentena 2 (2011)	dub=18:59115,20:41843,24:41843,22:41843,30:51579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784446.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433175.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882930.mp4
+Quarentena (2008)	dub=18:876920,18:13812,20:399692,20:399691,24:399692,24:399691,22:399692,22:399691,30:51573,https://embedplayer2.xyz/cdn/hls/2db05ef6fcb595aa26b291d6574a70df/master.txt	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802033.mp4
+Quarentena Pra Quem?	dub=18:861750,http://minhamelhordns.vip:80/movie/65689527/29278256/1867512.mp4
+Quarta Série	dub=18:857446,20:158971,20:158970,24:158971,24:158970,22:158971,22:158970,30:30914,30:87313,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779648.mp4	leg=30:87313,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792198.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841340.mp4
+Quarteto Amigo	dub=18:510334,20:392804,20:392803,24:392804,24:392803,22:392804,22:392803,30:18956,30:312559,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776713.mp4	leg=30:312559,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800958.mp4
+Quarteto Fantastico 1	dub=20:20199,24:20199,22:20199,30:6703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804103.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442934.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855296.mp4
+Quarteto Fantastico 2	dub=20:20200,24:20200,22:20200,30:6710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804169.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442936.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826662.mp4
+Quarteto Fantástico (2005)	dub=18:9738
+Quarteto Fantastico (2015)	dub=18:166424
+Quarteto Fantastico 3	dub=20:20201,24:20201,22:20201,30:6706,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804136.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442935.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882869.mp4
+Quarteto Fantastico e o Surfista Prateado (2007)	dub=18:1979
+Quarteto Fantastico Primeiros Passos (2025)	dub=18:617126,20:351562,20:351561,24:351562,24:351561,22:351562,22:351561,30:87308,https://embedplayer2.xyz/cdn/hls/ee842c7919fc5d185935dfae94b5396e/master.txt,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441056.mp4	leg=30:87308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792167.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827996.mp4
+Quarto de Guerra (2015)	dub=18:323272,20:21538,24:21538,22:21538,30:41001,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805376.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430770.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1815389.mp4
+Quarto do Pânico	dub=18:1404023,20:366729,24:366729,22:366729,30:97354,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794085.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707412.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878217.mp4
+Quartos Vazios	dub=18:1525091,20:354166,20:354165,24:354166,24:354165,22:354166,22:354165,30:97484,30:1054,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794329.mp4	leg=30:87346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792017.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838472.mp4
+Quartos Vazios 4K	dub=20:402541,20:366510,24:402541,24:366510,22:402541,22:366510,30:97484,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707435.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6389694.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1853856.mp4
+Quase 18 (2016)	dub=18:376660,20:20799,24:20799,22:20799,30:18965,https://embedplayer2.xyz/cdn/hls/e3d0fcb09c80aa517818de85584e27b1/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776773.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425538.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1807969.mp4
+Quase Amigos	dub=18:436459,20:21138,24:21138,22:21138,30:30924,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779369.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428399.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810511.mp4
+QUASE AMOR	dub=30:302771,30:302318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798519.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459804.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460239.mp4	leg=30:302318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798408.mp4
+Quase Apaixonados	dub=18:1270003,20:343221,20:343220,24:343221,24:343220,22:343221,22:343220,30:42715,30:87360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782423.mp4	leg=30:87360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792225.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829219.mp4
+Quase Casados	dub=18:588717
+Quase Deserto	dub=18:1540605,20:372421,20:372420,24:372421,24:372420,22:372421,22:372420,30:250950,30:254820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795115.mp4	leg=18:1540605.mp4?lang=leg,30:250936,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795002.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053924.mp4
+Quase Deuses	dub=18:20544,20:97205,24:97205,22:97205,30:30911,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779622.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428396.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821903.mp4
+Quase Dois Irmãos	dub=18:49449,20:138857,24:138857,22:138857,30:30928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779403.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428400.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812391.mp4
+Quase Famosos	dub=20:202005,20:202004,24:202005,24:202004,22:202005,22:202004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806541.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6392417.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6392446.mp4	leg=30:87318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792252.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806574.mp4
+Quase Famosos (2000)	dub=18:786,30:30919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779679.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428398.mp4
+Quase Famosos (2000) (2000)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887940.mp4
+Quase Famosos (2019)	dub=18:641004,30:18983,30:87318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776949.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425542.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441059.mp4
+Quase Famosos (2019) (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1809631.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1830803.mp4
+Quase Humanos A Revolução dos Macacos	dub=20:401525,20:401524,24:401525,24:401524,22:401525,22:401524,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6387393.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802388.mp4
+Quase Humanos: A Revolução dos Macacos (2022) (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387840.mp4
+Quase Igual aos Outros	dub=18:24548,20:395294,20:395293,24:395294,24:395293,22:395294,22:395293,30:314436,30:314564,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801116.mp4	leg=30:314564,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801545.mp4
+Quase Ilegal	dub=18:15276,http://minhamelhordns.vip:80/movie/65689527/29278256/1811698.mp4
+Quase Irmaos (2008)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1811608.mp4
+Quase Morta (2023)	dub=18:791295,20:212687,20:212686,24:212687,24:212686,22:212687,22:212686,30:58221,30:18974,https://embedplayer2.xyz/cdn/hls/805412546289d6c500135ae8bb5d0573/master.txt	leg=30:87323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791912.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835909.mp4
+Quase Morta 4K	dub=20:266029,24:266029,22:266029,30:58221,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434688.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1853453.mp4
+Quase o Paraíso	dub=18:1232732,20:295724,24:295724,22:295724,30:87328,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441063.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879941.mp4	leg=18:1232732.mp4?lang=leg,30:87328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791995.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848801.mp4
+Quase Trinta - Em Busca do Amor	dub=18:1160124,20:366898,20:366897,24:366898,24:366897,22:366898,22:366897,30:97562,30:97595,https://embedplayer2.xyz/cdn/hls/c004f1560dbd67edd287b36dcd430361/master.txt	leg=30:97595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794089.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840210.mp4
+Quase Uma Noiva (2024)	dub=18:1148745,https://embedplayer2.xyz/cdn/hls/66d197705b4fd719036a0b66e30fffd1/master.txt
+Quase uma Rockstar (2020)	dub=18:615466,20:69905,24:69905,22:69905,30:30933,https://embedplayer2.xyz/cdn/hls/5e7e2c2e486532fc687a17b89065433f/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779427.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428401.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1811997.mp4
+Quase Virgem	dub=18:19109
+Quasimodo (2023)	dub=18:893752,20:192600,20:192599,24:192600,24:192599,22:192600,22:192599,30:58223,30:18969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785848.mp4	leg=30:87334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791943.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831234.mp4
+Quasimodo 4K	dub=20:193263,24:193263,22:193263,30:58223,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434689.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851402.mp4
+Quasímodo A Alma de Paris	dub=18:1480665,20:406367,20:406363,24:406367,24:406363,22:406367,22:406363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085666.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085075.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6494470.mp4
+Quasímodo: A Alma de Paris 4K	dub=20:406486,24:406486,22:406486,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6494544.mp4
+Quatro Amigas e um Casamento	dub=18:84174,20:330407,20:330406,24:330407,24:330406,22:330407,22:330406,30:18979,30:87387,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776872.mp4	leg=30:87387,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791972.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847742.mp4
+Quatro Amigas e um Jeans Viajante	dub=18:9779,20:131063,24:131063,22:131063,30:30939,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779487.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428403.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819560.mp4
+Quatro Amigas e um Jeans Viajante 2 (2008)	dub=18:10188,20:131069,24:131069,22:131069,30:30937,https://embedplayer2.xyz/cdn/hls/792d51e75228bc1667e9cdec8b58631b/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779457.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428402.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825528.mp4
+Quatro Amigas Numa Fria (2022)	dub=18:884571,20:312365,20:312364,24:312365,24:312364,22:312365,22:312364,30:18992,30:87340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776548.mp4	leg=30:87340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792050.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844219.mp4
+QUATRO BEBES DO REGENTE	dub=30:301782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797916.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459280.mp4
+Quatro Casamentos e um Funeral (1994)	dub=18:712,http://minhamelhordns.vip:80/movie/65689527/29278256/1817622.mp4	leg=18:712.mp4?lang=leg
+Quatro Cavaleiros do Apocalipse (2022)	dub=18:969686,20:261656,20:261655,24:261656,24:261655,22:261656,22:261655,30:51584,30:87399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784476.mp4	leg=30:87399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792005.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842028.mp4
+Quatro Dias com Eduardo	dub=20:378700,24:378700,22:378700,http://minhamelhordns.vip:80/movie/65689527/29278256/2325816.mp4
+Quatro Dias com Ela (2021)	dub=18:641960
+Quatro Gerações	dub=18:1026822,20:178578,20:178547,24:178578,24:178547,22:178578,22:178547,30:30944,30:87349,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779514.mp4	leg=30:87349,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792125.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828704.mp4
+Quatro Histórias de Desejo 2 (2023)	dub=18:1136736,20:200578,20:200577,24:200578,24:200577,22:200578,22:200577,30:30953,30:87370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779568.mp4	leg=30:87370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792251.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841680.mp4
+Quatro Histórias de Desejo (2018)	dub=18:530154,20:200751,20:200750,24:200751,24:200750,22:200751,22:200750,30:30948,30:87335,https://embedplayer2.xyz/cdn/hls/0b48d542c7f507f602e7706ec6f77b8d/master.txt	leg=30:87335,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792093.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849320.mp4
+Quatro Histórias de Desejo 3	dub=18:1451944,20:397872,20:397871,24:397872,24:397871,22:397872,22:397871,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801883.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801640.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6075491.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801638.mp4
+Quatro Histórias de Desejo 3 4K	dub=20:398360,24:398360,22:398360,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6075555.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2388081.mp4
+Quatro Historias de Fantasmas (2020)	dub=18:601643,20:33405,24:33405,22:33405,30:51593,https://embedplayer2.xyz/cdn/hls/3122b5241005d96600962ee373d2d98c/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784130.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433179.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870576.mp4
+Quatro Irmãos	dub=18:8292,20:367055,24:367055,22:367055,30:97836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804599.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4444339.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859146.mp4
+QUATRO IRMAS IMPLORAM-ME PARA IR PARA CASA	dub=20:389636,24:389636,22:389636,30:302711,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460179.mp4	leg=30:302711,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798469.mp4
+Quatro Leões	dub=20:400875,24:400875,22:400875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802441.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6376913.mp4
+Quatro Leões (2010) (2010)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387217.mp4
+Quatro Mães	dub=18:1081196,20:377818,20:377817,24:377818,24:377817,22:377818,22:377817,30:254305,30:254825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795590.mp4	leg=30:254662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795831.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2323942.mp4
+Quatro Mulheres, Duas Rodas	dub=20:246453,24:246453,22:246453,http://minhamelhordns.vip:80/movie/65689527/29278256/1813159.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1848420.mp4
+Quatro Mulheres e Um Destino	dub=18:11853
 Quatro Natais e um Amor	dub=18:489204
-Quatro Vidas de um Cachorro	dub=18:381289,20:20800,21:20800,22:18988	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=381289&versao=leg
-Que a Festa Comece	dub=18:76482	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=76482&versao=leg
-Que a Força Materna Esteja com Você	dub=18:1284004,20:261695,21:261695	leg=22:87358
-Que Culpa Tem o Carma? (2022)	dub=18:648743,20:168849,20:168845,21:168849,21:168845,22:42719	leg=22:87352
-Que Do	dub=22:14566
-QUE EU CONQUISTE PODER E DESEJO	leg=22:302618
-Que Família é Essa	dub=18:391700,20:92008,21:92008,22:18997	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=391700&versao=leg
-Que Fim Levou Papai Noel?	dub=18:250535
-Que Haja Luz (2017)	dub=18:480881,20:105263,21:105263,22:30954	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=480881&versao=leg
-Que Horas Ela Volta (2015)	dub=18:310569,20:129570,21:129570,https://embedplayer2.xyz/cdn/hls/de1aba65ede983104330f2a79ad8bbbe/master.txt,22:39152	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=310569&versao=leg
-Que Horas Eu Te Pego (2023)	dub=18:884605,20:381988,20:381987,20:208224,20:208221,21:381988,21:381987,21:208224,21:208221,https://embedplayer2.xyz/cdn/hls/ed802bb981266c79093194eccf474614/master.txt,22:58228,22:19002,22:301405	leg=22:301230,22:87364
-Que Horas Eu Te Pego? 4K (2023)	dub=20:208223,21:208223
-Que Léon (2018)	dub=18:567452,20:30557,21:30557,https://embedplayer2.xyz/cdn/hls/be4184a0ecb6f51b896fba2b07cf6f4f/master.txt,22:42751	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=567452&versao=leg
-Que Mãe Sou Eu? (2025)	dub=18:729713,https://embedplayer2.xyz/cdn/hls/45a7ae916f7be42ce58b1594c44d034b/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=729713&versao=leg
-Que Mal Eu Fiz a Deus	dub=18:262391,20:165021,21:165021,22:19011	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=262391&versao=leg
-Que Mal Eu Fiz a Deus 2	dub=18:505436,20:165169,21:165169,22:19006	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=505436&versao=leg
-Que Mal Que Faz	dub=22:310654	leg=22:310693
-Que Mal Tem? (2008)	dub=23:1819863
-QUE O PODER DOS TRES ME LIBERTE	leg=22:302156
-Que Se Dane o Amor, De Novo!	dub=18:970308,20:160447,20:160428,21:160447,21:160428	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=970308&versao=leg
-Que Se Dane o Amor, De Novo! 4K (2022)	dub=20:183733,21:183733
-Que Sorte Danada!	dub=18:20242,20:332693,21:332693	leg=22:87394
-Quebra de Conduta	dub=18:170689	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=170689&versao=leg
-Quebra de Confiança (2007)	dub=23:1875575
-Quebra de Fidelidade	dub=20:380492,20:380491,21:380492,21:380491,22:290740	leg=22:290784
-Quebra de Sigilo	dub=18:2322
-Quebrando a Banca (2008)	dub=18:8065,20:120709,21:120709,https://embedplayer2.xyz/cdn/hls/6ab3572c40f0db751d3806e52c587468/master.txt,22:30959	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8065&versao=leg
-Quebrando as Regras 4 (2021)	dub=18:763025,20:160433,20:160431,21:160433,21:160431,https://embedplayer2.xyz/cdn/hls/4cd5c3eeae1d5fea2bf67ef68e0bd574/master.txt,22:6715	leg=22:87376
-Quebrando Correntes	dub=18:841575,20:185299,20:185298,21:185299,21:185298,22:30963	leg=22:87404
-Quebrando o Gelo (2022)	dub=18:15489,18:1032412,20:365277,20:365276,20:188598,20:188597,21:365277,21:365276,21:188598,21:188597,22:53261,22:302264	leg=22:301231,22:87371
-Quebrando Regras	dub=20:21142,21:21142,https://embedplayer2.xyz/cdn/hls/a2d83ed1d330ab733eabef5713a312f5/master.txt,22:30968	leg=22:87382
-Quebrando Regras 2 (2011)	dub=18:70006,20:21140,21:21140,https://embedplayer2.xyz/cdn/hls/20ec23b6961472d74d6b3211ecce1c6e/master.txt,22:30973	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=70006&versao=leg
-Quebrando Regras (2008)	dub=18:8456	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=8456&versao=leg
-Quebrando Regras (2025)	dub=18:1379520,20:325023,20:325022,21:325023,21:325022,https://embedplayer2.xyz/cdn/hls/a2d83ed1d330ab733eabef5713a312f5/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1379520&versao=leg
-Quebrando Regras 3	dub=18:391757,20:21141,21:21141,22:30982	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=391757&versao=leg
-Quebrando Regras 3 Não Se Rendam	dub=20:390202,20:390201,21:390202,21:390201,22:310662	leg=22:310694
-QUEBRE MEU CORACAO NOVAMENTE	leg=22:302731
-Queda Livre	dub=18:167581
-Queda Livre: A Tragédia do Caso Boeing	dub=18:913862,23:1867441	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=913862&versao=leg
-Queda Livre As Consequências do Caso Boeing	dub=18:1688804,20:393384,20:393383,21:393384,21:393383,22:313105,22:313126	leg=22:313117
-Queda Livre: As Consequências do Caso Boeing 4K (2026)	dub=20:393443,21:393443
-Queda Mortal	dub=18:227229	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227229&versao=leg
-QUEDAR-SE DE VONTADE NO NOSSO CARMA	leg=22:302786
-Queen And Slim	dub=20:42928,21:42928	leg=22:87455
-Queen e Slim	dub=20:47454,21:47454,22:30978
-Queen Of Spades Through The Looking Glass	dub=18:575361,20:41844,21:41844	leg=22:87391,22:47109
-Queen & Slim (2019)	dub=18:536743	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=536743&versao=leg
-Queen - The Freddie Mercury Tribute Concert 10th Anniversary Documentary	dub=18:719202	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=719202&versao=leg
-Queen Tut	dub=18:1020386,20:367463,20:367462,21:367463,21:367462,22:98609	leg=22:98683
-Queens	dub=18:647316,20:109145,21:109145,22:19016	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1596318&versao=leg
-Queens Of The Stone Age: Glastonbury 2023 (2023)	dub=20:200990,21:200990
-Queer	dub=18:1059128,20:305585,21:305585,https://embedplayer2.xyz/cdn/hls/9b8e1315c78f547ebcd4e92adbfb5144/master.txt	leg=18:1059128.mp4?lang=leg,22:87410
-Queima de Arquivo (1996)	dub=18:1251340,18:9268,20:20202,21:20202,22:6718	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9268&versao=leg
-Queimando o Filme (2025)	dub=18:1204892,20:313832,20:313831,21:313832,21:313831,https://embedplayer2.xyz/cdn/hls/36a4ffe7a508946b05d3956cfe26abf0/master.txt,22:58232,22:42723	leg=22:87416
-Queimando o Filme 4K (2025)	dub=20:313998,21:313998
-QUEIMANDO PONTES	leg=22:303015
-Queimando Por Dentro	dub=18:1362523,20:366522,21:366522,22:97312	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1362523&versao=leg
-Queimando Tudo (1978)	dub=18:11455,20:311149,20:311148,20:20801,21:311149,21:311148,21:20801,22:19012	leg=22:87426
-QUEIMAR O AMOR AO ANOITECER	leg=22:302329
-Queime Depois de Ler	dub=18:4944,20:100944,21:100944,22:19025	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=4944&versao=leg
-QUEIME MEU AMOR	leg=22:302211
-QUEIME MINHA, GORDA	leg=22:301776
-Queime Todas Minhas Cartas (2022)	dub=18:845605,20:358154,20:358153,21:358154,21:358153,https://embedplayer2.xyz/cdn/hls/ab6c060cde58e4aa37dbe7ec4aeabe20/master.txt,22:1057	leg=22:87420
-Quem Acabou com o Montreal Expos	dub=18:1544623,20:349710,20:349709,21:349710,21:349709	leg=22:87436
-Quem Ama Odeia (2017)	dub=18:475293	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=475293&versao=leg
-Quem Cantara as suas Cancoes	dub=18:438373,20:22078,21:22078,22:30985	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=438373&versao=leg
-Quem Chamou o Charlie? (2023)	dub=18:1042279,20:249800,20:249799,21:249800,21:249799,https://embedplayer2.xyz/cdn/hls/43df454519c9db9e85c81d69d0780cbf/master.txt,22:19021	leg=22:87431
-Quem com Ferro Fere (2019)	dub=18:574376,20:33529,21:33529,https://embedplayer2.xyz/cdn/hls/e1387252e937441f7604b39a1396e0a5/master.txt,22:45804	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=574376&versao=leg
-Quem é Essa	dub=18:1235913,20:347695,20:347694,21:347695,21:347694,22:19052	leg=22:87500
-Quem é Essa Garota? (1987)	dub=18:26827	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=26827&versao=leg
-Quem é JonBenet	dub=18:430826,23:1880308	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=430826&versao=leg
-Quem é Martin Mull? (2026)	dub=20:399923,21:399923
-Quem é Morto Sempre Aparece	dub=20:96026,21:96026,22:58239,22:19027	leg=22:87505
-Quem é Morto Sempre Aparece (2005)	dub=18:9968,https://embedplayer2.xyz/cdn/hls/caa5c5525ce4fc82418b7c96f5ad6be7/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9968&versao=leg
-Quem E Morto Sempre Aparece (2025)	dub=18:1434161,20:348841,20:348840,21:348841,21:348840	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1434161&versao=leg
-Quem é Morto Sempre Aparece 4K (2025)	dub=20:351556,21:351556
+Quatro Paredes - 2024 (L) (2024)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2053915.mp4
+Quatro Vidas de um Cachorro	dub=18:381289,20:20800,24:20800,22:20800,30:18988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776528.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425543.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856787.mp4
+Que a Festa Comece	dub=18:76482
+Que a Força Materna Esteja com Você	dub=18:1284004,20:261695,24:261695,22:261695,30:87358,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441069.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1823404.mp4	leg=30:87358,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792187.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827978.mp4
+Que Culpa Tem o Carma? (2022)	dub=18:648743,20:168849,20:168845,24:168849,24:168845,22:168849,22:168845,30:42719,30:87352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782450.mp4	leg=30:87352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792155.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849414.mp4
+QUE EU CONQUISTE PODER E DESEJO	dub=30:302618,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460086.mp4	leg=30:302618,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798734.mp4
+Que Família é Essa	dub=18:391700,20:92008,24:92008,22:92008,30:18997,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776577.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425545.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863583.mp4
+Que Fim Levou Papai Noel?	dub=18:250535,http://minhamelhordns.vip:80/movie/65689527/29278256/1863881.mp4
+Que Haja Luz (2017)	dub=18:480881,20:105263,24:105263,22:105263,30:30954,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779596.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428407.mp4
+Que Horas Ela Volta (2015)	dub=18:310569,20:129570,24:129570,22:129570,30:39152,https://embedplayer2.xyz/cdn/hls/de1aba65ede983104330f2a79ad8bbbe/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781631.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430359.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814810.mp4
+Que Horas Eu Te Pego (2023)	dub=18:884605,20:381988,20:381987,24:381988,24:381987,22:381988,22:381987,30:58228,30:19002,https://embedplayer2.xyz/cdn/hls/ed802bb981266c79093194eccf474614/master.txt	leg=30:301230,30:87364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797044.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792222.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834947.mp4
+Que Horas Eu Te Pego? 4K	dub=20:208223,24:208223,22:208223,30:58228,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434690.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851200.mp4
+Que Léon (2018)	dub=18:567452,20:30557,24:30557,22:30557,30:42751,https://embedplayer2.xyz/cdn/hls/be4184a0ecb6f51b896fba2b07cf6f4f/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782129.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431180.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818626.mp4
+Que Mãe Sou Eu? (2025)	dub=18:729713,https://embedplayer2.xyz/cdn/hls/45a7ae916f7be42ce58b1594c44d034b/master.txt
+Que Mal Eu Fiz a Deus	dub=18:262391,20:165021,24:165021,22:165021,30:19011,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776647.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425548.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810924.mp4
+Que Mal Eu Fiz a Deus 2	dub=18:505436,20:165169,24:165169,22:165169,30:19006,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776619.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425547.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1809391.mp4
+Que Mal Que Faz	dub=30:310654,30:310693,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800637.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6001241.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6001304.mp4	leg=30:310693,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800494.mp4
+Que Mulher e Essa (2001)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880148.mp4
+QUE O PODER DOS TRES ME LIBERTE	dub=30:302156,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459648.mp4	leg=30:302156,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798085.mp4
+Que Se Dane o Amor, De Novo!	dub=18:970308,20:160447,20:160428,24:160447,24:160428,22:160447,22:160428,http://minhamelhordns.vip:80/movie/65689527/29278256/1817966.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1846536.mp4
+Que Se Dane o Amor, De Novo! 4K	dub=20:183733,24:183733,22:183733,http://minhamelhordns.vip:80/movie/65689527/29278256/1853055.mp4
+Que Sorte Danada!	dub=18:20242,20:332693,24:332693,22:332693,30:87394,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441072.mp4	leg=30:87394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792279.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850824.mp4
+Quebra de Conduta	dub=18:170689
+Quebra de Conduta (2013) (2013)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386991.mp4
+Quebra de Confianca (2007)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1875575.mp4
+Quebra de Fidelidade	dub=20:380492,20:380491,24:380492,24:380491,22:380492,22:380491,30:290740,30:290784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796872.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4769090.mp4	leg=30:290784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796850.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328499.mp4
+Quebra de Sigilo	dub=18:2322,http://minhamelhordns.vip:80/movie/65689527/29278256/2367244.mp4
+Quebrando a Banca (2008)	dub=18:8065,20:120709,24:120709,22:120709,30:30959,https://embedplayer2.xyz/cdn/hls/6ab3572c40f0db751d3806e52c587468/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779626.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428408.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879650.mp4
+Quebrando as Regras 4 (2021)	dub=18:763025,20:160433,20:160431,24:160433,24:160431,22:160433,22:160431,30:6715,30:87376,https://embedplayer2.xyz/cdn/hls/4cd5c3eeae1d5fea2bf67ef68e0bd574/master.txt	leg=30:87376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792344.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832874.mp4
+Quebrando Correntes	dub=18:841575,20:185299,20:185298,24:185299,24:185298,22:185299,22:185298,30:30963,30:87404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779651.mp4	leg=30:87404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791951.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832769.mp4
+Quebrando o Gelo (2022)	dub=18:15489,18:1032412,20:365277,20:365276,24:365277,24:365276,22:365277,22:365276,30:53261,30:302264	leg=30:301231,30:87371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797074.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792311.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840033.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831508.mp4
+Quebrando Regras	dub=20:325023,20:325022,24:325023,24:325022,22:325023,22:325022,30:30968,30:87382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779680.mp4	leg=30:87382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791920.mp4
+Quebrando Regras 2 (2011)	dub=18:70006,20:21140,24:21140,22:21140,30:30973,https://embedplayer2.xyz/cdn/hls/20ec23b6961472d74d6b3211ecce1c6e/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779711.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428411.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860151.mp4
+Quebrando Regras (2008)	dub=18:8456,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428410.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441075.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860303.mp4
+Quebrando Regras (2025)	dub=18:1379520,https://embedplayer2.xyz/cdn/hls/a2d83ed1d330ab733eabef5713a312f5/master.txt,http://minhamelhordns.vip:80/movie/65689527/29278256/1813923.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1846657.mp4
+Quebrando Regras 3	dub=18:391757,20:21141,24:21141,22:21141,30:30982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779772.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428413.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859900.mp4
+Quebrando Regras 3 Não Se Rendam	dub=20:390202,20:390201,24:390202,24:390201,22:390202,22:390201,30:310662,30:310694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800455.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6001302.mp4	leg=30:310694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800523.mp4
+QUEBRE MEU CORACAO NOVAMENTE	dub=30:302731,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460199.mp4	leg=30:302731,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798643.mp4
+Queda Livre	dub=18:167581,http://minhamelhordns.vip:80/movie/65689527/29278256/1819985.mp4
+Queda Livre: A Tragédia do Caso Boeing	dub=18:913862,http://minhamelhordns.vip:80/movie/65689527/29278256/1867441.mp4
+Queda Livre As Consequências do Caso Boeing	dub=18:1688804,20:393384,20:393383,24:393384,24:393383,22:393384,22:393383,30:313105,30:313126,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801096.mp4	leg=30:313117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800988.mp4
+Queda Livre: As Consequências do Caso Boeing 4K	dub=20:393443,24:393443,22:393443,30:313105,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6008608.mp4
+Queda Livre: As Consequências do Caso Boeing 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386954.mp4
+Queda Mortal	dub=18:227229
+QUEDAR-SE DE VONTADE NO NOSSO CARMA	dub=30:302786,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460254.mp4	leg=30:302786,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798540.mp4
+Queen And Slim	dub=20:42928,24:42928,22:42928,30:87455,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441089.mp4	leg=30:87455,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792343.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846848.mp4
+Queen e Slim	dub=20:47454,24:47454,22:47454,30:30978,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779739.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428412.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878849.mp4
+Queen - Hungarian Rhapsody Live in Budapest (2012)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1888422.mp4
+Queen: Live Aid (1985)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1888460.mp4
+Queen: Live in Rio (Rock In Rio 1985) (1985)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887505.mp4
+Queen Of Spades Through The Looking Glass	dub=18:575361,20:41844,24:41844,22:41844,30:87391,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441077.mp4	leg=30:87391,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791980.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831179.mp4
+Queen Rock Montreal (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1888386.mp4
+Queen & Slim (2019)	dub=18:536743
+Queen - The Freddie Mercury Tribute Concert 10th Anniversary Documentary	dub=18:719202
+Queen Tut	dub=18:1020386,20:367463,20:367462,24:367463,24:367462,22:367463,22:367462,30:98609,30:98683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794280.mp4	leg=30:98683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794255.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840483.mp4
+Queens	dub=18:647316,20:109145,24:109145,22:109145,30:19016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776697.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425550.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810546.mp4
+Queens of the Dead (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2361166.mp4
+Queens Of The Stone Age: Glastonbury 2023	dub=20:200990,24:200990,22:200990
+Queer	dub=18:1059128,20:305585,24:305585,22:305585,30:87410,https://embedplayer2.xyz/cdn/hls/9b8e1315c78f547ebcd4e92adbfb5144/master.txt,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441079.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1817689.mp4	leg=18:1059128.mp4?lang=leg,30:87410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792033.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833504.mp4
+Queima de Arquivo (1996)	dub=18:1251340,18:9268,20:20202,24:20202,22:20202,30:6718,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804236.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442938.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885586.mp4
+Queimando o Filme (2025)	dub=18:1204892,20:313832,20:313831,24:313832,24:313831,22:313832,22:313831,30:58232,30:42723,https://embedplayer2.xyz/cdn/hls/36a4ffe7a508946b05d3956cfe26abf0/master.txt	leg=30:87416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792065.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847027.mp4
+Queimando o Filme 4K	dub=20:313998,24:313998,22:313998,30:58232,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434691.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1851519.mp4
+QUEIMANDO PONTES	dub=30:303015,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460478.mp4	leg=30:303015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798906.mp4
+Queimando Por Dentro	dub=18:1362523,20:366522,24:366522,22:366522,30:97312,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794106.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4707398.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1891558.mp4
+Queimando Tudo (1978)	dub=18:11455,20:311149,20:311148,24:311149,24:311148,22:311149,22:311148,30:19012,30:87426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776673.mp4	leg=30:87426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792127.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830011.mp4
+QUEIMAR O AMOR AO ANOITECER	dub=30:302329,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459815.mp4	leg=30:302329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798281.mp4
+Queime Depois de Ler	dub=18:4944,20:100944,24:100944,22:100944,30:19025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776751.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425552.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810555.mp4
+QUEIME MEU AMOR	dub=30:302211,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459703.mp4	leg=30:302211,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797980.mp4
+QUEIME MINHA, GORDA	dub=30:301776,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459274.mp4	leg=30:301776,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797715.mp4
+Queime Todas Minhas Cartas (2022)	dub=18:845605,20:358154,20:358153,24:358154,24:358153,22:358154,22:358153,30:1057,30:87420,https://embedplayer2.xyz/cdn/hls/ab6c060cde58e4aa37dbe7ec4aeabe20/master.txt	leg=30:87420,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792096.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839043.mp4
+Quem Acabou com o Montreal Expos	dub=18:1544623,20:349710,20:349709,24:349710,24:349709,22:349710,22:349709,30:87436,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441083.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1865826.mp4	leg=30:87436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792157.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845899.mp4
+Quem Ama Odeia (2017)	dub=18:475293
+Quem Cantara as suas Cancoes	dub=18:438373,20:22078,24:22078,22:22078,30:30985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779372.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428414.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887157.mp4
+Quem Chamou o Charlie? (2023)	dub=18:1042279,20:249800,20:249799,24:249800,24:249799,22:249800,22:249799,30:19021,30:87431,https://embedplayer2.xyz/cdn/hls/43df454519c9db9e85c81d69d0780cbf/master.txt	leg=30:87431,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792189.mp4
+Quem com Ferro Fere (2019)	dub=18:574376,20:33529,24:33529,22:33529,30:45804,https://embedplayer2.xyz/cdn/hls/e1387252e937441f7604b39a1396e0a5/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782744.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431848.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879372.mp4
+Quem é Essa	dub=18:1235913,20:347695,20:347694,24:347695,24:347694,22:347695,22:347694,30:19052,30:87500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776558.mp4	leg=30:87500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792233.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836878.mp4
+Quem é Essa Garota? (1987)	dub=18:26827,http://minhamelhordns.vip:80/movie/65689527/29278256/1817776.mp4
+Quem é JonBenet	dub=18:430826,http://minhamelhordns.vip:80/movie/65689527/29278256/1880308.mp4
+Quem é Martin Mull	dub=20:399923,24:399923,22:399923,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6250897.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802076.mp4
+Quem é Morto Sempre Aparece	dub=20:348841,20:348840,24:348841,24:348840,22:348841,22:348840,30:58239,30:19027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785968.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776576.mp4	leg=30:87505,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792262.mp4
+Quem é Morto Sempre Aparece (2005)	dub=18:9968,https://embedplayer2.xyz/cdn/hls/caa5c5525ce4fc82418b7c96f5ad6be7/master.txt,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425553.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441101.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879629.mp4
+Quem E Morto Sempre Aparece (2025)	dub=18:1434161,http://minhamelhordns.vip:80/movie/65689527/29278256/1868585.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1836735.mp4
+Quem é Morto Sempre Aparece 4K	dub=20:351556,24:351556,22:351556,30:58239,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434693.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1853621.mp4
 Quem é o Pai	dub=18:397242
-QUEM E O PROTAGONISTA - APAGANDO VOCE DA MINHA MENTE	leg=22:301593
-Quem e Quem - As Gemeas de Voz Vol.2	dub=20:26884,21:26884
-Quem é seu Pai? (2023)	dub=18:1163402,20:393530,20:393529,21:393530,21:393529,22:313109,22:313127	leg=22:313118
-Quem é você, Charlie Brown? (2021)	dub=18:836919,20:140789,20:140783,21:140789,21:140783,https://embedplayer2.xyz/cdn/hls/105080c9a62e61589af2b06026380a83/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=836919&versao=leg
-Quem Encontra um Amigo, Encontra um Tesouro	dub=18:6399,20:20802,21:20802	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=6399&versao=leg
-Quem Está Aí? (2022)	dub=18:986718,20:292425,20:292424,21:292425,21:292424,22:45813	leg=22:87443
-Quem Está no Controle? (2021)	dub=18:896713,20:266678,20:266677,21:266678,21:266677,22:45809	leg=22:87441
-Quem Está Rindo Agora? (2020)	dub=18:749047,20:250706,20:250705,21:250706,21:250705,https://embedplayer2.xyz/cdn/hls/0f0c5d74aaa139b7e0737177fb0dd654/master.txt,22:51607	leg=22:87448
-Quem Eu Mais Quero Conhecer	dub=18:1033910,20:347697,20:347696,21:347697,21:347696,22:30987	leg=22:87453
-Quem Fica com o Bar? (2022)	dub=18:862553,https://embedplayer2.xyz/cdn/hls/7eda8dbb34f27ef10c161d17db7fabd7/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=862553&versao=leg
-Quem Fizer Ganha (2023)	dub=18:621587,20:247952,21:247952,https://embedplayer2.xyz/cdn/hls/479d04a9c9a3c9cca0d9411c688359c1/master.txt	leg=22:87460
-Quem Foi Jesse James (1957)	dub=18:83354	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=83354&versao=leg
-Quem Matou? (2023)	dub=18:1034335,20:204500,20:204499,21:204500,21:204499,https://embedplayer2.xyz/cdn/hls/489183f341d6576ab55005283d1ae597/master.txt,22:19030	leg=22:87467
-Quem Matou Eloá	dub=20:363909,21:363909,22:53759	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=433069&versao=leg
-Quem Matou Jesus?	dub=18:332356	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=332356&versao=leg
-Quem Matou Lady Winsley? (2019)	dub=18:511468,20:189934,20:189910,21:189934,21:189910,22:21823	leg=22:87462
-Quem Matou Meu Filho	dub=18:890466,20:290777,20:290776,21:290777,21:290776,22:45832	leg=18:890466.mp4?lang=leg,22:87472
-Quem Matou Pixote	dub=18:8442,20:378060,21:378060,22:255405
-Quem Matou Rosemary	dub=18:44247,20:309885,20:309884,21:309885,21:309884,22:51589	leg=22:87477
-QUEM ME DEU LUZ ME AFOGOU NO ESCURO	dub=22:301530
+QUEM E O PROTAGONISTA - APAGANDO VOCE DA MINHA MENTE	dub=30:301593,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459105.mp4	leg=30:301593,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797435.mp4
+Quem e Quem - As Gemeas de Voz Vol.2	dub=20:26884,24:26884,22:26884
+Quem é seu Pai? (2023)	dub=18:1163402,20:393530,20:393529,24:393530,24:393529,22:393530,22:393529,30:313109,30:313127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800837.mp4	leg=30:313118,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801017.mp4
+Quem é você, Charlie Brown? (2021)	dub=18:836919,20:140789,20:140783,24:140789,24:140783,22:140789,22:140783,https://embedplayer2.xyz/cdn/hls/105080c9a62e61589af2b06026380a83/master.txt,http://minhamelhordns.vip:80/movie/65689527/29278256/1864544.mp4
+Quem Encontra um Amigo, Encontra um Tesouro	dub=18:6399,20:20802,24:20802,22:20802,http://minhamelhordns.vip:80/movie/65689527/29278256/1826748.mp4
+Quem Está Aí? (2022)	dub=18:986718,20:292425,20:292424,24:292425,24:292424,22:292425,22:292424,30:45813,30:87443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782804.mp4	leg=30:87443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792249.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833575.mp4
+Quem Está no Controle? (2021)	dub=18:896713,20:266678,20:266677,24:266678,24:266677,22:266678,22:266677,30:45809,30:87441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782774.mp4	leg=30:87441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792219.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844070.mp4
+Quem Está Rindo Agora? (2020)	dub=18:749047,20:250706,20:250705,24:250706,24:250705,22:250706,22:250705,30:51607,30:87448,https://embedplayer2.xyz/cdn/hls/0f0c5d74aaa139b7e0737177fb0dd654/master.txt	leg=30:87448,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792278.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832049.mp4
+Quem Eu Mais Quero Conhecer	dub=18:1033910,20:347697,20:347696,24:347697,24:347696,22:347697,22:347696,30:30987,30:87453,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779533.mp4	leg=30:87453,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792310.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836956.mp4
+Quem Fica com o Bar? (2022)	dub=18:862553,https://embedplayer2.xyz/cdn/hls/7eda8dbb34f27ef10c161d17db7fabd7/master.txt
+Quem Fizer Ganha (2023)	dub=18:621587,20:247952,24:247952,22:247952,30:87460,https://embedplayer2.xyz/cdn/hls/479d04a9c9a3c9cca0d9411c688359c1/master.txt,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441091.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1811681.mp4	leg=30:87460,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791976.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848114.mp4
+Quem Foi Jesse James (1957)	dub=18:83354
+Quem Mandou Matar Jair Bolsonaro (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1867027.mp4
+Quem Matou? (2023)	dub=18:1034335,20:204500,20:204499,24:204500,24:204499,22:204500,22:204499,30:19030,30:87467,https://embedplayer2.xyz/cdn/hls/489183f341d6576ab55005283d1ae597/master.txt	leg=30:87467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791998.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843451.mp4
+Quem Matou Eloá	dub=20:363909,24:363909,22:363909,30:53759,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784560.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433691.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1865403.mp4
+Quem Matou Jesus?	dub=18:332356
+Quem Matou Lady Winsley? (2019)	dub=18:511468,20:189934,20:189910,24:189934,24:189910,22:189934,22:189910,30:21823,30:87462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777453.mp4	leg=30:87462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791948.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831033.mp4
+Quem Matou Meu Filho	dub=18:890466,20:290777,20:290776,24:290777,24:290776,22:290777,22:290776,30:45832,30:87472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782912.mp4	leg=18:890466.mp4?lang=leg,30:87472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792019.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832741.mp4
+Quem Matou Pixote	dub=18:8442,20:378060,24:378060,22:378060,30:255405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796481.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4732883.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1815870.mp4
+Quem Matou Rosemary	dub=18:44247,20:309885,20:309884,24:309885,24:309884,22:309885,22:309884,30:51589,30:87477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784100.mp4	leg=30:87477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792053.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833268.mp4
+QUEM ME DEU LUZ ME AFOGOU NO ESCURO	dub=30:301530,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797433.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459046.mp4
 Quem Não Corre, Voa	dub=18:11286
-Quem Não Matou Mona?	dub=18:25166	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=25166&versao=leg
-Quem Quer Ser Famoso	dub=18:943919,20:309928,20:309927,21:309928,21:309927,22:51595	leg=22:87479
-Quem Quer Ser um Milionario	dub=20:400877,20:400876,20:21143,21:400877,21:400876,21:21143,22:30992	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=12405&versao=leg
-Quem Se Importa? (2014)	dub=20:336970,21:336970,23:1866479
-Quem Se Importa Com O Coração De Uma Plantinha	leg=22:303088
-Quem Somos Agora	dub=18:466410,20:22118,21:22118,22:30996	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=466410&versao=leg
-Quem Somos Nós: Uma Crônica do Racismo na América	dub=18:803737,23:1866947	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=803737&versao=leg
-Quem Sou Eu? (1998)	dub=18:8697,20:97206,21:97206,https://embedplayer2.xyz/cdn/hls/c7937c8e9d178bcc277a7123d5800605/master.txt,22:6725	leg=18:8697.mp4?lang=leg
-Quem Tem com Que Me Pague, Não Me Deve Nada (2026)	dub=20:399879,21:399879
-Quem Tem Medo de Lobisomem	dub=18:358608,20:383010,20:362613,21:383010,21:362613,22:53360
-Quem Tem Medo de Virginia Woolf	dub=18:396,20:371940,21:371940,23:2053225,22:250827
-Quem Vai Ficar com Mário	dub=18:668780,20:114403,21:114403,22:19033	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=668780&versao=leg
-Quem vai Ficar com Mary? (1998)	dub=18:544,20:21585,21:21585,22:42733	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=544&versao=leg
-Quem Vai Ficar com Masha? (2022)	dub=18:591662,20:270422,20:270421,21:270422,21:270421,22:6721	leg=22:87484
-Quem Vai Salvar o Natal 2 (2025)	dub=18:1196207,20:355575,20:355574,21:355575,21:355574,https://embedplayer2.xyz/cdn/hls/d9b910ba91bb8b6d305e7287070fb2f4/master.txt,22:310514,22:1061	leg=22:87488
-Quem Vai Salvar o Natal? 2 4K (2025)	dub=20:389300,21:389300
-Quem Vê Cara	dub=18:1255017,18:2616,20:293217,20:293216,21:293217,21:293216,22:19047	leg=22:87491
-Quem Vê Cara Não Vê Coração	dub=20:350946,20:350945,21:350946,21:350945,22:19043	leg=22:87496
-Quem Você Levaria para uma Ilha Deserta? (2019)	dub=18:586333,20:22079,21:22079,22:19038	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=586333&versao=leg
-Quem Você Pensa que Sou? (2019)	dub=18:544404,20:35967,21:35967,https://embedplayer2.xyz/cdn/hls/72adeb5bb380362aef44a7298d932469/master.txt,22:31002	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=544404&versao=leg
-Quentin Tarantino: Os Oito Primeiros (2019)	dub=18:631143,20:67500,21:67500,23:1864204	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=631143&versao=leg
-Querem Acabar Comigo (2005)	dub=18:11637,20:392618,20:392617,21:392618,21:392617,https://embedplayer2.xyz/cdn/hls/6f8bfffdccd511e2aa0aaef269969c5a/master.txt,22:312000	leg=22:312024
-Queremos Matar Gunther (2017)	dub=18:412547,https://embedplayer2.xyz/cdn/hls/02d5ae2b59538e778a9acbfd778ecc2a/master.txt	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=412547&versao=leg
-Querencia	dub=18:576079,20:251186,20:96875,21:251186,21:96875,22:30997	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=576079&versao=leg
-Querendo ou Não (2025)	dub=20:401162,21:401162
-Queria Que Você fosse A Minha Esposa	leg=22:303363
-Queria Você Aqui (2025)	dub=18:842328,20:323962,20:323961,21:323962,21:323961,https://embedplayer2.xyz/cdn/hls/1e344d0d8a67bbb1c5b05976e2bd50eb/master.txt,22:42728	leg=22:87508
-Querida (2025)	dub=18:619730,23:1811401,23:1851563,22:58234,22:45823,22:254822	leg=22:301232,22:87522
-Querida Alice (2022)	dub=18:850028,20:186771,20:186748,21:186771,21:186748	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=850028&versao=leg
-Querida, Alice 4K (2022)	dub=20:186772,21:186772
-Querida Elizabeth (2020)	dub=18:659551,20:265320,20:265319,21:265320,21:265319,22:19057	leg=22:87517
-Querida, Encolhi a Gente (1997)	dub=20:157976,21:157976
-Querida Encolhi as Crianças (1989)	dub=18:9354,20:112419,20:112391,21:112419,21:112391,22:19061	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=9354&versao=leg
-QUERIDA, ENCONTREI VOCE - BABY I FOUND YOU	leg=22:302355
-Querida Estiquei o Bebe (1992)	dub=18:11158	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=11158&versao=leg
-Querida Estranha	dub=20:288591,21:288591,https://embedplayer2.xyz/cdn/hls/721c5940556b60aac2db0cc3649501d2/master.txt	leg=22:87512
-Querida Léa	dub=18:833428,20:284559,20:284558,21:284559,21:284558,22:31007	leg=22:87528
-Querida Mamae	dub=20:22588,21:22588,22:39165	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=480636&versao=leg
-Querida por Favor nao Case com ele	leg=22:303151
-QUERIDA QUELI SOU A HERDEIRA MAIS RICA	leg=22:302881
-Querida Zoe (2022)	dub=18:646473,20:204449,20:204448,21:204449,21:204448,https://embedplayer2.xyz/cdn/hls/f04e9fea826dcfe67b63cc01e4d242fc/master.txt,22:31008	leg=22:87529
-Queridinhas	dub=18:27458,20:308399,20:308398,21:308399,21:308398,22:19066	leg=22:87539
-Querido	dub=22:19071	leg=22:87544
-QUERIDO, APENAS DIGA SIM!	leg=22:302714
-Querido David	dub=20:186770,20:186744,21:186770,21:186744,22:19075	leg=22:87534
-Querido Evan Hansen	dub=18:567690,20:149602,20:149601,21:149602,21:149601,22:31014	leg=22:87545
-QUERIDO IRMAO SEU AMOR VEIO TARDE DEMAIS	dub=22:301477	leg=22:302341
-Querido John	dub=18:22971,18:75653,20:21586,21:21586,22:42738	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=22971&versao=leg
-QUERIDO MARIDO VAMOS NOS DIVORCIAR	leg=22:301777
-Querido Menino	dub=18:451915,20:185259,20:185258,20:28973,21:185259,21:185258,21:28973,22:58244,22:31012	leg=22:87562
-Querido Menino 4K (2018)	dub=20:281005,21:281005
-Querido Natal	dub=18:744941,20:140722,20:140713,21:140722,21:140713,22:40242	leg=22:87550
-Querido Papai Noel (2024)	dub=18:1097870,20:297475,20:297473,21:297475,21:297473,22:58247,22:19080	leg=22:87556
-Querido Papai Noel 4K (2024)	dub=20:297474,21:297474
+Quem Não Matou Mona?	dub=18:25166
+Quem Quer Ser Famoso	dub=18:943919,20:309928,20:309927,24:309928,24:309927,22:309928,22:309927,30:51595,30:87479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784155.mp4	leg=30:87479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792081.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847774.mp4
+Quem Quer Ser um Milionario	dub=20:400877,20:400876,24:400877,24:400876,22:400877,22:400876,30:30992,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779560.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428416.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6376958.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802593.mp4
+Quem Se Importa?	dub=20:336970,24:336970,22:336970,http://minhamelhordns.vip:80/movie/65689527/29278256/1866479.mp4
+Quem Se Importa Com O Coração De Uma Plantinha	dub=30:303088,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460551.mp4	leg=30:303088,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798863.mp4
+Quem Somos Agora	dub=18:466410,20:22118,24:22118,22:22118,30:30996,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779588.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428417.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812035.mp4
+Quem Somos Nós: Uma Crônica do Racismo na América	dub=18:803737,http://minhamelhordns.vip:80/movie/65689527/29278256/1866947.mp4
+Quem Sou Eu? (1998)	dub=18:8697,20:97206,24:97206,22:97206,30:6725,https://embedplayer2.xyz/cdn/hls/c7937c8e9d178bcc277a7123d5800605/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804305.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4442940.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826545.mp4	leg=18:8697.mp4?lang=leg
+Quem Tem com Que Me Pague, Não Me Deve Nada	dub=20:399879,24:399879,22:399879,http://minhamelhordns.vip:80/movie/65689527/29278256/2368507.mp4
+Quem Tem com Que Me Pague, Não Me Deve Nada (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386209.mp4
+Quem Tem Medo de Lobisomem	dub=18:358608,20:383010,20:362613,24:383010,24:362613,22:383010,22:362613,30:53360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784914.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4433601.mp4
+Quem Tem Medo de Virginia Woolf	dub=18:396,20:371940,24:371940,22:371940,30:250827,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795337.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4708223.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053225.mp4
+Quem Vai Ficar com Mário	dub=18:668780,20:114403,24:114403,22:114403,30:19033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776881.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425555.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1811020.mp4
+Quem vai Ficar com Mary? (1998)	dub=18:544,20:21585,24:21585,22:21585,30:42733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782036.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431176.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818171.mp4
+Quem Vai Ficar com Masha? (2022)	dub=18:591662,20:270422,20:270421,24:270422,24:270421,22:270422,22:270421,30:6721,30:87484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804271.mp4	leg=30:87484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792112.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849561.mp4
+Quem Vai Salvar o Natal 2 (2025)	dub=18:1196207,20:355575,20:355574,24:355575,24:355574,22:355575,22:355574,30:310514,30:1061,https://embedplayer2.xyz/cdn/hls/d9b910ba91bb8b6d305e7287070fb2f4/master.txt	leg=30:87488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792145.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838655.mp4
+Quem Vai Salvar o Natal? 2 4K	dub=20:389300,24:389300,22:389300,30:310514,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5977084.mp4
+Quem Vai Salvar o Natal? 2 4K (2025) (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2388075.mp4
+Quem Vê Cara	dub=18:1255017,18:2616,20:293217,20:293216,24:293217,24:293216,22:293217,22:293216,30:19047,30:87491	leg=30:87491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792176.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846862.mp4
+Quem Vê Cara Não Vê Coração	dub=20:350946,20:350945,24:350946,24:350945,22:350946,22:350945,30:19043,30:87496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776932.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425557.mp4	leg=30:87496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792207.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837499.mp4
+Quem Você Levaria para uma Ilha Deserta? (2019)	dub=18:586333,20:22079,24:22079,22:22079,30:19038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776905.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425556.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808575.mp4
+Quem Você Pensa que Sou? (2019)	dub=18:544404,20:35967,24:35967,22:35967,30:31002,https://embedplayer2.xyz/cdn/hls/72adeb5bb380362aef44a7298d932469/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779642.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428419.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1816559.mp4
+Quentin Tarantino: Os Oito Primeiros (2019)	dub=18:631143,20:67500,24:67500,22:67500,http://minhamelhordns.vip:80/movie/65689527/29278256/1864204.mp4
+Querem Acabar Comigo (2005)	dub=18:11637,20:392618,20:392617,24:392618,24:392617,22:392618,22:392617,30:312000,30:312024,https://embedplayer2.xyz/cdn/hls/6f8bfffdccd511e2aa0aaef269969c5a/master.txt	leg=30:312024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801048.mp4
+Queremos Matar Gunther (2017)	dub=18:412547
+Querencia	dub=18:576079,20:251186,20:96875,24:251186,24:96875,22:251186,22:96875,30:30997,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779617.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428418.mp4
+Querendo ou Não	dub=20:401162,24:401162,22:401162,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6387396.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802415.mp4
+Queria Que Você fosse A Minha Esposa	dub=30:303363,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460818.mp4	leg=30:303363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799134.mp4
+Queria Você Aqui (2025)	dub=18:842328,20:323962,20:323961,24:323962,24:323961,22:323962,22:323961,30:42728,30:87508,https://embedplayer2.xyz/cdn/hls/1e344d0d8a67bbb1c5b05976e2bd50eb/master.txt	leg=30:87508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792291.mp4
+Querida (2025)	dub=18:619730,30:58234,30:45823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785936.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782863.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431852.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441105.mp4	leg=30:301232,30:87522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797103.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792009.mp4
+Querida 4K	dub=30:58234,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434692.mp4
+Querida Alice (2022)	dub=18:850028,20:186771,20:186748,24:186771,24:186748,22:186771,22:186748,http://minhamelhordns.vip:80/movie/65689527/29278256/1871323.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1829640.mp4
+Querida, Alice 4K	dub=20:186772,24:186772,22:186772,http://minhamelhordns.vip:80/movie/65689527/29278256/1852389.mp4
+Querida Elizabeth (2020)	dub=18:659551,20:265320,20:265319,24:265320,24:265319,22:265320,22:265319,30:19057,30:87517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776610.mp4	leg=30:87517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792356.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830411.mp4
+Querida, Encolhi a Gente	dub=20:157976,24:157976,22:157976,http://minhamelhordns.vip:80/movie/65689527/29278256/1880584.mp4
+Querida Encolhi as Crianças (1989)	dub=18:9354,20:112419,20:112391,24:112419,24:112391,22:112419,22:112391,30:19061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776631.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425561.mp4
+QUERIDA, ENCONTREI VOCE - BABY I FOUND YOU	dub=30:302355,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459833.mp4	leg=30:302355,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798510.mp4
+Querida Estiquei o Bebe (1992)	dub=18:11158,http://minhamelhordns.vip:80/movie/65689527/29278256/1863885.mp4
+Querida Estranha	dub=20:288591,24:288591,22:288591,30:87512,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441103.mp4	leg=30:87512,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792325.mp4
+Querida Léa	dub=18:833428,20:284559,20:284558,24:284559,24:284558,22:284559,22:284558,30:31007,30:87528,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779673.mp4	leg=30:87528,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792074.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834151.mp4
+Querida Mamae	dub=20:22588,24:22588,22:22588,30:39165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781700.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430362.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814960.mp4
+Querida por Favor nao Case com ele	dub=30:303151,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460612.mp4	leg=30:303151,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799004.mp4
+QUERIDA QUELI SOU A HERDEIRA MAIS RICA	dub=30:302881,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460349.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5971261.mp4	leg=30:302881,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798796.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799361.mp4
+Querida Zoe (2022)	dub=18:646473,20:204449,20:204448,24:204449,24:204448,22:204449,22:204448,30:31008,30:87529,https://embedplayer2.xyz/cdn/hls/f04e9fea826dcfe67b63cc01e4d242fc/master.txt	leg=30:87529,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792041.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829831.mp4
+Queridinhas	dub=18:27458,20:308399,20:308398,24:308399,24:308398,22:308399,22:308398,30:19066,30:87539,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776656.mp4	leg=30:87539,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792138.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831742.mp4
+Querido	dub=30:19071,30:87544,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776686.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425563.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441110.mp4	leg=30:87544,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792169.mp4
+QUERIDO, APENAS DIGA SIM!	dub=30:302714,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460182.mp4	leg=30:302714,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798573.mp4
+Querido David	dub=20:186770,20:186744,24:186770,24:186744,22:186770,22:186744,30:19075,30:87534,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776714.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425564.mp4	leg=30:87534,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792106.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848563.mp4
+Querido Evan Hansen	dub=18:567690,20:149602,20:149601,24:149602,24:149601,22:149602,22:149601,30:31014,30:87545,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779752.mp4	leg=30:87545,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792199.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847120.mp4
+QUERIDO IRMAO SEU AMOR VEIO TARDE DEMAIS	dub=30:301477,30:302341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797665.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5458993.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459819.mp4	leg=30:302341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798416.mp4
+Querido John	dub=18:22971,18:75653,20:21586,24:21586,22:21586,30:42738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782063.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4431177.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889902.mp4
+QUERIDO MARIDO VAMOS NOS DIVORCIAR	dub=30:301777,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459275.mp4	leg=30:301777,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797749.mp4
+Querido Menino	dub=18:451915,20:185259,20:185258,24:185259,24:185258,22:185259,22:185258,30:58244,30:31012,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785997.mp4	leg=30:87562,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792327.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844865.mp4
+Querido Menino 4K	dub=20:281005,24:281005,22:281005,30:58244,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434694.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1854241.mp4
+Querido Natal	dub=18:744941,20:140722,20:140713,24:140722,24:140713,22:140722,22:140713,30:40242,30:87550,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781915.mp4	leg=30:87550,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792236.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845134.mp4
+Querido Papai Noel (2024)	dub=18:1097870,20:297475,20:297473,24:297475,24:297473,22:297475,22:297473,30:58247,30:19080,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785560.mp4	leg=30:87556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792264.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850016.mp4
+Querido Papai Noel 4K	dub=20:297474,24:297474,22:297474,30:58247,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434695.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1853995.mp4
 Querido Papai Noel Secreto	dub=18:240357
-Querido Rider a História de Jake Burton	dub=18:884573,20:208234,20:208230,21:208234,21:208230	leg=22:87559
-QUERIDO VOCE ESTA FRITO	dub=22:301571
-Queridos, Cresci! (2020)	dub=18:701437,20:387079,20:387078,21:387079,21:387078	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=701437&versao=leg
-Querô	dub=18:46645,23:1879858	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=46645&versao=leg
-Quero Dizer que te Amo	dub=18:46029,20:358843,20:358842,21:358843,21:358842,22:42742	leg=22:87567
-Quero Ficar Com Polly (2004)	dub=18:5966,20:387081,20:387080,20:316416,20:316415,20:274984,21:387081,21:387080,21:316416,21:316415,21:274984,22:19089	leg=22:87572
-Quero Matar Meu Chefe 2 (2014)	dub=18:227159,20:402000,20:401999,20:180657,21:402000,21:401999,21:180657,22:19086	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=227159&versao=leg
-Quero Matar Meu Chefe (2011)	dub=18:51540,20:180656,21:180656,22:19084	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=51540&versao=leg
-Quero Ser Grande	dub=18:2280,20:340141,21:340141,22:19094	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=2280&versao=leg
+Querido Rider a História de Jake Burton	dub=18:884573,20:208234,20:208230,24:208234,24:208230,22:208234,22:208230,30:87559,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441114.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1864554.mp4	leg=30:87559,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792293.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843585.mp4
+QUERIDO VOCE ESTA FRITO	dub=30:301571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797701.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5459084.mp4
+Queridos, Cresci! (2020)	dub=18:701437,20:387079,20:387078,24:387079,24:387078,22:387079,22:387078
+Queridos, Cresci! (2020) (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387912.mp4
+Querô	dub=18:46645,http://minhamelhordns.vip:80/movie/65689527/29278256/1879858.mp4
+Quero Dizer que te Amo	dub=18:46029,20:358843,20:358842,24:358843,24:358842,22:358843,22:358842,30:42742,30:87567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782089.mp4	leg=30:87567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792382.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839187.mp4
+Quero Ficar Com Polly (2004)	dub=18:5966,20:387081,20:387080,24:387081,24:387080,22:387081,22:387080,30:19089,30:87572,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776843.mp4	leg=30:87572,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792357.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848669.mp4
+Quero Matar Meu Chefe 2 (2014)	dub=18:227159,20:402000,20:401999,24:402000,24:401999,22:402000,22:401999,30:19086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776814.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425567.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802799.mp4
+Quero Matar Meu Chefe (2011)	dub=18:51540,20:180656,24:180656,22:180656,30:19084,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776771.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425566.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879834.mp4
+Quero Ser Grande	dub=18:2280,20:340141,24:340141,22:340141,30:19094,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776869.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425569.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863516.mp4
 Quero Ser Jack White	dub=18:471160
-Quero Ser John Malkovich	dub=18:492,20:104508,21:104508,22:19097	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=492&versao=leg
-Quero-te Tanto!	dub=18:611674,20:41857,21:41857,22:19099	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=611674&versao=leg
-Quero Viver Ate O Fim	leg=22:303099
-Quero Você	dub=18:1300116,20:340270,20:340269,21:340270,21:340269,22:42747	leg=22:87596
-Questão de Escolha (2014)	dub=18:294866,20:128837,21:128837,22:31024	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=294866&versao=leg
-Questao de Honra	dub=22:31018	leg=22:87575
-Questão de Honra (1992)	dub=18:881,20:318566,20:318565,21:318566,21:318565	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=881&versao=leg
-Questão de Honra (2022)	dub=18:1291945,20:280969,20:280968,21:280969,21:280968	leg=18:1291945.mp4?lang=leg,23:1811942,22:301233
-Questão de Sobrevivência	dub=18:1115980,20:373835,20:373834,20:371179,20:371178,21:373835,21:373834,21:371179,21:371178,https://embedplayer2.xyz/cdn/hls/93584e24272d5e7822a54d8979529b6b/master.txt,22:250112	leg=22:250098
-Questao de Tempo (2013)	dub=18:122906,20:92677,21:92677,22:19103	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=122906&versao=leg
-Questões de Família	dub=18:536331,20:289651,20:289650,21:289651,21:289650,https://embedplayer2.xyz/cdn/hls/a16b61be24932da3164fb8599bb37dba/master.txt,22:31025	leg=22:87579
-Quiero que me mantengan (2024)	dub=20:398368,21:398368
-Quincas Berro Dagua	dub=20:101667,21:101667,22:39170	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=43676&versao=leg
-Quíntuplos	dub=18:101514,22:301892	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=101514&versao=leg
-Quintuplos Nao Brinque com a Mamae	leg=22:303368
-Quinze	dub=18:300464,18:1418582,20:395710,21:395710,22:314632	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1418582&versao=leg
-Quinze Dias	dub=20:393293,20:393292,21:393293,21:393292,22:313106,22:312569,22:312578	leg=22:312560
-Quinze Dias 4K (2026)	dub=20:393450,21:393450
-Quinze Quase Dezesseis (2023)	dub=18:1169149,20:395334,21:395334,22:314633,22:314673	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1169149&versao=leg
-Quislings siste dager	dub=18:1028819	leg=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1028819&versao=leg
-Quiz Lady (2023)	dub=18:787781,20:224967,20:224744,21:224967,21:224744,22:58250,22:19106	leg=22:87584
-Quiz Lady 4K (2023)	dub=20:224977,21:224977
-Quo Vadis Aida	dub=20:100414,21:100414	leg=22:87590
+Quero Ser John Malkovich	dub=18:492,20:104508,24:104508,22:104508,30:19097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776893.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425570.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855119.mp4
+Quero-te Tanto!	dub=18:611674,20:41857,24:41857,22:41857,30:19099,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776917.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425571.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810061.mp4
+Quero Viver Ate O Fim	dub=30:303099,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460562.mp4	leg=30:303099,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799230.mp4
+Quero Você	dub=18:1300116,20:340270,20:340269,24:340270,24:340269,22:340270,22:340269,30:42747,30:87596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782111.mp4	leg=30:87596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792108.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843124.mp4
+Questão de Escolha (2014)	dub=18:294866,20:128837,24:128837,22:128837,30:31024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779831.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4428425.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1815130.mp4
+Questão de Honra	dub=20:318566,20:318565,24:318566,24:318565,22:318566,22:318565,30:31018,30:87575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779779.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779807.mp4	leg=30:87575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792411.mp4
+Questão de Honra (1992)	dub=18:881,http://minhamelhordns.vip:80/movie/65689527/29278256/1811942.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1834170.mp4
+Questão de Honra (2022)	dub=18:1291945,30:301233,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5455789.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1815582.mp4	leg=18:1291945.mp4?lang=leg,30:301233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797129.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2393674.mp4
+Questão de Sobrevivência	dub=18:1115980,20:373835,20:373834,24:373835,24:373834,22:373835,22:373834,30:250112,30:250098,https://embedplayer2.xyz/cdn/hls/93584e24272d5e7822a54d8979529b6b/master.txt	leg=30:250098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795105.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2052467.mp4
+Questao de Tempo (2013)	dub=18:122906,20:92677,24:92677,22:92677,30:19103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776566.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4425572.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855147.mp4
+Questões de Família	dub=18:536331,20:289651,20:289650,24:289651,24:289650,22:289651,22:289650,30:31025,30:87579,https://embedplayer2.xyz/cdn/hls/a16b61be24932da3164fb8599bb37dba/master.txt	leg=30:87579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792436.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829698.mp4
+Quiero que me mantengan	dub=20:398368,24:398368,22:398368,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6078195.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802227.mp4
+Quincas Berro Dagua	dub=20:101667,24:101667,22:101667,30:39170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781717.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4430363.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1809925.mp4
+Quíntuplos	dub=18:101514
+Quintuplos Nao Brinque com a Mamae	dub=30:303368,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/5460823.mp4	leg=30:303368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799314.mp4
+Quinze	dub=18:300464,18:1418582,20:395710,24:395710,22:395710,30:314632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801363.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6071532.mp4
+Quinze (2014) (2014)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387906.mp4
+Quinze Dias	dub=20:393293,20:393292,24:393293,24:393292,22:393293,22:393292,30:313106,30:312569,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801126.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801035.mp4	leg=30:312560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800997.mp4
+Quinze Dias 4K	dub=20:393450,24:393450,22:393450,30:313106,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6008611.mp4
+Quinze Dias 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387087.mp4
+Quinze Quase Dezesseis (2023)	dub=18:1169149,20:395334,24:395334,22:395334,30:314633,30:314673,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801393.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802028.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6071338.mp4,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/6071537.mp4
+Quinze Quase Dezesseis (2023) (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387555.mp4
+Quislings siste dager	dub=18:1028819,http://minhamelhordns.vip:80/movie/65689527/29278256/1876606.mp4
+Quiz Lady (2023)	dub=18:787781,20:224967,20:224744,24:224967,24:224744,22:224967,22:224744,30:58250,30:19106,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785593.mp4	leg=30:87584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792016.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836324.mp4
+Quiz Lady 4K	dub=20:224977,24:224977,22:224977,30:58250,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4434696.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1852405.mp4
+Quiz Show: A Verdade dos Bastidores (1994)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2367112.mp4
+Quo Vadis (1951)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1876543.mp4
+Quo Vadis Aida	dub=20:100414,24:100414,22:100414,30:87590,http://newx2.top:80/movie/LuizDavi@/fBkvnKe5Mq/4441121.mp4	leg=30:87590,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792048.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845231.mp4
+The Quiet Girl (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1815510.mp4

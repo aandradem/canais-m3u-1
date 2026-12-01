@@ -1,38 +1,45 @@
+O Zoológico Amaldiçoado (2026)		0	2
 Z Nation	2014	0	68
-ZENSHU	2025	0	24
-ZOMBIES A Serie Reanimada		0	40
-ZOMBIES: O Mistério Monstruoso de Addison	2021	0	8
-Zack & Cody: Gêmeos em Ação		0	174
-Zack e Cody Gêmeos a Bordo		0	172
+Zack & Cody: Gêmeos em Ação		0	87
+Zack e Cody: Gêmeos a Bordo		0	86
 Zak Storm		0	32
 Zamanin Capilari - As Portas do Tempo		0	20
-Zankyou no Terror		0	22
-Zatch Bell!	2003	0	104
+Zankyou no Terror		0	11
+Zashiki Warashi no Tatami chan		0	12
+Zatch Bell!	2003	0	52
 ZatsuTabi -That's Journey-		0	12
-Zeke e Luther		0	142
-Zenki		0	102
+ZatsuTabi Thats Journey		0	12
+Zazá		0	219
+Zé Coleta		0	28
+Zé Colmeia		0	70
+Zeke e Luther		0	71
+Zenki		0	51
+ZENSHU	2025	0	12
 Zerhun		0	99
 Zero	2010	0	240
-Zero kara Hajimeru Mahou no Sho		0	24
+Zero kara Hajimeru Mahou no Sho		0	12
 Zero no Tsukaima		0	25
-ZeroZeroZero		0	16
+ZeroZeroZero		0	8
+Zhan Zhao Adventures (2026)		0	3
 Zig e Sharko	2010	0	92
-Zmora		0	12
+Zmora	2026	0	6
 Zoe Bakes		0	35
-Zoe e Raven		0	59
-Zoey 101		0	118
-Zoey e Sua Fantástica Playlist		0	50
-Zoey e a Sua Fantástica Playlist		0	50
+Zoe e Raven		0	29
+Zoey 101		0	59
+Zoey e a Sua Fantástica Playlist		0	25
+Zoey e Sua Fantástica Playlist		0	25
+Zombie-Loan		0	13
+ZOMBIES: A Série Reanimada		0	20
+ZOMBIES: O Mistério Monstruoso de Addison	2021	0	8
 Zomboat!		0	6
-Zona de Separação		0	26
-Zona de Sobrevivência		0	11
+Zomvivor		0	7
+Zona de Separação		0	13
+Zona de Sobrevivência		0	18
 Zoo	2015	0	39
 Zootopia+	2022	0	6
-Zorro		0	156
+Zorro		0	78
 Zou	2012	0	127
-Zouk a Bruxinha		0	26
+Zouk a Bruxinha		0	13
 Zumbiverso	2023	0	15
 Zumbo's Just Desserts		0	17
 Zuzubalândia	2018	0	1
-Zé Coleta		0	56
-Zé Colmeia		0	70
