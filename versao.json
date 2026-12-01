@@ -1,14 +1,14 @@
 {
-  "tag": "v4.2.3",
-  "versao": "4.2.3",
-  "codigo": 40203,
-  "data": "2026-11-30",
-  "notas": "TV & Filmes v4.2.3: Guia de programação (EPG) sincronizado e corrigido com suporte a emissoras regionais (Globo, Record, SBT e Band) e fallback em feeds XMLTV. Catálogo de TV ao vivo 100% puro com servidores oficiais do Saimo e categoria 24 Horas otimizada exclusivamente com desenhos e animações ativos.",
+  "tag": "v4.2.4",
+  "versao": "4.2.4",
+  "codigo": 40204,
+  "data": "2026-12-01",
+  "notas": "TV & Filmes v4.2.4: QR Code 100% local (rede Wi-Fi na porta 8999) para enviar playlists M3U e Xtream pelo celular diretamente para o aparelho sem expor nenhum servidor externo, e remoção definitiva da opção de coleta de dados anônimos.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4038453,
-      "sha256": "71613bba72eb2a0d9d9a50e2eb7318af76cb9f5c5a0285bdf7aeaf73d11a3882"
+      "bytes": 4041514,
+      "sha256": "33ae142f086a26ecbb7bd05143182bf9382e2f419c6b4eaa32b2f5fd961e4abd"
     }
   }
 }
