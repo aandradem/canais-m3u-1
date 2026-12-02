@@ -1,151 +1,150 @@
 K Everything A CNN Original Series (2026)		0	4
-K-ON!		0	13
-Kıskanmak		0	6
+K-ON!		0	32
 Kabe Koji		0	8
+Kaçış: Fuga Terrorista		0	8
 Kacis Fuga Terrorista		0	8
 Kafka		0	6
-Kage no Jitsuryokusha ni Naritakute!	2022	0	32
+Kage no Jitsuryokusha ni Naritakute!		0	32
 Kageki Shojo!!		0	13
+Kagewani		0	26
+Kaginado		0	24
+Kaguya-sama: Love Is War		0	24
 Kaiba		0	12
 Kaibutsu Oujo		0	25
 Kaiji		0	26
 KAIJU GIRL CARAMELISE	2026	0	12
-Kaiju No. 8		0	24
-Kakegurui		0	6
+Kaiju No. 8		0	35
+Kaina of the Great Snow Sea		0	11
+Kakegurui		0	20
 Kakegurui: Bet		0	10
 Kakegurui Twin		0	6
-Kakkou no Iinazuke		0	35
+Kakkou no Iinazuke		0	24
 Kakumeiki Valvrave		0	12
+Kakuriyo -Bed & Breakfast for Spirits		0	25
 Kakuriyo Bed e Breakfast for Spirits		0	38
 Kakushigoto		0	12
 Kakushite Makina san		0	12
+Kakyuusei		0	12
 Kalahari Land of Secret Alliances		0	3
-Kally's Mashup		0	125
-Kallys Mashup		0	125
+Kally's Mashup		0	120
+Kallys Mashup		0	80
 Kamen Rider Black RX		0	47
 Kamen Rider Blade		0	49
 Kamen Rider Build		0	49
 Kamen Rider Fourze		0	17
-Kamen Rider Gavv		0	50
+Kamen Rider Gavv		0	49
 KAMEN RIDER GEATS		0	49
 Kamen Rider Gotchard		0	50
 Kamen Rider Greats		0	49
-Kamen Rider Kabuto		0	1
-Kamen Rider MY-TH		0	10
+Kamen Rider MY-TH		0	1
 Kamen Rider Zero-One		0	46
 Kamen Rider ZEZTZ		0	50
 Kami Kuzu Idol		0	10
-KamiErabi GOD.app		0	36
+KamiErabi GOD.app		0	48
 Kamikaze: Em Queda Livre		0	8
 Kamisama Hajimemashita	2012	0	25
 Kamisama no Memochou		0	12
 KAMITSUBAKI CITY UNDER CONSTRUCTION		0	13
-Kamp Koral: Bob Esponja, Primeiros Anos!		0	38
-Kampfer		0	12
+Kamp Koral: Bob Esponja, Primeiros Anos!		0	6
+Kampfer		0	11
 Kanojo ga Flag o Oraretara		0	13
-Kanojo, Okarishimasu		0	72
-Kanokon		0	24
+Kanojo, Okarishimasu		0	34
+Kanokon		0	12
 Kanon		0	24
+Kantai Collection: KanColle		0	9
 KAOS		0	8
 Kapil Sharma para Viagem		0	13
-Kara Agac Destani		0	8
-Kardeslerim		0	10
 Karekano		0	26
 Karin		0	24
-Karina e Pedro de Malhação Sonhos		0	1
 Karna The Guardian (2026)		0	7
 Karneval		0	13
-Kashimashi: Girl Meets Girl		0	13
+Kashimashi: Girl Meets Girl		0	12
 Katana Maidens ~ Toji No Miko		0	24
+Katanagatari		0	10
 Katla	2021	0	8
 Katrina: Depois da Tempestade		0	3
+Katsugeki TOUKEN RANBU		0	11
 Katy Keene		0	13
-Kaulitz and Kaulitz		0	24
-Kaulitz & Kaulitz		0	24
+Kaulitz and Kaulitz		0	16
+Kaulitz & Kaulitz		0	16
 KAWAGOE BOYS SING -Now or Never-		0	12
 Kawaii dake ja Nai Shikimori-san		0	12
-Kaya-chan Isn't Scary		0	12
 Kaya chan Isnt Scary		0	12
 Kaze No Stigma		0	24
 Kdabra		0	13
 Keep Your Hands Off Eizouken!		0	12
-Keeping Up With the Kardashians		0	49
+Keeping Up With the Kardashians		0	8
 Keijo!!!!!!!!		0	12
 Keith e Evan Reformando com o Coracao		0	23
 Keith & Evan: Reformando com o Coração		0	23
 Keith & Evan: Reformando com o Coração - Próxima Geração		0	1
 Kelp: o Unicórnio-do-Mar	2023	0	39
+Kemono Jihen		0	12
+Kemono Michi: Rise Up		0	8
 Ken e Barbie: O Casal Assassino		0	4
-Kenan		0	62
-Kenan e Kel		0	62
+Kenan		0	10
+Kenan e Kel		0	61
 Kengan Ashura	2019	0	52
-Kenichi O Discipulo Mais Forte		0	25
+Kenichi: O Discípulo Mais Forte		0	25
 Kenka Banchou Otome: Girl Beats Boys		0	12
 Kennedy		0	8
 Kentaro Hiyama: O Homem que Engravidou		0	8
 Kenzo Kitakata SUIKODEN		0	7
 Kevin		0	8
 Kevin Can F**K Himself		0	8
-KEVIN CAN FK HIMSELF		0	15
+KEVIN CAN FK HIMSELF		0	8
 Kevin Hart: Cold As Balls		0	7
-Kevin Pode Esperar	2016	0	48
-Kevin (Probably) Saves the World		0	16
+Kevin Pode Esperar		0	48
 Kevin Spacey: A História Não Contada		0	2
 Key e Peele		0	18
 Khemjira		0	12
-Kick Buttowski: Um Projeto de Dublê		0	52
-Kick Kick Kick Kick		0	52
-Kid Cosmic	2021	0	24
-Kid vs. Kat		0	26
-Kiddie Kai: O Universo das Artes Marciais		0	6
+Kiba		1	51
+Kick Buttowski: Um Projeto de Dublê		1	52
+Kick Kick Kick Kick		1	12
+Kid Cosmic	2021	1	24
+Kid vs. Kat		1	26
+Kiddie Kai: O Universo das Artes Marciais		1	6
 Kidding	2018	1	20
 Kidnap		1	12
 Kidou Senshi Gundam AGE		1	49
-Kids on the Slope		1	12
 Kiff		1	58
 KiiYii	2017	1	4
-Kiko e sua Turma		1	12
 KILL BLUE	2026	1	12
-Kill Jackie		1	8
 Kill Jackie: Acerto de Contas		1	8
 Kill la Kill		1	24
 Kill Me Baby		1	13
-Killed Again Mr Detective (2026)		1	12
-Killing Bites		1	9
-Killing Eve	2018	1	32
-Killing Eve: Dupla Obsessão	2018	1	32
-Killjoys	2015	1	40
+Killed Again Mr Detective (2026)		1	11
+Killing Bites		1	12
+Killing Eve		1	32
+Killing Eve: Dupla Obsessão		1	32
+Killjoys	2015	1	20
 Kim Possible	2002	1	86
 Kimberley: O Oeste Selvagem da Austrália		1	3
 Kimi Ga Aruji De Shitsuji Ga Ore De		1	13
 Kimi to Boku		1	26
 Kimi wa Houkago Insomnia		1	13
-KimiKiss Pure Rouge		1	24
+KimiKiss Pure Rouge		1	23
 Kin		1	16
 Kindaichi: O Jovem Detetive		1	10
 Kindred: Segredos e Raízes		1	8
 King of Boys- The Return of the King		1	7
 KING OF PRISM -Shiny Seven Stars-		1	4
-Kingdom	None	1	155
+King's Raid: Ishi wo Tsugumono-tachi		1	26
+Kingdom		1	155
+Kingdom [46437]		1	56
 Kingdom: Decisão Dividida		1	142
-Kings		1	12
 Kinnikuman Perfect Origin Arc		1	24
-KinnPorsche		1	15
+KinnPorsche		1	14
 Kino's Journey		1	12
 Kinokoinu Mushroom Pup		1	12
-Kipo e os Animonstros	2020	1	24
+Kipo e os Animonstros	2020	1	10
 Kirakira Precure A La Mode		1	49
 Kiratto Pri Chan		1	51
-Kiraz Mevsimi		1	30
 Kirby Buckets		1	58
-Kiri - Mistério em Bristol		1	4
-Kirio Fan Club		1	2
-Kirstie		1	12
 Kisarazu Cat's Eye		1	9
 Kisarazu Cats Eye		1	9
-Kiseijuu Sei no Kakuritsu	2014	1	24
+Kiseijuu Sei no Kakuritsu		1	24
 Kiseki Dear To Me		1	13
-Kiskanmak		1	33
 Kiss Dum: Engage Planet		1	26
 Kiss Him,Not Me		1	12
 Kiss Me First	2018	1	6
@@ -153,40 +152,45 @@ Kiss or Kill		1	10
 Kiss x Sis		1	12
 Kissable Lips		1	8
 Kit de Sobrevivência		1	8
-Kitchen Chaos		1	3
+Kitsune no Koe		1	10
 Kitsutsuki Tantei Dokoro		1	12
 Kitti Katz		1	10
 Kitz		1	6
 Kizazi Moto: Geração Fogo		1	10
-KLASS 95: O Poder da Beleza	2024	1	45
-Kleo	2022	1	14
-Klondike		1	6
-KND: A Turma do Bairro	2002	1	66
-Knight Flower		1	40
+Kiznaiver		1	9
+Kizuna		1	3
+KLASS 95: O Poder da Beleza		1	45
+Kleo		1	14
+KND: A Turma do Bairro	2002	1	110
+Knight Flower		1	12
 Knightfall		1	18
-Knot		1	32
+Knightfall: A Guerra do Santo Graal		1	18
+Knights of Sidonia		1	18
+Knot		1	12
 Knuckles	2024	1	6
 Koala Man		1	8
 Kobato.		1	24
-Kochouki: Wakaki Nobunaga		1	12
+Kochouki: Wakaki Nobunaga		1	8
 Kodomo No Jikan		1	12
 Koi Kaze		1	13
 Koi To Uso		1	12
-Koi wa Sekai Seifuku no Ato de		1	25
+Koi wa Sekai Seifuku no Ato de		1	12
 Koibito Miman		1	12
 KOKKOKU		1	12
 Kokoro Connect		1	13
-Komi San Wa Comyushou Desu		1	24
+Komi Can't Communicate		1	24
+Komi San Wa Comyushou Desu		1	36
 Komi-san wa, Comyushou desu. – Live Action		1	24
-Komori-san Wa Kotowarenai!		1	13
+Komori-san Wa Kotowarenai!		1	12
 Kono Minikuku Mo Utsukushii Sekai		1	12
+KONOSUBA -An Explosion on This Wonderful World!		1	12
 KONOSUBA -An Explosion on This Wonderful World!	2023	1	12
-Konosuba As Bencaos de Deus Neste Mundo Maravilhoso		1	38
-Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado		1	38
-KONOSUBA -God's blessing on this wonderful world!		1	38
-Konosuba Uma Explosao Neste Mundo Maravilhoso	2023	1	12
+Konosuba As Bencaos de Deus Neste Mundo Maravilhoso		1	33
+Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado		1	33
+KONOSUBA -God's blessing on this wonderful world!		1	33
+Konosuba Uma Explosao Neste Mundo Maravilhoso		1	12
 Koodinimi: Annika		1	6
-Kore wa Zombie Desu ka?		1	13
+Kore wa Zombie Desu ka?		1	12
 Koro Sensei Quest!		1	12
 Kotaro Vai Morar Sozinho	2022	1	10
 Kotoura-san		1	11
@@ -194,44 +198,48 @@ Koukaku no Regios		1	24
 Koutetsushin Jeeg		1	13
 KOWLOON GENERIC ROMANCE		1	13
 KPOPPED Sem Fronteiras		1	8
-Kral Kaybederse		1	30
-Krypto Salva o Dia!	2025	1	7
-Krypton	2018	1	20
-Ku Klux Klan Uma Historia Americana		1	2
+Krypto, o Supercão		2	26
+Krypto Salva o Dia		2	3
+Krypto Salva o Dia!	2025	2	4
+Krypton	2018	2	20
+Ku Klux Klan Uma Historia Americana		2	2
 Kubanacan		2	227
-Kübra	2024	2	16
+Kubo Won't Let Me Be Invisible		2	11
+Kubra		2	16
 Kujima Why Sing When You Can Warble		2	12
+Kujira no Kora - Filhos das Baleias		2	9
+Kulipari: O Exército de Sapos		2	13
 Kuma - A Segunda Esposa		2	100
-Kuma Miko		2	14
+Kuma Kuma Kuma Bear		2	13
+Kuma Miko		2	12
 Kumo desu ga, Nani ka?		2	24
 Kun by Aguero		2	4
 Kun por Agüero		2	4
 Kung Fu		2	36
-Kung Fu Panda: As Patas do Destino		2	21
+Kung Fu: A Lenda Continua		2	36
 Kung Fu Panda: Lendas do Dragão Guerreiro	2011	2	80
 Kung Fu Panda: O Cavaleiro Dragão		2	42
 Kung Fu Wa!		2	49
 Kunoichi Tsubaki no Mune no Uchi		2	13
 Kunon the Sorcerer Can See		2	13
+KURAU Phantom Memory		2	22
 Kure-nai		2	12
-Kurokami the Animation		2	24
-Kuroko's Basketball		2	59
+Kurokami the Animation		2	23
+Kuroko's Basketball		2	75
+Kuromukuro		2	18
 Kurt Seyit ve Şura		2	20
 Kurukshetra A Grande Guerra de Mahabharata		2	18
 Kurulus Orhan		2	24
 Kururi Whos in Love with me		2	11
-Kusunoki's Garden of Gods		2	12
 Kusunokis Garden of Gods		2	12
 Kyle XY		2	43
 Kylie		2	3
-Kyoshiro to Towa no Sora		2	18
-Kyou Kara Maou!		2	78
+Kyoshiro to Towa no Sora		2	12
+Kyou Kara Maou!		2	39
 Kyoukai no Rinne		2	25
 Kyoukai Senjou no Horizon		2	13
-Kyouryuu Shoujo Gauko		2	20
 Kyouryuu Shoujo Gauko	2019	2	39
 Kyousou Giga		2	10
 Kyuukyoku Shinka Shita Full Dive RPG ga Genjitsu yori mo Kusogee Dattara		2	12
-O Kiz		2	10
 The King Who Never Was		2	3
 The Kings Avatar (2017)		2	69
