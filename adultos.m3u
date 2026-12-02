@@ -1,4 +1,5 @@
 #EXTM3U name="Canais Adultos +18 (Restrito)"
+# Lista restrita protegida por controle parental
 
 #EXTINF:-1 tvg-chno="1" tvg-name="[+18] Playboy 4K" tvg-type="live" tvg-logo="http://4t75eg.cloud/static/logos/canais/playboy.png" group-title="Adulto" http-user-agent="Mozilla/5.0",[+18] Playboy 4K (Opção 1)
 http://4t75eg.cloud/live/enioromano22/Zmd65P/103483.m3u8
