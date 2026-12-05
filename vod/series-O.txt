@@ -1,43 +1,52 @@
 O!		0	8
+O 19º Andar	2024	0	30
 O Abismo Mágico		0	16
 O Acampamento de Lazlo		0	66
 O Advogado		0	18
 O Advogado de Divórcio		0	12
-O Agente de Futebol		0	6
+O Agente de Futebol	2024	0	6
 O Agente Divino		0	8
 O Agente Noturno	2023	0	30
 O Alienista	2018	0	18
 O Amanhã e Eu		0	4
-O Amante do Ceifador		0	1
 O Amor Comeca no Mundo do E Se		0	6
 O Amor da Minha Vida - Hayatimin Aski		0	17
 O Amor é Melhor na Segunda Vez		0	6
 O Amor faz voce chorar - Aşk Ağlatır		0	16
 O Amor Invencível		0	80
-O Amor Mora ao Lado	2024	0	16
+O Amor Invencível	2023	0	79
+O Amor Mora ao Lado.	2024	0	16
 O Amor Não Entende Palavras		0	31
 O Amor Não Está Esgotado		0	12
-O Amor Nao Tem Mitos		0	21
+O Amor Não Está Esgotado	2026	0	12
+O Amor Nao Tem Mitos		0	37
+O Amor Nao Tem Mitos	2026	0	21
 O Amor Nao Tem Receita - El Amor no Tiene Receta		0	28
-O Amor Perdura		0	32
+O Amor Perdura	2024	0	32
 O Amor Pode Ser Traduzido?		0	12
+O Amor Pode Ser Traduzido	2026	0	12
 O Amor Que Me Dá		0	28
 O Amor Tem Fogos de Artifício		0	36
+O Amor Tem Fogos de Artifício	2026	0	36
 O Amor Volta para Casa	2024	0	12
 O Ancião - Baba		0	30
-O Anjo do Amor		0	16
 O Anti-Herói		0	10
 O Anuário de Darwin		0	6
 O Aquário		0	20
+O Aquário	2019	0	19
 O Aristocrata Decadente		0	6
 O Aroma do Tempo		0	30
+O Aroma do Tempo	2023	0	30
 O Arsenal dos Espiões		0	8
 O Artista		0	6
+O Artista	2025	0	3
 O Assalto		0	3
-O Assassinato das Três Escoteiras		0	4
 O Assassinato de Jill Dando		0	3
+O Assassinato de Jill Dando	2023	0	3
 O Assassinato de Yara Gambirasio		0	5
+O Assassinato de Yara Gambirasio	2024	0	5
 O Assassinato do Ator Rafael Miguel		0	3
+O Assassinato do Ator Rafael Miguel	2025	0	2
 O Assassinato do Galo do Ouro		0	3
 O Assassinato Não Solucionado de Beverly Lynn Smith		0	4
 O Assassino Confesso		0	5
@@ -47,202 +56,226 @@ O Assassino do Rio Green Caca Ao Monstro		0	4
 O Assassino do TikTok		0	2
 o Assassino do Zodíaco		0	4
 O Assassino Midiático		0	10
-O Astro		0	64
 O Ataque de Ciragan - Çırağan Baskını		0	4
 O Atentado ao Voo Pan Am 103	2025	0	6
 O Atirador		0	31
 O Ato		0	8
 O Auto da Compadecida		0	4
-O Avatar do Rei		0	69
 O Babá	2023	0	26
 O Batman	2004	0	65
 O Bebê		0	8
 O Beijo da Sereia		0	12
+O Beijo da Sereia	2026	0	12
 O Beijo do Destino		0	12
+O Beijo do Destino	2022	0	12
 O Beijo do Duende		0	12
 O Beijo do Vampiro		0	215
-O Bem-Amado		0	177
+O Beijo do Vampiro	2002	0	215
+O Bem-Amado		0	254
 O Berserker da Gula		0	12
 O Bicho Vai Pegar: O Chamado da Natureza		0	8
+O Bicho Vai Pegar: O Chamado da Natureza	2023	0	26
 O Blefe de 1 Milhão!		0	10
-O Bom Doutor		0	20
-O Bom Espírito: Por Trás das Portas da Opus Dei		0	3
+O Bom Doutor	2017	0	128
 O Bombeiro Sam		0	26
 O Bonde		0	16
 O Bosque	2017	0	6
 O Bravo e a Bela		0	32
-O.C.: Um Estranho no Paraíso		0	92
+O.C.: Um Estranho no Paraíso		0	90
 o Caçador de Magia		0	10
 O Cafetão		0	6
 O Caminho Estreito para os Confins do Norte		0	5
+O Caminho Estreito para os Confins do Norte	2025	0	5
 O Caminho para o Sucesso		0	30
+O Caminho para o Sucesso	2026	0	1
 O Cangaceiro do Futuro		0	7
+O Cangaceiro do Futuro	2022	0	7
 O Canto da Sereia		0	4
-O Canto do Passaro		0	546
+O Canto da Sereia	2013	0	4
+O Canto do Passaro		0	331
+O Canto do Pássaro	2022	0	243
 O Canto Livre de Nara Leão		0	5
 O Cãozinho Esperto		0	13
 O Capuz - Kopuk		0	5
-o Carneiro		0	138
-O Cartel da Marmita		0	7
-O Casal da Casa ao Lado	2023	0	12
-O Casal Perfeito	2024	0	6
-O Casamento Proibido		0	12
-O Caso Ashley Madison		0	3
-O Caso Asunta	2024	0	6
-O Caso Celso Daniel		0	8
-O Caso de Uma Noite		0	13
-O Caso do Chefe - Uma Questao de Honra - Seref Meselesi		0	26
-O Caso Escola Base		0	4
-O Caso Evandro		0	9
-O Caso Outreau: Um Pesadelo Francês		0	4
-O Caso Robinho		0	4
-O Caso Sherri Papini		0	4
-O Castelo de Takeshi Japao		0	8
+o Carneiro	2007	0	150
+O Cartel da Marmita		1	7
+O Casal da Casa ao Lado	2023	1	12
+O Casal Perfeito	2024	1	6
+O Caso Asunta	2024	1	6
+O Caso Celso Daniel		1	8
+O Caso de Uma Noite		1	13
+O Caso do Chefe - Uma Questao de Honra - Seref Meselesi		1	26
+O Caso Escola Base		1	4
+O Caso Evandro		1	9
+O Caso Outreau: Um Pesadelo Francês		1	4
+O Caso Outreau: Um Pesadelo Francês	2024	1	4
+O Caso Robinho		1	4
+O Caso Robinho	2024	1	4
+O Caso Sherri Papini		1	4
+O Caso Sherri Papini	2025	1	4
 O Cativeiro - Esaret		1	557
 O Cavaleiro dos Sete Reinos	2026	1	6
 O Cavalheiro - Delikanli		1	7
 O Cavalo Amarelo		1	3
-O CEO perseguindo a esposa substituta		1	1
 O Cerco de Waco		1	3
-O Chefe da Casa		1	56
+O Chefe da Casa		1	69
 O Chefinho: De Volta ao Berço	2022	1	28
 O Chefinho: De Volta aos Negócios	2018	1	37
 O Ciclo Pendragon: A Ascensão de Merlin		1	7
 O Circo da Paixão		1	8
-O Circulo		1	61
+O Circulo		1	87
 O Circulo - Halka		1	19
 O Círculo Secreto		1	22
-O Cla Olimpia Uma Historia de Redencao		1	6
-O Clone		1	252
-O Clube		1	23
+O Clandestino	2024	1	12
+O Clone		1	221
+O Clone	2001	1	221
 O Clube da Meia-Noite	2022	1	10
 O Clube das Babás		1	18
 O Clube das Coisas Mágicas		1	40
 O Clube das Divorciadas		1	29
 O Clube das Winx	2004	1	182
-O Clube do Terror		1	86
 O Clube dos Amigos Secretos		1	12
 O Clube dos Graves		1	10
-O Clube - The Club		1	6
+O Clube dos Graves	2023	1	10
+O Clube - The Club		1	23
 O Clube - The club - Kulup		1	20
 O Código Bill Gates		1	3
-o Coelhinho Perdido		1	4
+o Coelhinho Perdido	2022	1	4
 O... Coitado		1	39
 O Colapso		1	1
-O Coletor de Corpos		1	3
 O Conde de Monte Cristo		1	8
-O Consultor	2023	1	8
+O Consultor		1	8
 O Continental: Do Mundo de John Wick	2023	1	3
 O Conto da Aia	2017	1	66
 O Conto da Raposa de Nove Caudas		1	29
 O Conto da Senhora Ok		1	16
 O Coro: Sucesso, Aqui Vou Eu		1	10
 O Corpo		1	8
+O Corpo	2026	1	8
 O Corredor da Morte		1	4
-O Cravo e a Rosa		1	221
+O Cozinheiro Assassino: A História de César Román	2024	1	3
+O Cravo e a Rosa		1	342
 O Crime de Pazos		1	3
+O Crime de Pazos	2026	1	3
 O Crime do Padre Amaro		1	6
 O Crime do Século		1	2
 O Cristal Encantado: A Era da Resistência		1	10
 O Crush Perfeito		1	6
 O Cuco de Cristal	2025	1	6
 O Culto da Morte: O Caso Andrea Yates		1	3
+O Culto da Morte: O Caso Andrea Yates	2026	1	3
 O Culto Secreto		1	8
 O Curandeiro		1	20
 O Curioso Caso de...		1	14
 O Curioso Caso de Natalia Grace		1	16
+O Curioso Caso de Natalia Grace	2023	1	16
 O Curioso Mundo de James	2022	1	20
 O Degelo		1	12
+O Degelo	2022	1	18
 O Dentista Mascarado		1	12
+O Dentista Mascarado	2013	1	12
 O Desaparecimento de Birgit Meier		1	4
 O Desaparecimento de Kimmy Diore		1	6
 O Desastre de Chernobyl		1	3
-O Desconhecido Mundo Animal		1	12
 O Desconhecido Mundo Animal	2021	1	12
 O Despertar das Tartarugas Ninja		1	26
 O Destino do Amor		1	10
+O Destino do Amor	2026	1	8
 O Detetive das Sombras	2022	1	16
 O Dia de Amanhã		1	5
 O Dia Depois da Eleição		1	5
+O Dia Depois da Eleição	2018	1	5
 O Dia do Chacal	2024	1	10
 O Dia do Sequestro		1	12
+O Dia do Sequestro	2023	1	12
 O Dia Em Que A Minha Vida Mudou		1	20
 O Diabo em Ohio		1	8
 O Diagnóstico		1	10
-O Diário de Daniela		1	100
-O Diário de Mika		1	25
+O Diário de Daniela	1998	1	100
 O Dilema de Suzie		1	11
-O Direito De Nascer		1	191
-O Diretor Nu		1	16
+O Diretor Nu		1	8
 O DNA da Justiça		1	9
-O Documentário		1	5
+O Documentário	2023	1	5
+O Domo	2013	1	32
 O Domo de Vidro		1	6
-O Domo: Prisão Invisível		1	39
-O Dono de Kingstown	2021	1	40
-O Dono do Lar		1	140
-O Dono do Mundo		1	198
-O Doutrinador: A Série		1	7
-O Eleito	2023	1	6
-O Encontro com Dragao		1	36
-O Enigma de Andrômeda		1	2
-O Ensaio	2022	1	12
-O Escândalo de Chunhwa		1	10
-O Escolhido		1	12
-O Espantalho		1	12
-O Espetacular Homem-Aranha	2008	1	26
-O Espião		1	6
-O Estado de Leyla - O Jeito de Leyla - Leyla Hali		1	1
-O Estrangulador de Hillside		1	4
-O Estrangulador de HillsideO Estrangulador de Hillside		1	4
-O Estrangulador em Série		1	3
-O Estranho Retorno de Diana Salazar	2024	1	8
-O Estúdio		1	10
-O Estudio da Meia Noite		1	16
+O Domo de Vidro	2025	2	6
+O Domo: Prisão Invisível	2013	2	39
+O Dono de Kingstown	2021	2	40
+O Dono do Lar		2	140
+O Dono do Mundo		2	197
+O Dono do Mundo	1991	2	197
+O Doutrinador: A Série		2	7
+O Eleito	2023	2	6
+O Encontro com Dragao		2	36
+O Enigma de Andrômeda		2	2
+O Ensaio	2022	2	12
+O Escândalo de Chunhwa		2	10
+O Escolhido		2	12
+O Espantalho		2	12
+O Espantalho	2026	2	12
+O Espetacular Homem-Aranha	2008	2	26
+O Espião		2	6
+O Estado de Leyla - O Jeito de Leyla - Leyla Hali		2	1
+O Estrangulador de HillsideO Estrangulador de Hillside		2	4
+O Estrangulador em Série		2	3
+O Estranho Retorno de Diana Salazar	2024	2	8
+O Estúdio		2	10
+O Estúdio	2025	2	2
+O Estúdio da Meia-Noite		2	16
+O Estudio da Meia Noite	2024	2	16
 o ETeimoso		2	100
 O Eternauta	2025	2	6
 O Exército Esquecido		2	5
 O Exorcista		2	20
-O Exótico Dr. Ole		2	8
 O Experimento Americano	2026	2	5
 O Exterminador do Futuro: As Crônicas de Sarah Connor		2	31
 O Exterminador do Futuro Zero		2	8
 O Extraordinário Observador de Pássaros com Christian Cooper		2	6
+O Extraordinário Observador de Pássaros com Christian Cooper	2023	2	6
 O Extraordinário Território da Escandinávia		2	5
 O Falcão do Golfe	2026	2	10
 O Falsificador - Kalpazan		2	8
 O Falsificador Mórmon		2	3
-O Falso Sheik		2	3
+O Falso Sheik	2023	2	3
 O Famoso Alfaiate		2	23
+O Famoso Alfaiate	2023	2	23
 O Fantasma Do Metrô		2	16
 O Fantasma Escritor		2	7
 o Fantasminha		2	3
 O Fantástico Jaspion		2	46
 O Fantástico Mundo do Cão-da-Pradaria		2	12
 O Farejador		2	32
+O Farejador	2013	2	32
 O Faz Nada		2	5
-O Filho		2	19
 O Filho Bastardo do Diabo		2	8
+O Filho Bastardo do Diabo	2022	2	8
 O Fim da Beleza		2	3
+O Fim da Beleza	2022	2	3
 O fim da geada e o sol - Ayazın Sonu Güneş		2	75
 O Fim da Infância		2	3
 O Fim do Amor		2	10
+O Fim do Amor	2022	2	17
+O Fim do Mundo	1996	2	35
 O Fim do Mundo Com Você		2	8
 O Fogo dentro de Nós - İçimizdeki Ateş		2	5
+O Fugitivo	2014	2	7
 O Futuro		2	12
 O Futuro de Bill Gates		2	5
+O Futuro de Bill Gates	2024	2	5
 O Gabinete de Curiosidades de Guillermo Del Toro		2	8
+O Galã: A TV Mudou, Ele Não	2022	2	12
 O Gambito da Rainha		2	7
 O Garoto de Cada Dia		2	7
-O Garoto Que Roubou Bilhões?		2	3
 O Gato Félix		2	98
 O Gato Prendado está Deprimido Hoje de Novo		2	13
-O Gênio		2	97
+O Gênio		2	73
 O Genio - Deha		2	96
 O Gerente da Noite	2016	2	12
 O Gerente Noturno		2	6
 O Golpe do Amor		2	6
 o Gorila		2	31
 O Grande Clerigo		2	12
+O Grande Gonza		2	10
 O Grande Gonzalez		2	10
 O Grande Guerreiro Otomano		2	448
 O Grande Jogo		2	14
@@ -251,456 +284,512 @@ O Grifo		2	6
 O Grito das Mariposas		2	13
 O Grito: Origens		2	6
 O Guardião		2	32
+O Guia do Mochileiro das Galáxias		2	6
 O Guia Pratico do Amor		2	12
-O Hacker Adolescente Mais Procurado		2	4
-O Herdeiro: A Dinastia do Freestyle		2	4
+O Guia Prático do Amor	2026	2	11
+O Herdeiro	2025	2	60
 O Herdeiro Impossível		2	12
+O Herdeiro Impossível	2024	2	12
 O Herdeiro - Veliaht		2	26
 O Hipnotizador		2	16
 O Homem Certo - O Cara Real - Esas Oglan		2	8
 O Homem com Mil Filhos		2	3
 O Homem das Castanhas		2	12
 O Homem do Castelo Alto		2	40
+O Homem do Futuro	2017	2	10
 O Homem Inocente		2	20
-O Homem Mais Procurado da Índia		2	4
-O Homem na Arena: Tom Brady		2	10
-O Hóspede Americano		2	4
-O Hospital		2	18
-O Hoteleiro		2	20
-O Idiota Favorito de Deus		2	8
-O Idolo Celestial		2	12
-O Iluminado		2	3
-O Ima - the Imam		2	31
-O Imortal		2	15
-O Imperador de Ocean Park		2	10
-O Imperdoavel - Lo Imperdonable		2	120
-O Império dos Chimpanzés		2	4
-O Império Elegante		2	105
-O Império - The Empire		2	7
-O imperio Xyrin		2	16
-O Impostor		2	8
-O Incidente de Darwin		2	13
-O Incrível Circo Digital		2	9
-O Incrível Circo Digital / The Amazing Digital Circus	2023	2	9
-O Incrível Hulk		2	82
-O Incrível Mundo de Gumball	2011	2	240
-O Índice do Medo	2022	2	4
-O Indomável - Amor Sem Limites		2	266
-O Inferno São as Pessoas		2	10
-O Inocente		2	8
-O Instituto	2025	2	12
-O Internato: Las Cumbres	2021	2	22
-O Isqueiro e o vestido da Princesa		2	38
-O.J.: Made in America		2	5
-O.J. Simpson: Verdades Nunca Vistas		2	4
-O Jardim da Clarilu		2	44
-O Jardim de Bronze	2017	2	24
-O Jardim dos Esquecidos: A Origem		2	4
-O Jardim Secreto - Gizli Bahce		2	6
-O Jardineiro		2	6
+O Homem Mais Odiado da Internet	2022	3	3
+O Hospital		3	18
+O Idiota Favorito de Deus		3	8
+O Idiota Favorito de Deus	2022	3	8
+O Idolo Celestial		3	12
+O Iluminado		3	3
+O Ima - the Imam		3	31
+O Imortal		3	15
+O Imortal	2022	3	15
+O Imperador de Ocean Park		3	10
+O Imperador de Ocean Park	2024	3	3
+O Imperdoavel - Lo Imperdonable		3	120
+O Império dos Chimpanzés		3	4
+O Império dos Chimpanzés	2023	3	4
+O Império Elegante		3	105
+O Império - The Empire		3	7
+O Impostor	2024	3	8
+O Incidente de Darwin		3	13
+O Incidente de Darwin	2026	3	12
+O Incrivel Circo Digital	2023	3	9
+O Incrível Circo Digital / The Amazing Digital Circus	2023	3	9
+O Incrível Hulk		3	82
+O Incrível Mundo de Gumball	2011	3	240
+O Índice do Medo	2022	3	4
+O Indomável - Amor Sem Limites		3	228
+O Indomável - Amor Sem Limites	2023	3	28
+O Inferno das Mulheres		3	5
+O Inferno São as Pessoas		3	10
+O Inferno São as Pessoas	2019	3	10
+O Inocente		3	8
+O Instituto	2025	3	12
+O Internato: Las Cumbres	2021	3	22
+O Isqueiro e o vestido da Princesa		3	41
+O.J.: Made in America		3	5
+O.J. Simpson: Verdades Nunca Vistas		3	4
+O.J. Simpson: Verdades Nunca Vistas	2026	3	2
+O Jardim da Clarilu		3	44
+O Jardim de Bronze		3	24
+O Jardim dos Esquecidos: A Origem		3	4
+O Jardim dos Esquecidos: A Origem	2022	3	4
+O Jardim Secreto - Gizli Bahce		3	6
+O Jardineiro		3	6
+O Jardineiro	2025	3	6
 O Jeito Apropriado de Escrever Amor		3	1
 O Jeito Que Você Brilha		3	24
+O Jim é Assim	2001	3	182
 O Jogador 2 Entre Golpistas		3	12
-O Jogo da Abelha Rainha		3	10
-O Jogo da Corrupção		3	14
 O Jogo da Fama		3	8
 O Jogo da Morte	2023	3	8
 O Jogo da Pirâmide		3	10
-O Jogo da Pirâmide [227192]		3	10
+O Jogo da Pirâmide	2024	3	10
 O Jogo da Vida - Tozluyaka		3	18
-O Jogo da Vitima		3	16
-O Jogo das Chaves		3	24
+O Jogo das Chaves	2019	3	24
 O Jogo do Diabo		3	38
+O Jogo do Diabo	2023	3	24
 O Jogo Inglês		3	6
 O Jogo Que Mudou A Historia		3	10
+O Jogo Que Mudou a História	2024	3	10
 O Jovem Papa		3	10
 O Jovem Wallander		3	12
 O Juiz do Diabo		3	16
-O Juiz do Inferno		3	14
-O Julgamento		3	8
-O Justiceiro das Sombras		3	30
 O Lab da Emily		3	10
 O Laboratório de Dexter		3	77
 O Lado Obscuro da Fama		3	22
+O Lado Obscuro da Fama	2023	3	6
 O Lado Obscuro de Gangnam		3	8
 O Lado Obscuro dos Anos 80		3	16
 O Lado Sombrio da TV Infantil		3	5
-O Lado Sombrio de Hollywood		3	11
+O Lado Sombrio de Hollywood		3	8
 O Ladrão, Sua Esposa e a Canoa		3	4
 O Lago		3	16
 O Legado de Júpiter		3	8
 O Legado Dos Anos 90		3	2
 O Legado - Emanet		3	803
-O Legado Perdido do Chef Divino		3	29
 O Leopardo		3	6
+O limite		3	4
 O Livro de Amigos de Natsume		3	64
 O Livro de Boba Fett	2021	3	7
 O Livro Queer		3	5
 O Lobista		3	10
-O Lobo		3	49
 O Maestro e o Mar	2022	3	19
 O Maior Roubo de Arte de Todos os Tempos		3	4
-O Mal na Porta ao Lado		3	6
 O Mal na sua Essência: A História de Hadden Clark		3	5
+O Mal na sua Essência: A História de Hadden Clark	2024	3	5
 O Manipulado		3	12
+O Manipulado	2025	3	12
 O Mapa dos Desejos		3	6
+O Mapa dos Desejos	2026	3	6
 O Mar da Tranquilidade		3	8
 O Mar Lá Fora		3	50
+O Mar Lá Fora	2020	3	50
 O Mar no Meu Coração		3	111
 O Mar no Meu Coração - Sen Anlat Karadeniz		3	99
 O Marido		3	12
+O Marido	2026	3	12
 O Marido do Meu Irmão		3	3
 O Marinheiro Popeye	1960	3	440
 O Máskara: A Série Animada	1995	3	54
 O Mecanismo	2018	3	16
 O Medico da Familia - The Town Doctor - Kasaba Doktoru		3	32
-O Melhor de Mexicanicos		3	10
-O Melhor de Tudo		3	28
-O Melhor Dia da Minha Vida		3	14
-O Melhor Do Chespirito		3	8
-O Melhor do Mundo com Antoni Porowski		3	4
-O Melhor dos Anos 90		3	2
-O Melhor Infarto da Minha Vida	2025	3	6
-O Menino Maluquinho		3	26
-O Menino que nao vai para o Ceu		3	6
-O Mentalista	2008	3	151
-O Mentiroso - Yalancı		3	7
-O Método Kominsky		3	22
-O Meu Pai é um Caçador de Recompensas!	2023	3	19
-O Misteio da Rota 20		3	3
-O Mistério da Cidade do Dragão		3	24
-O Mistério da Fazenda Blind Frog		3	38
-O Mistério da Rota 20	2023	3	3
-O Mistério das Mortes de Burari		3	3
-O Mistério de Chapelwaite		3	10
-O Mistério de Midwich	2022	3	7
-O Mistério de Varginha		3	3
-O Mistério do Pico Victorio		3	6
-O Mistério Do Triângulo Das Bermudas		3	8
-O Misterioso Caso do Homem sem Coracao		3	2
-O Misterioso Mundo dos Sons com David Attenborough		3	3
-O Misterioso Triângulo do Alasca		3	20
-O Mito de Sísifo		3	16
-O Monstro ao Lado [94813]		3	5
-O Monstro de Florença	2025	3	4
-O Monstro em Mim		3	8
-O Mundo Ainda e Belo		3	12
-O Mundo da Espionagem		3	8
-O Mundo das Winx		3	26
-O Mundo [Sem Filtro] de Any Malu	2026	3	10
-O Mundo de Beakman		3	26
-O Mundo de Greg		3	173
-O Mundo de Karma		3	15
-O Mundo dos Animais	2021	3	6
-O Mundo dos Casados	2020	3	16
-O Mundo dos Centauros	2021	3	18
-O Mundo é dos Jovens		3	151
-O Mundo E Um Teatro		3	11
-O Mundo Maravilhosamente Estranho de Gumball	2025	3	30
-O Mundo Maravilhoso		3	14
+O Melhor de Mexicanicos		4	10
+O Melhor Dia da Minha Vida		4	14
+O Melhor Do Chespirito		4	8
+O Melhor do Mundo com Antoni Porowski		4	4
+O Melhor Infarto da Minha Vida	2025	4	6
+O Melhor Sabor da Cidade	2024	4	8
+O Menino Maluquinho		4	26
+O Menino que não vai para o Céu		4	6
+O Menino que nao vai para o Ceu	2026	4	6
+O Mentalista	2008	4	151
+O Mentiroso - Yalancı		4	7
+O Método Kominsky		4	22
+O Meu Pai é um Caçador de Recompensas!	2023	4	19
+O Milagre		4	8
+O Misteio da Rota 20		4	3
+O Mistério da Fazenda Blind Frog		4	38
+O Mistério da Rota 20	2023	4	3
+O Mistério das Mortes de Burari		4	3
+O Mistério de Chapelwaite		4	10
+O Mistério de Chapelwaite	2021	4	10
+O Mistério de Midwich	2022	4	7
+O Mistério de Varginha		4	3
+O Mistério de Varginha	2026	4	3
+O Mistério do Juiz Di	2024	4	9
+O Mistério do Pico Victorio		4	6
+O Mistério Do Triângulo Das Bermudas		4	8
+O Misterioso Caso do Homem sem Coração	2022	4	2
+O Misterioso Mundo dos Sons com David Attenborough		4	3
+O Misterioso Triângulo do Alasca		4	20
+O Misterioso Triângulo do Alasca	2020	4	20
+O Mito de Sísifo		4	16
+O Monstro ao Lado		4	5
+O Monstro ao Lado	2019	4	5
+O Monstro de Florença	2025	4	4
+O Monstro em Mim	2025	4	8
+O Mundo Ainda e Belo		4	3
+O Mundo [Sem Filtro] de Any Malu	2026	4	10
+O Mundo de Beakman		4	26
+O Mundo de Greg		4	173
+O Mundo de Karma		4	15
+O Mundo dos Animais	2021	4	6
+O Mundo dos Casados	2020	4	16
+O Mundo dos Centauros	2021	4	18
+O Mundo é dos Jovens		4	151
+O Mundo E Um Teatro		4	11
+O Mundo Maravilhosamente Estranho de Gumball	2025	4	30
 O Mundo Maravilhoso de Mickey Mouse	2020	4	20
 O Mundo Perdido		4	66
-O Mundo Perdido [213319]		4	66
 O Mundo Segundo Jeff Goldblum		4	12
 O Mundo Sombrio de Sabrina	2018	4	52
 O Museu da Inocência		4	9
+O Museu da Inocência	2026	4	9
 O Namorado	2024	4	25
 O Nascer da Lua	2025	4	10
 O Natal dos Silva		4	5
+O Natal dos Silva	2025	4	5
 O Naufrágio do Heweliusz		4	5
+O Naufrágio do Heweliusz	2025	4	5
 O Negociador		4	8
 O Negócio		4	51
 O Nevoeiro		4	10
+O Nevoeiro	2017	4	9
 O Ninho: Futebol e Tragédia		4	3
+O Ninho: Futebol e Tragédia	2024	4	3
 O Noivo Perfeito - Sahane Damat		4	8
 O Nome da Rosa		4	8
 O Nome é Felicidade - Adı Mutluluk		4	17
 O Nome e Felicidade - Adi Mutluluk		4	30
 O Novato Renascido		4	12
-O Novato / The Rookie		4	144
+O Novato Renascido	2026	4	12
 O Novo Experimento de Aprisionamento de Stanford		4	6
+O Novo Experimento de Aprisionamento de Stanford	2026	4	6
 O Novo Papa		4	9
-O Novo Pica-Pau	1999	4	113
+O Novo Pica-Pau	1999	4	112
 O Novo Show do Pica-Pau		4	112
-O Novo Show do Scooby-Doo e Scooby-Loo		4	16
 O Oitavo Sentido		4	10
-O Ônibus Mágico		4	9
 O Ônibus Mágico Decola Novamente		4	26
-O Otomano		4	200
+O Otomano	2019	4	207
 O Otomano - Kurulus Osman		4	316
 O Ouro		4	6
+O Outro	1987	4	161
 O Outro Lado		4	6
 O Outro Lado do Amor		4	104
+O Outro Lado do Amor	2021	4	89
 O Outro Lado do Paraíso		4	172
+O Outro Lado do Paraíso	2017	4	172
 O Paciente		4	10
 O Pacífico	2010	4	10
 O Pai da Minha Filha		4	10
+O Pai da Minha Filha	2026	4	10
 O Pai de Menina - Kız Babası		4	8
 O País de Tanabata		4	10
 O Palácio Assombrado		4	16
-O Papai de uma noite e um CEO		4	1
+O Palmar de Troya	2020	4	4
+O Paraíso das Plus Size: Abusos e Mentiras		4	3
 O Paraíso e a Serpente		4	8
 O Pequeno Furry		4	78
-O Pequeno Poderoso Bheem		4	64
 O Pequeno Scooby-Doo	1988	4	28
 O Pequeno Urso	1995	4	65
 O Peso da Glória		4	7
-O Peso da Lei		4	7
-O Pestinha		4	13
-O Picapau Amarelo		4	49
-O Píer		4	16
-O Piloto Invisível		4	3
-o Pimentinha		4	13
-O Pior do Mal		4	12
-O Plano de Ressurreição	2025	4	9
-O Plano é Esse		4	6
-O Poder		4	9
-O Poder de Hitler		4	3
-O Poder e a Lei		4	40
-O Polígamo	2026	4	22
-O Poltergeist de Enfield		4	4
-O Portal do Ollie		4	26
-O Prazer e Meu		4	4
-O Preço da Confissão		4	12
-O Preço da Paixão		4	96
-O Preco da Paixao - Siyah Beyaz Ask		4	96
-O Preço da Perfeição		4	10
-O Preço do Silêncio		4	1
-O Predador de Sevilha		4	3
-O Presidente da Minha Escola		4	12
-O Pretendente Perfeito		4	36
-O Primo Basilio		4	16
-O Príncipe da Cobertura		4	20
-O Príncipe Dragão	2018	4	63
-O Príncipe Pervertido e o Gato Inexpressivo		4	12
-O Principe - The Prince - Prenz		4	23
-O Privilégio de Amar		4	155
-O Problema dos 3 Corpos	2024	4	8
-O Problema Final		4	4
-O Professor		4	18
-O Professor do Crime - A Série		4	5
-O Profeta		4	177
-O Programa: 90 Dias Longe das Drogas		4	6
-O Programa: A Indústria dos Internatos Abusivos		4	3
-O Programa do Cheiroso e Sujinho	2016	4	39
-O Promotor Militar Dobermann		4	16
-O Próximo Empreendedor com Gordon Ramsay		4	20
-O Próximo Grande Chef		4	6
-O Próximo Príncipe		4	13
-O Psiquiatra ao Lado		4	8
-O Quarto Oculto		4	6
-O Que a Vida Me Roubou		4	194
-O Que Estou Comendo? Com Zooey Deschanel		4	6
-O Que Fazemos nas Sombras		4	61
-O Que Há de Novo, Scooby-Doo?	2002	4	42
-O Que Houve com a Secretária Kim		4	16
-O que Possuimos O Conceito de Propriedade ao Redor do Mundo		4	4
-O Que Querem As Mulheres		4	4
-O Que Tem na Caixa		4	6
-O que um amante não faz - Seven Ne Yapmaz		4	11
-O Que Vem Depois do Amor		5	6
+O Peso da Glória	2026	5	7
+O Peso da Lei		5	7
+O Peso da Lei	2026	5	7
+O Picapau Amarelo		5	25
+O Picapau Amarelo	2024	5	19
+O Píer	2025	5	16
+O Piloto Invisível		5	3
+o Pimentinha		5	13
+O Pior do Mal		5	12
+O Plano de Ressurreição	2025	5	9
+O Plano é Esse		5	6
+O Poder		5	9
+O Poder	2023	5	4
+O Poder de Hitler		5	3
+O Poder e a Lei	2022	5	40
+O Polígamo	2026	5	22
+O Poltergeist de Enfield		5	4
+O Portal do Ollie		5	26
+O Prazer e Meu		5	4
+O Preço da Confissão		5	12
+O Preco da Paixao - Siyah Beyaz Ask		5	96
+O Preço da Perfeição		5	10
+O Preço do Silêncio		5	1
+O Predador de Sevilha		5	3
+O Predador de Sevilha	2026	5	3
+O Presidente da Minha Escola		5	12
+O Pretendente Perfeito		5	36
+O Primo Basilio		5	16
+O Príncipe Dragão	2018	5	63
+O Príncipe Pervertido e o Gato Inexpressivo		5	12
+O Principe - The Prince - Prenz		5	23
+O Privilégio de Amar		5	154
+O Privilégio de Amar	1998	5	155
+O Problema dos 3 Corpos	2024	5	8
+O Problema Final		5	4
+O Professor		5	18
+O Professor	2024	5	18
+O Professor do Crime - A Série		5	5
+O Profeta		5	192
+O Programa: 90 Dias Longe das Drogas		5	6
+O Programa: A Indústria dos Internatos Abusivos		5	3
+O Programa: A Indústria dos Internatos Abusivos	2024	5	3
+O Programa do Cheiroso e Sujinho	2016	5	39
+O Promotor Militar Dobermann		5	16
+O Próximo Empreendedor com Gordon Ramsay		5	20
+O Próximo Empreendedor com Gordon Ramsay	2023	5	6
+O Próximo Grande Chef		5	6
+O Próximo Grande Chef	2022	5	6
+O Próximo Príncipe		5	13
+O Psiquiatra ao Lado		5	8
+O Quarto Oculto		5	6
+O Que a Vida Me Roubou		5	157
+O Que a Vida Me Roubou	2013	5	161
+O Que Estou Comendo? Com Zooey Deschanel		5	6
+O Que Fazemos nas Sombras		5	61
+O Que Há de Novo, Scooby-Doo	2002	5	42
+O Que Houve com a Secretária Kim		5	16
+O Que Houve com a Secretária Kim?	2018	5	16
+O Que Querem As Mulheres		5	4
+O Que Tem na Caixa		5	6
+O que um amante não faz - Seven Ne Yapmaz		5	11
 O Que Você Não Sabia Sobre o Humor Brasileiro		5	6
+O Que Você Não Sabia Sobre o Humor Brasileiro	2022	5	6
 O Quinteto		5	119
+O Quinteto	1994	5	119
 O Quinto dos Infernos		5	47
-O Rancho		5	120
+O Quinto dos Infernos	2002	5	47
+O Rancho		5	80
+O Rancho	2016	5	80
 O Rastreador	2024	5	58
 O Rato		5	10
+O Rato	2026	5	10
 O Rato Esponja		5	7
 O Rebu		5	36
+O Refugio		5	6
+O Refúgio	2022	5	5
 O Refugio	2025	5	6
+O Refúgio Atômico		5	8
 O Refúgio Atômico	2025	5	8
 O Regime	2024	5	6
 O Rei da Pesca		5	10
 O Rei da TV	2022	5	16
 O Rei das Compras Louis		5	16
-O Rei das Lagrimas Lee Bang Won		5	32
 O Rei de Porcelana		5	20
 O Rei de Zanzibar		5	3
 O Rei do Bairro		5	207
 O Rei do Gado		5	209
+O Rei do Gado	1996	5	150
 O Rei do Inverno		5	10
-O Rei Do Pedaço		5	228
+O Rei Do Pedaço		5	201
 O Rei dos Pneus		5	6
+O Rei dos Pneus	2024	5	6
 O Rei Eterno		5	16
-O Rei Supremo do Submundo		5	1
 O Reinado do Kansas City Chiefs		5	6
 O Reino das Sete Magilâminas		5	15
-O Reino do Lobo Branco		5	3
+O Reino do Lobo-Branco	2019	5	3
 O Reino Perdido dos Piratas		5	6
 O Relogio da Aventura		5	5
 O Renovador		5	8
-O Repatriado		5	10
-O Repórter do Poder		5	4
-O Resgate na Caverna Tailandesa		5	6
-O Residente		5	107
-O Resort Zoobak		5	51
-O Restaurante da Bruxa		5	8
-O Retorno da Herdeira Perdida		5	1
-O Retorno da Rainha		5	24
-O Retorno de Simone Biles		5	4
-O Retorno de um Gangster no Ensino Médio		5	8
-O Retorno do Jovem Mestre		5	39
-O Retorno do Juiz		5	14
-O Rico e Lázaro		5	181
-O Ringue		5	5
-O Roubo	2026	5	6
-O Sabor do Destino	2022	5	17
-O Sabotador	2022	5	20
-O Sacerdote Impetuoso		5	40
-O Salvador da Pátria		5	186
-O Sangue de Zeus	2020	5	24
-O Segredo Além do Jardim		5	10
-O Segredo Bem Guardado		5	8
-O Segredo da Família Greco		5	9
-O Segredo da Nick		5	20
-O Segredo das Baleias		5	4
-O Segredo das Coisas		5	104
-O Segredo das Pirâmides		5	12
-O Segredo de Feriha		5	174
-O Segredo de Um Milhão de Dólares		5	16
-O Segredo de Widow's Bay	2026	5	10
-O Segredo de Widows Bay		5	10
-O Segredo do Comissario - Innocent - Masum		5	8
-O Segredo do Rancho Skinwalker	2020	5	58
-O Segredo do Rio		5	8
-O Segredo do Templo		5	24
-O Segredo do Templo - Atiye		5	24
-O Segredo dos Animais: A Série		5	93
-O Segundo Melhor Hospital da Galáxia	2024	5	16
-O Senhor das Moscas		5	4
-O Senhor dos Anéis: Os Anéis de Poder	2022	5	24
-O Senhor e a Serva		5	10
-O Sequestro do Voo 601		5	6
-O Sétimo Guardião		5	161
-O Sexo dos Anjos		5	6
-O Show da Luna		5	209
-O Show de Tom e Jerry		5	325
-O Show de Varnell Hill		5	8
-O Show do Big Show		5	9
-O Show do Garfield		5	26
-O Show do Patrick Estrela		5	63
-O Show do Sábado		5	8
-O Show do Scooby-Doo		5	40
-O Show dos Looney Tunes		5	52
-O Show dos Tubaroes Babies		5	12
-O Símbolo Perdido de Dan Brown		5	10
-O Simpatizante	2024	5	7
-O Sinal	2024	5	4
-O Sócio		5	106
-O Som da Magia		5	6
-O Som e a Sílaba		5	8
-O Sonho dos Anos Dourados		5	20
-O Sorriso Deixou Seus Olhos		5	16
-O Submarino		5	7
-O Submundo das Apostas		5	8
-O Substituto		5	4
-O Sucesso da Garota Brilhante		5	16
-O Sucessor		5	23
-O Sucessor [297263]		5	30
-O Tatuador de Auschwitz		5	6
+O Renovador	2022	5	8
+O Repatriado		6	10
+O Repórter do Poder		6	4
+O Resgate na Caverna Tailandesa		6	6
+O Residente	2018	6	107
+O Resort Zoobak		6	51
+O Restaurante da Bruxa	2021	6	8
+O Retorno da Rainha		6	24
+O Retorno de Simone Biles		6	4
+O Retorno do Juiz		6	14
+O Rico e Lázaro		6	181
+O Rico e Lázaro	2017	6	181
+O Ringue		6	5
+O Ringue	2024	6	5
+O Roubo	2026	6	6
+O Sabor do Destino	2022	6	17
+O Sabotador	2022	6	20
+O Salvador da Pátria		6	186
+O Salvador da Pátria	1989	6	184
+O Sangue de Zeus	2020	6	24
+O Segredo da Família Greco		6	9
+O Segredo da Nick		6	20
+O Segredo das Baleias		6	4
+O Segredo das Coisas		6	104
+O Segredo de Feriha		6	174
+O Segredo de Feriha	2011	6	173
+O Segredo de Um Milhão de Dólares		6	16
+O Segredo de Um Milhão de Dólares	2025	6	14
+O Segredo de Widow's Bay	2026	6	10
+O Segredo de Widows Bay		6	10
+O Segredo do Comissario - Innocent - Masum		6	8
+O Segredo do Rancho Skinwalker	2020	6	58
+O Segredo do Rio		6	8
+O Segredo do Rio	2024	6	8
+O Segredo do Templo		6	24
+O Segredo do Templo - Atiye		6	24
+O Segundo Melhor Hospital da Galáx	2024	6	8
+O Segundo Melhor Hospital da Galáxia	2024	6	16
+O Senhor das Moscas	2026	6	4
+O Senhor dos Anéis: Os Anéis de Poder	2022	6	24
+O Senhor e a Serva	2025	6	10
+O Sequestro do Voo 601		6	6
+O Sequestro do Voo 601	2024	6	6
+O Sétimo Guardião		6	161
+O Sétimo Guardião	2018	6	161
+O Sexo dos Anjos		6	6
+O Show da Luna		6	209
+O Show de Tom e Jerry		6	324
+O Show de Varnell Hill		6	8
+O Show de Varnell Hill	2026	6	2
+O Show do Garfield		6	26
+O Show do Patrick Estrela		6	63
+O Show do Sábado		6	8
+O Show do Scooby-Doo		6	40
+O Show dos Looney Tunes		6	52
+O Show dos Tubaroes Babies		6	12
+O Símbolo Perdido de Dan Brown		6	10
+O Simpatizante	2024	6	7
+O Sinal	2024	6	4
+O Sócio		6	106
+O Som da Magia		6	6
+O Som e a Sílaba		6	8
+O Som e a Sílaba	2024	6	8
+O Sonho dos Anos Dourados	2026	6	36
+O Sorriso Deixou Seus Olhos		6	16
+O Submarino		6	7
+O Submarino	2022	6	7
+O Submundo das Apostas		6	8
+O Sucessor		6	30
+O Surfista Prateado	1998	6	13
+O Tatuador de Auschwitz		6	6
+O Tatuador de Auschwitz	2024	6	4
 O Taxista		6	101
+O Taxista	2021	6	16
 O Teatro das Tesouras		6	8
+O Teatro das Tesouras	2018	6	8
 O Tempo ao Seu Lado		6	8
 O Tempo ao Seu Lado - Ilk ve Son		6	20
 O Tempo das Moscas	2026	6	6
 O Tempo e o Vento		6	26
 O Tempo Entre Costuras		6	17
+O Tempo Entre Costuras	2013	6	17
+O Tempo Não Para	2018	6	156
 O Tempo Que Te Dou		6	10
 O Tempo Traz Você pra Mim		6	12
 O Terráqueo		6	16
 O Terremoto do Everest		6	3
+O Terremoto do Everest	2022	6	3
 O Testamento: O Segredo de Anita Harley		6	5
+O Testamento: O Segredo de Anita Harley	2026	6	5
 O Tick		6	22
+O Tick	2016	6	22
 O Tigre Verón		6	12
-O Tio de Outro Mundo		6	13
+O Tigre Verón	2019	6	12
 O Tio de Outro Mundo	2022	6	13
-O Toque de Um Anjo		6	210
 O Toque do Silêncio		6	6
 O Tormento		6	6
+O Tormento	2026	6	6
 O Traficante		6	10
+O Traficante	2021	6	10
 O Truque de Black		6	13
-O Túnel Do Tempo		6	30
-O Turista		6	12
-O Ultimato: Ou Casa ou Vaza		6	40
-O Ultimato: Queer Love		6	20
-O Último Ano de Hitler		6	2
-O Último Cara da Terra		6	66
-O Último Dragão		6	82
-O Último Grande Peixe		6	8
-O Último Guardião		6	32
-O Ultimo Guardiao - The Protector - Hakan Muhafiz		6	32
-O Último Imortal		6	40
-O Último Juramento		6	22
-O Último Navio		6	56
-O Último Ônibus do Mundo		6	10
-O Último Verão		6	93
-O Ultimo Verao - Daai Crazy Somer - Son Yaz		6	26
-O Último Verão - Son Yas		6	80
-O Universo		6	86
-O Universo de Stranger Things		6	7
-O Universo Misterios Revelados		6	4
-O Urso	2022	6	46
-O Valor Absoluto do Amor		6	16
-O Vazio	2018	6	20
-O Velho Oeste com Kevin Costner		6	8
-O Verão de	1936	6	6
-O Verão em que Hikaru Morreu	2025	6	12
-O Verão Que Mudou Minha Vida	2022	6	26
-O Vestido Ideal		6	103
-O Véu		6	6
-O Vidente	2002	6	80
-O Vigarista Negro		6	11
-O Vilão		6	6
-O Voto de Morte		6	12
-O Zoológico Amaldiçoado		6	2
-O11ZE		6	220
-Oasis		6	8
-Obama Em busca de uma Uniao mais Perfeita (2021)		6	3
-Oban Star Racers		6	26
-Obey Me!		6	12
-Obi-Wan Kenobi		6	6
-Obituary		6	6
-Objecao - Sakincali		6	5
-Objetos Amaldiçoados		6	8
-Objetos Cortantes		6	8
-Oblivion Battery		6	12
-Obsess		6	4
-Obsession The Murder of a Beauty Queen		6	3
-Ocean Likes Me		6	8
-Ocean Wreck Investigation		6	10
-OceanXplorers		6	6
-Ochikobore Fruit Tart		6	12
-October Faction		6	10
-Octonautas		6	27
-Oda Cinnamon Nobunaga	2020	6	12
-Odd Mom Out		6	30
-Odd Taxi		6	13
-Odd Taxi	2021	6	13
-Odo		6	13
-Oedo Fire Slayer The Legend of Phoenix		6	12
-Oferenda ao Demonio		6	33
-Off Campus: Amores Improváveis	2026	6	8
-Off Road		6	6
-Offside	2001	6	19
-Oficina de Pinturas do Tom		6	21
-Oficina de Superclássicos		6	18
-Oficina TexMex		6	10
-Oggy e as Baratas Tontas		6	13
-Oggy e as Baratas Tontas E Piya!		6	13
-Oh Boy, Was I Wrong About Her	2026	6	12
-Oh Hell		6	16
-Oh My Assistant		6	8
-Oh My Baby		6	16
-Oh My God...Yes Uma Serie de Momentos que Fazem Todo Sentido		6	7
-Oh, Otto!		6	7
-Oh Suddenly Egyptian God		6	20
-Oh The Mysterious		6	40
-Oi Linda Anatomia de um Golpe Romantico		6	3
-Oi Ninja		6	20
-Oi Tonbo		6	26
-Ojamajo Doremi		7	55
+O Túnel Do Tempo		7	30
+O Túnel Do Tempo	1966	7	30
+O Turista	2022	7	12
+O Ultimato, África do Sul: Ou Casa ou Vaza	2024	7	9
+O Ultimato: Ou Casa ou Vaza		7	40
+O Ultimato: Ou Casa ou Vaza	2022	7	20
+O Ultimato: Queer Love		7	20
+O Ultimato: Queer Love	2023	7	10
+O Último Ano de Hitler		7	2
+O Último Cara da Terra		7	67
+O Último Dragão		7	82
+O Último Grande Peixe		7	8
+O Último Guardião		7	32
+O Ultimo Guardiao - The Protector - Hakan Muhafiz	2018	7	32
+O Último Imortal		7	40
+O Último Magnata	2017	7	9
+O Último Navio		7	56
+O Último Navio	2014	7	56
+O Último Ônibus do Mundo		7	10
+O Ultimo Reino	2015	7	46
+O Último Verão		7	93
+O Último Verão	2021	7	93
+O Ultimo Verao - Daai Crazy Somer - Son Yaz		7	26
+O Último Verão - Son Yas		7	80
+O Universo	2026	7	86
+O Universo de Stranger Things		7	7
+O Universo Misterios Revelados		7	4
+O Urso	2022	7	47
+O Valor Absoluto do Amor		7	16
+O Valor Absoluto do Amor	2026	7	16
+O Vazio	2018	7	20
+O Velho Oeste com Kevin Costner		7	8
+O Velho Oeste com Kevin Costner	2025	7	1
+O Verão de	1936	7	6
+O Verão em que Hikaru Morreu	2025	7	12
+O Verão Que Mudou Minha Vida	2022	7	26
+O Véu		7	6
+O Véu	2024	7	6
+O Viajante Relutante, com Eugene Levy	2023	7	8
+O Vidente	2002	7	80
+O Vigarista Negro		7	11
+O Vilão		7	6
+O Voto de Morte		7	12
+O11ZE		7	220
+O11ZE	2017	7	219
+Oasis		7	8
+Oasis	2026	7	8
+Obama: Em busca de uma União mais Perfeita		7	3
+Obi-Wan Kenobi		7	6
+Obituary		7	6
+Objecao - Sakincali		7	5
+Objetos Amaldiçoados		7	8
+Objetos Amaldiçoados	2017	7	8
+Objetos Cortantes		7	14
+Oblivion Battery		7	12
+Obras do Nazismo: A Guerra na Rússia		7	3
+Obsess	2026	7	4
+Obsession The Murder of a Beauty Queen		7	3
+Ocean Likes Me		7	8
+Ocean Wreck Investigation		7	10
+OceanXplorers		7	6
+Ochikobore Fruit Tart		7	12
+October Faction		7	10
+Oda Cinnamon Nobunaga	2020	7	12
+Odd Mom Out		7	30
+Odd Taxi	2021	7	13
+Odo		7	13
+Oedo Fire Slayer The Legend of Phoenix		7	12
+Oferenda ao Demonio		7	33
+Off Campus: Amores Improváveis	2026	7	8
+Off Road		7	6
+Offside	2001	7	19
+Oficina de Pinturas do Tom		7	21
+Oficina de Superclássicos		7	18
+Oficina de Superclássicos	2017	7	18
+Oficina TexMex		7	10
+Oficinaço	2016	7	53
+Oggy e as Baratas Tontas E Piya!		7	13
+Oh Boy, Was I Wrong About Her	2026	7	12
+Oh Hell		7	16
+Oh My Assistant		7	8
+Oh My Baby		7	16
+Oh My Ghost	2015	7	16
+Oh My God...Yes Uma Serie de Momentos que Fazem Todo Sentido		7	7
+Oh, Otto!		7	7
+Oh Suddenly Egyptian God		7	20
+Oh The Mysterious		7	40
+Oi Linda Anatomia de um Golpe Romantico		7	3
+Oi Ninja		7	39
+Oi Tonbo		7	26
 Ok, K.O.! Vamos Ser Heróis	2017	7	103
-Ok KO Vamos Ser Herois		7	49
+Ok KO Vamos Ser Herois	2017	7	51
 OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying		7	11
 OKITSURA Fell in Love with an Okinawan Girl but I Just Wish I Know What Shes Saying		7	11
 Oklahoma City Bombing: One Day in America		7	3
@@ -708,389 +797,431 @@ Oktoberfest: Sangue e Cerveja		7	6
 Okura: Casos Esquecidos		7	10
 Okusama wa Mahou Shoujo		7	13
 Olá, Amanhã!		7	10
-Ola Bachhon (2026)		7	5
-Olá, Jack! – Um programa sobre gentileza		7	16
-Ola Meus 20 Anos		7	26
-Olá, Papai		7	100
-Olá? Sou Eu!		7	16
-Old Fashion Cupcake		7	5
-Olha o que voce me fez fazer		7	1
-Olhar de Mulher		7	5
-Olhar de Mulher - Mirada de Mujer		7	120
-Olhar Indiscreto		7	10
-Olhe nos Meus Olhos		7	12
-Olhos Atentos		7	10
-Olhos da Lei		7	32
-Olhos de Wakanda	2025	7	4
-Olhos do Mar Negro - Gozleri Karadeniz		7	16
-Olhos que Condenam		7	4
-Olive Kitteridge		7	4
-Ollie, o Coelhinho Perdido		7	4
-Ololade		7	6
-Olympo		7	8
-Omae wa Mada Gunma wo Shiranai		7	12
-Omamori Himari		7	11
-Omar ‎		7	30
-Omar - Omer		7	54
-Omegahorn		7	17
-On My Block	2018	7	38
-On the Edge: World Cup Ski Racing		7	5
-Once Again		7	8
-Once Upon a Witch's Death		7	11
-Once Upon a Witchs Death		7	12
-Onda Boa com Ivete		7	5
-Onda de 100 Pés		7	12
-Onda - Donence		7	14
-Onde A Máscara Termina		7	1
-Onde Está a Wanda?	2024	7	14
-Onde Está Amy Bradley?		7	3
-Onde Está Marta del Castillo?		7	3
-Onde Está Meu Coração		7	10
-Onde Está Tim Lopes		7	4
-Onde Nascem os Fortes		7	53
-Onde quer que voce esteja - Her Yerde Sen		7	23
-Onde Seus Olhos se Prolongam		7	9
-ONE: 하이스쿨 히어로즈		7	8
-ONE: High School Heroes		7	8
-One More Happy Ending		7	16
-One of Us Is Lying		7	8
-One Piece	1999	7	3450
-ONE PIECE: A Série	2023	7	16
-ONE PIECE: A Série – Conteúdo Extra		7	5
-One Piece Log Fish Man Island Saga		7	20
-One Punch Man	2015	7	36
-One Room		7	36
-One Room Angel		7	6
-One Spring Night		7	16
-One Strange Rock		7	10
-One the Woman		7	16
-Onee-chan ga Kita		7	12
-Onegai Teacher		7	10
-Onegai Twins		7	12
-ONI: A Lenda do Deus do Trovão		7	4
-ONI: A Lenda do Deus do Trovão	2022	7	4
-Onigiri		7	5
-Onii-chan Dakedo Ai sae Areba Kankei nai yo ne		7	12
-ONIMAI: I'm Now Your Sister!		7	12
-ONIMAI Im Now Your Sister		7	12
-Onimusha		7	8
-Onipan!		7	12
-Onisciente		7	6
-Onision: Abuso na Internet		7	4
-Onivoros		7	8
-Only Boo		7	12
-Only Murders in the Building	2021	7	50
-Onmyo Kaiten Re Birth Verse		7	12
-Onmyoji		7	13
-Ônus da Prova		7	21
-Onyx Equinox	2020	7	12
-Ookami-san to Shichinin no Nakama-tachi		7	12
-Ookami Shoujo to Kuro Ouji		7	12
-Ookiku Furikabutte		7	26
-Ōoku: Por Dentro do Castelo		7	10
-Oops! Mysterious Sounds		7	10
-Operação Alto Mar: Estados Unidos		7	12
-Operação Berlim		7	29
-Operacao Big Hero		7	46
-Operação Big Hero: A Série	2017	7	60
-Operação Ecstasy		7	28
-Operação FBI		7	6
-Operação Fronteira- América do Sul		7	20
-Operação Fronteira Brasil		7	108
-Operação Fronteira: Espanha		7	116
+Olá, Amanhã!	2023	7	10
+Ola Bachhon (2026)		8	5
+Olá, Jack! – Um programa sobre gentileza		8	16
+Ola Meus 20 Anos	2016	8	26
+Olá, Papai		8	100
+Olá? Sou Eu!		8	16
+Old Fashion Cupcake		8	5
+Olhar de Mulher - Mirada de Mujer		8	120
+Olhar Indiscreto		8	10
+Olhar Indiscreto	2023	8	10
+Olhe nos Meus Olhos		8	12
+Olhos Atentos		8	10
+Olhos da Lei		8	32
+Olhos da Lei	2023	8	15
+Olhos de Wakanda	2025	8	4
+Olhos do Mar Negro - Gozleri Karadeniz		8	16
+Olhos que Condenam		8	4
+Olive Kitteridge		8	4
+Ollie, o Coelhinho Perdido		8	4
+Ololade		8	6
+Olympo		8	8
+Olympo	2025	8	7
+Omae wa Mada Gunma wo Shiranai		8	12
+Omamori Himari		8	11
+Omar ‎		8	30
+Omar - Omer		8	54
+Omegahorn		8	17
+On My Block	2018	8	38
+On the Edge: World Cup Ski Racing		8	5
+Once Again		8	8
+Once Upon a Time		8	156
+Once Upon a Witch's Death		8	11
+Once Upon a Witchs Death		8	12
+Onda Boa com Ivete		8	5
+Onda de 100 Pés		8	12
+Onda - Donence		8	14
+Onde Está a Wanda?	2024	8	14
+Onde Está Amy Bradley?		8	3
+Onde Está Amy Bradley	2025	8	3
+Onde Está Marta del Castillo?		8	3
+Onde Está Meu Coração		8	10
+Onde Está Tim Lopes		8	4
+Onde Nascem os Fortes		8	53
+Onde quer que voce esteja - Her Yerde Sen		8	23
+Onde Seus Olhos se Prolongam		8	9
+One Dollar	2018	8	10
+One More Happy Ending		8	16
+One of Us Is Lying		8	8
+One Piece	1999	8	3497
+ONE PIECE: A Série		8	16
+ONE PIECE: A Série	2023	8	16
+ONE PIECE: A Série – Conteúdo Extra		8	5
+ONE PIECE: A Série – Conteúdo Extra	2026	8	5
+One Piece Log Fish Man Island Saga		8	20
+One Punch Man	2015	8	36
+One Room Angel		8	6
+One Spring Night		8	16
+One Strange Rock		8	10
+One the Woman		8	16
+Onee-chan ga Kita		8	12
+Onegai Twins		8	12
+ONI: A Lenda do Deus do Trovão	2022	8	4
+Onigiri		8	5
+Onii-chan Dakedo Ai sae Areba Kankei nai yo ne		8	12
+ONIMAI: I'm Now Your Sister!		8	12
+ONIMAI Im Now Your Sister		8	12
+Onimusha		8	8
+Onisciente		8	9
+Onision: Abuso na Internet		8	4
+Onision: Abuso na Internet	2021	8	4
+Onivoros		8	8
+Only Boo		8	12
+Only Murders in the Building		8	50
+Only Murders in the Building	2021	8	50
+Onmyo Kaiten Re Birth Verse		8	12
+Onmyoji		8	13
+Onmyoji	2023	8	12
+Onyx Equinox	2020	8	12
+Ookami-san to Shichinin no Nakama-tachi		8	12
+Ookami Shoujo to Kuro Ouji		8	12
+Ookiku Furikabutte		8	26
+Ōoku: Por Dentro do Castelo		8	10
+Oops! Mysterious Sounds		8	10
+Operação Alto Mar: Estados Unidos		8	12
+Operação Berlim		8	29
+Operacao Big Hero	2017	8	60
+Operação Big Hero: A Série	2017	8	60
+Operação Ecstasy		8	28
+Operação FBI		8	6
+Operação Fronteira- América do Sul		8	23
+Operação Fronteira Brasil		8	108
+Operação Fronteira Brasil	2022	8	71
+Operação Fronteira: Espanha		8	116
+Operação Fronteira: Espanha	2016	8	116
 Operação Fronteira: Estados Unidos		8	10
+Operação Fronteira: Estados Unidos	2023	8	10
 Operação Fronteira: Itália		8	14
+Operação Fronteira: Itália	2024	8	10
 Operação Fronteira: Suécia		8	14
+Operação Fronteira: Suécia	2023	8	12
 Operação Guerra Verde		8	10
-Operação Infiltrados		8	6
-Operação Lioness		8	24
-Operação Maré Negra		8	9
-Operação Maré Negra: A Travessia Suicida		8	4
-Operação Naufrágios		8	10
-Operação Pacífico		8	60
-Operação Policial		8	55
-Operação Safed Sagar		8	6
-Operação Transplante		8	8
-Operacao Tyrant		8	4
-Operación triunfo		8	2
-Operation Sabre		8	7
-Orange	2016	8	13
-Orange County à Venda		8	16
-Orange Days		8	11
-Orange Is the New Black	2013	8	91
-Orange Marmalade		8	12
-Orbe Sobre os Movimentos da Terra		8	25
-Ordinary Joe		8	13
-Ore dake Haireru Kakushi Dungeon		8	12
-Ore,Twin Tail Ni Narimasu.		8	12
-Ore wa Subete o		8	1
-Ore wa Subete o \"Parry\" Suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Narita		8	12
-Oreimo		8	12
-ORESUKI: Are you the only one who loves me?	2019	8	12
-Órfãos da Terra		8	154
-Organização - Teşkilat		8	172
-Organizadora de Casamento - Darısı Başımıza		8	5
-Orgulho		8	8
-Orgulho Alem da Tela		8	3
-Orgulho e Familia		8	4
-Orgulho e Paixão		8	162
-Orgulho e Preconceito		8	6
-Orient	2022	8	31
-Oriental Martial Academy		8	16
-Origem		8	40
-Origem /  From	2022	8	40
-Orphan Black		8	50
-Orphan Black: Echoes		8	9
-Os		8	44
-Os 100	2014	8	100
-Os 12 Jogos de Natal de Salish		8	4
-Os 12 Macacos		8	47
-Os 12 Signos de Valentina		8	8
-Os 13 Fantasmas do Scooby-Doo		8	13
-Os 20 dias de Lazaro		8	6
-Os 3 Lá Embaixo: Contos da Arcadia		8	26
-Os 39		8	6
-Os 4 Elementos da Terra		8	16
-Os 43 de Ayotzinapa Crime de Estado		8	5
-Os 4400		8	45
-Os 7 Ursos		8	10
-Os Abandonados		8	7
-Os Agentes Secretos de Churchill: Novos Recrutas		8	5
-Os Altruístas		8	8
-Os Amores de Anne		8	2
-Os Apuros de Penélope Charmosa	1969	8	17
-Os Arquivos da Doutora Brinquedos		8	10
-Os Aspones		8	7
-Os Assassinatos da Loja de Iogurte		8	5
-Os Assassinatos da Mandala		8	8
-Os Assassinatos de Åre	2025	8	5
-Os Assassinatos de Fox Hollow: Playground de um Serial Killer		8	5
-Os Assassinatos de Gilgo Beach		8	4
-Os Assassinatos de Idaho: Pesadelo Universitário		8	3
-Os Assassinatos de Starved Rock		8	3
-Os Astronautas		8	10
-Os Auditores		8	12
-Os Ausentes		8	10
-Os Backyardigans		8	80
-Os Bandidos do Tempo	2024	8	10
-Os Bibliotecários		8	42
-Os Bórgias		8	29
-Os Bucaneiros	2023	8	16
-Os Busbys + 5		8	24
-Os Caça-Fantasmas		8	98
-Os Cacadores de Peles		8	4
-Os Cadetes Mech	2023	8	10
-Os Caminhos de Jesus		8	2
-Os Camundongos Aventureiros		8	39
-Os Canibais de Baton Rouge		8	4
-Os Caras do Telemarketing		8	3
-Os Caras Malvados No Pedaço		8	19
-Os Casagrandes		8	80
-Os Casos de Harry Hole	2026	8	9
-Os Cavaleiros de Castelcorvo		8	15
-Os Cavaleiros do Zodiaco	1986	8	114
-Os Cavaleiros do Zodíaco: A Saga de Hades		8	30
-Os Cavaleiros do Zodiaco Alma de Ouro	2015	8	13
-Os Cavaleiros do Zodiaco Omega	2012	8	97
-Os Cavaleiros do Zodíaco - Saga do Santuário		8	114
-Os Cavaleiros do Zodíaco: Saint Seiya	2019	8	30
-Os Cavaleiros do Zodíaco: The Lost Canvas	2009	8	37
-Os Celtas: A História Não Contada		8	3
-Os Choroes		8	5
-Os Contatinhos de Lauren		8	8
-Os Corretores de Beverly Hills		9	8
-Os Crimes da Nossa Mãe		9	3
-Os Defeituosos		9	8
-Os Desafios de Hailey		9	21
-Os Desajustados de Seul		9	20
-Os Desaparecidos		9	16
-Os Dez Bravos de Sanada		9	4
-Os Dez Mandamentos		9	242
-Os Dias Eram Assim		9	88
-Os Dinossauros		9	4
-Os Donos do Jogo	2025	9	8
-OS DOOMIES	2026	9	22
-Os Eleitos		9	8
-Os Empoderados		9	20
-Os Encanadores da Casa Branca		9	5
-Os Enviados		9	16
-Os Escolhidos à Prova De Tudo Com Bear Grylls		9	6
-Os Experientes		9	7
-Os Fantasmas de Devil Perch		9	8
-Os Farad		9	8
-Os Feiticeiros Além de Waverly Place	2024	9	35
-Os Feiticeiros de Waverly Place		9	106
-Os Filhos da Guerra		9	2
-Os Filhos de Sam: Loucura e Conspiração		9	4
-Os Fios do Passado - Los Hilos del Pasado		9	60
-Os Flintstones	1960	9	134
-Os Flintstones Kids		9	67
-Os Fosters: Família Adotiva		9	104
-Os Franceses		9	10
-Os Garotos do Brasil: A Ascensão dos Bolsonaros		9	3
-Os Gigantes		9	2
-Os Goldbergs		9	185
-Os Golpistas de Tóquio		9	7
-Os Grandes Seljucidas - Uyanış Büyük Selçuklu		9	34
-Os Grandiosos Irmãos Robôs		9	10
-Os Guardiões da Nação		9	6
-Os Guerreiros Wasabi		9	85
-Os Hassums		9	5
-Os Herculóides		9	18
-Os Herdeiros da Terra		9	8
-Os Ho-ho-límpicos		9	24
-Os Homens que Venderam a Copa do Mundo		9	2
-Os Homens São de Marte... E é pra Lá que Eu Vou		9	13
-Os Horrores de Dolores Roach	2023	9	8
-Os Imortais do Brasil		9	8
-Os Indomáveis		9	50
-Os Inocentes		9	8
-Os Invencíveis CarrosMonstros		9	26
-Os Irmãos Esquizofrênicos		9	4
-Os Irmãos Grimm e as Facetas do Horror		9	5
-Os Irmãos Kaulitz		9	24
-Os Irregulares de Baker Street		9	8
-Os Jetsons	1962	9	75
-Os Jovens Titãs	2013	9	65
-Os Jovens Titãs em Ação!	2013	9	428
-Os Julgamentos de Karen Read		9	3
-Os Kabanes da Estação de Ferro		9	9
-Os Ladrões de Diamante		9	3
-Os Leoes da Sicilia		9	8
-Os Lobos da Ilha de Vancouver		9	3
-Os Lucros do Amor	2024	9	12
-Os Mais Procurados do Mundo		9	5
-Os Mãos de Vaca		9	6
-Os Mares da Arábia		9	5
-Os Médicos da Face		9	8
-Os Mestres da Fritura		9	8
-Os Mistérios da Civilização Maia		9	4
-Os Mistérios de Frajola e Piu-Piu		9	55
-Os Mistérios de Rock Island		9	10
-Os Misteriosos Raptos em Iowa		9	3
-Os Montaner		9	16
-Os Mosqueteiros		9	30
-Os Mutantes: Caminhos Do Coração		9	243
-Os Normais		9	72
-Os Novos Filmes do Scooby-Doo		9	24
-Os Oblongs	2001	9	18
-Os Originais	2013	9	92
-Os Osbournes: Investigação Paranormal		9	28
-Os Outros	2023	9	36
-Os Pacientes do Dr. García		9	10
-Os Padrinhos Mágicos	2001	9	185
-Os Padrinhos Mágicos: Mais Mágicos Que Nunca		9	12
-Os Padrinhos Mágicos: Um Novo Desejo		9	10
-Os Parças - A Série	2024	9	10
-Os Parques Nacionais Mais Fascinantes do Mundo		9	10
-Os Pássaros Feridos		9	4
-Os Pecados de Kujo		9	10
-Os Pequenos Johnstons		9	140
-Os Pilares da Terra		9	4
-Os Pinguins de Madagascar	2008	9	79
-Os Pioneiros		9	215
-Os Piores Ex		9	8
-Os Protetores		9	15
-Os Quatro da Candelária	2024	9	4
-Os Quatro Fantásticos		9	20
-Os Quebradores da Banca		9	6
-Os Queridinhos de Byron Bay		9	8
-Os Refens do Professor Hiiragi		9	10
-Os Reinos da Ruina		9	12
-Os Reis da Selva		9	5
-Os Reis da Sucata		10	50
-Os Reis de Tupelo Crime e Conspiracao nos Estados Unidos		10	3
-Os Reis de Tupelo: Crime e Conspiração nos EUA		10	3
-Os Reis do Arpão		10	9
-Os Reis do Esgoto		10	6
-Os Ricos Também Choram		10	60
-Os Roni		10	60
-Os Runarounds: Música e Sonhos	2025	10	8
-Os Segredos da Bíblia		10	6
-Os Segredos da Igreja Hillsong		10	4
-Os Segredos das Piramides		10	12
-Os Segredos de Anna		10	12
-Os Segredos de Manscheid		10	24
-Os Segredos de Tutancamon		10	3
-Os Segredos do Everest		10	2
-Os Segredos do Zoológico		10	6
-Os Sem Nome	2025	10	6
-Os Sete Cavaleiros do Reino Marronnier		10	9
-Os Sete Monstrinhos		10	93
-Os Sete Pecados Capitais	2014	10	61
-Os Sete Pecados Capitais - Nanatsu no Taizai		10	108
-Os Sete Relógios de Agatha Christie	2026	10	3
-Os Simpsons	1989	10	810
-Os Smurfs		10	104
-Os Substitutos		10	21
-Os Suburbanos		10	130
-Os Super Patos	1996	10	26
-Os Supercães e Seus Extraordinários Trabalhos		10	5
-Os SUPERtontos	2026	10	8
-Os Sustos Ocultos de Frankelda		10	5
-Os Testamentos: Das Filhas de Gilead	2026	10	10
-Os Thundermans		10	101
-Os Thundermans: Disfarçados		10	26
-Os Top Dez dos Anos 80		10	6
-Os Trapalhoes		10	203
-Os Últimos Dias de Ptolemy Grey		10	6
-Os Ursinhos Gummi		10	89
-Os Vingadores: A Série	1999	10	13
-Os Vingadores: Os Super-Heróis Mais Poderosos da Terra	2010	10	52
-Os Vivos e os Mortos		10	6
-Os Vizinhos Green		10	109
-Os Westies: Donos do Oeste	2026	10	8
-Os Winchesters		10	13
-Osama Sentai Kingu Oja		10	50
-Oscar no Oasis		10	20
-OSHI NO KO	2023	10	59
-Oshiete! Galko-chan		10	12
-Osmar, a Primeira Fatia do Pão de Forma - A Série	2013	10	39
-Osmosis		10	8
-Ossan’s Love		10	1
-Ossans Love		10	7
-Ossans Love In the Sky		10	8
-Ossans Love Returns		10	9
-Oswaldo		10	52
-Otome Yokai Zakuro		10	13
-Otona no Bouguya-san		10	12
-Ou Tudo ou Nada de Novo		10	8
-Ouça me - Duy Beni		10	20
-Our Dating Sim		10	8
-Our Dating Story: The Experienced You and The Inexperienced Me		10	12
-Our Fake Marriage		10	12
-Our Girl		10	28
-Our Kind of People		10	12
-Our Last Crusade or the Rise of a New World		10	24
-Our Movie		10	12
-Our Skyy		10	5
-Our Skyy 2		10	16
-Ouran High School Host Club		10	26
-Ourika: Cidade em Chamas	2024	10	7
-Ouro e Sangue		10	24
-Ouro Verde		10	241
-Ousama Ranking		10	27
-Ousama Ranking Yuuki no Takarabako		10	10
-OUT THERE Crimes of the Paranormal		10	8
-Outback Opal Hunters		10	20
-Outbreak		10	10
-Outbreak Company		10	10
-Outcast	2016	10	20
-Outer Banks	2020	10	50
-Outlander	2014	10	101
-Outlander: Blood of My Blood	2025	10	20
-Outra Chance - Gelsin Hayat Bildiği Gibi		10	41
-Outra Vida	2019	10	20
-Outro Amor - Bambaşka Biri		10	16
-Outside		10	8
-Over There		10	13
-Overgeared	2026	10	10
-Overlord	2015	10	52
-OVERTAKE!		10	12
-Óvnis: Investigação Secreta		10	14
-Oxen		10	6
-Oxygen The Series		10	13
-Oz		10	56
-Ozark	2017	10	44
-The Ogre's Bride		10	12
-The Other Bennet Sister (2026)		10	10
+Operação Guerra Verde	2026	9	10
+Operação Infiltrados		9	6
+Operação Lioness		9	24
+Operação: Lioness	2023	9	24
+Operação Maré Negra		9	9
+Operação Maré Negra: A Travessia Suicida		9	4
+Operação Naufrágios		9	10
+Operação Pacífico		9	60
+Operação Policial		9	20
+Operação Safed Sagar		9	6
+Operação Transplante		9	8
+Operacao Tyrant		9	4
+Operação Tyrant	2024	9	4
+Operación triunfo		9	2
+Operation Sabre		9	7
+Orange	2016	9	13
+Orange County à Venda		9	16
+Orange Days		9	11
+Orange Is the New Black	2013	9	91
+Orange Marmalade		9	12
+Orbe Sobre os Movimentos da Terra		9	25
+Ordinary Joe		9	13
+Ordinary Joe	2021	9	13
+Ore dake Haireru Kakushi Dungeon		9	12
+Ore,Twin Tail Ni Narimasu.		9	12
+Ore wa Subete o		9	1
+Oreimo		9	12
+ORESUKI: Are you the only one who loves me?	2019	9	12
+Órfãos da Terra		9	154
+Órfãos da Terra	2019	9	154
+Organização - Teşkilat		9	172
+Organizadora de Casamento - Darısı Başımıza		9	5
+Orgulho		9	8
+Orgulho Alem da Tela		9	3
+Orgulho e Familia		9	4
+Orgulho e Paixão		9	162
+Orgulho e Preconceito		9	6
+Orgulho e Preconceito	1995	9	6
+Orient	2022	9	31
+Oriental Martial Academy		9	16
+Origem		9	40
+Origem	2022	9	40
+Origem /  From	2022	9	40
+Orphan Black		9	50
+Orphan Black: Echoes		9	9
+Os		9	44
+Os 100	2014	9	100
+Os 12 Macacos		9	36
+Os 12 Signos de Valentina		9	8
+Os 12 Signos de Valentina	2026	9	8
+Os 13 Fantasmas do Scooby-Doo		9	13
+Os 20 dias de Lazaro		9	6
+Os 20 Dias de Lázaro	2022	9	6
+Os 3 Lá Embaixo: Contos da Arcadia		9	26
+Os 39		9	6
+Os 39	2024	9	6
+Os 4 Elementos da Terra		9	16
+Os 4 Elementos da Terra	2026	9	16
+Os 4400		9	45
+Os 7 Ursos		9	10
+Os Abandonados	2025	9	7
+Os Agentes Secretos de Churchill: Novos Recrutas		9	5
+Os Altruístas		9	8
+Os Altruístas	2026	9	8
+Os anos novos	2024	9	10
+Os Apuros de Penélope Charmosa	1969	9	17
+Os Arquivos da Doutora Brinquedos		9	10
+Os Aspones		9	7
+Os Assassinatos da Loja de Iogurte		9	4
+Os Assassinatos de Åre	2025	9	5
+Os Assassinatos de Fox Hollow: Playground de um Serial Killer		9	5
+Os Assassinatos de Gilgo Beach		9	4
+Os Assassinatos de Idaho: Pesadelo Universitário		9	3
+Os Assassinatos de Starved Rock		9	3
+Os Astronautas		9	10
+Os Auditores		9	12
+Os Ausentes		9	10
+Os Bandidos do Tempo	2024	9	10
+Os Bibliotecários		9	42
+Os Bórgias		9	29
+Os Bucaneiros		9	16
+Os Bucaneiros	2023	9	16
+Os Busbys		9	14
+Os Busbys + 5		9	24
+Os Caça-Fantasmas		9	98
+Os Caça-Fantasmas	1986	9	39
+Os Caçadores de Peles	2024	9	4
+Os Cadetes Mech		9	10
+Os Caminhos de Jesus		9	2
+Os Canibais de Baton Rouge		9	4
+Os Caras de Pau	2010	9	54
+Os Caras Malvados No Pedaço	2025	9	19
+Os Casagrandes		9	60
+Os Casos de Harry Hole	2026	9	9
+Os Cavaleiros de Castelcorvo		9	15
+Os Cavaleiros do Zodiaco	1986	9	114
+Os Cavaleiros do Zodíaco: A Saga de Hades		9	28
+Os Cavaleiros do Zodíaco: A Saga de Hades	2002	9	31
+Os Cavaleiros do Zodiaco Alma de Ouro	2015	9	13
+Os Cavaleiros do Zodiaco Omega	2012	9	97
+Os Cavaleiros do Zodíaco - Saga do Santuário		10	114
+Os Cavaleiros do Zodíaco: Saint Seiya	2019	10	30
+Os Cavaleiros do Zodíaco: The Lost Canvas	2009	10	37
+Os Celtas: A História Não Contada		10	3
+Os Choroes		10	5
+Os Contatinhos de Lauren		10	8
+Os Contatinhos de Lauren	2021	10	8
+Os Coroas da Goldie	2021	10	20
+Os Corretores de Beverly Hills		10	8
+Os Corretores de Beverly Hills	2022	10	18
+Os Corretores de Londres	2024	10	7
+Os Crimes da Nossa Mãe		10	3
+Os Defeituosos		10	8
+Os Desafios de Hailey		10	19
+Os Desajustados de Seul		10	20
+Os Desaparecidos		10	16
+Os Dez Bravos de Sanada	2026	10	4
+Os Dez Mandamentos		10	318
+Os Dias Eram Assim		10	88
+Os Dias Eram Assim	2017	10	88
+Os Dinossauros		10	4
+Os Dinossauros	2026	10	4
+Os Donos do Jogo	2025	10	8
+OS DOOMIES	2026	10	22
+Os Eleitos		10	8
+Os Empoderados		10	20
+Os Encanadores da Casa Branca		10	5
+Os Enviados		10	16
+Os Escolhidos à Prova De Tudo Com Bear Grylls		10	6
+Os Escolhidos à Prova De Tudo Com Bear Grylls	2026	10	6
+Os Experientes		10	7
+Os Fantasmas de Devil Perch		10	1
+Os Farad		10	8
+Os Feiticeiros Além de Waverly Place	2024	10	35
+Os Feiticeiros de Waverly Place		10	106
+Os Filhos da Guerra		10	2
+Os Filhos de Sam: Loucura e Conspiração		10	4
+Os Fios do Passado - Los Hilos del Pasado		10	60
+Os Flintstones	1960	10	134
+Os Franceses		10	10
+Os Gigantes		10	2
+Os Goldbergs		10	190
+Os Golpistas de Tóquio		10	7
+Os Golpistas de Tóquio	2024	10	7
+Os Grandes Seljucidas - Uyanış Büyük Selçuklu		10	34
+Os Grandiosos Irmãos Robôs		10	10
+Os Guardiões da Nação		10	6
+Os Guardiões da Nação	2025	10	6
+Os Guerreiros Wasabi		10	85
+Os Hassums		10	5
+Os Herculóides		10	18
+Os Herculóides	1967	10	46
+Os Herdeiros da Terra		10	8
+Os Ho-ho-límpicos		10	24
+Os Homens que Venderam a Copa do Mundo		10	2
+Os Homens São de Marte... E é pra Lá que Eu Vou		10	51
+Os Horrores de Dolores Roach	2023	10	8
+Os Imortais do Brasil		10	8
+Os Indomáveis		10	50
+Os Inocentes		10	8
+Os Invencíveis CarrosMonstros		10	26
+Os Irmãos Esquizofrênicos	2024	10	4
+Os Irmãos Tagusari		10	10
+Os Irregulares de Baker Street		10	8
+Os Irregulares de Baker Street	2021	10	8
+Os Jetsons	1962	10	75
+Os Jovens Titãs	2013	10	65
+Os Jovens Titãs em Ação!	2013	10	342
+Os Julgamentos de Karen Read		10	3
+Os Julgamentos de Karen Read	2026	10	3
+Os Ladrões de Diamante		10	3
+Os Ladrões de Diamante	2025	10	3
+Os Lobos da Ilha de Vancouver		10	3
+Os Lobos da Ilha de Vancouver	2022	10	3
+Os Lucros do Amor	2024	10	12
+Os Mais Procurados do Mundo		10	5
+Os Manos do Além: Quando as Luzes se Apagam	2021	10	8
+Os Mãos de Vaca		10	6
+Os Mares da Arábia		10	5
+Os Médicos da Face		10	8
+Os Médicos da Face	2024	10	2
+Os Mestres da Fritura		10	8
+Os Mistérios da Civilização Maia		10	4
+Os Mistérios de Frajola e Piu-Piu		10	55
+Os Mistérios de Rock Island		10	10
+Os Misteriosos Raptos em Iowa		10	3
+Os Montaner		10	16
+Os Mosqueteiros		10	30
+Os Mutantes: Caminhos Do Coração		10	243
+Os Mutantes: Caminhos do Coração	2008	10	242
+Os Normais		10	72
+Os Novos Filmes do Scooby-Doo		10	24
+Os Oblongs	2001	10	18
+Os Originais	2013	10	92
+Os Osbournes: Investigação Paranormal		10	28
+Os Osbournes: Investigação Paranormal	2020	10	28
+Os Outros		10	36
+Os Outros	2023	10	36
+Os Pacientes do Dr. García		10	10
+Os Padrinhos Mágicos	2001	10	185
+Os Padrinhos Mágicos: Mais Mágicos Que Nunca		11	12
+Os Padrinhos Mágicos: Um Novo Desejo		11	10
+Os Parças: A Série	2024	11	10
+Os Parques Nacionais Mais Fascinantes do Mundo		11	10
+Os Pássaros Feridos		11	4
+Os Pecados de Kujo		11	10
+Os Pequenos Johnstons		11	104
+Os Pequenos Johnstons	2015	11	103
+Os Pilares da Terra		11	4
+Os Pilares da Terra	2010	11	4
+Os Pinguins de Madagascar	2008	11	79
+Os Pioneiros		11	8
+Os Piores Ex		11	8
+Os Piores Ex	2024	11	8
+Os Protetores		11	15
+Os Quatro da Candelária	2024	11	4
+Os Quebradores da Banca		11	6
+Os Quebradores da Banca	2024	11	5
+Os Queridinhos de Byron Bay		11	8
+Os Refens do Professor Hiiragi		11	10
+Os Refens do Professor Hiiragi	2019	11	10
+Os Reinos da Ruina		11	12
+Os Reis da Selva		11	5
+Os Reis da Selva	2018	11	5
+Os Reis da Sucata		11	50
+Os Reis de Tupelo Crime e Conspiracao nos Estados Unidos		11	3
+Os Reis de Tupelo Crime e Conspiração nos Estados Unidos	2024	11	3
+Os Reis do Arpão		11	9
+Os Reis do Arpão	2025	11	9
+Os Reis do Esgoto		11	6
+Os Ricos Também Choram		11	60
+Os Ricos Também Choram	2022	11	60
+Os Roni		11	68
+Os Runarounds: Música e Sonhos	2025	11	8
+Os Segredos da Bíblia		11	6
+Os Segredos das Piramides		11	12
+Os Segredos de Anna		11	12
+Os Segredos de Manscheid		11	24
+Os Segredos de Tutancamon		11	3
+Os Segredos do Everest		11	2
+Os Segredos do Zoológico		11	6
+Os Sem Nome	2025	11	6
+Os Sete Monstrinhos		11	75
+Os Sete Pecados Capitais	2014	11	96
+Os Sete Pecados Capitais - Nanatsu no Taizai		11	48
+Os Sete Relógios de Agatha Christie	2026	11	3
+Os Simpsons	1989	11	812
+Os Smurfs		11	104
+Os Substitutos		11	21
+Os Suburbanos		11	130
+Os Super Patos	1996	11	26
+Os Supercães e Seus Extraordinários Trabalhos		11	5
+Os SUPERtontos	2026	11	8
+Os Sustos Ocultos de Frankelda		11	5
+Os Testamentos: Das Filhas de Gilead	2026	11	10
+Os Thundermans		11	101
+Os Thundermans: Disfarçados		11	26
+Os Thundermans: Disfarçados	2025	11	13
+Os Top Dez dos Anos 80		11	6
+Os Top Dez dos Anos 80	2022	11	6
+Os Topuria		11	3
+Os Trapalhoes		11	203
+Os Últimos Dias de Ptolemy Grey		11	6
+Os Últimos Lenhadores	2024	11	9
+Os Ursinhos Gummi		11	65
+Os Vingadores: A Série	1999	11	13
+Os Vingadores: Os Super-Heróis Mais Poderosos da Terra	2010	11	52
+Os Vingadores Unidos	2013	11	127
+Os Vivos e os Mortos	2016	11	6
+Os Westies: Donos do Oeste	2026	11	8
+Os Winchesters		11	13
+Osama Sentai Kingu Oja		11	50
+【OSHI NO KO】	2023	11	59
+Oshiete! Galko-chan		11	12
+Osmar, a Primeira Fatia do Pão de Forma - A Série	2013	11	25
+Osmosis		11	8
+Ossan’s Love		11	1
+Ossans Love		11	7
+Ossans Love In the Sky		11	8
+Ossans Love Returns		11	9
+Oswaldo		11	52
+Otome Yokai Zakuro		11	13
+Otona no Bouguya-san		11	12
+Ou Tudo ou Nada de Novo		11	8
+Ouça me - Duy Beni		11	20
+Our Dating Sim		11	8
+Our Dating Story: The Experienced You and The Inexperienced Me		11	12
+Our Fake Marriage		11	12
+Our Kind of People		11	12
+Our Kind of People	2021	11	12
+Our Last Crusade or the Rise of a New World		11	24
+Our Movie		11	12
+Our Skyy		11	5
+Our Skyy 2		11	16
+Ouran High School Host Club		11	26
+Ourika: Cidade em Chamas	2024	11	7
+Ouro e Sangue		11	24
+Ouro Verde		11	241
+Ouro Verde	2017	11	231
+Ousama Ranking		11	27
+Ousama Ranking Yuuki no Takarabako		12	10
+OUT THERE Crimes of the Paranormal		12	8
+Outback Opal Hunters		12	20
+Outbreak		12	10
+Outbreak Company		12	5
+Outcast	2016	12	20
+Outer Banks	2020	12	50
+Outer Range		12	15
+Outlander	2014	12	101
+Outlander: Blood of My Blood	2025	12	20
+Outra Chance - Gelsin Hayat Bildiği Gibi		12	41
+Outra Vez Você	2019	12	59
+Outra Vida	2019	12	20
+Outro Amor - Bambaşka Biri		12	16
+Outside		12	8
+Over There		12	13
+Overgeared	2026	12	10
+Overlord	2015	12	52
+OVERTAKE!		12	12
+Óvnis: Investigação Secreta		12	14
+Ovos Verdes e Presunto		12	23
+Oxen	2023	12	6
+Oxygen The Series		12	13
+Oz		12	56
+Ozark	2017	12	44
+The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible		12	12
+The Outpost		12	49

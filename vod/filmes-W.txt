@@ -1,191 +1,228 @@
-Waiting For Anya	dub=20:99904,24:99904,22:99904,30:95883	leg=30:95883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793772.mp4
-Waiting For The Barbarians	dub=20:76712,24:76712,22:76712,30:95888	leg=30:95888,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793804.mp4
-Wake Up, Girls!	dub=20:223412,24:223412,22:223412
-Wake Up, Girls! Beyond the Bottom	dub=20:223401,24:223401,22:223401
-Wake up, Girls! Shin Shou	dub=20:223391,24:223391,22:223391
-Waking Life	dub=18:9081
-Waktu Maghrib (2023)	leg=18:1064312.mp4?lang=leg
-WALL-E	dub=20:110836,24:110836,22:110836,30:11782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774530.mp4
-Wall Street Poder e Cobiça	dub=18:10673,20:217557,24:217557,22:217557,30:33233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780021.mp4
-Wallace & Gromit A Batalha dos Vegetais	dub=18:533,20:387096,20:387095,24:387096,24:387095,22:387096,22:387095,30:11787,30:308839,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774562.mp4	leg=30:308839,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799981.mp4
+Waiting For Anya	dub=22:99904,26:99904,24:99904,32:95883	leg=32:95883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793772.mp4
+Waiting For Anya (2020)	leg=20:28984
+Waiting For The Barbarians	dub=22:76712,26:76712,24:76712,32:95888	leg=32:95888,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793804.mp4
+Waiting For The Barbarians (2019)	leg=20:28985
+Wake Up, Girls!	dub=22:223412,26:223412,24:223412
+Wake Up, Girls! Beyond the Bottom	dub=22:223401,26:223401,24:223401
+Wake up, Girls! Shin Shou	dub=22:223391,26:223391,24:223391
+WALL-E	dub=22:110836,26:110836,24:110836,32:11782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774530.mp4
+WALL-E (2008)	dub=20:21123
+Wall Street: O Dinheiro Nunca Dorme (2010)	dub=20:266970
+Wall Street Poder e Cobiça	dub=18:10673,22:217557,26:217557,24:217557,32:33233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780021.mp4
+Wallace & Gromit A Batalha dos Vegetais	dub=18:533,22:387096,22:387095,26:387096,26:387095,24:387096,24:387095,32:11787,32:308839,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774562.mp4	leg=32:308839,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799981.mp4
 Wallace & Gromit: As Calças Erradas	dub=18:531
-Wallace & Gromit - Avengança (2024)	dub=18:929204,20:301180,20:301179,24:301180,24:301179,22:301180,22:301179,30:11791,30:95894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774595.mp4	leg=30:95894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793835.mp4
+Wallace & Gromit - Avengança (2024)	dub=18:929204,22:301180,22:301179,26:301180,26:301179,24:301180,24:301179,32:11791,32:95894,20:253015	leg=32:95894,20:261274,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793835.mp4
 Wallace & Gromit: Tosa Completa	dub=18:532
-Wallbanger	dub=18:1217048,20:285104,24:285104,22:285104,30:95899	leg=30:95899,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793868.mp4
+Wallbanger	dub=18:1217048,22:285104,26:285104,24:285104,32:95899	leg=32:95899,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793868.mp4
 WALLE (2008)	dub=18:10681
-Walt Antes do Mickey	dub=18:278247,20:157937,24:157937,22:157937,30:33243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780080.mp4
-Walt nos Bastidores de Mary Poppins (2013)	dub=18:140823,20:377269,20:377268,24:377269,24:377268,22:377269,22:377268,30:300949,30:20946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797045.mp4	leg=30:254280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795908.mp4
-Waltzing with Brando	dub=20:352717,24:352717,22:352717,30:95910	leg=30:95910,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793928.mp4
-Wanda Sykes: Meu Negócio É Entreter	leg=18:1118425.mp4?lang=leg
-Wander	dub=20:190582,20:190581,24:190582,24:190581,22:190582,22:190581,30:46470,30:95905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783483.mp4	leg=30:95905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793905.mp4
-Wander to Wonder	dub=18:1156605,20:314603,24:314603,22:314603,30:95915	leg=30:95915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793968.mp4
+Walt Antes do Mickey	dub=18:278247,22:157937,26:157937,24:157937,32:33243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780080.mp4
+Walt nos Bastidores de Mary Poppins (2013)	dub=18:140823,22:377269,22:377268,26:377269,26:377268,24:377269,24:377268,32:300949,32:20946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797045.mp4	leg=32:254280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795908.mp4
+Waltzing with Brando	dub=22:352717,26:352717,24:352717,32:95910	leg=32:95910,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793928.mp4
+Wander	dub=22:190582,22:190581,26:190582,26:190581,24:190582,24:190581,32:46470,32:95905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783483.mp4	leg=32:95905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793905.mp4
+Wander (2020)	dub=20:65524	leg=20:28986
+Wander to Wonder	dub=18:1156605,22:314603,26:314603,24:314603,32:95915	leg=32:95915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793968.mp4
 Wanted Man	dub=18:1550004
-Wanted Man: Marcado Para Morrer (2024)	dub=18:666035,20:259354,20:259353,24:259354,24:259353,22:259354,22:259353,30:59301,30:8164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785911.mp4	leg=30:95920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793950.mp4
-Wanted Man Marcado Para Morrer 4K	dub=20:281762,24:281762,22:281762,30:59301
+Wanted Man: Marcado Para Morrer (2024)	dub=18:666035,22:259354,22:259353,26:259354,26:259353,24:259354,24:259353,32:59301,32:8164,20:239682	leg=32:95920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793950.mp4
+Wanted Man Marcado Para Morrer 4K	dub=22:281762,26:281762,24:281762,32:59301
 Wanted: O Procurado	dub=18:112570
 War	dub=18:585268
-War in the USA	dub=20:318603,24:318603,22:318603,30:95931	leg=30:95931,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794012.mp4
-Warcraft O Primeiro Encontro de Dois Mundos (2016)	dub=18:68735,20:98626,24:98626,22:98626,30:8172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804835.mp4
+War in the USA	dub=22:318603,26:318603,24:318603,32:95931	leg=32:95931,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794012.mp4
+Warcraft - O Primeiro Encontro de Dois Mundos (2016)	dub=18:68735,22:98626,26:98626,24:98626,32:8172,20:2227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804835.mp4
 Warden	dub=18:1441567
-Wardriver	dub=20:398855,20:398583,24:398855,24:398583,22:398855,22:398583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801992.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802049.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801718.mp4
-Warfighter	dub=20:69617,24:69617,22:69617,30:95926	leg=30:95926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793986.mp4
-WarHunt	leg=18:697799.mp4?lang=leg
+Wardriver	dub=22:398855,22:398583,26:398855,26:398583,24:398855,24:398583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801992.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802049.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801718.mp4
+Warfighter	dub=22:69617,26:69617,24:69617,32:95926	leg=32:95926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793986.mp4
+Warfighter (2018)	leg=20:28987,20:158565
 Warlock 2: O Armageddon	dub=18:24126
 Warlock 3: O Fim da Inocência	dub=18:26042
 Warlock: O Demônio	dub=18:11342
-Warning (2021)	dub=18:583081,20:148648,20:148613,24:148648,24:148613,22:148648,22:148613,30:36714,30:95937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781051.mp4	leg=30:95937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794037.mp4
-Warpath	dub=20:63099,24:63099,22:63099,30:95940	leg=30:95940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794065.mp4
-Warriors - Os Selvagens da Noite	dub=20:20288,24:20288,22:20288,30:8168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804806.mp4
-Wasabi	dub=18:2110,20:310268,24:310268,22:310268,30:8176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804861.mp4
-Wasp Network	dub=18:451184,20:48220,24:48220,22:48220,30:95943	leg=30:95943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794092.mp4
-Wasp Network Rede de Espiões	dub=20:48219,24:48219,22:48219,30:33238,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780050.mp4
-Wastelander - Guerreiros do Deserto	dub=18:497985,20:193273,20:193272,24:193273,24:193272,22:193273,22:193272,30:36726,30:95960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781127.mp4	leg=30:95960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793797.mp4
-Wasteman	dub=20:394745,24:394745,22:394745,30:314606	leg=18:1307373.mp4?lang=leg,30:314606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801471.mp4
-Watchmen Capítulo 1	dub=18:1155058,20:318452,20:318450,24:318452,24:318450,22:318452,22:318450,30:59306,30:11795,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785942.mp4	leg=30:95949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793734.mp4
-Watchmen Capítulo 1 4K	dub=20:318451,24:318451,22:318451,30:59306
-Watchmen Capítulo 2	dub=20:318455,20:318453,24:318455,24:318453,22:318455,22:318453,30:59307,30:11799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785975.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774662.mp4	leg=30:95954,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793766.mp4
-Watchmen Capítulo 2 4K	dub=20:318454,24:318454,22:318454,30:59307
+Warlord (2025)	leg=20:261433
+Warning (2021)	dub=18:583081,22:148648,22:148613,26:148648,26:148613,24:148648,24:148613,32:36714,32:95937,20:99729	leg=32:95937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794037.mp4
+Warpath	dub=22:63099,26:63099,24:63099,32:95940	leg=32:95940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794065.mp4
+Warpath (2020)	dub=20:218837	leg=20:28988
+Warriors - Os Selvagens da Noite	dub=22:20288,26:20288,24:20288,32:8168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804806.mp4
+Wasabi	dub=18:2110,22:310268,26:310268,24:310268,32:8176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804861.mp4
+Washerwoman (2023)	dub=20:270712
+Wasp Network	dub=18:451184,22:48220,26:48220,24:48220,32:95943	leg=32:95943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794092.mp4
+Wasp Network Rede de Espiões	dub=22:48219,26:48219,24:48219,32:33238,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780050.mp4
+Wasp Network: Rede de Espiões (2019)	dub=20:42014
+Wasp Network: Rede de Espiões (2020)	leg=20:28989,20:158567
+Wastelander - Guerreiros do Deserto	dub=18:497985,22:193273,22:193272,26:193273,26:193272,24:193273,24:193272,32:36726,32:95960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781127.mp4	leg=32:95960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793797.mp4
+Wastelander - Guerreiros do Deserto (2018)	dub=20:282405
+Wasteman	dub=22:394745,26:394745,24:394745,32:314606	leg=32:314606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801471.mp4
+Watchmen Capítulo 1	dub=18:1155058,22:318452,22:318450,26:318452,26:318450,24:318452,24:318450,32:59306,32:11795,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785942.mp4	leg=32:95949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793734.mp4
+Watchmen Capítulo 1 4K	dub=22:318451,26:318451,24:318451,32:59306
+Watchmen Capítulo 2	dub=22:318455,22:318453,26:318455,26:318453,24:318455,24:318453,32:59307,32:11799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785975.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774662.mp4	leg=32:95954,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793766.mp4
+Watchmen: Capítulo 2 (2024)	dub=20:258656	leg=20:261400
+Watchmen Capítulo 2 4K	dub=22:318454,26:318454,24:318454,32:59307
 Watchmen: Capitulo II (2024)	dub=18:1299652
-Watchmen O Filme	dub=18:13183,20:327010,24:327010,22:327010,30:36723,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781105.mp4
-Waterloo	leg=18:33157.mp4?lang=leg
-Waterworld O Segredo das Águas	dub=18:9804,20:281754,24:281754,22:281754,30:36729,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781151.mp4
-Waves	dub=20:41214,24:41214,22:41214,30:95965	leg=30:95965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793864.mp4
-Way Down	dub=20:100924,24:100924,22:100924,30:95970	leg=30:95970,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793830.mp4
-Wayward	leg=18:987434.mp4?lang=leg
+Watchmen O Filme	dub=18:13183,22:327010,26:327010,24:327010,32:36723,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781105.mp4
+Watchmen: O Filme (2009)	dub=20:239595
+Waterworld O Segredo das Águas	dub=18:9804,22:281754,26:281754,24:281754,32:36729,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781151.mp4
+Waterworld: O Segredo das Águas (1995)	dub=20:282371
+Waves	dub=22:41214,26:41214,24:41214,32:95965	leg=32:95965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793864.mp4
+Waves (2019)	leg=20:28990
+Way Down	dub=22:100924,26:100924,24:100924,32:95970	leg=32:95970,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793830.mp4
+Way Down (2021)	leg=20:28991
 WCCW Christmas Star Wars '85	dub=18:778832
 WCW Greed	dub=18:227138
-We Bury the Dead	dub=20:365785,24:365785,22:365785,30:96950	leg=30:96950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794223.mp4
-We Still Steal the Old Way	dub=20:383310,20:383309,24:383310,24:383309,22:383310,22:383309,30:306334,30:306414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799656.mp4	leg=30:306414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799383.mp4
-We Summon the Darkness (2020)	dub=18:546724	leg=18:546724.mp4?lang=leg
-We Take the Low Road	dub=18:506410	leg=18:506410.mp4?lang=leg
+We Are Zombies (2024)	dub=20:279545
+We Bury the Dead	dub=22:365785,26:365785,24:365785,32:96950	leg=32:96950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794223.mp4
+We Still Steal the Old Way	dub=22:383310,22:383309,26:383310,26:383309,24:383310,24:383309,32:306334,32:306414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799656.mp4	leg=32:306414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799383.mp4
+We Summon the Darkness (2020)	dub=18:546724
+We Take the Low Road	dub=18:506410
 We the Power	dub=18:819122
-We Will Dance Again	dub=20:367429,24:367429,22:367429,30:98381	leg=30:98381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794220.mp4
-We Will Rock You	leg=18:19352.mp4?lang=leg
-Weak Layers	dub=20:255026,24:255026,22:255026,30:95977	leg=30:95977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793923.mp4
+We Will Dance Again	dub=22:367429,26:367429,24:367429,32:98381	leg=32:98381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794220.mp4
+Weak Layers	dub=22:255026,26:255026,24:255026,32:95977	leg=32:95977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793923.mp4
 Weird: The Al Yankovic Story	leg=18:928344.mp4?lang=leg
-Wendell & Wild	dub=18:511817,20:178813,20:178792,24:178813,24:178792,22:178813,22:178792,30:11803,30:95973,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774697.mp4	leg=30:95973,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793896.mp4
-Wendy	dub=18:39345,20:47437,24:47437,22:47437,30:95988	leg=30:95988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793941.mp4
-Wendy Wu A Garota Kung-Fu	dub=18:61717,20:348827,20:348826,24:348827,24:348826,22:348827,22:348826,30:20941,30:95983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777241.mp4	leg=30:95983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793961.mp4
-Went Up the Hill (2025)	leg=18:1037352.mp4?lang=leg
-Were Broke My Lord	dub=20:275530,24:275530,22:275530,30:95989	leg=30:95989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793980.mp4
-Were Wool	dub=20:194189,24:194189,22:194189
-Werewolves	dub=20:305636,24:305636,22:305636,30:95994	leg=30:95994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794009.mp4
+Wendell & Wild	dub=18:511817,22:178813,22:178792,26:178813,26:178792,24:178813,24:178792,32:11803,32:95973,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774697.mp4	leg=32:95973,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793896.mp4
+Wendell & Wild (2022)	dub=20:145404
+Wendy	dub=18:39345,22:47437,26:47437,24:47437,32:95988	leg=32:95988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793941.mp4
+Wendy (2020)	leg=20:158566
+Wendy Wu A Garota Kung-Fu	dub=18:61717,22:348827,22:348826,26:348827,26:348826,24:348827,24:348826,32:20941,32:95983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777241.mp4	leg=32:95983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793961.mp4
+Were Broke My Lord	dub=22:275530,26:275530,24:275530,32:95989	leg=32:95989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793980.mp4
+Were Wool	dub=22:194189,26:194189,24:194189
+Werewolves	dub=22:305636,26:305636,24:305636,32:95994	leg=32:95994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794009.mp4
 Wesley Safadão - WS em casa	dub=18:421799
-Westlife: The Greatest Hits Tour	leg=18:131261.mp4?lang=leg
-Westworld - Onde Ninguém Tem Alma	dub=20:128541,24:128541,22:128541,30:36733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780798.mp4
-Wet Season	dub=20:76713,24:76713,22:76713,30:96000	leg=30:96000,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794034.mp4
-WHAM! Last Christmas - Uma Canção de Natal	dub=20:352669,24:352669,22:352669,30:96006	leg=30:96006,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794087.mp4
-What a Nightmare, Charlie Brown!	dub=18:55444,20:324002,20:324001,24:324002,24:324001,22:324002,22:324001
+Wesley Safadão - WS em casa (2016)	dub=20:64785
+Westworld - Onde Ninguém Tem Alma	dub=22:128541,26:128541,24:128541,32:36733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780798.mp4
+Westworld - Onde Ninguém Tem Alma (1973)	dub=20:153449
+Wet Season	dub=22:76713,26:76713,24:76713,32:96000	leg=32:96000,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794034.mp4
+Wet Season (2019)	leg=20:28993
+Wham! (2023)	dub=20:153458
+WHAM! Last Christmas - Uma Canção de Natal	dub=22:352669,26:352669,24:352669,32:96006	leg=32:96006,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794087.mp4
+What a Nightmare, Charlie Brown!	dub=18:55444,22:324002,22:324001,26:324002,26:324001,24:324002,24:324001
 What Happened, Miss Simone? (2015)	dub=18:318044
-What Lies Below	dub=20:109207,20:89396,24:109207,24:89396,22:109207,22:89396,30:52724,30:96004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784449.mp4	leg=30:96004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794060.mp4
-What Men Want Legendado	dub=30:96012,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794115.mp4	leg=20:23235,24:23235,22:23235,30:96012
-What Remains	dub=20:406547,20:406544,24:406547,24:406544,22:406547,22:406544
-What's a Nice Girl Like You...?	leg=18:252890.mp4?lang=leg
-What The Nanny Saw	leg=18:925857.mp4?lang=leg
-What You Wish For	dub=20:264734,24:264734,22:264734,30:96017	leg=30:96017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793736.mp4
-Wheely - Velozes e Divertidos	dub=18:488397,20:247965,20:247964,24:247965,24:247964,22:247965,22:247964,30:11807,30:96024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774730.mp4	leg=30:96024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793801.mp4
-When a Witness Recants	dub=20:405097,24:405097,22:405097	leg=18:1596270.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806976.mp4
-When Love Springs	dub=20:362276,20:362275,24:362276,24:362275,22:362276,22:362275,30:53394,30:96018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784535.mp4	leg=30:96018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793769.mp4
-When Love Strikes	dub=18:1355945,20:300641,24:300641,22:300641,30:96029	leg=30:96029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793834.mp4
-Where the Heck Is My Period	dub=20:404146,24:404146,22:404146	leg=18:1306973.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806387.mp4
-Which Brings Me to You	dub=20:259076,20:259074,24:259076,24:259074,22:259076,22:259074,30:59312,30:43392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786004.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782413.mp4	leg=30:96042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793921.mp4
-Which Brings Me to You 4K	dub=20:259075,24:259075,22:259075,30:59312
+What Lies Below	dub=22:109207,22:89396,26:109207,26:89396,24:109207,24:89396,32:52724,32:96004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784449.mp4	leg=32:96004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794060.mp4
+What Lies Below (2020)	leg=20:28994
+What Men Want (2019)	leg=20:28995
+What Men Want Legendado	leg=22:23235,26:23235,24:23235,32:96012,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794115.mp4
+What Remains	dub=22:406547,22:406544,26:406547,26:406544,24:406547,24:406544
+What You Wish For	dub=22:264734,26:264734,24:264734,32:96017	leg=32:96017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793736.mp4
+Wheely - Velozes e Divertidos	dub=18:488397,22:247965,22:247964,26:247965,26:247964,24:247965,24:247964,32:11807,32:96024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774730.mp4	leg=32:96024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793801.mp4
+When a Witness Recants	dub=22:405097,26:405097,24:405097	leg=18:1596270.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806976.mp4
+When Love Springs	dub=22:362276,22:362275,26:362276,26:362275,24:362276,24:362275,32:53394,32:96018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784535.mp4	leg=32:96018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793769.mp4
+When Love Strikes	dub=18:1355945,22:300641,26:300641,24:300641,32:96029	leg=32:96029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793834.mp4
+When Time Got Louder (2023)	leg=20:158568
+Where the Heck Is My Period	dub=22:404146,26:404146,24:404146	leg=18:1306973.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806387.mp4
+Which Brings Me to You	dub=22:259076,22:259074,26:259076,26:259074,24:259076,24:259074,32:59312,32:43392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786004.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782413.mp4	leg=32:96042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793921.mp4
+Which Brings Me to You (2023)	dub=20:236816
+Which Brings Me to You 4K	dub=22:259075,26:259075,24:259075,32:59312
 Which Way Is The Front Line From Here? The Life and Time of Tim Hetherington	dub=18:159166
-Whindersson Nunes: Adulto (2019)	dub=18:623392
-Whindersson Nunes É de Mim Mesmo	dub=18:934861,20:150741,24:150741,22:150741,30:39624,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781649.mp4
-Whindersson Nunes: Isso nao e um culto (2023)	dub=18:1086351,20:187868,24:187868,22:187868
+Whindersson Nunes: Adulto (2019)	dub=18:623392,20:64991
+Whindersson Nunes É de Mim Mesmo	dub=18:934861,22:150741,26:150741,24:150741,32:39624,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781649.mp4
+Whindersson Nunes: É de Mim Mesmo (2022)	dub=20:113117,20:272792
+Whindersson Nunes: Isso não é um culto (2023)	dub=18:1086351,22:187868,26:187868,24:187868,20:150867
 Whindersson Nunes: Proparoxítona	dub=18:495026
-Whiplash: Em Busca da Perfeicao (2014)	dub=18:244786,20:371963,20:371962,24:371963,24:371962,22:371963,22:371962,30:33245,30:250506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780107.mp4	leg=30:250506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795288.mp4
-White Boy Rick	dub=18:438808,20:391879,20:391878,24:391879,24:391878,22:391879,22:391878,30:59315,30:33248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786037.mp4	leg=30:311900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800658.mp4
-White Boy Rick 4K	dub=20:22522,24:22522,22:22522,30:59315
-White Lie	dub=20:64442,24:64442,22:64442,30:96031	leg=30:96031,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793866.mp4
-Whitney	dub=20:185865,20:185864,24:185865,24:185864,22:185865,22:185864,30:46466,30:96036,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783453.mp4	leg=30:96036,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793895.mp4
-Who Are You Charlie Brown	dub=20:112410,24:112410,22:112410,30:96047	leg=30:96047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793940.mp4
-Who Killed Our Father?	dub=20:194209,24:194209,22:194209
-Why	dub=30:11816,30:96053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774827.mp4	leg=30:96053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793960.mp4
-Why, Charlie Brown, Why?	dub=20:324019,20:324018,24:324019,24:324018,22:324019,22:324018
-Wicked (2024)	dub=18:402431,20:314469,20:314467,24:314469,24:314467,22:314469,22:314467,30:40620,30:34841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780539.mp4	leg=30:40625
-Wicked 4K	dub=20:314468,20:301065,24:314468,24:301065,22:314468,22:301065,30:40620
+Whiplash: Em Busca da Perfeicao (2014)	dub=18:244786,22:371963,22:371962,26:371963,26:371962,24:371963,24:371962,32:33245,32:250506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780107.mp4	leg=32:250506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795288.mp4
+White Boy Rick	dub=18:438808,22:391879,22:391878,26:391879,26:391878,24:391879,24:391878,32:59315,32:33248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786037.mp4	leg=32:311900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800658.mp4
+White Boy Rick (2018)	dub=20:41915
+White Boy Rick 4K	dub=22:22522,26:22522,24:22522,32:59315
+White Lie	dub=22:64442,26:64442,24:64442,32:96031	leg=32:96031,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793866.mp4
+White Lie (1991)	leg=20:28996
+White Trash (2022)	dub=20:272678
+Whitney	dub=22:185865,22:185864,26:185865,26:185864,24:185865,24:185864,32:46466,32:96036,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783453.mp4	leg=32:96036,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793895.mp4
+Who Are You Charlie Brown	dub=22:112410,26:112410,24:112410,32:96047	leg=32:96047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793940.mp4
+Who Killed Our Father?	dub=22:194209,26:194209,24:194209
+Why	dub=32:11816,32:96053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774827.mp4	leg=32:96053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793960.mp4
+Why, Charlie Brown, Why?	dub=22:324019,22:324018,26:324019,26:324018,24:324019,24:324018
+Wicked	dub=32:40620,32:34841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780539.mp4	leg=32:40625
+Wicked (2021)	leg=20:261271
+Wicked (2024)	dub=18:402431,22:314469,22:314467,26:314469,26:314467,24:314469,24:314467,20:257761,20:252972
+Wicked 4K	dub=22:314468,22:301065,26:314468,26:301065,24:314468,24:301065,32:40620
 Wicked Parte 2 (2025)	dub=18:967941
-Wicked Parte II	dub=20:359207,20:359206,24:359207,24:359206,22:359207,22:359206,30:59318,30:1323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786067.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795931.mp4	leg=30:96058,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793979.mp4
-Wicked Parte II 4K	dub=20:359264,24:359264,22:359264,30:59318
-Wicker	dub=20:406196,24:406196,22:406196	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084997.mp4
-WiFi Ralph: Quebrando a Internet (2018)	dub=18:404368,20:109092,24:109092,22:109092,30:59323,30:11813,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786098.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774797.mp4
-Wifi Ralph - Quebrando a Internet 4K	dub=20:21507,24:21507,22:21507,30:59323
-Wig (2019)	dub=20:25116,24:25116,22:25116
-Wild Appalachia	dub=20:348828,24:348828,22:348828
-Wild Beast	dub=20:194204,24:194204,22:194204
-Wild Bill	dub=20:190628,24:190628,22:190628,30:35340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780678.mp4
-Wild Bill - Uma Lenda No Oeste	dub=18:65796
-Wild Card - A Queda de um Falastrão do Rádio	dub=20:390220,20:390219,24:390220,24:390219,22:390220,22:390219,30:310705	leg=30:310705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800417.mp4
+Wicked Parte II	dub=22:359207,22:359206,26:359207,26:359206,24:359207,24:359206,32:59318,32:1323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786067.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795931.mp4	leg=32:96058,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793979.mp4
+Wicked: Parte II (2025)	dub=20:281624
+Wicked Parte II 4K	dub=22:359264,26:359264,24:359264,32:59318
+Wicker	dub=22:406196,26:406196,24:406196	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084997.mp4
+Wife of a Spy (2021)	leg=20:74091
+WiFi Ralph: Quebrando a Internet (2018)	dub=18:404368,22:109092,26:109092,24:109092,32:59323,32:11813,20:41916,20:2894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786098.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774797.mp4
+Wifi Ralph - Quebrando a Internet 4K	dub=22:21507,26:21507,24:21507,32:59323
+Wig (2019)	dub=18:596670,22:25116,26:25116,24:25116,20:40847
+Wild Appalachia	dub=22:348828,26:348828,24:348828
+Wild Australia: After the Fires (2020)	dub=20:272673
+Wild Beast	dub=22:194204,26:194204,24:194204
+Wild Bill	dub=18:65796,22:190628,26:190628,24:190628,32:35340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780678.mp4
+Wild Bill - Uma Lenda No Oeste (1995)	dub=20:153448
+Wild Card - A Queda de um Falastrão do Rádio	dub=22:390220,22:390219,26:390220,26:390219,24:390220,24:390219,32:310705	leg=32:310705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800417.mp4
 Wild Girl	dub=18:809708
-Wild Mexico	dub=20:348829,24:348829,22:348829
-Wildcat	dub=20:275531,24:275531,22:275531,30:96068	leg=30:96068,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794188.mp4
-Wildcat (2025)	dub=30:251449,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804633.mp4
-Wildcat - Prisioneira de Guerra (2021)	dub=18:762735,20:255263,20:255262,24:255263,24:255262,22:255263,22:255262,30:37220,30:96063,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781072.mp4	leg=30:96063,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793998.mp4
-Wildling: Criaturas Noturnas (2018)	dub=18:362826,20:368276,20:368275,24:368276,24:368275,22:368276,22:368275,30:99233,30:99176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794711.mp4	leg=30:99176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794900.mp4
-Will & Harper	dub=18:1214506,20:288594,24:288594,22:288594,30:96073	leg=30:96073,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794215.mp4
-William Tell	dub=20:385675,20:385674,24:385675,24:385674,22:385675,22:385674,30:308096,30:308169,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799898.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805202.mp4	leg=18:1195631.mp4?lang=leg,30:308138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799868.mp4
-Willow - Na Terra da Magia (1988)	dub=18:847
-Willow Nos Bastidores da Magia	dub=20:246954,24:246954,22:246954,30:96090	leg=18:1076366.mp4?lang=leg,30:96090,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793727.mp4
-Willy's Wonderland Parque Maldito	dub=18:643586,20:159296,20:159284,24:159296,24:159284,22:159296,22:159284,30:52729,30:96079,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784478.mp4	leg=30:96079,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794243.mp4
-Willys Wonderland	dub=20:103151,24:103151,22:103151,30:96085	leg=30:96085,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794272.mp4
-Wimbledon - O Jogo do Amor	dub=18:11823,20:336689,20:336688,24:336689,24:336688,22:336689,22:336688,30:43401,30:96095,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782469.mp4	leg=30:96095,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793758.mp4
-Winchester 73	dub=20:313115,24:313115,22:313115,30:35344,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780708.mp4
-Wind & Fire (To Be Celestial vs. That's the Weight of the World)	dub=30:308137	leg=30:308137,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799837.mp4
-Wind, Tide & Oar	dub=20:380993,24:380993,22:380993
+Wild Mexico	dub=22:348829,26:348829,24:348829
+Wildcat	dub=22:275531,26:275531,24:275531,32:96068	leg=32:96068,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794188.mp4
+Wildcat (2025)	dub=32:251449,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804633.mp4
+Wildcat - Prisioneira de Guerra (2021)	dub=18:762735,22:255263,22:255262,26:255263,26:255262,24:255263,24:255262,32:37220,32:96063,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781072.mp4	leg=32:96063,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793998.mp4
+Wildhood (2022)	leg=20:158570
+Wildling: Criaturas Noturnas (2018)	dub=18:362826,22:368276,22:368275,26:368276,26:368275,24:368276,24:368275,32:99233,32:99176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794711.mp4	leg=32:99176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794900.mp4
+Will & Harper	dub=18:1214506,22:288594,26:288594,24:288594,32:96073	leg=32:96073,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794215.mp4
+William, el nuevo maestro del judo (2016)	dub=20:41989
+William Tell	dub=22:385675,22:385674,26:385675,26:385674,24:385675,24:385674,32:308096,32:308169,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799898.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805202.mp4	leg=32:308138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799868.mp4
+William Tell: O Guerreiro (2025)	dub=20:301178
+Willow - Na Terra da Magia (1988)	dub=18:847,20:257277
+Willow Nos Bastidores da Magia	dub=22:246954,26:246954,24:246954,32:96090	leg=32:96090,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793727.mp4
+Willy's Wonderland Parque Maldito	dub=18:643586,22:159296,22:159284,26:159296,26:159284,24:159296,24:159284,32:52729,32:96079,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784478.mp4	leg=32:96079,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794243.mp4
+Willy's Wonderland: Parque Maldito (2021)	leg=20:28997,20:158569
+Willys Wonderland	dub=22:103151,26:103151,24:103151,32:96085	leg=32:96085,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794272.mp4
+Wimbledon - O Jogo do Amor	dub=18:11823,22:336689,22:336688,26:336689,26:336688,24:336689,24:336688,32:43401,32:96095,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782469.mp4	leg=32:96095,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793758.mp4
+Wimbledon - O Jogo do Amor (2004)	dub=20:74568
+Winchester 73	dub=22:313115,26:313115,24:313115,32:35344,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780708.mp4
+Wind & Fire (To Be Celestial vs. That's the Weight of the World)	dub=32:308137	leg=32:308137,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799837.mp4
+Wind, Tide & Oar	dub=22:380993,26:380993,24:380993
 Wings Over Everest	dub=18:233669
-Winner (2024)	dub=18:1039659,20:252796,24:252796,22:252796,30:96100	leg=30:96100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793790.mp4
-Winnie the Pooh: Wonderful Word Adventure	dub=18:80213
-Winter, o Golfinho	dub=20:129556,24:129556,22:129556
-Winter, o Golfinho 2 (2014)	dub=18:227735,20:129557,24:129557,22:129557
-Winter on Fire: Ukraine's Fight for Freedom	dub=18:355020,20:63100,24:63100,22:63100
-Winter Thaw	dub=20:394801,20:394800,24:394801,24:394800,22:394801,22:394800,30:314463,30:314127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801496.mp4	leg=30:314127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801032.mp4
-Wintertide	dub=20:246955,24:246955,22:246955,30:96122	leg=30:96122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793885.mp4
-Winx Club O Mistério do Abismo	dub=18:290841
-Winx Club O Segredo do Reino Perdido	dub=18:80797
-Wish: O Poder dos Desejos (2023)	dub=18:1022796,20:255264,20:252797,24:255264,24:252797,22:255264,22:252797,30:59328,30:11811,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786130.mp4	leg=30:96105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793821.mp4
-Wish O Poder dos Desejos 4K	dub=20:255265,24:255265,22:255265,30:59328
-Wish You Were Here	dub=20:310111,24:310111,22:310111,30:96110	leg=30:96110,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793853.mp4
+Winner (2024)	dub=18:1039659,22:252796,26:252796,24:252796,32:96100,20:251463	leg=32:96100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793790.mp4
+Winter, o Golfinho 2 (2014)	dub=18:227735,22:129557,26:129557,24:129557,20:272078
+Winter, o Golfinho (2011)	dub=22:129556,26:129556,24:129556,20:272077
+Winter on Fire: Ukraine's Fight for Freedom	dub=18:355020,22:63100,26:63100,24:63100
+Winter Thaw	dub=22:394801,22:394800,26:394801,26:394800,24:394801,24:394800,32:314463,32:314127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801496.mp4	leg=32:314127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801032.mp4
+Wintertide	dub=22:246955,26:246955,24:246955,32:96122	leg=32:96122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793885.mp4
+Wired Shut (2021)	leg=20:74092
+Wish: O Poder dos Desejos (2023)	dub=18:1022796,22:255264,22:252797,26:255264,26:252797,24:255264,24:252797,32:59328,32:11811,20:239624	leg=32:96105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793821.mp4
+Wish O Poder dos Desejos 4K	dub=22:255265,26:255265,24:255265,32:59328
+Wish You Were Here	dub=22:310111,26:310111,24:310111,32:96110	leg=32:96110,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793853.mp4
 Wishcraft - Feitiço Macabro	dub=18:24649
+Witch (2024)	dub=18:978040
 Witchblade - O Filme	dub=18:174797
 Witchboard (2025)	dub=18:1107325
-Witches In The Woods	dub=20:69949,24:69949,22:69949,30:96112	leg=30:96112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793913.mp4
-With Difficulty Comes Ease	dub=20:404144,24:404144,22:404144	leg=18:1323763.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806398.mp4
+Witches In The Woods	dub=22:69949,26:69949,24:69949,32:96112	leg=32:96112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793913.mp4
+Witches in the Woods (2019)	leg=20:28998
+With Difficulty Comes Ease	dub=22:404144,26:404144,24:404144	leg=18:1323763.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806398.mp4
 Witness Unprotected	dub=18:513180
-Wizkid De Lagos Para o Mundo (2025)	dub=18:1465743,20:362832,20:362831,24:362832,24:362831,22:362832,22:362831,30:53493,30:96117	leg=30:96117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793938.mp4
-Wolf	dub=20:171364,20:171363,24:171364,24:171363,22:171364,22:171363,30:46480,30:96144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782885.mp4	leg=30:96144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794017.mp4
-Wolf Creek: Viagem ao Inferno	dub=18:9885	leg=18:9885.mp4?lang=leg
-Wolf Hound	leg=18:542196.mp4?lang=leg
+Wizkid: De Lagos Para o Mundo (2025)	dub=18:1465743,22:362832,22:362831,26:362832,26:362831,24:362832,24:362831,32:53493,32:96117,20:282791	leg=32:96117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793938.mp4
+Wolf	dub=22:171364,22:171363,26:171364,26:171363,24:171364,24:171363,32:46480,32:96144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782885.mp4	leg=32:96144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794017.mp4
+Wolf (2022)	dub=20:127086
+Wolf Creek: Viagem ao Inferno	dub=18:9885
 Wolf King	dub=18:844596
-Wolf Pack Unidade de Combate	dub=18:662894,20:136806,20:136768,24:136806,24:136768,22:136806,22:136768,30:8180,30:96139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804886.mp4	leg=30:96139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793995.mp4
+Wolf Pack Unidade de Combate	dub=18:662894,22:136806,22:136768,26:136806,26:136768,24:136806,24:136768,32:8180,32:96139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804886.mp4	leg=32:96139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793995.mp4
+Wolf Pack: Unidade de Combate (2019)	dub=20:272787
 Wolfgang: O Chef Celebridade	dub=18:674419
-Wolfwalkers	dub=18:441130,20:89606,24:89606,22:89606,30:8184,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804914.mp4
-Wolverine Imortal	dub=18:76170,20:93058,20:20289,24:93058,24:20289,22:93058,22:20289,30:59333,30:8188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785749.mp4
-Wolverine Imortal 4K	dub=20:95899,24:95899,22:95899,30:59333
-Wolves	dub=18:1527451,30:33253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780170.mp4	leg=30:96128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793958.mp4
-Wolves [345909]	dub=18:345909,20:348175,20:348174,24:348175,24:348174,22:348175,22:348174,30:33253,30:96128
-Wolves of War	leg=18:843399.mp4?lang=leg
-Woman at War Legendado	dub=30:96133,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793977.mp4	leg=20:30664,24:30664,22:30664,30:96133
-Woman in Car	leg=18:811894.mp4?lang=leg
-Woman in the Maze (2023)	dub=18:1145028,20:246957,24:246957,22:246957,30:96160	leg=30:96160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794045.mp4
-Women Is Losers	dub=18:623273,20:221628,20:221627,24:221628,24:221627,22:221628,22:221627,30:33258,30:96149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780230.mp4	leg=30:96149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794072.mp4
-Women & the Wind	dub=20:380994,24:380994,22:380994,30:301284	leg=30:301284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797363.mp4
-Wonder Woman (1984)	dub=20:90757,24:90757,22:90757,30:96154	leg=30:96154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794299.mp4
-Wonderland (2024)	dub=18:635996,20:276117,20:276116,24:276117,24:276116,22:276117,22:276116,30:36738,30:96162,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780827.mp4	leg=30:96162,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793765.mp4
-Wonka (2023)	dub=18:787699,20:241913,20:241911,24:241913,24:241911,22:241913,22:241911,30:59338,30:20948,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785781.mp4	leg=30:96167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793796.mp4
-Wonka 4K	dub=20:241912,24:241912,22:241912,30:59338
-Working Girls	dub=20:102483,24:102483,22:102483,30:96200	leg=30:96200,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794095.mp4
-Wormtown	dub=20:373799,24:373799,22:373799,30:253598	leg=18:1235192.mp4?lang=leg,30:253598,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795419.mp4
-Would You Rather	dub=20:134107,24:134107,22:134107,30:96173	leg=30:96173,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793970.mp4
-Wrath of Man	dub=20:108702,24:108702,22:108702,30:96183	leg=30:96183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793989.mp4
-Wrobiony	dub=20:194187,24:194187,22:194187
-Wrong Numbers	dub=20:363806,24:363806,22:363806,30:96186	leg=30:96186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794015.mp4
-Wrong Turn	dub=20:96000,24:96000,22:96000,30:96191	leg=30:96191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794040.mp4
+Wolfwalkers	dub=18:441130,22:89606,26:89606,24:89606,32:8184,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804914.mp4
+Wolfwalkers (2020)	dub=20:42579
+Wolverine Imortal	dub=18:76170,22:93058,22:20289,26:93058,26:20289,24:93058,24:20289,32:59333,32:8188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785749.mp4
+Wolverine: Imortal (2013)	dub=20:41917,20:2228
+Wolverine Imortal 4K	dub=22:95899,26:95899,24:95899,32:59333
+Wolves	dub=18:1527451,22:348175,22:348174,26:348175,26:348174,24:348175,24:348174,32:33253,32:96128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780170.mp4	leg=32:96128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793958.mp4
+Wolves of War (2022)	leg=20:158571
+Woman at War (2018)	leg=20:28999
+Woman at War Legendado	leg=22:30664,26:30664,24:30664,32:96133,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793977.mp4
+Woman in the Maze (2023)	dub=18:1145028,22:246957,26:246957,24:246957,32:96160	leg=32:96160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794045.mp4
+Women Is Losers	dub=18:623273,22:221628,22:221627,26:221628,26:221627,24:221628,24:221627,32:33258,32:96149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780230.mp4	leg=32:96149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794072.mp4
+Women Is Losers (2021)	dub=20:159819
+Women & the Wind	dub=22:380994,26:380994,24:380994,32:301284	leg=32:301284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797363.mp4
+Wonder Woman (1984)	dub=22:90757,26:90757,24:90757,32:96154	leg=32:96154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794299.mp4
+Wonderland (2024)	dub=18:635996,22:276117,22:276116,26:276117,26:276116,24:276117,24:276116,32:36738,32:96162,20:245001	leg=32:96162,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793765.mp4
+Wonderland Recoil (2023)	dub=20:148693
+Wonka (2023)	dub=18:787699,22:241913,22:241911,26:241913,26:241911,24:241913,24:241911,32:59338,32:20948,20:239424	leg=32:96167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793796.mp4
+Wonka 4K	dub=22:241912,26:241912,24:241912,32:59338
+Working Girls	dub=22:102483,26:102483,24:102483,32:96200	leg=32:96200,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794095.mp4
+Working Girls (2010)	leg=20:29001
+Wormtown	dub=22:373799,26:373799,24:373799,32:253598	leg=32:253598,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795419.mp4
+Would You Rather	dub=22:134107,26:134107,24:134107,32:96173	leg=32:96173,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793970.mp4
+Wrath of Man	dub=22:108702,26:108702,24:108702,32:96183	leg=32:96183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793989.mp4
+Wrath of Man (2015)	leg=20:29002
+Wrobiony	dub=22:194187,26:194187,24:194187
+Wrong Numbers	dub=22:363806,26:363806,24:363806,32:96186	leg=32:96186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794015.mp4
+Wrong Turn	dub=22:96000,26:96000,24:96000,32:96191	leg=32:96191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794040.mp4
 Wskrzeszenie	dub=18:1000842
-Wu Kong Contra a Ira dos Deuses	dub=30:8197,30:306292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804553.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805158.mp4	leg=30:256228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796615.mp4
-Wu Kong Contra a Ira dos Deuses (2017)	dub=20:379136,20:379135,24:379136,24:379135,22:379136,22:379135,30:300852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805019.mp4
-WWE Wrestlepalooza	dub=18:1533300,20:344539,20:344538,24:344539,24:344538,22:344539,22:344538,30:8193,30:96195,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804967.mp4	leg=30:96195,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794068.mp4
-Wyatt Earp	dub=18:12160,20:133092,20:98247,24:133092,24:98247,22:133092,22:98247,30:35349,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780737.mp4
+Wu Kong Contra a Ira dos Deuses (2017)	dub=22:379136,22:379135,26:379136,26:379135,24:379136,24:379135,32:300852,32:8197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805019.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804553.mp4	leg=32:256228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796615.mp4
+WWE Wrestlepalooza	dub=18:1533300,22:344539,22:344538,26:344539,26:344538,24:344539,24:344538,32:8193,32:96195,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804967.mp4	leg=32:96195,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794068.mp4
+WWE Wrestlepalooza (2025)	dub=20:273025
+Wyatt Earp	dub=18:12160,22:133092,22:98247,26:133092,26:98247,24:133092,24:98247,32:35349,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780737.mp4
+Wyatt Earp (1994)	dub=20:153452
 Wynonna Earp: Vengeance	dub=18:1242765
-Wyrmwood: Road of the Dead	leg=18:290999.mp4?lang=leg

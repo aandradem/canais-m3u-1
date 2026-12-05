@@ -18,42 +18,44 @@ base: 16 http://corruptx.org:80/movie/hfp5ejnrey/zq0u3kzads/
 base: 17 http://corruptx.org:80/series/hfp5ejnrey/zq0u3kzads/
 base: 18 https://nixplay.lat/movie/saimo-vods/221097/
 base: 19 https://nixplay.lat/series/saimo-vods/221097/
-base: 20 http://4t75eg.cloud/movie/enioromano22/Zmd65P/
-base: 21 http://4t75eg.cloud/series/enioromano22/Zmd65P/
-base: 22 http://4t75eg.cloud/movie/frc-561250/Yrwa1z/
-base: 23 http://4t75eg.cloud/series/frc-561250/Yrwa1z/
-base: 24 http://4t75eg.cloud/movie/fernando935/mcPT62/
-base: 25 http://4t75eg.cloud/series/fernando935/mcPT62/
-base: 26 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
-base: 27 http://telaplay93.top:80/series/LuizDavi@/fBkvnKe5Mq/
-base: 28 http://aponteiecair.lat:80/movie/65689527/29278256/
-base: 29 http://aponteiecair.lat:80/series/65689527/29278256/
-base: 30 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
-base: 31 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/
-#	520	161	0
-A	4891	1627	0
-B	1172	568	0
-C	2078	918	0
-D	1542	662	0
-E	1316	392	0
-F	1030	364	0
-G	609	353	0
-H	641	376	0
-I	589	311	0
-J	572	195	0
-K	246	245	0
-L	842	392	0
-M	2057	961	0
-N	914	327	0
-O	4000	1096	0
-P	1562	584	0
-Q	338	111	0
-R	925	430	0
-S	1854	972	0
-T	1664	945	0
-U	1289	239	0
-V	703	260	0
-W	191	149	0
-X	49	16	0
-Y	44	98	0
-Z	108	46	0
+base: 20 http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/
+base: 21 http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/
+base: 22 http://4t75eg.cloud/movie/enioromano22/Zmd65P/
+base: 23 http://4t75eg.cloud/series/enioromano22/Zmd65P/
+base: 24 http://4t75eg.cloud/movie/frc-561250/Yrwa1z/
+base: 25 http://4t75eg.cloud/series/frc-561250/Yrwa1z/
+base: 26 http://4t75eg.cloud/movie/fernando935/mcPT62/
+base: 27 http://4t75eg.cloud/series/fernando935/mcPT62/
+base: 28 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
+base: 29 http://telaplay93.top:80/series/LuizDavi@/fBkvnKe5Mq/
+base: 30 http://aponteiecair.lat:80/movie/65689527/29278256/
+base: 31 http://aponteiecair.lat:80/series/65689527/29278256/
+base: 32 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
+base: 33 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/
+#	598	160	0
+A	6116	1863	0
+B	1371	632	0
+C	2506	1038	0
+D	1809	742	0
+E	1532	467	0
+F	1174	417	0
+G	737	388	0
+H	749	410	0
+I	691	327	0
+J	672	208	0
+K	274	225	0
+L	1008	440	0
+M	2396	1030	0
+N	1093	363	0
+O	4729	1227	0
+P	1797	657	0
+Q	403	145	0
+R	1060	469	0
+S	2130	1044	0
+T	1962	975	0
+U	1554	282	0
+V	827	296	0
+W	228	156	0
+X	60	16	0
+Y	49	97	0
+Z	130	49	0

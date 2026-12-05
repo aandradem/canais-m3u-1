@@ -1,73 +1,88 @@
+A Vida é Irada, Vamos Curtir!		0	4
+A Vida Secreta das Esposas Mormons		0	43
+A Voragem		0	8
 O Verão de 1936	2026	0	6
-O Viajante Relutante com Eugene Levy		0	8
+Os Vizinhos Green		0	80
+The Vanishing Triangle		0	5
 The Vexations of a Shut In Vampire Princess		0	12
+The Virtues		0	4
+The Voice Mais		0	22
 V - A Minisérie Original		0	2
 V: Os Extraterrestres no Planeta Terra		0	19
 V - Visitantes		0	22
+V - Visitantes	2009	0	22
 V Wars		0	10
 Vade Retro		0	11
 Vagalume - Ateşböceği		0	17
+Vagrant Queen	2020	0	10
 Vai!		0	12
-Vai, Cachorro. Vai!		0	29
+Vai Anitta	2018	0	6
+Vai, Cachorro. Vai!		0	26
 Vai Dar Tudo Certo		0	20
 Vai na Fé		0	179
+Vai na Fé	2023	0	179
 Vai Processar		0	10
-Vai Que Cola		0	524
-Val x Love		0	9
+Vai Que Cola		0	520
+Vai Que Cola	2013	0	400
 Vale dos Esquecidos		0	10
 Vale dos Reis: Tesouros do Egito		0	30
+Vale dos Reis: Tesouros do Egito	2019	0	30
 Vale o Escrito A Guerra do Jogo do Bicho		0	7
+Vale o Escrito - A Guerra do Jogo do Bicho	2023	0	7
 Vale Tudo		0	204
-Vale Tudo [46161]		0	204
+Vale Tudo	2025	0	99
 Vale Tudo com Tim Maia		0	3
+Vale Tudo com Tim Maia	2022	0	3
 Valendo Ouro		0	8
 Valéria		0	30
 Valley of Flood and Fire		0	3
 Valley of Tears		0	10
 Valley of the Boom		0	6
-Valor		0	13
+Valor	2017	0	13
 Vamos Brincar com a Turma da Mônica		0	10
 Vamos Curtir		0	4
 Vamos Ficar Bem	2026	0	8
 Vamos Rodar com Otis		0	18
 Vamos Tchecar!		0	8
+Vamos Terminar Nossa Amizade Agora		0	5
 Vamos Volei de Praia Feminino		0	36
-Vamp		0	179
+Vamp		0	258
 Vampire Dormitory		0	12
-Vampire Holmes		0	12
 Vampire Knight		0	24
 Vampire Princess Miyu		0	26
-Vampirina		0	98
-Vampirina O Show das Sinistras		0	15
+Vampirina		0	73
+Vampirina O Show das Sinistras		0	7
 Vampirina: Uma Vampirinha Adolescente		0	22
-Vampiro no Jardim		0	2
+Vampirina: Uma Vampirinha Adolescente	2025	0	15
 Vampiros		0	6
 Van Helsing	2016	0	65
 Vanda		0	8
-Vanderpump Villa: Luxo e Segredos		0	20
+Vanderpump Villa: Luxo e Segredos	2024	0	31
 Vanderpump Villa Luxos e Segredos		0	20
-Vandread		0	14
 Vanished		0	4
+Vanished	2026	0	3
 Vanished Name (2026)		0	13
 Vanitas no Carte		0	24
 Vapor Humano	2026	0	8
 Várzea: Onde Nasce o Futebol		0	3
 Vasco Rossi Toda uma Vida		0	5
 Vatican Kiseki Chousakan		0	12
-VazzRock the Animation		0	13
 Veep		0	65
 Vefa Sultan		0	30
-Veio o Amor		0	142
 Vejo Você na Próxima Vida	2023	0	12
+Velas Negras		0	38
 Veleno: A Cidade das Crianças Perdidas		0	5
 Velho Chico		0	172
-Velma	2023	0	21
+Velho Chico	2016	0	172
+Veliath		0	25
+Velma	2023	0	20
 Velocidade e Amor		0	29
-Velocidade Furiosa		0	22
+Velocidade e Amor	2025	0	29
 Velozes e Furiosos: Espiões do Asfalto	2019	0	32
-Vencer na Vida		0	22
+Velozes & Furiosos – Espiões do Asfalto		0	32
+Vencer na Vida		0	21
 Vencer o Desamor		0	93
-Vencer o Medo		0	47
+Vencer o Desamor	2020	0	96
 Vencer o Passado		0	85
 Vendemos e Trocamos		0	12
 Veneno		0	8
@@ -75,63 +90,73 @@ Venha E Me Abrace		0	32
 Venha o que vier - Kendi Düşen Ağlamaz		0	27
 Venus em Marte		0	6
 Venus Project Climax (2015)		0	6
-Vera: Amigos Mágicos		0	5
-Vera: Contos Incríveis		0	8
-Vera Desejos Maravilhosos		0	5
-Vera e o Reino do Arco-Iris		0	19
 Verão 90		0	154
+Verão 90	2019	0	154
 Verao Passado		0	12
 Verão Sem Fim		0	29
+Verão Sem Fim	2026	0	29
 Verdade Oculta	2025	0	16
 Verdades Não Ditas		0	33
 Verdades Ocultas - Yaz'in Oykusu - Story of Summer		0	31
-Verdades Secretas		0	64
-Verdades Secretas 2		0	51
-Vereda Tropical		0	115
-Vergonha		0	9
-Verified Stand-Up		0	2
-Vermeil in Gold		0	12
-Vermelho Brasil		0	1
-Vermelho Sangue		0	20
-Verônica		0	17
-Verônica com K		0	8
-Veronica Mars	2004	0	72
-Veronika		0	15
-Versailles		0	30
+Verdades Secretas		1	115
+Verdades Secretas 2		1	51
+Vereda Tropical		1	115
+Vereda Tropical	1984	1	115
+Vergonha		1	9
+Verified Stand-Up		1	2
+Vermelho Sangue		1	20
+Vermelho Sangue	2025	1	20
+Verônica		1	17
+Verônica com K		1	8
+Veronica com K	2026	1	8
+Veronica Mars	2004	1	72
+Veronika		1	15
+Versailles		1	30
 Vertex Force		1	9
 Véspera		1	16
 Vestidas de Amor		1	6
+Vestidas de Amor	2023	1	6
 Vestigios do Brasil		1	12
 Veterinario das Montanhas		1	92
 Veterinários do Texas		1	52
+Veterinários do Texas	2016	1	50
 Véu de Sombras		1	29
 VGLY		1	23
 Via Publica		1	4
+Via Pública	2021	1	14
 Viagem a Portugal		1	6
 Viagem A Qualquer Custo		1	6
 Viagem ao Centro da Terra		1	8
 Viagem ao Fundo do Mar		1	110
 Viagra: A Pílula que Mudou o Mundo		1	3
 Vice Principals		1	18
+Vice Principals	2016	1	18
+Viciadas Em Casamento	2021	1	6
 Vicky e a Musa		1	26
+Vicky e a Musa	2023	1	13
 Victor		1	28
 Victoria		1	17
+Victoria	2007	1	17
 Victoria Beckham		1	3
 Vida		1	22
 Vida Após a Morte		1	6
 Vida Após a Morte com Tyler Henry		1	9
 Vida de Casal		1	6
+Vida de Casal	2022	1	6
 Vida de Escritório		1	204
 Vida de Madeireiro		1	18
 Vida de Rodeio		1	8
+Vida de Rodeio	2025	1	4
 Vida dos Suricatos		1	6
+Vida Dupla	2011	1	150
 Vida Hoje - Hayat Bugün		1	8
 Vida Imoral		1	11
-Vida Inesperada		1	26
 Vida Interrompida: O Caso Natalee Holloway		1	3
 Vida no Paraíso - Bahamas		1	56
+Vida no Paraíso - Bahamas	2018	1	56
 Vida Perfeita		1	8
 Vida Remota		1	136
+Vida Remota	2016	1	6
 Vida Remota: O Refúgio de Marty		1	12
 Vida Rural da Geracao Z		1	8
 Vidas Alheias - Mare - Medcezir		1	60
@@ -139,11 +164,14 @@ Vidas Bandidas	2024	1	4
 Vidas Cruzadas - Intersection - Kordugum		1	31
 Vidas Cruzadas - Kordugum		1	13
 Vidas Ocultas		1	85
+Vidas Ocultas	2021	1	36
 Vidas Ocultas - Kaderimin Oyunu		1	26
 Vidas Opostas		1	240
+Vidas Opostas	2006	1	240
 Vidas Opostas - Kardeş Çocukları		1	21
 Vidas Partidas - Paramparca		1	280
 Vidas Processadas		1	10
+Vidas Processadas	2025	1	8
 Vidas Roubadas A Saga de Isabella		1	5
 Vídeos Paranormais		1	42
 Vidrados		1	10
@@ -154,106 +182,114 @@ Viewtiful Joe	2004	1	51
 Vigarista Profissional		1	8
 Vigilante		1	8
 Vikings	2013	1	89
+Vikings- Valhalla		1	24
 Vikings: Valhalla	2022	1	24
 Vikki RPM		1	60
-Viktor Delivers		1	10
-Vila Madalena		1	153
-Vilanesco		1	1
+Viktor Delivers		1	9
 Vilarejo Macabro		1	6
-Villa Sésamo		1	4
 Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord		1	12
 Villainess Level 99 I May Be the Hidden Boss But Im Not the Demon Lord		1	12
 Vilões de Valley View		1	12
 Viloes por Toda Parte		1	12
 Vinagre de Maçã		1	6
+Vinagre de Maçã	2025	1	6
 Vincenzo		1	20
-Vinganca Dinheiro e Poder		1	12
+Vingança: Dinheiro e Poder	2023	1	12
 Vingança Sabor Cereja		1	8
 VINLAND SAGA	2019	1	48
 Vintage Voltage		1	10
-Vinte e Cinco, Vinte e Um		1	16
-Vinte e Poucos Anos: Em Austin		1	12
-Vinte e Um		1	16
-Vinyl		1	10
-Violet Evergarden		1	13
-Violeta como O Mar		1	12
-Violetta		1	240
-Violetta Momentos Favoritos		1	72
-Vira Lata		1	101
-Viral Hit		1	12
-Viral Hit [246029]		1	12
-Virando o Jogo dos Campeões		1	20
-Virei Vampira	2023	1	16
-Virgens		1	6
-Virgin River	2019	1	74
-Vis a Vis	2015	1	40
-Vis a Vis: El Oasis		1	8
-Vis a Vis: Oásis		1	8
-Visage and Soul		1	24
-VisionQuest	2026	1	8
-Visitors		1	8
-Visual Prison		1	11
-Vitimas Digitais		1	7
-Vitória		1	208
-Vitória: A Vida de uma Rainha		1	25
-Vitoria - Gulperi		1	93
-Viúvas Negras: Vadias e Trambiqueiras		1	8
+Vinte e Cinco, Vinte e Um		2	16
+Vinte e Poucos Anos: Em Austin		2	12
+Vinte e Um		2	16
+Violet Evergarden		2	13
+Violeta como O Mar		2	12
+Violetta		2	240
+Violetta	2012	2	160
+Violetta Momentos Favoritos		2	72
+Viral Hit		2	12
+Virando o Jogo dos Campeões		2	20
+Virei Vampira	2023	2	24
+Virgens		2	6
+Virgin River	2019	2	74
+Vis a Vis	2015	2	40
+Vis a Vis: El Oasis		2	8
+Visage and Soul	2026	2	24
+VisionQuest	2026	2	8
+Visitors		2	8
+Vitimas Digitais		2	7
+Vitoria - Gulperi		2	93
+Viúvas Negras: Vadias e Trambiqueiras		2	8
 Viva a Sua Juventude		2	32
+Viva a Sua Juventude	2026	2	32
 Viva a Sua Propria Vida		2	51
 Viva o Cinema Uma Historia da Mostra de Sao Paulo		2	4
 Vivant		2	10
 Vivendo com o Inimigo		2	162
 Vivendo com o Inimigo: Criando um Assassino		2	7
 Vivendo com o Inimigo: De Frente com o Assassino		2	16
+Vivendo com o Inimigo: De Frente com o Assassino	2023	2	16
 Vivendo com o Inimigo: Sombras da Morte		2	38
 Vivendo de Leilao Priscila Perini		2	71
 Vivendo sem Laços		2	40
-Viver A Vida		2	209
+Vivendo sem Laços	2025	2	40
+Viver A Vida		2	207
+Viver a Vida	2009	2	209
 Viver de Renda 17.0 (2022) Bruno Perini		2	53
-Viver para Dancar		2	5
+Viver para Dançar	2024	2	5
 Viver Sertanejo		2	41
 Vivy- Fluorite Eye’s Song		2	13
 Vizinhos		2	13
 Vladimir		2	8
+Vladimir	2026	2	8
+Você		2	50
 Você	2018	2	50
 Você é a Batida do Meu Coração		2	20
-Você é a Melhor, Lee Soon Shin		2	50
 Voce e Linda		2	16
+Você é Linda	2009	2	16
 Voce e Meu Amor - Sevdigim Sensin		2	14
-Voce e Meu Tesouro		2	1
 Você é Minha Primavera		2	16
-Voce e o Meu Amor Destinado		2	30
+Você é o Meu Amor Destinado		2	30
+Voce e o Meu Amor Destinado	2026	2	30
 Voce E o Meu Primeiro		2	10
-Você é o que Você Come: As Dietas dos Gêmeos		2	4
-Você está seguro		2	31
+Você é o que Você Come: As Dietas dos Gêmeos	2024	2	4
 Voce Estava La		2	8
+Você Estava Lá	2025	2	8
 Você Faria o Mesmo		2	8
 Você Não é Especial		2	6
 Você Nunca Esteve Sozinha: O Doc de Juliette		2	7
-Voce Pertence a Mim		2	1
 Voce Precisa Ir		2	8
 Você Radical		2	8
 Você Sobreviveria?		2	8
 Vocês Não Me Conhecem		2	4
-Voepass 2283: A Queda		2	3
+Vocês Não Me Conhecem	2021	2	4
+Voepass 2283: A Queda	2026	2	3
+Voices of Fire: Novas Vozes do Gospel	2020	2	6
 Volta para Casa - Retorno ao Lar - Eve Donus - Torn Apart		2	22
 Volta para Mim - Vuelve a Mi		2	95
 Volta por Cima		2	180
+Volta por Cima	2024	2	41
 Volta Priscila	2024	2	4
 Voltando a Ler Mafalda		2	4
 Voltando por Voce		2	8
-Voltando Pro Meu Corpo		2	8
+Voltando pro meu Corpo		2	8
+Voltando Pro Meu Corpo	2026	2	8
 Volte Sempre		2	30
+Volte Sempre	2025	2	2
+Voltron: O Defensor Lendario	2016	2	75
 Volume		2	6
 Voo 370: O Avião que Desapareceu		2	3
 Voo Criminoso		2	8
+Voo Criminoso	2024	2	8
 Voo IC 814: Sequestro a Bordo		2	6
+Voo IC 814: Sequestro a Bordo	2024	2	6
 Vortex		2	6
-Vosso Reino		2	14
+Vosso Reino		2	8
 Vou Viver de HQ		2	6
 Vovô e Eu		2	85
+Vovô e Eu	1992	2	85
 Voz da Consciência		2	20
 Vozes da Segunda Guerra		2	6
+Vozes da Segunda Guerra	2023	2	6
 Vozes do Rio Pinheiros		2	3
 Vozes em Ascensão: A Música de Wakanda Para Sempre		2	3
 VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream		2	12
