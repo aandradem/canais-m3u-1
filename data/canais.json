@@ -2353,6 +2353,15 @@
         "ativo": true
       },
       {
+        "url": "https://live.lixe.net/hls/g3/TV%20Cultura%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 238.1,
+        "ativo": true
+      },
+      {
         "url": "https://grupoa.satlabscloud.com.br/TV_CULTURA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
         "nome": "HD · 1280x720",
         "referer": "",
@@ -2822,6 +2831,15 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ds9ertnhrl/out/v1/cb791b7362754ba1b87d9474ccd95fa3/cenc.mpd",
+        "nome": "HD · 1280x720",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 110.0,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
@@ -2831,12 +2849,21 @@
         "ativo": true
       },
       {
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ds9ertnhrl/out/v1/cb791b7362754ba1b87d9474ccd95fa3/cenc.mpd",
-        "nome": "HD · 1280x720",
+        "url": "https://live.lixe.net/hls/g3/Globoplay%20Novelas%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 110.0,
+        "latencia_ms": 219.4,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Globoplay%20Novelas%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 225.4,
         "ativo": true
       },
       {
@@ -3291,7 +3318,7 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%202%20UHD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -3309,7 +3336,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/HBO%202%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -4578,6 +4605,33 @@
         "ativo": true
       },
       {
+        "url": "https://live.lixe.net/hls/g3/BAND%20Sports%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 217.1,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/BAND%20Sports%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 223.3,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 234.2,
+        "ativo": true
+      },
+      {
         "url": "https://eitvplay.appmembers.com.br/event29/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
         "nome": "HD · 1280x720",
         "referer": "",
@@ -5433,6 +5487,15 @@
     "categoria": "Esportes",
     "fontes": [
       {
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd",
+        "nome": "HD · 1280x720",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 110.0,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g7/PREMIERE%205%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
@@ -5442,12 +5505,12 @@
         "ativo": true
       },
       {
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd",
-        "nome": "HD · 1280x720",
+        "url": "https://live.lixe.net/hls/g3/PREMIERE%205%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 110.0,
+        "latencia_ms": 261.3,
         "ativo": true
       },
       {
@@ -5495,6 +5558,15 @@
     "categoria": "Esportes",
     "fontes": [
       {
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/0bmtb2fxcj/out/v1/b5f50c3632264d32bf857652f631b0fb/cenc.mpd",
+        "nome": "HD · 1280x720",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 110.0,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/PREMIERE%206%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
@@ -5504,12 +5576,12 @@
         "ativo": true
       },
       {
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/0bmtb2fxcj/out/v1/b5f50c3632264d32bf857652f631b0fb/cenc.mpd",
-        "nome": "HD · 1280x720",
+        "url": "https://live.lixe.net/hls/g7/PREMIERE%206%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 110.0,
+        "latencia_ms": 225.7,
         "ativo": true
       },
       {
@@ -8736,6 +8808,15 @@
     "categoria": "Documentários",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 273.4,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/History%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
@@ -9060,12 +9141,12 @@
         "ativo": true
       },
       {
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsfrp5mjrb/out/v1/9fa07e663bc94e9f93c53726a558478a/cenc.mpd",
-        "nome": "HD · 1280x720",
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 110.0,
+        "latencia_ms": 225.8,
         "ativo": true
       },
       {
@@ -9446,6 +9527,15 @@
         "ativo": true
       },
       {
+        "url": "https://live.lixe.net/hls/g3/RIT%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 219.0,
+        "ativo": true
+      },
+      {
         "url": "https://eitvplay.appmembers.com.br/event139/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
         "nome": "HD · 1280x720",
         "referer": "",
@@ -9591,7 +9681,7 @@
         "referer": "",
         "agente": "",
         "chave": "",
-        "latencia_ms": 86.4,
+        "latencia_ms": 205.4,
         "ativo": true
       },
       {
