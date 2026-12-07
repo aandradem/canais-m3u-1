@@ -1,5 +1,4 @@
 A Dinastia New England Patriots		0	10
-A Dinastia - UConn Huskies		0	3
 A Domadora do Marido		0	7
 D.B. Cooper: Desaparecimento no Ar		0	4
 D.C. Reino e Império		0	12
@@ -17,7 +16,8 @@ Da Vinci's Demons		0	27
 Dad is a Hero Mom is a Spirit Im a Reincarnator		0	12
 Dadivas de Campanella		0	13
 Daemons do Reino das Sombras	2026	0	24
-Dahab Ghali		0	12
+Dagashi Kashi		0	22
+Dahab Ghali		0	13
 Dahlia in Bloom Crafting a Fresh Start with Magical Tools		0	11
 Dahmer: Um Canibal Americano	2022	0	10
 Daily Lives of High School Boys		0	12
@@ -42,6 +42,7 @@ Dancin' Days	1978	0	174
 Dandivine (2026)		0	8
 Dando um Tempo com Bert Kreischer		0	5
 Dang!	2026	0	8
+Danganronpa: The Animation		0	12
 Danger & Eggs	2017	0	13
 Dani Se		0	20
 Dani Who		0	10
@@ -49,7 +50,7 @@ Daniel, o Caçador de Magia	2022	0	10
 Daniel Tigre		0	65
 Daniel Tigre	2012	0	50
 DanMachi: É Errado Tentar Pegar Garotas em uma Masmorra?	2015	0	75
-Danny Phantom	2004	0	54
+Danny Phantom	2004	0	58
 Dara-san of the Reiwa Era	2026	0	13
 Dare To Love		0	16
 Darío Gómez: El rey del despecho		0	45
@@ -57,9 +58,12 @@ Dark	2017	0	26
 Dark Gathering		0	25
 Dark Hole		0	12
 DARK MACHINE THE ANIMATION		0	7
+Dark Matter		0	39
 Dark Moon The Blood Altar		0	12
 DARK MOON: THE BLOOD ALTAR	2026	0	12
+Dark Winds		0	12
 Dark Winds	2022	0	28
+Darker Than Black		0	34
 Darkwing Duck	1991	0	91
 DARLING in the FRANXX	2018	0	24
 Darmaduman		0	9
@@ -78,9 +82,10 @@ Dawson's Creek		0	128
 Day of the Dead		0	10
 Day of the Dead	2021	0	10
 Day One		0	6
-Day One	2024	0	6
 Day One	2026	0	6
 Daybreak		0	10
+Days		0	20
+Days with My Stepsister		0	12
 DC's Legends Of Tomorrow		0	109
 DC Super Hero Girls		0	78
 De Ator a Cantor		0	8
@@ -93,11 +98,11 @@ De Casa Nova		0	75
 De Casa Nova	2016	0	75
 De Casa Nova: Cidade Renovada		0	6
 De Casa Nova: Oficina do Ben		0	9
-De Criança Para Criança		0	34
-De Férias com o Ex: A Ressaca	2023	0	5
-De Férias com o Ex: América Latina		0	58
-De Férias com o Ex: América Latina	2021	0	61
-De Férias com o Ex Brasil		0	80
+De Criança Para Criança		1	34
+De Férias com o Ex: A Ressaca	2023	1	5
+De Férias com o Ex: América Latina		1	58
+De Férias com o Ex: América Latina	2021	1	61
+De Férias com o Ex Brasil		1	80
 De Férias com o Ex Brasil	2016	1	85
 De Ferias com o Ex Brasil - A Treta nao Tira Ferias		1	21
 De Férias com o Ex Caribe	2022	1	55
@@ -120,7 +125,7 @@ De Quem Estamos Fugindo?	2023	1	7
 De Repente Humana		1	12
 De Repente Humana	2026	1	12
 De Repente Pais		1	104
-de Ricky Gervais	2026	1	6
+de Ricky Gervais		1	6
 De Rock Star a Assassino O Caso Cantat		1	3
 De Um Jeito ou de Outro		1	10
 De Volta a Fronteira		1	8
@@ -144,8 +149,10 @@ Dead of Summer		1	13
 Deadbeat		1	23
 Deadloch		1	8
 Deadly Class		1	10
+Deadman Wonderland		1	12
 Deadwind		1	28
 Deadwood	2004	1	36
+Deaimon: Recipe for Happiness		1	12
 Dealing with Mikadono Sisters Is a Breeze		1	12
 Dean Potter: O Bruxo Sombrio		1	4
 Dear...	2020	1	20
@@ -158,12 +165,13 @@ Death Inc		1	26
 Death Note	2006	1	37
 Death Note Dublado		1	19
 Death of the Pastor's Wife		1	3
-Death & Robots	2019	1	45
-Debaixo da Ponte		1	8
+Death Parade		1	11
+Death & Robots		1	45
 Debaixo da Ponte: A Verdadeira História do Assassinato de Reena Virk	2024	1	8
 Debi e Lóide - A Série Animada	1995	1	22
 Debris		1	13
 Debris	2021	1	13
+DECA-DENCE		1	9
 Decameron		1	8
 Decameron	2024	1	8
 Deceit		1	4
@@ -172,7 +180,8 @@ Decifrando seu Sorriso		1	34
 Declinio dos Otomanos		1	2
 Decodificando Desastres		1	2
 Decoração Vintage com Lara Spencer		1	12
-Deep In	2026	1	11
+Deep In	2026	1	12
+Deep Insanity THE LOST CHILD		1	12
 Deep Revenge		1	10
 Deep Water		1	6
 Deepa e Anoop		1	18
@@ -189,15 +198,16 @@ Deixe a vida seguir seu curso - Gelsin Hayat		1	33
 Deixe-me Apresentá-la		1	40
 Dekin no Mogura: The Earthbound Mole		1	12
 Dele & Dela	2026	1	6
-Dele e Dela		1	6
-Delegacia de Mulheres		1	17
-Delegado		1	5
-Delegado	2026	1	4
-Delete		1	8
-Deli Boys		1	16
-Delícias da Miss Brown		1	58
-Delicious Party Pretty Cure		1	45
-Delightfully Deceitful		1	16
+Dele e Dela		2	6
+Delegacia de Mulheres		2	17
+Delegado		2	6
+Delegado	2026	2	4
+Delete		2	8
+Deli Boys		2	16
+Delícias da Miss Brown		2	58
+Delicious Party Pretty Cure		2	45
+Delico's Nursery		2	11
+Delightfully Deceitful		2	16
 Delikanlı		2	7
 Delírio		2	8
 Delírio	2025	2	8
@@ -209,11 +219,12 @@ DEMON LORD	2099	2	12
 Demon Lord, Retry!		2	24
 Demon Slayer: Kimetsu no Yaiba	2019	2	63
 Denki Gai no Honya san		2	12
-Dennis, o Pimentinha		2	76
+Dennis, o Pimentinha [3518]		2	76
 Dente-de-Leão	2026	2	7
 Dentro do Círculo		2	8
 Dentro do Círculo	2026	2	8
 Departamento de Conspirações	2021	2	26
+Departure: A Investigação		2	18
 Departure: A Investigação	2019	2	18
 Depende de nós - Darısı Başımıza		2	5
 Depois da Cabana	2023	2	6
@@ -229,7 +240,8 @@ Depois do Julgamento		2	6
 Depois do Terremoto		2	4
 Dept. Q	2025	2	9
 Deputy: O Novo Xerife		2	13
-Der Pass	2019	2	16
+Der Pass		2	16
+Der Scheich		2	8
 Derretendo Pouco a Pouco		2	16
 Desafio dos Cookies de Escoteiras		2	2
 Desafio dos Corretores		2	6
@@ -245,9 +257,8 @@ Desalma		2	20
 Desaparecida	2026	2	6
 Desaparecidas: Caça ao Assassino de Long Island		2	3
 Desaparecido Para Sempre		2	5
-Desaparecidos		2	12
+Desaparecidos		2	46
 Desaparecidos	2002	2	12
-Desaparecidos	2018	2	46
 Desaparecimento na Noruega		2	5
 Desapegue Se For Capaz		2	20
 Desastre Total: Storm Area 51		2	2
@@ -261,10 +272,12 @@ Desejo Ardente		2	16
 Desejo de Vingança		2	8
 Desejo Fatal	2023	2	14
 Desejo Obsessivo		2	4
+Desejo Proibido		2	155
 Desejo Sombrio		2	33
 Desejos S.A.	2024	2	6
 Desejos SA		2	6
 Desenhos Biblicos		2	36
+Desert Punk		2	24
 Deserto Selvagem		2	8
 Deserto Selvagem	2023	2	8
 Desgraça ao seu Dispor	2021	2	16
@@ -285,21 +298,20 @@ Desmascarado	2025	2	12
 Desmascarando um Monstro: Aileen Wuornos		2	3
 Desmascarando um Monstro: Aileen Wuornos	2026	2	3
 Desnatural	2018	2	10
-Desobedientes	2025	2	8
-Desordem Pública	2025	2	6
-Desordenado - Darmaduman		2	9
-Despachos de Outro Lugar		2	10
-Despachos de Outro Lugar	2020	2	10
-Despedaçado		2	6
-Despedida De Solteiro		2	206
-Despedida de Solteiro	1992	2	206
-Desperate Housewives		2	180
-Despercebida		2	12
-Despercebida	2023	2	6
-Despertar Mortal		2	2
-Desplugados		2	15
-Desprazer em te Conhecer		3	16
-Desprazer em Te Conhecer	2025	3	14
+Desobedientes	2025	3	8
+Desordem Pública	2025	3	6
+Desordenado - Darmaduman		3	9
+Despachos de Outro Lugar		3	10
+Despachos de Outro Lugar	2020	3	10
+Despedaçado		3	6
+Despedida De Solteiro		3	206
+Despedida de Solteiro	1992	3	206
+Desperate Housewives		3	180
+Despercebida		3	12
+Despercebida	2023	3	6
+Despertar Mortal		3	2
+Desplugados		3	15
+Desprazer em Te Conhecer	2025	3	16
 Desserviço ao Consumidor		3	4
 Destiladores		3	199
 Destiladores: Clássicos Americanos		3	5
@@ -308,10 +320,12 @@ Destiladores: Mestre Destilador	2020	3	44
 Destilando Amor		3	170
 Destinado a Te Amar		3	20
 Destino Cruzado - Çarpışma		3	24
+Destino Deporte		3	5
 Destino e Salvação		3	40
 Destino Final: Palm Glade		3	49
 Destino: La Templanza		3	10
 Destino: La Templanza	2021	3	10
+Destino Maior		3	40
 Destino Paranormal	2008	3	80
 Destino Paranormal: Chamados do Lar		3	8
 Destino Paranormal: Chamados do Lar	2022	3	8
@@ -323,7 +337,7 @@ Destinos dos Amaldiçoados com Zak Bagans	2024	3	8
 Destinos Inesperados		3	6
 Destrancados: Um Experimento na Prisão		3	8
 Destrancados: Um Experimento na Prisão	2024	3	8
-Desvelar Vento de Jade		3	31
+Desvelar Vento de Jade		3	33
 Desvelar: Vento de Jade	2026	3	31
 Desvendando a America Central		3	2
 Desvendando o Passado		3	8
@@ -331,16 +345,16 @@ Desvendando os Oceanos com Jeremy Wade		3	18
 Desvendando Segredos da Bíblia com Albert Lin	2019	3	2
 Desventuras de Amor em Paris		3	6
 Desventuras de Amor em Paris	2022	3	6
-Desventuras em Série	2017	3	25
+Desventuras em Série		3	25
 Detective Conan		3	120
-Detective Forst	2024	3	6
+Detective Forst		3	6
 Detectives in Trouble		3	16
 Detectives These Days Are Crazy!		3	12
 Detetive Alex Cross	2024	3	16
 Detetive Americano com Joe Kenda		3	47
 Detetive Belascoarán		3	3
 Detetive Belascoarán	2022	3	3
-Detetive Conan		3	123
+Detetive Conan		3	202
 Detetive Conan Hanzawa o Culpado		3	12
 Detetive da Mesa de Jantar		3	12
 Detetive Forst	2024	3	6
@@ -348,24 +362,29 @@ Detetive Meena	2023	3	8
 Detox		3	6
 Deu a Louca no Tempo		3	5
 Deus me Adicionou		3	42
+Deus Nos Acuda		3	74
 Deus Salve O Rei		3	174
 Deus Salve o Rei	2018	3	174
 Deusa dos Golpes		3	6
 Deuses Americanos		3	26
 Deuses Egípcios		3	3
 Devil in Disguise: John Wayne Gacy	2025	3	8
+Devil May Cry [12577]		3	20
 Devil May Cry	2025	3	20
 Devil Survivor 2 The Animation		3	13
+Devilman Crybaby		3	7
 Devils		3	18
 Devils	2020	3	18
+Devils&#039; Crest		3	2
 Devils' Crest		3	5
+Devils Line		3	9
 Devolva-me a Vida		3	60
 Devs		3	8
 Devs	2020	3	8
 Dexter	2006	3	96
 Dexter: New Blood		3	10
 Dexter: Pecado Original	2024	3	10
-Dexter: Ressurreição	2025	3	15
+Dexter: Ressurreição	2025	3	16
 Dexter: Sangue Novo		3	10
 Dez Anos Amando em Silencio		3	24
 DH Divisao de Homicidios		3	23
@@ -376,32 +395,35 @@ Diabo do Desemprego		3	26
 Diabolik Lovers		3	24
 Diamantes Brutos		3	8
 Diamond no Ace	2013	3	186
+Diário das Fadas		3	28
 Diário das Fadas	2023	3	28
-Diário de Horrores		3	23
-Diário de Pilar		3	26
-Diário de um Confinado		3	6
-Diário de um Gigolô		3	10
-Diario de um Jovem Medico		3	8
-Diário de Uma Futura Presidente		3	20
-Diário de uma Garota que Coleciona Foras		3	7
-Diário de uma Garota que Coleciona Foras	2025	3	7
-Diários de Andy Warhol		3	6
-Diários de Armário: Descendentes		3	10
-Diários de Armário: Zombies		3	5
-Diários de Guerra		3	5
-Diarios de Mumbai		3	16
-Diários de Quarto: Lentes Que Revelam		3	6
-Diários de Quarto: Lentes Que Revelam	2022	3	6
-Diários de um Robô-Assassino	2025	3	10
-Diários de um Vampiro	2009	3	173
-Diários de uma Apotecária	2023	3	60
-Diarra de Detroit		3	16
-Diarra de Detroit	2024	3	16
-Dias de Golfe		3	16
+Diário de Horrores		3	22
+Diário de Pilar		4	26
+Diário de um Confinado		4	6
+Diário de um Gigolô		4	10
+Diario de um Jovem Medico		4	8
+Diário de Uma Futura Presidente		4	20
+Diário de uma Garota que Coleciona Foras		4	7
+Diário de uma Garota que Coleciona Foras	2025	4	7
+Diário do Futuro		4	26
+Diários de Andy Warhol		4	6
+Diários de Armário: Descendentes		4	10
+Diários de Armário: Zombies		4	11
+Diários de Guerra		4	5
+Diarios de Mumbai		4	16
+Diários de Quarto: Lentes Que Revelam		4	6
+Diários de Quarto: Lentes Que Revelam	2022	4	6
+Diários de um Robô-Assassino	2025	4	10
+Diários de um Vampiro	2009	4	173
+Diários de uma Apotecária	2023	4	60
+Diarra de Detroit		4	16
+Diarra de Detroit	2024	4	16
+Dias de Golfe		4	16
 Dias Melhores		4	10
 Dias Melhores	2022	4	10
 Dias Perfeitos		4	8
 Dias Perfeitos	2025	4	8
+Dick Vigarista e Muttley		4	32
 Dickinson		4	30
 Dicky e Dawn		4	82
 Die Hart		4	10
@@ -415,6 +437,7 @@ Digimon Beatbreak	2025	4	49
 Digimon Data Squad	2006	4	48
 Digimon Digital Monsters		4	54
 Digimon Frontier	2002	4	50
+Digimon Ghost Game		4	65
 Digimon Savers		4	48
 Digimon Tamers	2001	4	51
 Digimon Xros Wars		4	54
@@ -424,6 +447,7 @@ Digman!		4	8
 Dignidade		4	8
 Dilema		4	10
 Dilema	2019	4	19
+Dimension W		4	9
 Dinamite, o Bionicão		4	16
 Dinastia		4	108
 Dinastia: A Família Murdoch		4	4
@@ -448,6 +472,7 @@ Dinossauros Atrapalhados	2024	4	8
 Dinoster: Os Heróis Quânticos		4	26
 Dinotopia: A Terra dos Dinossauros		4	3
 Dinotopia: A Terra dos Dinossauros	2002	4	3
+Dinotrux		4	52
 Diogo na Cozinha		4	18
 Direito De Amar		4	173
 Direto pro Inferno		4	9
@@ -473,42 +498,47 @@ Dive Club		4	12
 Diversão Animal		4	2
 Divida de Vida - Can Borcu		4	28
 Divina Christina		4	4
-Divisão Criminal		4	109
-Divisão Palermo		4	14
-Divisão Palermo	2023	4	14
-Divorce		4	24
-Divorciados		4	50
-Dix pour cent		4	18
-Diz-Me Quem Sou		4	9
-DMV		4	10
-DMZ		4	4
-DNA DO CRIME	2023	4	16
-Do Alto Do Seu Conhecimento		4	8
-Do amor e de luta		4	4
-Do Caos ao Sonho com a Família Holmes		4	21
-Do Caos ao Sonho com a Família Holmes	2021	4	21
-Do Dia Para a Noite	2024	4	16
-Do Esboço à Realidade		4	6
-Do Escândalo a Paixão		4	12
-Do Jeito Delas		4	10
-Do Nada, Grávida		4	12
-Do Pelo ao Cabelo - Autoestima por um Fio		4	6
-Do Pelo ao Cabelo - Autoestima por um Fio	2022	4	6
-Do Que Riem		4	7
-Do Que Riem?	2023	4	3
-DÓ, RÉ & MI		4	8
-Do reparo ao par	2022	4	23
+Divisão Criminal		5	109
+Divisão Palermo		5	14
+Divisão Palermo	2023	5	14
+Divorce		5	24
+Divorciados		5	50
+Dix pour cent		5	18
+Diz-Me Quem Sou		5	9
+DMC: O Mestre das Ilusões		5	7
+DMV		5	10
+DMZ		5	4
+DNA²		5	10
+DNA DO CRIME	2023	5	16
+Do Alto Do Seu Conhecimento		5	8
+Do amor e de luta		5	4
+Do Caos ao Sonho com a Família Holmes		5	21
+Do Caos ao Sonho com a Família Holmes	2021	5	21
+Do Dia Para a Noite	2024	5	16
+Do Esboço à Realidade		5	6
+Do Escândalo a Paixão		5	12
+Do It Yourself!!		5	12
+Do Jeito Delas		5	10
+Do Nada, Grávida		5	12
+Do Pelo ao Cabelo - Autoestima por um Fio		5	6
+Do Pelo ao Cabelo - Autoestima por um Fio	2022	5	6
+Do Que Riem		5	7
+Do Que Riem?	2023	5	3
+DÓ, RÉ & MI		5	8
+Do reparo ao par	2022	5	23
 Do Rio ao Mar		5	2
 Do Velho Ao Novo		5	74
 Do Velho Ao Novo	2013	5	74
 Do Velho ao Novo: O Hotel		5	6
 Do Velho ao Novo: O Hotel	2023	5	6
+Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?		5	12
+Do You Love Your Mom and Her TwoHit MultiTarget Attacks		5	12
 Doc		5	64
 Doc Investigacao		5	19
 DOC – Uma Nova Vida	2020	5	48
 Doce Engano		5	16
 Doce Engano	2023	5	16
-Doce Mistério	2023	5	8
+Doce Mistério		5	8
 Doce Reencarnação		5	12
 Doce Veneno	2022	5	26
 Doce Veneno - Genecin Ucunda		5	82
@@ -523,8 +553,9 @@ Doctor Foster	2015	5	5
 Doctor John		5	32
 Doctor Odyssey	2024	5	18
 Doctor Prisoner		5	32
-Doctor Who		5	161
-Doctor Who	2005	5	161
+Doctor Who		5	162
+Doctor Who [121]		5	155
+Doctor Who [57243]		5	163
 Doctor Who: Especiais	2023	5	2
 Doctor X: A Máfia do Jaleco Branco		5	5
 Doctor X: A Máfia do Jaleco Branco	2026	5	12
@@ -534,7 +565,7 @@ Doenças Misteriosas		5	8
 Dog Days		5	23
 Dogeza de Tanondemita	2020	5	12
 Dois em Cena Encontro de Geracoes		5	10
-Dois Homens e Meio	2003	5	261
+Dois Homens e Meio	2003	5	262
 Dois Irmaos		5	10
 Dois Irmãos	2017	5	10
 Dois Maridos e Uma Esposa		5	2
@@ -543,6 +574,7 @@ Dois Tempos	2023	5	8
 Dois Verões		5	6
 Dokidoki! Precure		5	49
 Dollar		5	15
+Dolls' Frontline		5	12
 Dolunay		5	81
 Dolunay	2017	5	81
 DOM		5	21
@@ -560,45 +592,47 @@ Domingao Com Huck		5	11
 Dominion		5	21
 Dominion and Devotion		5	24
 Don Drácula	1982	5	8
+Don't Hurt Me, My Healer!		5	12
 DON'T TOY WITH ME, MISS NAGATORO		5	24
 Dona Beija		5	78
 Dona Beija	1986	5	78
 Dona Beja		5	40
 Dona Beja	2026	5	40
-Dona de Mim		5	218
-Dona de Mim	2025	5	217
-Dongjae: entre o bem e o mal		5	10
-Dont Give Up		5	24
-Dont Look Deeper		5	14
-Donzelas Intankaveis		5	13
-Doogie Kamealoha: Doutora Precoce		5	20
-Doogie Kamealoha: Doutora Precoce	2021	5	20
-Doom at Your Service	2021	5	16
-Doona		5	9
-Dopamin	2022	5	8
-Dope	2025	5	8
-Dope Girls		5	6
-Dope Girls	2025	5	6
-Dopesick		5	8
-Dor		5	4
-Dor de Cabeca - Problema - Trouble Maker - Bas Belasi		5	13
-DORA		5	51
-Dora, a Aventureira		5	175
-Dora e Seus Amigos: Na Cidade!		5	20
-Dorei-ku The Animation		5	12
-Dorohedoro	2020	5	24
-Dororo	2019	5	24
-Dossiê Chapecó- O Jogo por Trás da Tragédia		5	4
-Dot		5	52
-DOTA: Dragon's Blood	2021	5	24
-Double Helix		5	12
-Double Helix	2026	5	12
-Doubt		5	13
-Doug	1991	5	90
-Doug - O Robô Curioso		5	26
-Dough: O Ganha-Pão		5	8
-Douluo Continent		5	40
-Doutor à Beira do Amor		6	12
+Dona de Mim		6	218
+Dona de Mim	2025	6	217
+Donas de Casa Desesperadas		6	180
+Dongjae: entre o bem e o mal		6	10
+Dont Give Up		6	24
+Dont Look Deeper		6	14
+Donzelas Intankaveis		6	13
+Doogie Kamealoha: Doutora Precoce		6	20
+Doogie Kamealoha: Doutora Precoce	2021	6	20
+Doom at Your Service	2021	6	16
+Doona		6	9
+Dopamin	2022	6	8
+Dopamina		6	8
+Dope		6	4
+Dope Girls		6	6
+Dope Girls	2025	6	6
+Dopesick		6	8
+Dor		6	4
+Dor de Cabeca - Problema - Trouble Maker - Bas Belasi		6	13
+DORA		6	51
+Dora, a Aventureira		6	175
+Dora e Seus Amigos: Na Cidade!		6	20
+Dorei-ku The Animation		6	12
+Dorohedoro	2020	6	24
+Dororo	2019	6	24
+Dossiê Chapecó- O Jogo por Trás da Tragédia		6	4
+Dot		6	52
+DOTA: Dragon's Blood	2021	6	24
+Double Helix		6	12
+Double Helix	2026	6	12
+Doubt		6	13
+Doug	1991	6	90
+Doug - O Robô Curioso		6	26
+Dough: O Ganha-Pão		6	8
+Douluo Continent		6	40
 Doutor a Beira do Amor	2026	6	12
 Doutor Advogado		6	16
 Doutor Advogado	2022	6	16
@@ -616,6 +650,7 @@ Doze Anos Para Sempre	2019	6	25
 Doze Jurados		6	10
 Dr Brain		6	6
 Dr. Brain	2021	6	6
+Dr. Calça Dimensional		6	26
 Dr Cotos Clinic		6	22
 Dr. Death	2021	6	16
 Dr. Death The Undoctored Story		6	4
@@ -653,6 +688,7 @@ Drag Race Mexico		6	12
 Dragões: A Série	2012	6	40
 Dragões: Corrida até o Limite		6	78
 Dragões: Corrida até o Limite	2015	6	39
+Dragoes de Wonderhatch		6	8
 Dragões de Wonderhatch	2023	6	8
 Dragões: Equipe de Resgate	2019	6	14
 Dragões: Equipe de Resgate ‑ Heróis do Céu		6	12
@@ -662,47 +698,53 @@ Dragon Age: Absolvição	2022	6	6
 Dragon Ball	1986	6	153
 Dragon Ball Classico		6	153
 Dragon Ball DAIMA	2024	6	20
-Dragon Ball GT	1996	6	64
-Dragon Ball Heroes		6	20
-Dragon Ball Super	2015	6	131
-Dragon Ball Super: Beerus	2026	6	8
-Dragon Ball Z	1989	6	405
-Dragon Ball Z Kai	2009	6	243
-Dragon Drive		6	38
-Dragon Girl		6	10
-Dragon Quest: The Adventure of Dai		6	101
-Dragon Raja The Blazing Dawn		6	27
-Dragon's Dogma		6	7
-Dragon Striker	2026	6	11
-Dragonar Academy		6	11
-Dragons of Wonderhatch		6	8
-Dragons of Wonderhatch	2023	6	8
-Drake & Josh	2004	6	60
-Draw This, Then Die!	2026	6	12
-DREAM STAG		6	9
-DREAM STAGE		6	9
-Dreamland		6	6
-Dreamland (2026)		6	7
-Drink Masters		6	10
-Drinques Pelo Mundo		6	47
-Drinques Pelo Mundo	2014	6	47
-Drogas: Oferta e Demanda		6	6
-Droopy, Master Detective	1993	6	20
-Drop Dead Diva- Sob Medida		6	78
-Drug Store in Another World The Slow Life of a Cheat Pharmacist		6	12
-Drunk History A Historia Bebada		6	8
-Drunk History: A Historia Bebada	2017	6	8
-DTF St. Louis	2026	6	7
-Du, Dudu e Edu	1999	6	120
-Duang com Você	2026	6	12
-Duas Caras		6	210
-Duas Caras	2007	6	168
-Duas Covas		6	3
+Dragon Ball GT	1996	7	64
+Dragon Ball Heroes		7	20
+Dragon Ball Super	2015	7	131
+Dragon Ball Super: Beerus	2026	7	8
+Dragon Ball Super Beerus Legendado		7	1
+Dragon Ball Z	1989	7	405
+Dragon Ball Z Kai	2009	7	243
+Dragon Drive		7	38
+Dragon Girl		7	10
+Dragon Quest: A Aventura de Dai		7	55
+Dragon Quest: The Adventure of Dai		7	101
+Dragon Raja		7	37
+Dragon Raja The Blazing Dawn		7	27
+Dragon's Dogma		7	7
+Dragon Striker	2026	7	11
+Dragonar Academy		7	11
+Dragons of Wonderhatch		7	8
+Dragons of Wonderhatch	2023	7	8
+Drake e Josh		7	60
+Drake & Josh		7	60
+Draw This, Then Die!	2026	7	12
+DREAM STAG		7	9
+DREAM STAGE		7	9
+Dreamland		7	7
+Dreamland (2026)		7	8
+Drifting Dragons		7	8
+Drink Masters		7	10
+Drinques Pelo Mundo		7	47
+Drinques Pelo Mundo	2014	7	47
+Drogas: Oferta e Demanda		7	6
+Droopy, Master Detective	1993	7	20
+Drop Dead Diva- Sob Medida		7	78
+Drug Store in Another World The Slow Life of a Cheat Pharmacist		7	12
+Drunk History A Historia Bebada		7	8
+Drunk History: A Historia Bebada	2017	7	8
+DTF St. Louis	2026	7	7
+Du, Dudu e Edu	1999	7	133
+Duang com Você	2026	7	12
+Duas Caras		7	210
+Duas Caras	2007	7	168
+Duas Covas		7	3
 Duas Covas	2025	7	3
 Duas Garotas em Apuros		7	137
+Duas Garotas Em Apuros Dublado		7	137
 Duas Mulheres Duas Vidas		7	255
 Duas Semanas		7	16
-Duas Sonatas		7	12
+Duas Sonatas		7	5
 Dubai Ostentação		7	25
 Dubai Ostentação	2022	7	8
 Dubai Ostentação: Milionários Indianos		7	7
@@ -710,16 +752,19 @@ Dubai Ostentação: Milionários Indianos	2026	7	7
 Dublin Murders	2019	7	8
 Duck Dodgers	2003	7	55
 DuckTales: Os Caçadores de Aventuras		7	72
+DuckTales: Os Caçadores de Aventuras [720]		7	120
 DuckTales: Os Caçadores de Aventuras	1987	7	73
 DuckTales: Os Caçadores de Aventuras	2017	7	75
 Dude, o Cãopanheiro		7	8
+Duelo com Bobby Flay		7	91
 Duelo de Restaurantes: Irvine vs. Taffer		7	3
 Duelo Xiaolin	2003	7	49
-Duna	2024	7	6
+Duna	2024	7	3
 Duna: A Profecia		7	6
 Duna: A Profecia	2024	7	6
 Duncanville	2020	7	40
 Dungeon Meshi	2024	7	24
+Dungeon People		7	12
 Dupla do Barulho		7	165
 Dupla do Barulho ao Resgate		7	20
 Dupla Identidade		7	13
@@ -731,12 +776,10 @@ Duster	2025	7	8
 Duvida		7	11
 Dúvida	2024	7	2
 Dúvida Razoável: Uma História de Dois Sequestros		7	4
+Dynamic Chord		7	10
 Dystopia		7	5
-The Daily Life of a Middle-Aged Online Shopper in Another World		7	13
 The Dark	2025	7	6
 The Dark History of the Reincarnated Villainess		7	13
-The Detective Is Already Dead		7	16
 The Devil Between Us		7	22
 The Devil Judge		7	16
 The Drowning		7	4
-The Duke's Son Claims He Won't Love Me, But Showers Me with Adoration		7	12

@@ -17,8 +17,9 @@ Yami To Boushi To Hon No Tabibito		0	13
 Yamishibai: Japanese Ghost Stories		0	204
 Yandere Dark Elf: She Chased Me All the Way from Another World!		0	12
 Yano kuns Ordinary Days		0	12
+Yao Jing Zhong Zhi Shou Ce		0	14
 Yarali Kuslar	2019	0	9
-Yargı: Segredos de Família		0	95
+Yargı: Segredos de Família		0	172
 Yargi Segredos de Familia		0	505
 Yasak Elma		0	174
 Yashahime Princess Half Demon		0	41
@@ -35,16 +36,17 @@ Yellowstone Selvagem		0	2
 Yin Yang Yo!	2006	0	49
 Yo Gabba Gabbalândia!		0	10
 Yo Gabba Gabbalândia!	2024	0	10
-Yo Kai Watch		0	136
+Yo Kai Watch		0	97
 YOHANE THE PARHELION -SUNSHINE in the MIRROR		0	13
+Yojouhan Shinwa Taikei		0	11
 Yolanthe		0	7
 Yolanthe	2025	0	7
-YOLO		0	21
+YOLO		0	24
+Yona of the Dawn		0	20
 Yonder		0	6
 Yong Pal		0	18
 Yoroi Shinden Samurai Troopers		0	12
 Yoru no Kurage wa Oyogenai		0	12
-You	2018	0	50
 You and I Are Polar Opposites	2026	0	38
 You Are Mine		0	10
 You are Ms Servant		0	12
@@ -62,16 +64,18 @@ You're the Worst	2014	0	62
 You Should Be The One To Come Kiss Me (2026)		0	1
 Young David		0	5
 Young Famous e African		0	24
-Young Farts Trailer Parts		0	5
+Young Farts Trailer Parts		0	6
 Young Ladies Don't Play Fighting Games	2026	0	9
 Young Love		0	12
 Young Rock		0	37
 Young Royals	2021	0	18
 Younger		0	84
+Younger: 40 é o Novo 20		0	72
 Your Dear Daddy		0	8
 Your Dear Daddy	2026	0	8
 YOUR FORMA		0	13
 Your Honor		0	20
+Your lie in April		0	16
 Your Love So Invincible	2026	0	4
 Your Pretty Face Is Going to Hell		0	42
 Your Sky: Hare Nochi Koi (2026)		0	9
@@ -79,19 +83,24 @@ Your Summer,My Storm (2026)		0	10
 Youre Killing Me		0	6
 Youth	2026	0	8
 Youth Water Polo		0	12
+Yowamushi Pedal		0	112
 Yowayowa Sensei		0	12
 Yu-Gi-Oh!	2000	0	411
 Yu-Gi-Oh! Go Rush!!		0	149
 Yu-Gi-Oh! GX		0	180
 Yu-Gi-Oh! Sevens	2020	0	92
+YU-NO: A Girl Who Chants Love at the Bound of This World		0	16
 Yu Yu Hakusho	2023	0	199
 Yugo The Negotiator		0	13
+Yumeiro Pâtissière		0	46
 Yumekui Merry		0	13
+Yumemiru Danshi wa Genjitsushugisha		0	12
 Yunus Emre Aşkın Yolculuğu		0	44
 Yurei Deco		0	12
 Yuri!!! on ICE		0	12
-Yuri!!! on ICE	2016	0	12
-Yurikuma Arashi		0	11
-YuruYuri		0	21
-Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita		0	12
-Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau		0	13
+Yuri!!! on ICE	2016	1	12
+Yurikuma Arashi		1	11
+YuruYuri		1	21
+Yuuna and the Haunted Hot Springs		1	6
+Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita		1	12
+Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau		1	13

@@ -1,11 +1,8 @@
 Z	leg=32:96308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794067.mp4
-Z: A Cidade Perdida	dub=18:314095
-Z: A Cidade Perdida (2017)	dub=20:267114
+Z: A Cidade Perdida (2017)	dub=18:314095,20:267114
 Z-O-M-B-I-E-S	dub=18:483980,22:317462,22:317461,26:317462,26:317461,24:317462,24:317461,32:20966,32:96323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777094.mp4	leg=32:96323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793859.mp4
-Z-O-M-B-I-E-S 2	dub=18:599521,22:317464,22:317463,26:317464,26:317463,24:317464,24:317463,32:34844,32:96314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780570.mp4	leg=32:96314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794094.mp4
-Z-O-M-B-I-E-S 2 (2020)	dub=20:71692
-Z-O-M-B-I-E-S 3	dub=18:809107,22:166232,22:166224,26:166232,26:166224,24:166232,24:166224,32:59391,32:34854,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786193.mp4	leg=32:96333,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793936.mp4
-Z-O-M-B-I-E-S 3 (2022)	dub=20:127087
+Z-O-M-B-I-E-S 2 (2020)	dub=18:599521,22:317464,22:317463,26:317464,26:317463,24:317464,24:317463,32:34844,32:96314,20:71692	leg=32:96314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794094.mp4
+Z-O-M-B-I-E-S 3 (2022)	dub=18:809107,22:166232,22:166224,26:166232,26:166224,24:166232,24:166224,32:59391,32:34854,20:127087	leg=32:96333,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793936.mp4
 Z-O-M-B-I-E-S 3 4K	dub=22:167512,26:167512,24:167512,32:59391
 Zabumba, Orquestra Popular do Nordeste	dub=18:558070,22:341808,26:341808,24:341808
 Zack e Cody O Filme	dub=18:60803,22:341810,22:341809,26:341810,26:341809,24:341810,24:341809,32:20964,32:96319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777076.mp4	leg=32:96319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794123.mp4
@@ -14,24 +11,24 @@ Zapped (2014)	dub=18:278774
 Zara Larsson - Up Close	dub=22:380278,26:380278,24:380278,32:289952	leg=32:289952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796492.mp4
 Zarafa (2012)	dub=18:94196,22:67505,26:67505,24:67505,32:11820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774857.mp4
 Zarna Garg One in a Billion	dub=22:330423,26:330423,24:330423,32:96326	leg=32:96326,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793891.mp4
-Zathura Uma Aventura Espacial	dub=18:6795,22:198534,26:198534,24:198534,32:36743,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780854.mp4
-Zathura: Uma Aventura Espacial (2005)	dub=20:282377
+Zathura: Uma Aventura Espacial (2005)	dub=18:6795,22:198534,26:198534,24:198534,32:36743,20:282377,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780854.mp4
 Zaytoun (2012)	dub=18:121640,22:45114,26:45114,24:45114,32:33272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780322.mp4
 Zé	dub=18:1136607,22:375108,26:375108,24:375108,32:253359,32:254857,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795489.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796451.mp4
 Zé Colmeia : O Filme (2010)	dub=18:41515,22:27654,26:27654,24:27654,32:37464,20:21125,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780962.mp4
-Zé do Periquito	dub=18:232534
-Zé do Periquito (1960)	dub=20:62636
+Zé do Periquito (1960)	dub=18:232534,20:62636
 Zebra Girl	dub=22:110784,26:110784,24:110784,32:96329	leg=32:96329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793917.mp4
 Zebra Girl (2021)	leg=20:29009
 Zeitgeist Addendum	dub=18:13180
 Zeitgeist: O Filme	dub=18:13016
-Zelador de Condomínio	dub=22:395099,22:395098,26:395099,26:395098,24:395099,24:395098,32:314447,32:314607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801425.mp4	leg=32:314607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801501.mp4
+Zelador de Condomínio	dub=18:69045,22:395099,22:395098,26:395099,26:395098,24:395099,24:395098,32:314447,32:314607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801425.mp4	leg=32:314607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801501.mp4
 Zélia - Memórias de Amor	dub=22:336980,26:336980,24:336980
 Zenon A Corrida para a Lua (2004)	dub=18:34765
 Zenon A Garota do Seculo 21 (1999)	dub=18:34766
 Zenon A Zequencia (2001)	dub=18:29742
+Zepotha	leg=18:1340248.mp4?lang=leg
 Zerando a Vida (2016)	dub=18:389053,22:20881,26:20881,24:20881,32:20971,20:262314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777112.mp4
 Zero (2025)	dub=18:891644,22:366900,22:366899,26:366900,26:366899,24:366900,24:366899,32:97557,32:97600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805087.mp4	leg=32:97600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794118.mp4
+Zero Avenue	leg=18:990266.mp4?lang=leg
 Zero Contact	dub=18:872170
 Zero e Uns	dub=22:141484,22:141483,26:141484,26:141483,24:141484,24:141483,32:8239,32:96338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804920.mp4	leg=32:96338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793957.mp4
 Zero e Uns (2021)	dub=20:74569.mkv
@@ -40,12 +37,10 @@ Zeroville	dub=18:291867,22:88692,26:88692,24:88692,32:20975,http://encontreaquix
 Zeus & Roxanne	dub=18:42424,22:162317,26:162317,24:162317,32:43407,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782500.mp4
 Zico	dub=22:382857,26:382857,24:382857,32:301343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797351.mp4
 Zico: O Samurai de Quintino (2026)	dub=18:1479498,22:392637,22:381991,26:392637,26:381991,24:392637,24:381991,32:301342,32:301421,20:299102
-Zinder	dub=18:814931
-Zion	dub=18:507389
-Zion (2018)	dub=20:42729
+Zinder	dub=18:814931	leg=18:814931.mp4?lang=leg
+Zion (2018)	dub=18:507389,20:42729
 Ziraldo Era Uma Vez Um Menino	dub=22:388721,26:388721,24:388721,32:310051,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800291.mp4
-Ziraldo - Uma obra que pede socorro	dub=18:834075
-Ziraldo - Uma obra que pede socorro (2021)	dub=20:141022
+Ziraldo - Uma obra que pede socorro (2021)	dub=18:834075,20:141022
 Zoando na TV	dub=18:129679,22:401547,26:401547,24:401547,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802562.mp4
 Zodiaco (2007)	dub=18:1949,22:320592,22:320591,26:320592,26:320591,24:320592,24:320591,32:46475,32:96362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783513.mp4	leg=32:96362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794099.mp4
 Zoe	dub=18:458005,22:41627,26:41627,24:41627,32:34850,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780628.mp4
@@ -53,11 +48,10 @@ Zoe e Raven: Os Doze Presentes de Natal (2018)	dub=18:567145,22:20882,26:20882,2
 Zoe e Tempestade	dub=22:211918,22:211917,26:211918,26:211917,24:211918,24:211917,32:33274,32:96340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779912.mp4	leg=32:96340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793975.mp4
 Zoe e Tempestade (2022)	dub=20:158584
 Zoey 102: O Casamento (2023)	dub=18:1073170,22:208332,22:208331,26:208332,26:208331,24:208332,24:208331,32:43412,32:96344,20:155754	leg=32:96344,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793993.mp4
-Zog e os Doutores Voadores	dub=18:779611,22:140695,26:140695,24:140695,32:11822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774887.mp4
-Zog e os Doutores Voadores (2021)	dub=20:145736
+Zog e os Doutores Voadores (2021)	dub=18:779611,22:140695,26:140695,24:140695,32:11822,20:145736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774887.mp4
 Zohan - Um Agente Bom de Corte (2008)	dub=18:10661,22:103983,22:76714,26:103983,26:76714,24:103983,24:76714,32:20980,20:2738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777159.mp4
-Zola	dub=18:539565,22:157987,22:157945,26:157987,26:157945,24:157987,24:157945,32:20990,32:96350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777238.mp4	leg=32:96350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794020.mp4
-Zola (2020)	leg=20:158576
+Zola	dub=22:157987,22:157945,26:157987,26:157945,24:157987,24:157945,32:20990,32:96350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777238.mp4	leg=32:96350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794020.mp4
+Zola (2020)	dub=18:539565	leg=20:158576
 Zola (2021)	dub=20:121097
 Zolang we nog kunnen	dub=18:1108700
 Zombie Massacre	dub=18:153509
@@ -72,17 +66,12 @@ ZOMBIES 4 A Era dos Vampiros 4K	dub=22:334697,26:334697,24:334697,32:59396
 Zombies of the Third Reich	dub=18:1301310
 Zombio 2 Chimarrão Zombies	dub=18:279969,22:362621,26:362621,24:362621,32:53379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785030.mp4
 Zona Árida	dub=18:643762,22:404021,22:404020,26:404021,26:404020,24:404021,24:404020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806285.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806408.mp4
-Zona de Caça	dub=22:365062,22:365061,26:365062,26:365061,24:365062,24:365061,32:96650,32:96805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804733.mp4	leg=32:96805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794008.mp4
-Zona de Caça (2025)	dub=20:284655
-Zona de Caça / Hunting Grounds	dub=18:1305717
+Zona de Caça (2025)	dub=18:1305717,22:365062,22:365061,26:365062,26:365061,24:365062,24:365061,32:96650,32:96805,20:284655	leg=32:96805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794008.mp4
 Zona de Combate (2021)	dub=18:775996,22:92567,26:92567,24:92567,32:59411,32:256172,20:17460,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785745.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804963.mp4
 Zona de Combate 4K	dub=22:189890,26:189890,24:189890,32:59411
-Zona de Confronto	dub=18:711017,22:128547,22:128509,26:128547,26:128509,24:128547,24:128509,32:8248,32:96365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804969.mp4	leg=32:96365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794126.mp4
-Zona de Confronto (2020)	leg=20:158577
-Zona de Exclusão	dub=18:1121956,22:338557,22:338556,26:338557,26:338556,24:338557,24:338556,32:33280,32:96369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779964.mp4	leg=32:96369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794150.mp4
-Zona de Exclusão (2023)	dub=20:268651
-Zona de Interesse	dub=18:467244,22:255114,22:255112,26:255114,26:255112,24:255114,24:255112,32:59405,32:37224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785777.mp4	leg=32:40523
-Zona de Interesse (2023)	dub=20:239621
+Zona de Confronto (2020)	dub=18:711017,22:128547,22:128509,26:128547,26:128509,24:128547,24:128509,32:8248,32:96365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804969.mp4	leg=32:96365,20:158577,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794126.mp4
+Zona de Exclusão (2023)	dub=18:1121956,22:338557,22:338556,26:338557,26:338556,24:338557,24:338556,32:33280,32:96369,20:268651	leg=32:96369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794150.mp4
+Zona de Interesse (2023)	dub=18:467244,22:255114,22:255112,26:255114,26:255112,24:255114,24:255112,32:59405,32:37224,20:239621	leg=32:40523
 Zona de Interesse 4K	dub=22:255113,26:255113,24:255113,32:59405
 Zona de Perigo	dub=18:11074,22:388723,22:388722,26:388723,26:388722,24:388723,24:388722,32:8252,32:310043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804557.mp4	leg=32:310043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800486.mp4
 Zona de Risco	dub=22:259025,22:259024,26:259025,26:259024,24:259025,24:259024,32:59416,32:37229,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785807.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781117.mp4	leg=32:96373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794173.mp4
@@ -96,25 +85,25 @@ Zona Fria (2017)	dub=18:437463,22:22114,26:22114,24:22114,32:8260,http://encontr
 Zona Mortal	leg=18:436274.mp4?lang=leg
 Zona Verde (2010)	dub=18:22972
 Zona Z	dub=18:1301650,22:364800,22:364799,26:364800,26:364799,24:364800,24:364799,32:53781,32:96379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784730.mp4	leg=32:96379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793973.mp4
-Zona Zero (2026)	dub=22:399368,26:399368,24:399368	leg=18:1375646.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801862.mp4
+Zona Zero (2026)	dub=22:399368,26:399368,24:399368,20:310320	leg=18:1375646.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801862.mp4
 Zone 414	dub=32:36747,32:96382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780882.mp4	leg=32:96382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793997.mp4
 Zone 414 (2021)	dub=18:675319,22:144903,22:144898,26:144903,26:144898,24:144903,24:144898
 Zone 414 (2022)	dub=20:91157
-Zoo - Uma Amizade Maior que a Vida	dub=18:472553,22:21471,26:21471,24:21471,32:11825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774918.mp4
-Zoo: Uma Amizade Maior que a Vida (2018)	dub=20:731
+Zoo: Uma Amizade Maior que a Vida (2018)	dub=18:472553,22:21471,26:21471,24:21471,32:11825,20:731,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774918.mp4
 Zoolander	dub=18:9398,22:307065,26:307065,24:307065,32:20983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777185.mp4
 Zoolander 2	dub=18:329833
 Zoolander Super Modelo	dub=18:458777,22:340479,22:340478,26:340479,26:340478,24:340479,24:340478,32:11829,32:96404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774948.mp4	leg=32:96404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794102.mp4
-Zoom (2015)	dub=18:351065,22:101192,26:101192,24:101192,32:20995,20:21124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777266.mp4
-Zoom Academia de Super-Heróis	dub=18:14113,22:97221,26:97221,24:97221,32:21000,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777293.mp4
-Zoom: Academia de Super-Heróis (2006)	dub=20:287212
+Zoom	dub=32:20995,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777266.mp4
+Zoom (2015)	dub=18:351065,22:101192,26:101192,24:101192,20:21124
+Zoom: Academia de Super-Heróis (2006)	dub=18:14113,22:97221,26:97221,24:97221,32:21000,20:287212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777293.mp4
 Zoombies	dub=18:385320
 Zoopocalipse - Uma Aventura Animal (2025)	dub=18:1205229,22:352714,22:352713,26:352714,26:352713,24:352714,24:352713,32:1330,32:96388,20:278106	leg=32:96388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794018.mp4
 Zootopia 2 (2025)	dub=18:1084242,22:369999,22:369998,26:369999,26:369998,24:369999,24:369998,32:99877,32:99817,20:290226	leg=32:96799,20:283837,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794035.mp4
 Zootopia 2 4K HDR	dub=32:99877
 Zootopia (2016)	dub=20:2895
 Zootopia: Essa Cidade e o Bicho (2016)	dub=18:269149,22:369997,22:369996,26:369997,26:369996,24:369997,24:369996,32:11833,32:99860,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774975.mp4	leg=32:99860,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794918.mp4
-Zoya	dub=32:33283,32:96399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779990.mp4	leg=32:96399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794075.mp4
+Zoya	dub=32:33283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779990.mp4	leg=32:96399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794075.mp4
+Zoya [1205430]	dub=18:1205430,32:33283,32:96399
 Zoya (2021)	dub=20:145780
 Zoya (2024)	dub=18:1378884,22:342760,22:342759,26:342760,26:342759,24:342760,24:342759,32:301286	leg=32:301286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797027.mp4
 Zulu	dub=18:185567
@@ -124,7 +113,6 @@ Zumbilândia: Atire Duas Vezes (2019)	dub=18:338967,22:386830,22:386829,26:38683
 Zumbilandia Atire Duas Vezes 4K	dub=22:33424,22:33423,26:33424,26:33423,24:33424,24:33423,32:59401,32:59421
 Zumbilênio: O Parque dos Monstros (2017)	dub=18:454549,22:22113,26:22113,24:22113,32:11847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774632.mp4
 Zumbis e Robôs	dub=18:185471,22:312960,22:312959,26:312960,26:312959,24:312960,24:312959,32:8269,32:96423,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804679.mp4	leg=32:96423,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794153.mp4
-Zumbis na Neve 2	dub=18:241842
+Zumbis na Neve 2	dub=18:241842	leg=18:241842.mp4?lang=leg
 Zuzu Angel	dub=18:73169,22:349061,26:349061,24:349061,32:39638,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781714.mp4
-Zuzubalândia - O Filme	dub=18:1321476,22:295740,26:295740,24:295740,32:11836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774534.mp4
-Zuzubalândia - O Filme (2024)	dub=20:250173
+Zuzubalândia - O Filme (2024)	dub=18:1321476,22:295740,26:295740,24:295740,32:11836,20:250173,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774534.mp4

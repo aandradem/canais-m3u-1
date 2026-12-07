@@ -1,3 +1,4 @@
+K-1 Star Wars 96	dub=18:528694
 Kрека: Ловац на снове (2021)	leg=20:155927
 K-9 D.P. Um Policial Bom pra Cachorro	dub=18:47354,22:127453,26:127453,24:127453,32:4467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803791.mp4
 K-9: Um Policial Bom pra Cachorro	dub=18:10345
@@ -10,23 +11,24 @@ K2 - O Desafio Final	dub=22:399367,26:399367,24:399367	leg=18:1596303.mp4?lang=l
 Kaali Khuhi	dub=18:744876,22:85151,26:85151,24:85151,32:76215	leg=18:744876.mp4?lang=leg,32:76215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789524.mp4
 Kaamelott Parte 1	dub=18:577242,22:169669,22:169629,26:169669,26:169629,24:169669,24:169629,32:11991,32:76223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774902.mp4	leg=32:76223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789585.mp4
 Kabali	dub=18:366080
-Kabuki	dub=22:406207,26:406207,24:406207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084952.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085039.mp4
-Kadaver	dub=22:79306,26:79306,24:79306,32:27181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778724.mp4
+Kabuki	dub=22:406207,26:406207,24:406207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084952.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085039.mp4	leg=18:1398227.mp4?lang=leg
+Kadaver	dub=18:692969,32:27181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778724.mp4
+Kadaver [640971]	dub=18:640971,22:79306,26:79306,24:79306,32:27181
+Kagemusha, a Sombra do Samurai	leg=18:11953.mp4?lang=leg
 Kaguya A Princesa Espacial (2026)	dub=18:1575337,32:53508,32:76212,https://embedplayer2.xyz/cdn/hls/1d1c4a8cf28d9c56560f46af5980b03b/master.txt	leg=18:1575337.mp4?lang=leg,32:76212
 Kaguya: A Princesa Espacial (2026)	dub=18:1575337,22:363493,22:363492,26:363493,26:363492,24:363493,24:363492,32:53508,20:283008,20:283166	leg=32:76212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789493.mp4
 Kahit Ayaw Mo Na	dub=22:194178,26:194178,24:194178
-Kaiju No. 8 Missão de Reconhecimento	dub=18:1326106,32:9723,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774463.mp4	leg=32:76220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789554.mp4
 Kaiju No. 8: Missão de Reconhecimento	dub=18:1326106,22:334862,22:334861,26:334862,26:334861,24:334862,24:334861,32:9723,32:76220,https://embedplayer2.xyz/cdn/hls/741c93c40e5473f61c97f7b5e39fbd62/master.txt	leg=32:76220
-Kaiju No. 8: Missão de Reconhecimento (2025)	dub=20:266889
+Kaiju No. 8: Missão de Reconhecimento (2025)	dub=18:1326106,32:9723,20:266889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774463.mp4	leg=32:76220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789554.mp4
 Kairo	leg=18:27324.mp4?lang=leg
 Kaiser: O Jogador De Futebol Que Nunca Jogou	dub=18:520330,22:185820,26:185820,24:185820
 Kakegurui	dub=18:564251
-Kalashnikov	dub=22:82498,26:82498,24:82498,32:76226	leg=32:76226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789616.mp4
+Kalashnikov	dub=22:82498,26:82498,24:82498,32:76226	leg=18:399621.mp4?lang=leg,32:76226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789616.mp4
 Kaleb - O Cão Herói	dub=18:718235
 Kali Anjo Vingador (2024)	dub=18:1108354,22:263726,22:263724,26:263726,26:263724,24:263726,24:263724,32:56533,32:4475,20:239741	leg=32:76237,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789677.mp4
 Kali Anjo Vingador 4K	dub=22:263725,26:263725,24:263725,32:56533
 Kalifornia: Uma Viagem ao Inferno (1993)	dub=18:10909,22:100432,26:100432,24:100432,32:44766,20:287511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782723.mp4
-Kalinda	dub=18:859468,32:27186,32:76231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778747.mp4	leg=32:76231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789648.mp4
+Kalinda	dub=32:27186,32:76231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778747.mp4	leg=32:76231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789648.mp4
 Kalki 2898 A.D. (Hindi) (2024)	dub=18:801688
 Kalki 2898 A.D. LEGENDADO (2024)	leg=20:258686
 Kalki 2898-AD	dub=22:312349,26:312349,24:312349,32:76242	leg=32:76242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789705.mp4
@@ -34,18 +36,16 @@ Kally's Mashup! Um Aniversário Muito Kally!	dub=18:788647,22:390148,26:390148,2
 Kam motýli nelétají	dub=22:390295,26:390295,24:390295,32:311014	leg=32:311014,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800530.mp4
 Kamen Rider Faiz: Paraíso Reconquistado (2024)	dub=22:251172,26:251172,24:251172,32:76247	leg=18:1122715.mp4?lang=leg,32:76247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789727.mp4
 Kamen Rider Gavv Guilty Parfait	dub=22:383215,26:383215,24:383215,32:307292	leg=32:307292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799723.mp4
-Kamen Rider Gavv Os Invasores da Casa dos Doces	dub=22:359060,26:359060,24:359060,32:76253	leg=32:76253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789752.mp4
-Kamen Rider Gotchard GRADUATIONS	dub=22:345111,26:345111,24:345111,32:76259	leg=32:76259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789814.mp4
+Kamen Rider Gavv Os Invasores da Casa dos Doces	dub=22:359060,26:359060,24:359060,32:76253	leg=18:1418817.mp4?lang=leg,32:76253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789752.mp4
+Kamen Rider Gotchard GRADUATIONS	dub=22:345111,26:345111,24:345111,32:76259	leg=18:1362569.mp4?lang=leg,32:76259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789814.mp4
 Kamen Rider Gotchard The Future Daybreak	dub=18:1278036,22:303575,26:303575,24:303575,32:76256	leg=32:76256,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789781.mp4
-Kamen Rider Zero-One: Real×Time	dub=18:756982
+Kamen Rider Zero-One: Real×Time	dub=18:756982	leg=18:756982.mp4?lang=leg
 Kami Histeria	dub=18:255261
-Kamp Holland	dub=18:391773,22:42910,26:42910,24:42910,32:27196,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778843.mp4
-Kamp Holland (2016)	dub=20:707
+Kamp Holland (2016)	dub=18:391773,22:42910,26:42910,24:42910,32:27196,20:707,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778843.mp4
 Kanakaraju Coreano	dub=22:399006,26:399006,24:399006	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801907.mp4
 Kandasamys: A Viagem (2021)	dub=18:834500,22:109205,26:109205,24:109205,32:15868,20:42353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775792.mp4
 Kandasamys: O Bebê (2023)	dub=18:1181545,22:221642,22:221641,26:221642,26:221641,24:221642,24:221641,32:15877,32:76264,20:159805	leg=32:76264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789847.mp4
-Kandisha Invocação ao Demônio	dub=18:607365,22:311228,22:311227,26:311228,26:311227,24:311228,24:311227,32:49476,32:76271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783786.mp4	leg=32:76271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789464.mp4
-Kandisha: Invocação ao Demônio (2022)	dub=20:255148
+Kandisha: Invocação ao Demônio (2022)	dub=18:607365,22:311228,22:311227,26:311228,26:311227,24:311228,24:311227,32:49476,32:76271,20:255148	leg=32:76271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789464.mp4
 Kangaroo Uma Aventura na Australia (2025)	dub=18:1214028,22:395368,22:395367,26:395368,26:395367,24:395368,24:395367,32:314418,32:314660,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801361.mp4	leg=32:314517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801398.mp4
 Kangaroo Valley	dub=22:182644,26:182644,24:182644
 Karaoke Ze da Recaida Gusttavo Lima	dub=20:102109
@@ -57,54 +57,48 @@ Karatê Kid: A Hora da Verdade (1984)	dub=18:1885,22:93612,26:93612,24:93612,32:
 Karatê Kid: Lendas (2025)	dub=18:1011477,22:335224,22:335223,26:335224,26:335223,24:335224,24:335223,32:56528,32:4491,20:266888	leg=32:76267,20:266508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789879.mp4
 Karatê Kid Lendas 4K	dub=22:335222,26:335222,24:335222,32:56528
 Karate Kids (1990)	dub=20:21062
-Kardec	dub=18:600335,22:28268,26:28268,24:28268,32:27191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778792.mp4
-Kardec (2019)	dub=20:2306.mkv
+Kardec (2019)	dub=18:600335,22:28268,26:28268,24:28268,32:27191,20:2306.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778792.mp4
 Karen	dub=18:735981
-Karim, O Infiltrado	dub=18:762687,22:233496,22:233491,26:233496,26:233491,24:233496,24:233491
-Karim, O Infiltrado (2021)	dub=20:216330
+Karim, O Infiltrado (2021)	dub=18:762687,22:233496,22:233491,26:233496,26:233491,24:233496,24:233491,20:216330
 Karla (2025)	dub=18:1480424,22:395862,22:395861,26:395862,26:395861,24:395862,24:395861,32:315672,32:315721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801617.mp4	leg=32:315687,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801610.mp4
 Karma: Aqui se Faz, Aqui se Paga (2018)	dub=18:553928,22:26146,26:26146,24:26146,32:49481,20:153057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783813.mp4
-Karsmênia	dub=18:1109782,22:291323,26:291323,24:291323,32:38408,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781254.mp4
-Karsmênia (2023)	dub=20:249309
-Kart Nervoso (2020)	dub=32:256200,20:42086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796691.mp4
+Karsmênia (2023)	dub=18:1109782,22:291323,26:291323,24:291323,32:38408,20:249309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781254.mp4
+Kart Nervoso	dub=32:256200,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796691.mp4
+Kart Nervoso (2020)	dub=20:42086
 Karv	dub=18:597605
-Kasa Branca	dub=18:1256620,22:322812,26:322812,24:322812,32:38433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781388.mp4
-Kasa Branca (2025)	dub=20:261209
-Kate	dub=18:597891,22:127431,22:127407,26:127431,26:127407,24:127431,24:127407,32:56538,32:4504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785348.mp4	leg=32:76276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789494.mp4
-Kate (2021)	dub=20:65548	leg=20:155908
+Kasa Branca (2025)	dub=18:1256620,22:322812,26:322812,24:322812,32:38433,20:261209,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781388.mp4
+Kate (2021)	dub=18:597891,22:127431,22:127407,26:127431,26:127407,24:127431,24:127407,32:56538,32:4504,20:65548	leg=32:76276,20:155908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789494.mp4
 Kate 4K	dub=22:190988,26:190988,24:190988,32:56538
-Kate & Leopold	dub=18:11232,22:20642,26:20642,24:20642,32:15882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775948.mp4
-Kate & Leopold (2001)	dub=20:285439
-Kathal: O Caso Das Jacas Perdidas (2023)	leg=20:155910
+Kate & Leopold (2001)	dub=18:11232,22:20642,26:20642,24:20642,32:15882,20:285439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775948.mp4
+Kathal: O Caso Das Jacas Perdidas (2023)	leg=18:946025.mp4?lang=leg,20:155910
 KATSEYE Wild Hearts	dub=22:400665,26:400665,24:400665	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802475.mp4
-Katt Williams The Last Report	dub=22:366333,26:366333,24:366333,32:97279	leg=32:97279,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794366.mp4
+Katt Williams The Last Report	dub=22:366333,26:366333,24:366333,32:97279	leg=18:1628484.mp4?lang=leg,32:97279,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794366.mp4
 Katy Perry Night of a Lifetime	dub=22:404527,26:404527,24:404527	leg=18:1399431.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806561.mp4
 Katyn	dub=18:13614,22:370342,22:370341,26:370342,26:370341,24:370342,24:370341,32:249189,32:249224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794848.mp4	leg=32:249224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794580.mp4
-Kayara - A Princesa Inca	dub=18:666154,22:321082,22:321081,26:321082,26:321081,24:321082,24:321081,32:9727,32:76278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774465.mp4	leg=32:76278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789525.mp4
-Kayara - A Princesa Inca (2025)	dub=20:260461	leg=20:261459
+Kayara - A Princesa Inca (2025)	dub=18:666154,22:321082,22:321081,26:321082,26:321081,24:321082,24:321081,32:9727,32:76278,20:260461	leg=32:76278,20:261459,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789525.mp4
 Kazaam	dub=18:11511
 Keanu Cadê Meu Gato!	dub=18:342521,22:350905,26:350905,24:350905,32:4519,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803792.mp4
 Keanu Reeves The One and Only	dub=18:1376913,22:292863,26:292863,24:292863,32:76282	leg=32:76282,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789576.mp4
 Keily	dub=32:303248	leg=32:303248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799225.mp4
+Keith	leg=18:14859.mp4?lang=leg
 Kelly & Cal	dub=18:253270
-Kenia Os A OG	dub=22:343560,26:343560,24:343560,32:76298	leg=32:76298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789674.mp4
+Kenia Os A OG	dub=22:343560,26:343560,24:343560,32:76298	leg=18:1411865.mp4?lang=leg,32:76298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789674.mp4
 Kentucky em Chamas	dub=18:576111,22:320896,22:320895,26:320896,26:320895,24:320896,24:320895,32:44771,32:76293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782754.mp4	leg=32:76293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789642.mp4
-Keoma	dub=18:6609
-Keoma (1976)	dub=20:153406
+Keoma (1976)	dub=18:6609,20:153406
 Keruak, o Exterminador de Aço	dub=22:377234,26:377234,24:377234
 Kettle - A Vida em Ebulição	dub=18:577053
 Kevin	dub=22:395692,26:395692,24:395692,32:314518	leg=32:314518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801427.mp4
-Kevin Costner apresenta O Primeiro Natal	dub=22:359061,26:359061,24:359061,32:76287	leg=32:76287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789609.mp4
+Kevin Costner apresenta O Primeiro Natal	dub=22:359061,26:359061,24:359061,32:76287	leg=18:1585476.mp4?lang=leg,32:76287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789609.mp4
 Kevin Hart Acting My Age	dub=22:354023,26:354023,24:354023,32:76318	leg=32:76318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789779.mp4
-Kevin Hart e Chris Rock Só os Headliners	dub=22:246423,26:246423,24:246423,32:76303	leg=32:76303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789700.mp4
+Kevin Hart e Chris Rock Só os Headliners	dub=22:246423,26:246423,24:246423,32:76303	leg=18:1193125.mp4?lang=leg,32:76303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789700.mp4
 Kevin Hart's - Guide to Black History (2019)	dub=18:580001,20:285444
 Kevin Harts Black History	dub=22:24392,26:24392,24:24392,32:15891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775981.mp4
-Kevin James Irregardless	dub=22:246205,26:246205,24:246205,32:76308	leg=32:76308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789723.mp4
+Kevin James Irregardless	dub=22:246205,26:246205,24:246205,32:76308	leg=18:1220290.mp4?lang=leg,32:76308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789723.mp4
 Khali: O Assassino (2017)	dub=18:483205
 Khanzab	dub=22:352662,26:352662,24:352662,32:76314	leg=32:76314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789748.mp4
 Khuda Haafiz	dub=22:69944,26:69944,24:69944,32:76323	leg=32:76323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789812.mp4
 Khumba	dub=22:403813,22:403812,26:403813,26:403812,24:403813,24:403812,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805942.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806008.mp4
-Khun Pan 3	dub=18:938553
+Khun Pan 3	dub=18:938553	leg=18:938553.mp4?lang=leg
 Khutulun - A Princesa Guerreira	dub=22:212952,22:212950,26:212952,26:212950,24:212952,24:212950,32:4507,32:76329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803690.mp4	leg=32:76329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789845.mp4
 Khutulun: A Princesa Guerreira (2021)	dub=20:159235
 Kick-Ass 2 (2013)	dub=18:59859,22:133089,26:133089,24:133089,32:4511,20:304823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803722.mp4
@@ -121,16 +115,14 @@ Kickboxer 5: O Desafio Final (1995)	dub=18:40661
 Kickboxer 6	dub=18:86523,22:20077,26:20077,24:20077,32:4544,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803481.mp4
 Kickboxer 7	dub=22:20078,26:20078,24:20078,32:4548,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803511.mp4
 Kickboxer - A Vingança do Dragão (2016)	dub=20:1951
-Kickboxer O Desafio do Dragão	dub=18:10222,22:210676,26:210676,24:210676,32:4551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803544.mp4
-Kickboxer - O Desafio do Dragão (1989)	dub=20:1952
+Kickboxer - O Desafio do Dragão (1989)	dub=18:10222,22:210676,26:210676,24:210676,32:4551,20:1952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803544.mp4
 Kicks: Defendendo o Que é Seu	dub=18:385736
 Kids Are Growing Up: A Story About a Kid Named Laroi (2024)	dub=18:1247793,22:282089,22:251173,26:282089,26:251173,24:282089,24:251173,32:76337	leg=32:76337,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789909.mp4
 Kikoriki - Agência de Viagens Deja-Vu (2018)	dub=18:506752,22:48189,26:48189,24:48189,32:9732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774467.mp4
 Kill	dub=22:278677,26:278677,24:278677,32:76345	leg=32:76345,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789680.mp4
-Kill Bill Volume 1	dub=22:170836,26:170836,24:170836,32:4553,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803579.mp4
-Kill Bill: Volume 1 (2003)	dub=20:255355
-Kill Bill Volume 2	dub=18:393,22:170837,26:170837,24:170837,32:4557,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803613.mp4
-Kill Bill: Volume 2 (2004)	dub=20:255356
+Kill Bill - Todo o Sangue Derramado	dub=18:414419.m3u8
+Kill Bill: Volume 1 (2003)	dub=18:24,22:170836,26:170836,24:170836,32:4553,20:255355,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803579.mp4
+Kill Bill: Volume 2 (2004)	dub=18:393,22:170837,26:170837,24:170837,32:4557,20:255356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803613.mp4
 Kill Boksoon (2023)	dub=18:849869,22:190642,22:190641,26:190642,26:190641,24:190642,24:190641,32:4561,32:76340,20:151586	leg=32:76340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789465.mp4
 Kill Boksoon 4K	dub=22:403349,26:403349,24:403349
 Kill O Massacre no Trem	dub=18:1160018,22:293215,22:293214,26:293215,26:293214,24:293215,24:293214,32:56543,32:4565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785380.mp4	leg=32:76360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789754.mp4
@@ -147,39 +139,39 @@ Killer Ex (2024)	dub=18:1247366
 Killer Joe: Matador de Aluguel (2012)	dub=18:73567,22:405798,22:405797,26:405798,26:405797,24:405798,24:405797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084941.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084964.mp4
 Killer Kid	dub=18:154406
 Killer Sofa Legendado	leg=22:30539,26:30539,24:30539,32:76355,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789728.mp4
+Killer Toon	leg=18:204260.mp4?lang=leg
 Killer Weekend	dub=22:343040,22:343039,26:343040,26:343039,24:343040,24:343039,32:49486,32:76365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784013.mp4	leg=32:76365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789789.mp4
 Killerman	dub=22:33983,26:33983,24:33983,32:76376	leg=32:76376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789855.mp4
-Killing Faith	dub=22:380264,26:380264,24:380264,32:289942	leg=32:289942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796588.mp4
-Killing Faith (2025)	leg=20:277608.mkv
+Killing Faith (2025)	dub=18:1200320,22:380264,26:380264,24:380264,32:289942	leg=18:1200320.mp4?lang=leg,32:289942,20:277608.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796588.mp4
 Killing for Extra Credit	dub=18:1191665
-Killing Lionel	dub=18:674678
+Killing Lionel	dub=18:674678	leg=18:674678.mp4?lang=leg
 Kim Jong-un: Uma Biografia Não Autorizada	dub=18:417483
 Kim Possible	dub=18:520720
 Kim Possible (2019)	dub=20:40697
 Kim Possible: O Drama do Amor	dub=18:20771
+Kim Possible: Um Passeio pelo Tempo	dub=18:51786
 Kimetsu No Yaiba Mugen Ressha Hen	dub=22:110251,26:110251,24:110251,32:76391	leg=32:76391,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789944.mp4
-Kimi Alguém Está Escutando	dub=18:800510,22:149597,22:149592,26:149597,26:149592,24:149597,24:149592,32:56548,32:4581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785412.mp4	leg=32:76399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790003.mp4
-Kimi: Alguém Está Escutando (2022)	dub=20:100776	leg=20:155913
+Kimi: Alguém Está Escutando (2022)	dub=18:800510,22:149597,22:149592,26:149597,26:149592,24:149597,24:149592,32:56548,32:4581,20:100776	leg=32:76399,20:155913,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790003.mp4
 Kimi Alguém Está Escutando 4K	dub=22:155512,26:155512,24:155512,32:56548
 Kin (2018)	dub=18:425505,22:321269,22:22031,26:321269,26:22031,24:321269,24:22031,32:4569,32:76387,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803715.mp4	leg=32:76387,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789918.mp4
+King Cobra	dub=18:390584
 King Gnu Live at TOKYO DOME	dub=22:403277,26:403277,24:403277	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802767.mp4
-King Ivory Vício das Ruas	dub=18:1155324,22:387279,22:387278,26:387279,26:387278,24:387279,24:387278,32:308966,32:308974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799967.mp4	leg=32:308969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800383.mp4
-King Ivory: Vício das Ruas (2025)	dub=20:307036	leg=20:302878
+King Ivory: Vício das Ruas (2025)	dub=18:1155324,22:387279,22:387278,26:387279,26:387278,24:387279,24:387278,32:308966,32:308974,20:307036	leg=32:308969,20:302878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800383.mp4
 King Kong	dub=22:100421,26:100421,24:100421,32:27193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778817.mp4
 King Kong (1933)	dub=18:244
 King Kong (2005)	dub=18:254,20:259150
-King - Meu Melhor Amigo	dub=18:892527,22:161493,22:161492,26:161493,26:161492,24:161493,24:161492,32:11995,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774935.mp4
-King - Meu Melhor Amigo (2022)	dub=20:125369
+King Kong vs. Godzilla	dub=18:686487
+King - Meu Melhor Amigo (2022)	dub=18:892527,22:161493,22:161492,26:161493,26:161492,24:161493,24:161492,32:11995,20:125369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774935.mp4
 King of Dallas (2024)	dub=18:1358819
 King of Fighters: A Batalha Final	dub=18:44571
 King of the Apocalypse	dub=18:1416765,22:317090,26:317090,24:317090,32:76396	leg=32:76396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789969.mp4
-King Richard: Criando Campeas (2021)	dub=22:161509,22:144387,26:161509,26:144387,24:161509,24:144387,32:27212,32:76407,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778519.mp4,20:77965	leg=32:76407,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790059.mp4
+King Richard Criando Campeãs	dub=22:161509,22:144387,26:161509,26:144387,24:161509,24:144387,32:27212,32:76407,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778519.mp4,20:77965	leg=32:76407,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790059.mp4
 King's Man: A Origem (2021)	dub=18:476669,22:349757,22:349756,26:349757,26:349756,24:349757,24:349756,32:56553,32:4577,20:239464	leg=32:76402,20:155916,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790030.mp4
 King's Man A Origem 4K	dub=22:155514,26:155514,24:155514,32:56553
-Kingdom (2025)	dub=22:344530,26:344530,24:344530,32:76412	leg=18:554805.mp4?lang=leg,32:76412,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789467.mp4
+Kingdom	dub=22:344530,26:344530,24:344530,32:76412	leg=32:76412,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789467.mp4
 Kingdom 3: A Chama do Destino (2023)	dub=22:251926,26:251926,24:251926,32:76417	leg=18:1061181.mp4?lang=leg,32:76417,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789496.mp4
 Kingdom: Ashin of the North (2021)	dub=18:845222,20:73784
-Kingdom IV Return of the Great General	dub=22:305221,26:305221,24:305221,32:76422	leg=32:76422,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789527.mp4
+Kingdom IV Return of the Great General	dub=22:305221,26:305221,24:305221,32:76422	leg=18:1241320.mp4?lang=leg,32:76422,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789527.mp4
 Kingdom Reino Ashin do Norte	dub=22:113024,26:113024,24:113024,32:27203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778871.mp4
 Kings: Los Angeles em Chamas (2017)	dub=18:408873,22:30538,26:30538,24:30538,32:42127,20:71612,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782009.mp4
 Kingsglaive Final Fantasy XV (2016)	dub=18:390734,22:382655,22:382654,26:382655,26:382654,24:382655,24:382654,32:36004,32:76428,https://embedplayer2.xyz/cdn/hls/f43533060dfa61f274e238fca03a6632/master.txt	leg=32:301125,32:76428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797000.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789559.mp4
@@ -187,23 +179,26 @@ Kingsman O Círculo Dourado	dub=22:109089,26:109089,24:109089,32:4573,http://enc
 Kingsman Serviço Secreto	dub=32:4634,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803749.mp4
 Kingsman: Serviço Secreto (2014)	dub=20:1953,20:3097.mkv
 Kingsman: Servico Secreto (2015)	dub=18:207703,22:96856,26:96856,24:96856
+Kipchoge - Correndo Rumo à História	leg=18:852390.mp4?lang=leg
 Kipchoge: The Last Milestone (2021)	leg=20:155917
+Kiriku e a Feiticeira	dub=18:21348
 Kiriku – Os Animais Selvagens	dub=18:13679
 Kiriku - Os Homens e as Mulheres	dub=18:139649
 Kiss the Cook (2021)	leg=20:155918
 Kissufim	dub=22:282090,26:282090,24:282090,32:76432	leg=18:1225950.mp4?lang=leg,32:76432,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789592.mp4
+Kite	leg=18:18881.mp4?lang=leg
 KIZUMONOGATARI -Koyomi Vamp-	dub=18:1189199,22:299622,26:299622,24:299622,32:76439	leg=18:1189199.mp4?lang=leg,32:76439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789658.mp4
-Klaus	dub=18:508965,22:30651,26:30651,24:30651,32:9745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773997.mp4
-Klaus (2019)	dub=20:293847
+Klaus (2019)	dub=18:508965,22:30651,26:30651,24:30651,32:9745,20:293847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773997.mp4
+Klondike - A Guerra na Ucrânia	leg=18:913760.mp4?lang=leg
 KM17	dub=18:1321549,22:311098,26:311098,24:311098,32:76434	leg=32:76434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789625.mp4
-Kneecap Música e Liberdade	dub=18:1180629,22:297278,22:297277,26:297278,26:297277,24:297278,24:297277,32:15895,32:76444,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775991.mp4	leg=32:76444,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789687.mp4
-Kneecap: Música e Liberdade (2024)	dub=20:251452
+Kneecap: Música e Liberdade (2024)	dub=18:1180629,22:297278,22:297277,26:297278,26:297277,24:297278,24:297277,32:15895,32:76444,20:251452	leg=32:76444,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789687.mp4
+Knifecorp	leg=18:636908.mp4?lang=leg
+Knights of Newgate	leg=18:817864.mp4?lang=leg
 Knives And Skin	dub=22:63079,26:63079,24:63079,32:76446	leg=32:76446,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789713.mp4
 Knives Out	dub=22:35948,26:35948,24:35948,32:76450	leg=32:76450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789734.mp4
 Knives out (2016)	leg=20:155920
 Knochen und Namen	dub=22:394592,26:394592,24:394592,32:313941	leg=32:313941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800934.mp4
-Knocking	leg=18:776565.mp4?lang=leg
-Knocking (2021)	leg=20:155922
+Knocking (2021)	leg=18:776565.mp4?lang=leg,20:155922
 Know Fear (2022)	leg=20:155921
 Knuckleball	dub=22:138837,26:138837,24:138837,32:44776,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782785.mp4
 Kóblic	dub=18:391617
@@ -213,12 +208,11 @@ Kokuho O Preço da Perfeição	dub=22:377100,26:377100,24:377100,32:254231	leg=3
 Kolya	dub=18:784,22:129341,26:129341,24:129341,32:27207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778491.mp4
 Koma	dub=22:63106,26:63106,24:63106,32:76459	leg=32:76459,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789791.mp4
 Kompromat: O Dossiê Russo (2022)	dub=18:852427,22:185248,22:185246,26:185248,26:185246,24:185248,24:185246,32:44780,32:76462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782815.mp4	leg=32:76462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789825.mp4
-Kong A Ilha da Caveira	dub=18:293167,22:382411,22:382410,26:382411,26:382410,24:382411,24:382410,32:4586,32:301127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803850.mp4	leg=32:301127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797053.mp4
-Kong: A Ilha da Caveira (2017)	dub=20:667,20:1954
+Kong: A Ilha da Caveira (2017)	dub=18:293167,22:382411,22:382410,26:382411,26:382410,24:382411,24:382410,32:4586,32:301127,20:667	leg=32:301127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797053.mp4
 KonoSuba God's Blessing on This Wonderful World! - Legend of Crimson	dub=32:253569,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795294.mp4
 KonoSuba: God's Blessing on This Wonderful World! - Legend of Crimson	dub=22:373824,26:373824,24:373824,32:253569
 Konsumiert	dub=18:1246826
-Kontinental '25	dub=22:368927,22:368911,26:368927,26:368911,24:368927,24:368911,32:99276	leg=32:99276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794481.mp4
+Kontinental '25	dub=22:368927,22:368911,26:368927,26:368911,24:368927,24:368911,32:99276	leg=18:1410189.mp4?lang=leg,32:99276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794481.mp4
 Kraken (2026)	dub=22:394996,22:394995,26:394996,26:394995,24:394996,24:394995,32:314465,32:314661,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801098.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801392.mp4	leg=18:1110034.mp4?lang=leg,32:254298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796178.mp4
 Kraken: O Terror das Profundezas (2026)	dub=20:305852
 Kraken - Os Tentáculos das Profundezas	dub=18:42905
@@ -230,23 +224,20 @@ Krampus - O Terror do Natal (2015)	dub=18:287903,22:382828,22:382827,26:382828,2
 Kratt (2020)	dub=18:766720
 Kraven: O Caçador (2024)	dub=18:539972,22:303055,22:303053,26:303055,26:303053,24:303055,24:303053,32:56558,32:4588,20:254298	leg=32:76463,20:261264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789857.mp4
 Kraven O Caçador 4K	dub=22:303054,26:303054,24:303054,32:56558
-Krazy House	dub=18:607338,22:360148,22:360147,26:360148,26:360147,24:360148,24:360147,32:610,32:76488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795922.mp4	leg=32:76488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789578.mp4
-Krazy House (2024)	dub=20:282292
+Krazy House (2024)	dub=18:607338,22:360148,22:360147,26:360148,26:360147,24:360148,24:360147,32:610,32:76488,20:282292	leg=32:76488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789578.mp4
 Krishnamurti A Revolução do Silêncio	dub=18:1453928,22:375946,22:375945,26:375946,26:375945,24:375946,24:375945,32:253694,32:254764,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796325.mp4	leg=32:253685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795587.mp4
 Krispr	dub=22:405343,22:405342,26:405343,26:405342,24:405343,24:405342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084600.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084608.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084611.mp4
 Kristy	dub=18:146229,22:404781,22:404780,26:404781,26:404780,24:404781,24:404780,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806790.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806804.mp4
 Kronos: O Fim Da Humanidade? (2017)	dub=18:484886,22:30405,26:30405,24:30405,32:34119,20:2994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780486.mp4
 Krull	dub=18:849,22:388463,22:388462,26:388463,26:388462,24:388463,24:388462,32:309813,32:309828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805029.mp4	leg=32:309828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800371.mp4
 Krwawe trofeum	dub=22:338424,26:338424,24:338424,32:76473	leg=32:76473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789474.mp4
-Kryptic	dub=22:356852,22:356851,26:356852,26:356851,24:356852,24:356851,32:618,32:76483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796246.mp4	leg=32:76483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789547.mp4
-Kryptic (2025)	dub=20:280192
+Kryptic (2025)	dub=18:1229910,22:356852,22:356851,26:356852,26:356851,24:356852,24:356851,32:618,32:76483,20:280192	leg=32:76483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789547.mp4
 Kryptonita	dub=18:365002
-Kubo e as Cordas Mágicas	dub=18:313297,22:128570,26:128570,24:128570,32:9736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774468.mp4
-Kubo e as Cordas Mágicas (2016)	dub=20:2810
+Kubo e as Cordas Mágicas (2016)	dub=18:313297,22:128570,26:128570,24:128570,32:9736,20:2810,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774468.mp4
 Kuffs: Um Tira Por Acaso	dub=18:14603
 Kung Fu Futebol Clube (2001)	dub=18:11770,22:399153,22:399152,26:399153,26:399152,24:399153,24:399152,32:15900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776000.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801937.mp4
-Kung Fu Mortal	dub=18:290864
-Kung Fu Mortal (2014)	dub=20:297222
+Kung Fu Magoo	dub=18:71797
+Kung Fu Mortal (2014)	dub=18:290864,20:297222
 Kung Fu Mulan	dub=18:664345
 Kung Fu Panda 1	dub=18:325854,22:20378,26:20378,24:20378,32:9753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774066.mp4
 Kung Fu Panda 2 (2011)	dub=18:49444,22:20379,26:20379,24:20379,32:9740,20:2812,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773963.mp4
@@ -264,11 +255,13 @@ Kung Pow O Mestre da Kung-Fu-São	dub=18:11891,22:111592,22:20082,26:111592,26:2
 Kursk A Última Missão	dub=22:288518,22:288517,26:288518,26:288517,24:288518,24:288517,32:27217,32:76468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778544.mp4	leg=32:76468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789888.mp4
 Kursk - A Última Missão (2018)	dub=20:159419
 Kuwaresma	dub=18:601343,22:307306,22:307305,26:307306,26:307305,24:307306,24:307305,32:49491,32:76493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784036.mp4	leg=32:76493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789608.mp4
+Kuyt	leg=18:477080.mp4?lang=leg
 KV1 – Almas de Ferro	dub=18:556018,22:385013,22:385012,26:385013,26:385012,24:385013,24:385012,32:27222,32:307671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778571.mp4	leg=32:307676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799706.mp4
 Kvitebjørn Kong Valemon	dub=18:37866
 Kwento (2025)	dub=18:1534741
 Kyle Larson e o Double	dub=22:379421,26:379421,24:379421,32:256480	leg=32:256480,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796454.mp4
-Kyochuu Rettou Movie	dub=18:658558,22:364618,26:364618,24:364618,32:53669,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784763.mp4
+Kylie: Tension Tour Live	leg=18:1535130.mp4?lang=leg
+Kyochuu Rettou Movie	dub=18:658558,22:364618,26:364618,24:364618,32:53669,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784763.mp4	leg=18:658558.mp4?lang=leg
 The Kill Room 4K	dub=22:237982,26:237982,24:237982,32:58749
 The Killer 4K	dub=22:282122,26:282122,24:282122,32:58755
 The Kitchen 4K	dub=22:247291,26:247291,24:247291,32:58766

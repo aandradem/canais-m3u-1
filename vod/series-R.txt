@@ -1,10 +1,9 @@
-A Rainha da Trapaca de Hollywood		0	3
 A Reinvencao da China		0	2
-A Returner’s Magic Should Be Special		0	12
 A Revolucao das Spice Girls		0	3
 O Rei das Lagrimas Lee Bang Won		0	32
 O Rei do Gado (Vale a Pena Ver de Novo)		0	150
 R-15		0	12
+R.J. Decker: Investigador Privado		0	9
 R.J. Decker: Investigador Privado	2026	0	9
 Rã e Sapo		0	18
 Rã e Sapo	2023	0	8
@@ -13,6 +12,7 @@ Rabbit Hole: Jogo de Mentiras	2023	0	7
 Rachadura - Daraar		0	40
 Rachando o Bico com Kevin Hart (2026)		0	8
 Racon Ailem Icin		0	4
+RADIANT		0	32
 Radiante		0	12
 Rafa		0	4
 Rafa	2026	0	4
@@ -22,6 +22,7 @@ Ragna Crimson		0	24
 Ragnarok	2020	0	38
 Ragnarok The Animation		0	26
 Rah-E-Junoon		0	28
+Rail Romanesque		0	25
 Rain Dogs	2023	0	8
 Rainbow High	2020	0	1
 Rainbow: Nisha Rokubou No Shichinin		0	26
@@ -35,7 +36,7 @@ Rainha da Sucata	1990	0	179
 Rainha das Lágrimas		0	16
 Rainha das Lágrimas	2024	0	16
 Rainha do Divorcio		0	12
-Rainha - Kraliçe	2024	0	11
+Rainha - Kraliçe		0	11
 Rainha Perigosa	2025	0	8
 Rainha por Sete Dias		0	20
 Rainha Vermelha		0	13
@@ -50,7 +51,7 @@ Rainhas do Reino Animal		0	7
 Rainhas do Reino Animal	2024	0	7
 Raio Negro	2018	0	58
 Raio X Guerra do Ira		0	2
-Raio-X: Guerra do Irã	2026	0	2
+Raio-X: Guerra do Irã	2026	0	1
 Raised by Wolves		0	18
 Raising Hope		0	88
 Raízes		0	8
@@ -61,11 +62,14 @@ Ramo: Entre o Amor e o Poder		0	130
 Ramo: Entre o Amor e o Poder	2020	0	130
 Rancho Dutton	2026	0	9
 Random Acts of Flyness		0	12
+Randy Cunningham: Ninja Total		0	41
+Ranking of Kings		0	23
 Ranma ½	1989	0	160
 Ranma1/2	2024	0	32
-Ransom	2017	0	33
+Ransom		0	33
 Ransom Canyon	2025	0	18
 RapCaviar: Os Famosos do Rap		0	6
+Rascal Does Not Dream of Bunny Girl Senpai		0	9
 Rastro Perdido		0	1
 Ratched		0	8
 Ratinho Sem Filtro		0	3
@@ -73,9 +77,10 @@ Rattan		0	31
 Raul Seixas: Eu Sou	2025	0	8
 Ravalear	2026	0	6
 Rave Master		0	51
+Raven of the Inner Palace		0	13
 Raw Terror		0	6
 Ray Donovan	2013	0	82
-Raymond e Companhia		0	22
+Raymond e Companhia		0	212
 Razão e Sensibilidade		0	3
 RBD: A Família		0	13
 RBD: A Família	2007	0	13
@@ -90,21 +95,24 @@ Reação Nuclear		0	4
 Reacao - Reaksiyon		0	13
 Reacher	2022	0	32
 Real Madrid Ate o Fim		0	3
+Real Time with Bill Maher		0	8
 Realeza		0	8
 Realeza	2025	0	8
-Reality Z		0	10
-Rearrange		0	10
-Rebel		0	10
-Rebelde		0	440
-Rebelde	2022	0	6
-Rebelde Brasil		0	405
+Reality Z		1	10
+Rearrange		1	10
+Rebel		1	10
+Rebelde		1	440
+Rebelde [46154]		1	474
+Rebelde	2022	1	6
+Rebelde Brasil		1	405
 Rebelde (Globoplay)		1	215
 Reboot		1	8
 ReBoot	1994	1	8
 Reboot	2022	1	8
 Reborn		1	219
 Reborn as a Cat		1	36
-Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!		1	9
+Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!		1	10
+Reborn to Master the Blade: From Hero-King to Extraordinary Squire		1	12
 Rebus		1	6
 Receita da Boa		1	6
 Receita de Amor		1	32
@@ -116,6 +124,7 @@ Recomeço em Família		1	6
 Recommendations from Mr. Iwamoto	2026	1	12
 Record of Grancrest War		1	24
 Record of Ragnarok	2021	1	42
+Recorder To Randoseru		1	38
 Recovery of an MMO Junkie		1	10
 Recruta	2022	1	14
 Recursos Humanos	2022	1	20
@@ -130,9 +139,11 @@ Red River	2026	1	22
 Red Rose		1	8
 Rede de Escuridão		1	7
 Redescobrindo o Amor		1	12
+Redo of Healer		1	7
 Reencarnado numa Máquina de Vendas, Agora Exploro a Masmorra		1	36
 Reencarne		1	9
 Reencarne	2025	1	9
+Refem		1	5
 Refém	2025	1	5
 Reféns		1	16
 Refletidas		1	16
@@ -174,11 +185,10 @@ Rei Lobo	2025	1	16
 Rei Tut		1	3
 Reign		1	78
 Reign Supreme		1	6
-Reinado		1	76
+Reinado		1	78
 Reincarnated as a Dragon Hatchling		1	12
 Reincarnated as a Sword (2022)		1	20
 Reinício		1	3
-Reino		1	18
 Reino	2025	1	12
 Reino Animal	2016	1	75
 Reino da Conquista		1	16
@@ -188,16 +198,17 @@ Reinos Ocultos da África		1	6
 Reis		1	377
 Reis	2022	1	294
 Reis de Joanesburgo		1	21
-Reis do Crime		1	4
-Relatos do Front A Outra Face do Cartao Postal		1	4
-Release that Witch		1	8
-Release the Spyce		1	11
-Relembre		1	5
-Reliquias de Familia		1	7
-Remedy		1	20
-Reminder		1	5
-Remy & Boo		1	52
-Ren e Stimpy	1991	1	16
+Reis do Crime		2	4
+Relatos do Front A Outra Face do Cartao Postal		2	4
+Release that Witch		2	8
+Release the Spyce		2	11
+Relembre		2	5
+ReLIFE		2	10
+Reliquias de Familia		2	7
+Remedy		2	20
+Reminder		2	5
+Remy & Boo		2	52
+Ren e Stimpy	1991	2	16
 Ren Faire	2024	2	3
 Ren Yu	2026	2	17
 Renai Flops		2	12
@@ -207,8 +218,9 @@ Renascer	2024	2	100
 Renascido para o Asfalto		2	8
 Renascimento	2026	2	29
 Renegade Immortal	2023	2	24
+Renmei Kuugun Koukuu Mahou Ongakutai: Luminous Witches		2	6
 Rensga Hits!		2	24
-Rent-a-Girlfriend		2	60
+Rent-a-Girlfriend		2	70
 Reparos em Família	2025	2	23
 Repatriado		2	10
 Repolho Sua Vida		2	12
@@ -217,6 +229,7 @@ Reprovado		2	8
 República Selvagem		2	8
 Requiem		2	6
 Requiem	2018	2	6
+Requiem of the Rose King		2	24
 Reservation Dogs		2	28
 RESET		2	21
 Resgate 193		2	26
@@ -261,8 +274,10 @@ Revelações Pré-históricas		2	8
 Revelações Pré-históricas	2022	2	8
 Revenant		2	12
 Revenge	2011	2	90
+Revenger		2	11
 Reverse		2	8
 Reverse	2026	2	8
+Revisions		2	9
 Revival	2025	2	10
 Revolução		2	20
 Revolucao Cubana vs. O Mundo		2	2
@@ -273,7 +288,7 @@ Rezar e Obedecer		2	4
 Rezero Starting Life in Another World		2	97
 RFDS Royal Flying Doctor Service		2	16
 RFDS: Royal Flying Doctor Service	2021	2	11
-Rhythm Flow France	2019	2	12
+Rhythm Flow France		2	8
 Rhythm Flow Italy		2	24
 Riacho Doce		2	40
 Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School		2	12
@@ -283,21 +298,22 @@ Rick e Morty	2013	2	29
 Rick e Morty/Rick and Morty	2013	2	91
 Ricos		2	6
 Ricos	2022	2	6
-Ricos e Pobres - Zengin ve Yoksul		2	8
-Ridley Jones		2	16
-Ridley Jones: A Guardiã do Museu	2021	2	11
-Rigo		2	12
-Rikei ga Koi ni Ochita no de Shoumei shitemita		2	12
-Rikuoh		2	10
-RILAKKUMA	2026	2	34
-Ringo. Glória e Morte		2	7
-Ringo. Glória e Morte	2023	2	7
-Rio Connection		2	8
-Rio da Lua		2	14
-Rio Heroes		2	5
-Rio Paris A Tragedia do Voo 447		2	4
-Rio-Paris: A Tragédia do Voo 447	2024	2	4
-Rio Sangrento		2	38
+Ricos e Pobres - Zengin ve Yoksul		3	8
+Ridley Jones		3	11
+Ridley Jones: A Guardiã do Museu	2021	3	16
+Rigo		3	12
+Rikei ga Koi ni Ochita no de Shoumei shitemita		3	12
+Rikuoh		3	10
+RILAKKUMA	2026	3	34
+Ringo. Glória e Morte		3	7
+Ringo. Glória e Morte	2023	3	7
+Rio Connection		3	8
+Rio da Lua		3	14
+Rio Heroes		3	5
+Rio Paris A Tragedia do Voo 447		3	4
+Rio-Paris: A Tragédia do Voo 447	2024	3	4
+Rio Sangrento		3	38
+Rio Sem Retorno		3	18
 Rio Shore		3	49
 RIPLEY	2024	3	8
 Ripple		3	8
@@ -308,9 +324,10 @@ Ririsa, Uma Garota em 2.5D	2024	3	24
 Risco Iminente		3	6
 Rise Again	2026	3	8
 Rise of the Raven		3	10
+Ristorante Paradiso		3	11
 Rita		3	32
 Ritmo + Flow	2019	3	20
-Ritmo + Flow: França		3	8
+Ritmo + Flow: França		3	12
 Ritmo + Flow: Itália		3	20
 Ritmo + Flow Polonia		3	8
 Ritmo Selvagem		3	8
@@ -346,14 +363,17 @@ Rock In Rio	2022	3	41
 Rock In Rio – A História		3	5
 Rock Story		3	179
 Rock Story	2016	3	179
-Rocket Power		3	69
+Rocket Power		3	71
 Rocketeer		3	6
 Rocky & Hudson: Os Caubóis Gays		3	12
 Rocky & Hudson Os Cowboys Gays		3	12
 Roda de Fogo		3	178
 Roda de Fogo	1986	3	178
 Rodeios Implacáveis		3	8
+Rojst		3	17
 Rojst	2018	3	17
+Rokka ~Braves of the Six Flowers~		3	12
+Rokuhoudou Yotsuiro Biyori		3	9
 ROLL OVER AND DIE I Will Fight for an Ordinary Life with My Love and Cursed Sword		3	12
 ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!	2026	3	12
 Roller Coaster		3	8
@@ -368,7 +388,7 @@ Romantic Killer	2022	3	12
 Românticos Anônimos		3	8
 Românticos Anônimos	2025	3	8
 Romário, O Cara	2024	3	6
-Romelia War Chronicle		3	9
+Romelia War Chronicle		3	10
 Romeo x Julieta		3	24
 Romina Poderosa		3	65
 Romulus	2020	3	10
@@ -378,26 +398,28 @@ Ronaldinho Gaúcho	2026	3	3
 Rooftop Prince		3	20
 Rookie Blue		3	74
 Rookie Blue	2010	3	74
-Rookie Cops: Os Novatos		3	16
-Rookie Cops: Os Novatos	2022	3	16
-Room 104		3	46
-Room Camp		3	12
-Roommates of Poongduck 304		3	8
-Roosevelt: Um Capítulo na História Americana		3	3
-Roosevelt: Um Capítulo na História Americana	2023	3	3
-Rooster	2026	3	10
-Rooster Fighter	2026	3	12
-RoOT		3	10
-Roque Santeiro		3	209
-Roque Santeiro	1985	3	200
-Rosa Elettrica		3	6
-Rosa Negra - Rosa Preta - Karagul		3	331
-Rosalinda		3	81
-Rosalinda	1999	3	80
-Rosario Tijeras	2016	3	277
-Rosario Tijeras Mexico		3	277
-Rosas e Pecados - Guller ve Gunahlar		3	30
-Rosas - Roses - Ask Yarasi		3	74
+Rookie Cops: Os Novatos		4	16
+Rookie Cops: Os Novatos	2022	4	16
+Room 104		4	46
+Room Camp		4	12
+Roommates of Poongduck 304		4	8
+Roosevelt: Um Capítulo na História Americana		4	3
+Roosevelt: Um Capítulo na História Americana	2023	4	3
+Rooster	2026	4	10
+Rooster Fighter	2026	4	12
+RoOT		4	10
+Roque Santeiro		4	209
+Roque Santeiro	1985	4	200
+Rosa Elettrica		4	6
+Rosa Negra - Rosa Preta - Karagul		4	331
+Rosalinda		4	81
+Rosalinda	1999	4	80
+Rosario Tijeras	2016	4	277
+Rosario Tijeras Mexico		4	277
+Rosario + Vampire		4	21
+Rosas e Pecados - Guller ve Gunahlar		4	30
+Rosas - Roses - Ask Yarasi		4	74
+Rose Red - A Casa Adormecida		4	3
 Rosewood		4	44
 Roswell, New Mexico		4	52
 Rota 66: A Polícia que Mata		4	8
@@ -418,6 +440,7 @@ Royal Crackers		4	20
 Royal Crackers	2023	4	16
 Royal Pains	2009	4	105
 Rozen Maiden		4	12
+RPG Real Estate		4	12
 RU		4	8
 Rua Augusta		4	12
 Rua Dálmatas 101		4	26
@@ -433,8 +456,8 @@ Ruby e Jodi Uma Seita de Pecado e Poder		4	4
 Rugby Vencer ou Morrer		4	14
 Rugido		4	8
 Rugido	2022	4	8
-Rugrats		4	170
-Rugrats: Os Anjinhos	1991	4	14
+Rugrats		4	21
+Rugrats: Os Anjinhos	1991	4	169
 Ruhun Duymaz		4	9
 Rules of The Game		4	4
 Rumble Garanndoll		4	12
@@ -447,6 +470,7 @@ Rumo às Estrelas		4	6
 RUN		4	7
 Run Coyote Run		4	13
 Run the World		4	15
+Run with the Wind		4	16
 Running man		4	48
 RuPaul's Drag Race: All Stars		4	89
 RuPaul's Drag Race Global All Stars	2024	4	12
@@ -464,6 +488,7 @@ Russell Howard: Lubrificante		4	2
 Rusty Rivets		4	52
 Ruyi		4	20
 Ruzgarlı Tepe		4	100
+RWBY		4	116
 RWBY: Ice Queendom		4	12
 Ryukendo		4	53
 The Responder		4	10

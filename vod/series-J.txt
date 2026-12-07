@@ -37,11 +37,12 @@ Jeffrey Dahmer: Assassino Canibal	2019	0	4
 Jeffrey Epstein: Poder e Perversão		0	4
 Jeffrey Epstein: Poder e Perversão	2020	0	4
 Jeitos de Morar		0	8
+Jellyfish Can’t Swim in the Night		0	11
 Jellystone!		0	67
 Jellystone!	2021	0	47
 Jenny		0	40
 Jentry Chau contra O Submundo	2024	0	13
-Jericho	2006	0	30
+Jericho		0	30
 Jerrod Carmichael Reality Show	2024	0	8
 Jerry Jones e seus Cowboys		0	8
 Jerry Springer: Brigas, Câmera, Ação		0	2
@@ -57,6 +58,7 @@ Jewel in the Palace		0	54
 Jezabel		0	81
 JFK One Day In America		0	3
 Jiban - O Policial de Aço		0	52
+Jigoku Sensei Nube		0	3
 Jigokuraku		0	13
 Jigokuraku	2023	0	23
 Jin		0	22
@@ -69,9 +71,12 @@ Jirisan		0	16
 Jirisan	2021	0	16
 Jiva!		0	5
 JK		0	47
+JK Meshi!		0	25
 Jo		0	9
+Joan		0	6
 Joan	2024	0	6
 Joan de Arcadia		0	45
+Joan of Arcadia		0	45
 João de Deus: Cura e Crime		0	4
 Joao Rock		0	7
 Joao Sem Deus A Queda de Abadiania		0	3
@@ -93,11 +98,11 @@ Jogo da Lava		0	20
 Jogo da Lava	2020	0	20
 Jogo de Amor e Fantasia		0	32
 Jogo de Espiões		0	13
-Jogo de Espiões: Histórias da Guerra Fria		0	3
-Jogo do Namoro	2025	0	12
-Jogo Mortal		0	38
-Jogos Copa do Mundo		0	52
-Jogos do Destino		0	58
+Jogo de Espiões: Histórias da Guerra Fria		1	3
+Jogo do Namoro	2025	1	12
+Jogo Mortal		1	38
+Jogos Copa do Mundo		1	52
+Jogos do Destino		1	58
 Jogos do Destino	2021	1	58
 Jogos do Destino - Baht Oyunu		1	58
 Jogos do Destino - Kader Oyunlari - Games of Destiny		1	73
@@ -109,14 +114,16 @@ John Wayne Gacy: Palhaço Assassino		1	6
 John Wayne Gacy: Palhaço Assassino	2021	1	6
 Johnny Bravo	1997	1	62
 Johnny Depp x Amber Heard		1	3
-Johnny Test		1	98
+Johnny Test		1	234
 Johnny vs. Amber		1	2
 Joia da Coroa		1	60
 Joia Rara	2013	1	172
+Joia Sagrada		1	1
 Joias Sobre Rodas: O Sonho		1	18
 Jojo Nove e Meia		1	23
-JoJo's Bizarre Adventure	2012	1	201
+JoJo's Bizarre Adventure	2012	1	202
 JoJos Bizarre Adventure		1	190
+JOKER GAME		1	10
 JONAS		1	34
 Jonathan e Jesus		1	4
 Jonny Quest	1964	1	26
@@ -145,6 +152,7 @@ Journey With You		1	8
 Journey With You	2026	1	8
 Jovem Davi		1	5
 Jovem Davi	2023	1	5
+Jovem Diaba		1	10
 Jovem Diaba	2022	1	10
 Jovem e Gourmet		1	31
 Jovem Sheldon	2017	1	141
@@ -168,10 +176,13 @@ Jujutsu Kaisen	2020	1	79
 Julia		1	16
 Julia	2022	1	8
 Julie and the Phantoms		1	9
+Julie e os Fantasmas		1	9
 Juliet no Internato		1	12
 Julio & Verne		1	13
 Jun e Jun		1	8
+JUNI TAISEN: ZODIAC WAR		1	10
 Junior Bake off Brasil		1	7
+Junji Ito Collection		1	12
 Junji Ito: Histórias Macabras do Japão	2023	1	12
 Junjo Romantica		1	22
 Juntas e Separadas		1	10
@@ -186,19 +197,22 @@ Just Beyond / A Escola do Além		1	8
 Justiça	2016	1	48
 Justica 2		1	28
 Justiça Criminal: Estados Unidos		1	6
-Justiça Jovem		1	98
-Justiça por Malik Oussekine		1	4
-Justiça por Malik Oussekine	2022	1	4
-Justiça por Uphaar		1	7
-Justica Tardia		1	20
-Justica Verdadeira		1	26
-Justificado		1	78
-Justified		1	78
-Justified: Cidade Primitiva	2023	1	8
-Juuni Taisen		1	12
-Juvenile Justice		1	10
-Juvenile Justice	2022	1	10
+Justiça Implacável		1	26
+Justiça Jovem		2	98
+Justiça por Malik Oussekine		2	4
+Justiça por Malik Oussekine	2022	2	4
+Justiça por Uphaar		2	7
+Justiça Sem Limites		2	29
+Justica Tardia		2	20
+Justica Verdadeira		2	26
+Justificado		2	78
+Justified		2	78
+Justified: Cidade Primitiva	2023	2	8
+Juuni Taisen		2	12
+Juvenile Justice		2	10
+Juvenile Justice	2022	2	10
 Juventude Masculina		2	10
+Jyu Oh Sei		2	11
 O Jogo		2	7
 O Jogo da Abelha Rainha		2	10
 O Jogo da Vitima		2	16

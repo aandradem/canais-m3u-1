@@ -22,14 +22,15 @@ Vai Dar Tudo Certo		0	20
 Vai na Fé		0	179
 Vai na Fé	2023	0	179
 Vai Processar		0	10
-Vai Que Cola		0	520
+Vai Que Cola		0	524
 Vai Que Cola	2013	0	400
+Val x Love		0	9
 Vale dos Esquecidos		0	10
 Vale dos Reis: Tesouros do Egito		0	30
 Vale dos Reis: Tesouros do Egito	2019	0	30
-Vale o Escrito A Guerra do Jogo do Bicho		0	7
 Vale o Escrito - A Guerra do Jogo do Bicho	2023	0	7
-Vale Tudo		0	204
+Vale Tudo		0	173
+Vale Tudo [46161]		0	204
 Vale Tudo	2025	0	99
 Vale Tudo com Tim Maia		0	3
 Vale Tudo com Tim Maia	2022	0	3
@@ -38,7 +39,7 @@ Valéria		0	30
 Valley of Flood and Fire		0	3
 Valley of Tears		0	10
 Valley of the Boom		0	6
-Valor	2017	0	13
+Valor		0	13
 Vamos Brincar com a Turma da Mônica		0	10
 Vamos Curtir		0	4
 Vamos Ficar Bem	2026	0	8
@@ -48,17 +49,20 @@ Vamos Terminar Nossa Amizade Agora		0	5
 Vamos Volei de Praia Feminino		0	36
 Vamp		0	258
 Vampire Dormitory		0	12
-Vampire Knight		0	24
+Vampire Holmes		0	12
+Vampire Knight		0	26
 Vampire Princess Miyu		0	26
 Vampirina		0	73
 Vampirina O Show das Sinistras		0	7
 Vampirina: Uma Vampirinha Adolescente		0	22
 Vampirina: Uma Vampirinha Adolescente	2025	0	15
+Vampiro no Jardim		0	2
 Vampiros		0	6
 Van Helsing	2016	0	65
 Vanda		0	8
 Vanderpump Villa: Luxo e Segredos	2024	0	31
 Vanderpump Villa Luxos e Segredos		0	20
+Vandread		0	14
 Vanished		0	4
 Vanished	2026	0	3
 Vanished Name (2026)		0	13
@@ -67,22 +71,25 @@ Vapor Humano	2026	0	8
 Várzea: Onde Nasce o Futebol		0	3
 Vasco Rossi Toda uma Vida		0	5
 Vatican Kiseki Chousakan		0	12
+VazzRock the Animation		0	13
 Veep		0	65
 Vefa Sultan		0	30
+Veio o Amor		0	142
 Vejo Você na Próxima Vida	2023	0	12
 Velas Negras		0	38
 Veleno: A Cidade das Crianças Perdidas		0	5
 Velho Chico		0	172
 Velho Chico	2016	0	172
 Veliath		0	25
-Velma	2023	0	20
+Velma	2023	0	21
 Velocidade e Amor		0	29
 Velocidade e Amor	2025	0	29
 Velozes e Furiosos: Espiões do Asfalto	2019	0	32
 Velozes & Furiosos – Espiões do Asfalto		0	32
-Vencer na Vida		0	21
+Vencer na Vida		0	22
 Vencer o Desamor		0	93
 Vencer o Desamor	2020	0	96
+Vencer o Medo		0	47
 Vencer o Passado		0	85
 Vendemos e Trocamos		0	12
 Veneno		0	8
@@ -90,29 +97,31 @@ Venha E Me Abrace		0	32
 Venha o que vier - Kendi Düşen Ağlamaz		0	27
 Venus em Marte		0	6
 Venus Project Climax (2015)		0	6
-Verão 90		0	154
-Verão 90	2019	0	154
-Verao Passado		0	12
-Verão Sem Fim		0	29
-Verão Sem Fim	2026	0	29
-Verdade Oculta	2025	0	16
-Verdades Não Ditas		0	33
-Verdades Ocultas - Yaz'in Oykusu - Story of Summer		0	31
+Vera e o Reino do Arco-Iris		0	19
+Verão 90		1	154
+Verão 90	2019	1	154
+Verao Passado		1	12
+Verão Sem Fim		1	29
+Verão Sem Fim	2026	1	29
+Verdade Oculta	2025	1	16
+Verdades Não Ditas		1	33
+Verdades Ocultas - Yaz'in Oykusu - Story of Summer		1	31
 Verdades Secretas		1	115
 Verdades Secretas 2		1	51
 Vereda Tropical		1	115
 Vereda Tropical	1984	1	115
 Vergonha		1	9
 Verified Stand-Up		1	2
+Vermeil in Gold		1	12
+Vermelho Brasil		1	1
 Vermelho Sangue		1	20
 Vermelho Sangue	2025	1	20
 Verônica		1	17
-Verônica com K		1	8
 Veronica com K	2026	1	8
 Veronica Mars	2004	1	72
 Veronika		1	15
 Versailles		1	30
-Vertex Force		1	9
+Vertex Force		1	10
 Véspera		1	16
 Vestidas de Amor		1	6
 Vestidas de Amor	2023	1	6
@@ -186,21 +195,24 @@ Vikings- Valhalla		1	24
 Vikings: Valhalla	2022	1	24
 Vikki RPM		1	60
 Viktor Delivers		1	9
+Vila Madalena		1	153
+Vilanesco		1	1
 Vilarejo Macabro		1	6
-Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord		1	12
-Villainess Level 99 I May Be the Hidden Boss But Im Not the Demon Lord		1	12
-Vilões de Valley View		1	12
-Viloes por Toda Parte		1	12
-Vinagre de Maçã		1	6
-Vinagre de Maçã	2025	1	6
-Vincenzo		1	20
-Vingança: Dinheiro e Poder	2023	1	12
-Vingança Sabor Cereja		1	8
-VINLAND SAGA	2019	1	48
-Vintage Voltage		1	10
+Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord		2	12
+Villainess Level 99 I May Be the Hidden Boss But Im Not the Demon Lord		2	12
+Vilões de Valley View		2	12
+Viloes por Toda Parte		2	12
+Vinagre de Maçã		2	6
+Vinagre de Maçã	2025	2	6
+Vincenzo		2	20
+Vingança: Dinheiro e Poder	2023	2	12
+Vingança Sabor Cereja		2	8
+VINLAND SAGA	2019	2	48
+Vintage Voltage		2	10
 Vinte e Cinco, Vinte e Um		2	16
 Vinte e Poucos Anos: Em Austin		2	12
 Vinte e Um		2	16
+Vinyl		2	10
 Violet Evergarden		2	13
 Violeta como O Mar		2	12
 Violetta		2	240
@@ -208,14 +220,16 @@ Violetta	2012	2	160
 Violetta Momentos Favoritos		2	72
 Viral Hit		2	12
 Virando o Jogo dos Campeões		2	20
-Virei Vampira	2023	2	24
+Virei Vampira	2023	2	16
 Virgens		2	6
 Virgin River	2019	2	74
 Vis a Vis	2015	2	40
 Vis a Vis: El Oasis		2	8
+Vis a Vis: Oásis		2	8
 Visage and Soul	2026	2	24
 VisionQuest	2026	2	8
 Visitors		2	8
+Visual Prison		2	11
 Vitimas Digitais		2	7
 Vitoria - Gulperi		2	93
 Viúvas Negras: Vadias e Trambiqueiras		2	8
@@ -248,10 +262,10 @@ Voce e Linda		2	16
 Você é Linda	2009	2	16
 Voce e Meu Amor - Sevdigim Sensin		2	14
 Você é Minha Primavera		2	16
-Você é o Meu Amor Destinado		2	30
 Voce e o Meu Amor Destinado	2026	2	30
 Voce E o Meu Primeiro		2	10
-Você é o que Você Come: As Dietas dos Gêmeos	2024	2	4
+Você é o que Você Come: As Dietas dos Gêmeos		2	4
+Você É Que Deveria Vir Me Beijar		2	1
 Voce Estava La		2	8
 Você Estava Lá	2025	2	8
 Você Faria o Mesmo		2	8
@@ -262,6 +276,7 @@ Você Radical		2	8
 Você Sobreviveria?		2	8
 Vocês Não Me Conhecem		2	4
 Vocês Não Me Conhecem	2021	2	4
+Voepass 2283: A Queda		2	3
 Voepass 2283: A Queda	2026	2	3
 Voices of Fire: Novas Vozes do Gospel	2020	2	6
 Volta para Casa - Retorno ao Lar - Eve Donus - Torn Apart		2	22
@@ -283,14 +298,15 @@ Voo Criminoso	2024	2	8
 Voo IC 814: Sequestro a Bordo		2	6
 Voo IC 814: Sequestro a Bordo	2024	2	6
 Vortex		2	6
-Vosso Reino		2	8
-Vou Viver de HQ		2	6
-Vovô e Eu		2	85
-Vovô e Eu	1992	2	85
-Voz da Consciência		2	20
-Vozes da Segunda Guerra		2	6
-Vozes da Segunda Guerra	2023	2	6
-Vozes do Rio Pinheiros		2	3
-Vozes em Ascensão: A Música de Wakanda Para Sempre		2	3
-VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream		2	12
-Vuslat - O Jogo da Vida		2	148
+Vosso Reino		3	14
+Vou Viver de HQ		3	6
+Vovô e Eu		3	85
+Vovô e Eu	1992	3	85
+Voz da Consciência		3	20
+Vozes da Segunda Guerra		3	6
+Vozes da Segunda Guerra	2023	3	6
+Vozes da Segunda Guerra: Atrás das Linhas Inimigas		3	4
+Vozes do Rio Pinheiros		3	3
+Vozes em Ascensão: A Música de Wakanda Para Sempre		3	3
+VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream		3	12
+Vuslat - O Jogo da Vida		3	148

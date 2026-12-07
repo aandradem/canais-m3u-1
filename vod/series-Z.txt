@@ -1,6 +1,6 @@
-O Zoológico Amaldiçoado		0	2
 Z Nation	2014	0	81
 Z: O Começo de Tudo	2015	0	10
+Z/X: Code Reunion		0	4
 Zack & Cody: Gêmeos em Ação		0	87
 Zack & Cody: Gêmeos em Ação	2005	0	73
 Zack e Cody: Gêmeos a Bordo		0	86
@@ -12,7 +12,7 @@ ZatsuTabi -That's Journey-		0	12
 ZatsuTabi Thats Journey		0	12
 Zé Coleta		0	32
 Zé Colmeia		0	70
-Zeke e Luther		0	71
+Zeke e Luther		0	73
 Zeke e Luther	2009	0	63
 Zenki		0	51
 ZENSHU	2025	0	12
@@ -21,8 +21,9 @@ Zero	2010	0	8
 Zero kara Hajimeru Mahou no Sho		0	12
 Zero no Tsukaima		0	25
 ZeroZeroZero		0	8
+Zetman		0	11
 Zhan Zhao Adventures (2026)		0	3
-Zig e Sharko	2010	0	78
+Zig e Sharko	2010	0	130
 Zmora	2026	0	6
 Zoe Bakes		0	35
 Zoe e Raven		0	24
@@ -40,8 +41,9 @@ Zona de Sobrevivência		0	18
 Zona de Sobrevivência	2025	0	13
 Zoo	2015	0	39
 Zootopia+	2022	0	6
+Zorra Total		0	322
 Zorro		0	78
-Zorro	1957	0	10
+Zorro	1957	0	78
 Zou	2012	0	127
 Zouk a Bruxinha		0	13
 Zumbiverso		0	15

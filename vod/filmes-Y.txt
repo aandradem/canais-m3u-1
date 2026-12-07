@@ -5,29 +5,26 @@ Y2K: O Bug do Milênio (2024)	dub=20:260113	leg=20:261450
 Y2K: O Bug do Milênio 4K	dub=22:401314,26:401314,24:401314
 Ya no quedan junglas	dub=32:307237,32:307360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799547.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805024.mp4	leg=32:307316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799551.mp4
 Yaksha: Operação Implacável (2022)	dub=18:606402,22:157430,22:157424,26:157430,26:157424,24:157430,24:157424,32:8243,32:96242,20:263964	leg=32:96242,20:158574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794284.mp4
-Yannick	dub=22:256858,26:256858,24:256858,32:96243	leg=32:96243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793733.mp4
+Yannick	dub=22:256858,26:256858,24:256858,32:96243	leg=18:1110358.mp4?lang=leg,32:96243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793733.mp4
 Yaõkwa - Imagem e Memória	dub=18:768220,22:281523,26:281523,24:281523
 Yara (2021)	dub=18:747688,22:136800,22:136773,26:136800,26:136773,24:136800,24:136773,32:33267,32:96248,20:74168.mkv	leg=32:96248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793799.mp4
+Yellow Cat	leg=18:728145.mp4?lang=leg
 Yellow Mirror	dub=22:394261,22:394260,26:394261,26:394260,24:394261,24:394260,32:313704,32:313748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801056.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801074.mp4	leg=32:313728,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800915.mp4
 Yellow Mirror: A Realidade Paralela de Homer (2026)	dub=18:1729723,20:305234
 Yes Mr Knight	dub=32:302990	leg=32:302990,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799058.mp4
-Yesterday	dub=18:515195,22:30528,26:30528,24:30528,32:20951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777327.mp4
-Yesterday (2019)	dub=20:64994	leg=20:158575
+Yesterday (2019)	dub=18:515195,22:30528,26:30528,24:30528,32:20951,20:64994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777327.mp4	leg=20:158575
 Yesterday Legendado	leg=22:29642,26:29642,24:29642,32:96264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793764.mp4
 Yiya Murano Muerte a la hora del té	dub=18:1661439,22:375719,22:375718,26:375719,26:375718,24:375719,24:375718,32:253398,32:254856,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796416.mp4	leg=32:253689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795603.mp4
-Yo Yo Honey Singh Famous	dub=18:1252467,22:300144,26:300144,24:300144,32:96253	leg=32:96253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793832.mp4
-Yo Yo Honey Singh: Famous (2024)	leg=20:261260
+Yo Yo Honey Singh: Famous (2024)	dub=18:1252467,22:300144,26:300144,24:300144,32:96253	leg=32:96253,20:261260,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793832.mp4
 Yoga Teacher Killer: The Kaitlin Armstrong Story (2024)	dub=18:1300110
-YOLO O Destino de Le Ying	dub=18:1229349,22:284055,22:284054,26:284055,26:284054,24:284055,24:284054,32:33262,32:96270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780260.mp4	leg=32:96270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793912.mp4
-YOLO: O Destino de Le Ying (2024)	dub=20:247466.mkv
-Yonlu	dub=18:480252,22:22112,26:22112,24:22112,32:39633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781694.mp4
-Yonlu (2018)	dub=20:283713
+YOLO: O Destino de Le Ying (2024)	dub=18:1229349,22:284055,22:284054,26:284055,26:284054,24:284055,24:284054,32:33262,32:96270,20:247466.mkv	leg=32:96270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793912.mp4
+Yonlu (2018)	dub=18:480252,22:22112,26:22112,24:22112,32:39633,20:283713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781694.mp4
 Yorimatã	dub=22:371964,26:371964,24:371964,32:250511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794858.mp4
 Yoroï	dub=22:402257,26:402257,24:402257	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802613.mp4
 You, Always	dub=22:391150,26:391150,24:391150
 You Can't Escape Me	dub=22:194207,26:194207,24:194207
 You Hurt My Feelings	dub=22:202575,26:202575,24:202575,32:96259	leg=32:96259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793867.mp4
-You'll Never Find Me (2023)	dub=18:1117321,22:255027,26:255027,24:255027,32:96281	leg=32:96281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793954.mp4
+You'll Never Find Me	dub=22:255027,26:255027,24:255027,32:96281	leg=32:96281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793954.mp4
 You're a Good Sport, Charlie Brown	dub=18:40483,22:324021,22:324020,26:324021,26:324020,24:324021,24:324020
 You Should Have Left	dub=22:48234,26:48234,24:48234,32:96275	leg=32:96275,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793934.mp4
 You Tubers (2020)	dub=18:738739,22:353687,26:353687,24:353687,20:278642
@@ -40,8 +37,9 @@ Your Name Engraved Herein	dub=22:90758,26:90758,24:90758,32:96286	leg=32:96286,h
 Youth	dub=22:389681,26:389681,24:389681,32:310633	leg=32:310633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800269.mp4
 Yu-Gi-Oh! O Filme: Piramide de Luz (2004)	dub=18:11052,22:375064,26:375064,24:375064,32:253329,https://embedplayer2.xyz/cdn/hls/04d62f1312ce08f0043f4e82adf358dc/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795257.mp4
 Yu-Gi-Oh! O Lado Negro das Dimensões (2016)	dub=18:366170	leg=https://embedplayer2.xyz/cdn/hls/7a52357c8a9818964bc392b9d0e44696/master.txt
-Yu-Gi-Oh! Vínculos Além do Tempo (2010)	dub=18:72013,https://embedplayer2.xyz/cdn/hls/2329cb3bb1254fc5a84628e3ed8401ef/master.txt	leg=https://embedplayer2.xyz/cdn/hls/c107b5f972f23f4ea7878662a51e7e59/master.txt
+Yu-Gi-Oh! Vínculos Além do Tempo (2010)	dub=18:72013,https://embedplayer2.xyz/cdn/hls/2329cb3bb1254fc5a84628e3ed8401ef/master.txt	leg=18:72013.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/c107b5f972f23f4ea7878662a51e7e59/master.txt
 Yu Yu Hakusho: Invasores do Inferno (1994)	dub=18:45279,https://embedplayer2.xyz/cdn/hls/449c8690f4e664a45c53a0fdecddac5a/master.txt	leg=https://embedplayer2.xyz/cdn/hls/468d27954cd8f688dcb1a62980bfce93/master.txt
+Yu Yu Hakusho: O Rapto de Koenma	dub=18:45278
 Yucatán	dub=18:517324,22:76921,26:76921,24:76921,32:20957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777025.mp4
 Yummy	dub=22:68473,26:68473,24:68473,32:96292	leg=32:96292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794014.mp4
 Yuri Marçal Ledo Engano	dub=22:161982,26:161982,24:161982,32:20961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777054.mp4
