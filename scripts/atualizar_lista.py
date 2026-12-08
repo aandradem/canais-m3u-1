@@ -1599,15 +1599,15 @@ def processar_filmes(fichas, destaques):
 
 def testar_fonte(f):
     """
-    Teste de disponibilidade e medição precisa de latência (TTFB / velocidade)
-    com headers otimizados para servidores IPTV e streams HLS/TS.
+    Teste real de disponibilidade e medição precisa de latência (TTFB / velocidade).
+    Rejeita HTTP >= 400, respostas vazias e páginas HTML (falsos positivos).
     """
     url = f.get("url", "").strip()
     ref = f.get("referer", "").strip()
+    ag = f.get("agente", "").strip() or "VLC/3.0.18 LibVLC/3.0.18"
     headers = {
-        "User-Agent": "VLC/3.0.18 LibVLC/3.0.18",
+        "User-Agent": ag,
         "Accept": "*/*",
-        "Range": "bytes=0-1024",
         "Connection": "close"
     }
     if ref:
@@ -1615,23 +1615,57 @@ def testar_fonte(f):
     t0 = time.perf_counter()
     try:
         req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=3.0) as r:
-            chunk = r.read(256)
+        with urllib.request.urlopen(req, timeout=4.5) as r:
+            ct = (r.headers.get("Content-Type") or "").lower()
+            chunk = r.read(1024)
             elapsed_ms = (time.perf_counter() - t0) * 1000.0
-            if r.status < 400 and (chunk or r.status in (200, 206)):
-                return (True, elapsed_ms)
+            txt = chunk.decode("utf-8", errors="ignore").lower()
+            if r.status >= 400 or not chunk or "text/html" in ct or "<html" in txt or "<!doctype" in txt:
+                return (False, 99999.0)
+            return (True, elapsed_ms)
     except Exception:
-        # Fallback rápido com método HEAD
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}, method="HEAD")
-            t0 = time.perf_counter()
-            with urllib.request.urlopen(req, timeout=2.5) as r:
-                elapsed_ms = (time.perf_counter() - t0) * 1000.0
-                if r.status < 400:
-                    return (True, elapsed_ms)
-        except Exception:
-            pass
-    return (False, 99999.0)
+        return (False, 99999.0)
+
+
+def eh_24h_desenho_ou_animacao(nome, desenhos_ativos_set=None):
+    """
+    Regra estrita da categoria 24 Horas: permite SOMENTE canais de Desenhos, Animes e Animações.
+    Bloqueia séries live-action, filmes, novelas e realities (ex.: Game of Thrones, Harry Potter,
+    Friends, Chaves, Vikings, Top Movies, Todas as Flores, Velozes e Furiosos, MasterChef, etc.).
+    """
+    n = (nome or "").strip()
+    if desenhos_ativos_set and n in desenhos_ativos_set:
+        return True
+    nl = normalizar_texto(n)
+    # Bloqueio explícito de séries, filmes, novelas e realities em 24h
+    bloqueados = (
+        "game of thrones", "harry potter", "todas as flores", "top movies", "movies",
+        "velozes", "oscar", "vikings", "masterchef", "chaves", "chapolin", "friends",
+        "todo mundo odeia", "eu a patroa", "um maluco no pedaco", "two and a half",
+        "big bang", "the office", "breaking bad", "walking dead", "stranger things",
+        "grey s anatomy", "supernatural", "novela", "filmes", "cinema", "terror",
+        "acao", "comedia", "romance", "faroeste", "fazenda", "bbb", "big brother",
+        "stand up", "podcast", "musica", "sertanejo", "pagode", "gospel",
+    )
+    if any(b in nl for b in bloqueados):
+        return False
+    # Whitelist de desenhos, animes e animações
+    permitidos = (
+        "anime", "desenho", "animacao", "cartoon", "kids", "infantil",
+        "dragon ball", "naruto", "one piece", "bleach", "pokemon", "digimon",
+        "cavaleiros", "yu gi oh", "beyblade", "inuyasha", "death note",
+        "simpsons", "pica pau", "bob esponja", "ben 10", "tom e jerry",
+        "looney", "scooby", "turma da monica", "patrulha canina", "peppa",
+        "galinha pintadinha", "bluey", "masha", "ursinho", "disney", "pixar",
+        "flintstones", "jetsons", "smurfs", "popeye", "he man", "thundercats",
+        "tartarugas ninja", "hora de aventura", "apenas um show", "steven universo",
+        "gumball", "rick and morty", "south park", "futurama", "family guy",
+        "pantera cor de rosa", "mickey", "pateta", "aladdin", "dalmatas",
+        "animaniacs", "meninas superpoderosas", "billy e mandy", "jackie chan",
+        "batman", "superman", "liga da justica", "homem aranha", "x men",
+        "3 palavrinhas", "44 gatos", "gabby", "blaze", "barbie", "monstros",
+    )
+    return any(p in nl for p in permitidos)
 
 def eh_fonte_legendada(nome):
     """Retorna True se o nome original indicar áudio em inglês / legendado ([LEG], ENG, SAP, etc.)."""
@@ -1674,6 +1708,26 @@ def validar_canais(canais_por_cat, canais_adultos=None):
     if removidos_pt:
         print(f"Filtro Portugal (PT): {removidos_pt} canal(is) PT removido(s).")
 
+    # Regra estrita 24 Horas: manter SOMENTE canais de Desenho e Animação (vale para Saimo e listas extras!)
+    desenhos_ativos_set = set()
+    caminho_desenhos = os.path.join(REPO_ROOT, "data", "desenhos_ativos.json")
+    if os.path.exists(caminho_desenhos):
+        try:
+            with open(caminho_desenhos, "r", encoding="utf-8") as f:
+                desenhos_ativos_set = set(json.load(f))
+        except Exception:
+            pass
+    removidos_24h = 0
+    if "24 Horas" in canais_por_cat:
+        antes_24h = len(canais_por_cat["24 Horas"])
+        canais_por_cat["24 Horas"] = [
+            ch for ch in canais_por_cat["24 Horas"]
+            if eh_24h_desenho_ou_animacao(ch.get("nome", ""), desenhos_ativos_set)
+        ]
+        removidos_24h = antes_24h - len(canais_por_cat["24 Horas"])
+        if removidos_24h:
+            print(f"Filtro 24 Horas (somente Desenho/Animação): {removidos_24h} canal(is) de séries/filmes/reality removido(s).")
+
     # Filtrar gay/trans e PT da lista adulta
     canais_adultos = [
         ch for ch in canais_adultos
@@ -1697,14 +1751,10 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             fontes_unicas[chave] = f
             
     chaves = list(fontes_unicas.keys())
-    # Não testar em massa servidores privados de IPTV (como 4t75eg.cloud) para evitar bloqueio de IP por firewall
-    chaves_para_testar = [k for k in chaves if not ("4t75eg.cloud" in k[0].lower() or "/live/" in k[0].lower())]
+    # Testa TODOS os links reais (sem pular /live/ ou 4t75eg) para eliminar canais offline de verdade
     with concurrent.futures.ThreadPoolExecutor(max_workers=30) as ex:
-        resultados_lista = list(ex.map(testar_fonte, [fontes_unicas[k] for k in chaves_para_testar]))
-    resultado = dict(zip(chaves_para_testar, resultados_lista))
-    for k in chaves:
-        if k not in resultado:
-            resultado[k] = (True, 110.0)
+        resultados_lista = list(ex.map(testar_fonte, [fontes_unicas[k] for k in chaves]))
+    resultado = dict(zip(chaves, resultados_lista))
     
     vivos = sum(1 for v in resultado.values() if v[0])
     taxa = vivos / len(chaves) if chaves else 0
@@ -1715,29 +1765,29 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             def sort_key(f):
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
-                # 1o: Resolução (0 = HD/FHD/4K/UHD SEMPRE no topo absoluto; 1 = Padrão; 2 = SD após HD)
-                res_tier = tier_qualidade(f)
-                # 2o: Ativo no teste recente do robô (0 se vivo/respondendo, 1 se fora do ar)
+                # 1o: Ativo no teste real (0 se vivo/respondendo, 1 se fora do ar)
                 ativo_rank = 0 if res[0] else 1
+                # 2o: Resolução (0 = HD/FHD/4K/UHD; 1 = Padrão; 2 = SD)
+                res_tier = tier_qualidade(f)
                 # 3o: Idioma (0 se Português/Dublado, 1 se [LEG]/Inglês)
                 leg_rank = 1 if f.get("legendado") else 0
-                # 4o: Latência / Velocidade em ms (menor tempo de resposta primeiro dentro de cada tier)
+                # 4o: Latência / Velocidade em ms
                 latencia = res[1]
-                return (res_tier, ativo_rank, leg_rank, latencia)
+                return (ativo_rank, res_tier, leg_rank, latencia)
 
             ch["fontes"].sort(key=sort_key)
 
             for f in ch["fontes"]:
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
-                f["ativo"] = True if ch.get("origem_saimo") else res[0]
+                f["ativo"] = res[0]
                 f["latencia_ms"] = round(res[1], 1)
                 if not f.get("qualidade"):
                     q = detectar_qualidade(f.get("nome_original", ""), f.get("url", ""))
                     if q:
                         f["qualidade"] = q
 
-            if vivos > 0 and not ch.get("origem_saimo"):
+            if vivos > 0 and taxa >= 0.30:
                 ativas = [f for f in ch["fontes"] if f.get("ativo")]
                 if ativas:
                     ch["fontes"] = ativas
@@ -1747,16 +1797,19 @@ def validar_canais(canais_por_cat, canais_adultos=None):
 
     ordenar_lista(canais_adultos)
 
-    # Remover canais 100% fora do ar (0 links ativos) quando a rede estiver saudável (preservando sempre todos os canais oficiais do Saimo e os exclusivos do usuário)
+    # Remover TODOS os canais 100% fora do ar (0 links ativos) quando a rede estiver saudável
     removidos_mortos = 0
-    if vivos > 0 and taxa >= 0.25:
+    nomes_removidos_offline = []
+    if vivos > 0 and taxa >= 0.30:
         for cat in list(canais_por_cat.keys()):
-            antes = len(canais_por_cat[cat])
-            canais_por_cat[cat] = [
-                ch for ch in canais_por_cat[cat]
-                if ch.get("origem_saimo") or ch.get("origem_usuario") or any(f.get("ativo") for f in ch.get("fontes", []))
-            ]
-            removidos_mortos += antes - len(canais_por_cat[cat])
+            mantidos = []
+            for ch in canais_por_cat[cat]:
+                if any(f.get("ativo") for f in ch.get("fontes", [])):
+                    mantidos.append(ch)
+                else:
+                    removidos_mortos += 1
+                    nomes_removidos_offline.append(f"{ch.get('nome', '?')} ({cat})")
+            canais_por_cat[cat] = mantidos
         antes_ad = len(canais_adultos)
         canais_adultos = [
             ch for ch in canais_adultos
@@ -1780,6 +1833,8 @@ def validar_canais(canais_por_cat, canais_adultos=None):
                 "links_ativos": vivos,
                 "links_caidos": links_caidos,
                 "canais_removidos": removidos_mortos,
+                "canais_24h_filtrados": removidos_24h,
+                "removidos_amostra": nomes_removidos_offline[:40],
             }, fp, ensure_ascii=False, indent=2)
     except Exception as e:
         print(f"Aviso ao salvar data/saude_links.json: {e}")
@@ -1788,8 +1843,8 @@ def validar_canais(canais_por_cat, canais_adultos=None):
 
 def salvar_canais_json(canais_por_cat):
     total = sum(len(v) for v in canais_por_cat.values())
-    if total < 350:
-        print(f"PROTEÇÃO ATIVADA: Apenas {total} canais gerados (mínimo exigido: 500). Abortando gravação de data/canais.json para não apagar canais existentes!")
+    if total < 180:
+        print(f"PROTEÇÃO ATIVADA: Apenas {total} canais gerados (mínimo exigido: 180). Abortando gravação de data/canais.json.")
         return
     caminho = os.path.join(REPO_ROOT, "data", "canais.json")
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
@@ -1904,8 +1959,8 @@ def formatar_adultos_m3u(canais_adultos):
 
 def salvar_catalogo_txt(canais_por_cat):
     total = sum(len(v) for v in canais_por_cat.values())
-    if total < 350:
-        print(f"PROTEÇÃO ATIVADA: Apenas {total} canais gerados (mínimo de segurança: 500). Abortando gravação de catalogo.txt para não apagar os canais existentes!")
+    if total < 180:
+        print(f"PROTEÇÃO ATIVADA: Apenas {total} canais gerados (mínimo de segurança: 180). Abortando gravação de catalogo.txt.")
         return
     caminho = os.path.join(REPO_ROOT, "catalogo.txt")
     linhas = []
@@ -2074,8 +2129,8 @@ def main_aovivo():
     
     canais_por_cat, canais_adultos = processar_canais()
     total_canais = sum(len(v) for v in canais_por_cat.values())
-    if total_canais < 350:
-        print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 500). Abortando atualização de aovivo.m3u e canais.m3u para proteger as categorias 24h e lista completa!")
+    if total_canais < 180:
+        print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 180). Abortando atualização de aovivo.m3u e canais.m3u.")
         return
 
     canais_por_cat, canais_adultos = validar_canais(canais_por_cat, canais_adultos)
@@ -2133,8 +2188,8 @@ def main():
     # 1. Canais Ao Vivo
     canais_por_cat, canais_adultos = processar_canais()
     total_canais = sum(len(v) for v in canais_por_cat.values())
-    if total_canais < 350:
-        print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 500). Abortando atualização de aovivo.m3u e canais.m3u para proteger as categorias 24h e lista completa!")
+    if total_canais < 180:
+        print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 180). Abortando atualização de aovivo.m3u e canais.m3u.")
         return
 
     canais_por_cat, canais_adultos = validar_canais(canais_por_cat, canais_adultos)

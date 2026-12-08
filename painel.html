@@ -261,7 +261,7 @@
   <div class="wrap">
     <header>
       <h1>Painel TV &amp; Robô</h1>
-      <span class="pill" id="versaoBadge">v4.1.2</span>
+      <span class="pill" id="versaoBadge">v4.3.0</span>
     </header>
 
     <div id="alertaLinks" class="msg" style="margin-top:0;margin-bottom:14px"></div>
@@ -297,17 +297,17 @@
     </div>
 
     <div class="card">
-      <h2 id="tituloApk">Aplicativo Oficial: TV &amp; Filmes (v4.1.2)</h2>
-      <a href="https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk" class="btn btn-blue"
+      <h2 id="tituloApk">Aplicativo Oficial: TV &amp; Filmes (v4.3.0)</h2>
+      <a href="https://raw.githubusercontent.com/stream-net-lab/canais-m3u/main/tv-filmes.apk" class="btn btn-blue"
         style="text-decoration:none;margin-bottom:8px">📥 Baixar TV &amp; Filmes APK</a>
       <div
         style="background:#0d1117;border:1px solid var(--border);border-radius:8px;padding:10px;font-size:13px;line-height:1.6">
         <div><b>Código Downloader (TV Box / Fire TV):</b> <code
-            style="color:#3fb950;font-size:16px;font-weight:700;letter-spacing:1px">6665514</code></div>
-        <div style="margin-top:6px;word-break:break-all"><b>Link Direto:</b> <code
-            style="color:#58a6ff;font-size:12px">https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk</code></div>
+            style="color:#3fb950;font-size:16px;font-weight:700;letter-spacing:1px">9158523</code></div>
+        <div style="margin-top:6px;word-break:break-all"><b>Link Curto:</b> <code
+            style="color:#58a6ff;font-size:12px">http://tinyurl.com/26w6fkqz</code></div>
         <div style="color:var(--sub);font-size:12px;margin-top:6px">No app <b>Downloader</b> da TV, digite o código
-          <b>6665514</b> para baixar sempre a versão mais recente do <b>TV &amp; Filmes</b>.
+          <b>9158523</b> para baixar sempre a versão mais recente do <b>TV &amp; Filmes</b>.
         </div>
       </div>
     </div>
@@ -535,11 +535,15 @@
           const caidos = sl.links_caidos || 0;
           const ativos = sl.links_ativos || 0;
           const rem = sl.canais_removidos || 0;
+          const f24 = sl.canais_24h_filtrados || 0;
+          const amostra = (sl.removidos_amostra || []).length
+            ? `<details style="margin-top:4px"><summary style="cursor:pointer;font-size:12px">Ver canais offline removidos (${rem})</summary><div style="font-size:11px;margin-top:4px;opacity:.9">${sl.removidos_amostra.join(' • ')}</div></details>`
+            : '';
+          const extra24 = f24 > 0 ? ` • ${f24} canal(is) 24h não-desenho bloqueados` : '';
           if (caidos > 0 || rem > 0) {
-            temQueda = true;
-            avisos.push(`📺 <b>Ao Vivo:</b> ${caidos.toLocaleString('pt-BR')} link(s) caíram (${ativos.toLocaleString('pt-BR')} ativos)${rem > 0 ? ` • ${rem} canal(is) sem sinal removidos` : ''}`);
+            avisos.push(`📺 <b>Ao Vivo (100% limpo):</b> ${ativos.toLocaleString('pt-BR')} links online • ${caidos.toLocaleString('pt-BR')} offline descartados${rem > 0 ? ` (${rem} canais sem sinal removidos)` : ''}${extra24}${amostra}`);
           } else if (ativos > 0) {
-            avisos.push(`📺 <b>Ao Vivo:</b> ${ativos.toLocaleString('pt-BR')} links online (0 caídos)`);
+            avisos.push(`📺 <b>Ao Vivo:</b> ${ativos.toLocaleString('pt-BR')} links online (0 caídos)${extra24}`);
           }
         }
         if (rsv.ok) {
