@@ -1,14 +1,14 @@
 {
-  "tag": "v4.2.4",
-  "versao": "4.2.4",
-  "codigo": 40204,
-  "data": "2026-12-01",
-  "notas": "TV & Filmes v4.2.4: QR Code 100% local (rede Wi-Fi na porta 8999) para enviar playlists M3U e Xtream pelo celular diretamente para o aparelho sem expor nenhum servidor externo, e remoção definitiva da opção de coleta de dados anônimos.",
+  "tag": "v4.3.0",
+  "versao": "4.3.0",
+  "codigo": 40300,
+  "data": "2026-12-07",
+  "notas": "TV & Filmes v4.3.0: Filtro Coleções (Marvel, DC, Star Wars, Pixar, Netflix, temas), selos e ordenação 4K/Full HD/HD/SD nas fontes, filtro Assistidos, controle de Brilho, melhorias no controle remoto (seta direita fecha lista, foco do menu, OK longo), PIN opcional em qualquer perfil + faixa etária no Kids, editar nome/link e importar .m3u em Minhas listas, sinopse completa ao apertar OK, filtro por esporte/campeonato em Eventos, correção de leitura do QR Code e Acessibilidade com 8 tamanhos de tela.",
   "arquivos": {
     "tvbox": {
       "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
-      "bytes": 4041514,
-      "sha256": "33ae142f086a26ecbb7bd05143182bf9382e2f419c6b4eaa32b2f5fd961e4abd"
+      "bytes": 4057564,
+      "sha256": "4e1aa6cff008aa660280ab9e717a1a626568d066e45da0e837ec35db2d741a75"
     }
   }
 }
