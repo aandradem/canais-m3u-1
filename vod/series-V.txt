@@ -1,12 +1,15 @@
 A Vida é Irada, Vamos Curtir!		0	4
-A Vida Secreta das Esposas Mormons		0	43
+A Vida Secreta das Esposas Mormons		0	44
 A Voragem		0	8
 O Verão de 1936	2026	0	6
-Os Vizinhos Green		0	80
+Os Vizinhos Green	2018	0	87
 The Vanishing Triangle		0	5
 The Vexations of a Shut In Vampire Princess		0	12
+The Viral Delusion		0	6
 The Virtues		0	4
+The Voice Brasil 2021		0	117
 The Voice Mais		0	22
+The Voice UK		0	3
 V - A Minisérie Original		0	2
 V: Os Extraterrestres no Planeta Terra		0	19
 V - Visitantes		0	22
@@ -45,7 +48,7 @@ Vamos Curtir		0	4
 Vamos Ficar Bem	2026	0	8
 Vamos Rodar com Otis		0	18
 Vamos Tchecar!		0	8
-Vamos Terminar Nossa Amizade Agora		0	5
+Vamos Terminar Nossa Amizade Agora		0	7
 Vamos Volei de Praia Feminino		0	36
 Vamp		0	258
 Vampire Dormitory		0	12
@@ -95,9 +98,9 @@ Vendemos e Trocamos		0	12
 Veneno		0	8
 Venha E Me Abrace		0	32
 Venha o que vier - Kendi Düşen Ağlamaz		0	27
-Venus em Marte		0	6
-Venus Project Climax (2015)		0	6
-Vera e o Reino do Arco-Iris		0	19
+Venus em Marte		1	6
+Venus Project Climax (2015)		1	6
+Vera e o Reino do Arco-Iris		1	19
 Verão 90		1	154
 Verão 90	2019	1	154
 Verao Passado		1	12
@@ -111,7 +114,7 @@ Verdades Secretas 2		1	51
 Vereda Tropical		1	115
 Vereda Tropical	1984	1	115
 Vergonha		1	9
-Verified Stand-Up		1	2
+Verified Stand Up		1	2
 Vermeil in Gold		1	12
 Vermelho Brasil		1	1
 Vermelho Sangue		1	20
@@ -138,6 +141,7 @@ Viagem A Qualquer Custo		1	6
 Viagem ao Centro da Terra		1	8
 Viagem ao Fundo do Mar		1	110
 Viagra: A Pílula que Mudou o Mundo		1	3
+Vicdansız		1	10
 Vice Principals		1	18
 Vice Principals	2016	1	18
 Viciadas Em Casamento	2021	1	6
@@ -147,15 +151,18 @@ Victor		1	28
 Victoria		1	17
 Victoria	2007	1	17
 Victoria Beckham		1	3
+Victoria of Many Faces		1	2
 Vida		1	22
+Vida a Bordo: Mediterrâneo		1	1
 Vida Após a Morte		1	6
 Vida Após a Morte com Tyler Henry		1	9
 Vida de Casal		1	6
 Vida de Casal	2022	1	6
 Vida de Escritório		1	204
+Vida de Escritório 2005		1	204
 Vida de Madeireiro		1	18
 Vida de Rodeio		1	8
-Vida de Rodeio	2025	1	4
+Vida de Rodeio	2025	1	8
 Vida dos Suricatos		1	6
 Vida Dupla	2011	1	150
 Vida Hoje - Hayat Bugün		1	8
@@ -165,7 +172,7 @@ Vida no Paraíso - Bahamas		1	56
 Vida no Paraíso - Bahamas	2018	1	56
 Vida Perfeita		1	8
 Vida Remota		1	136
-Vida Remota	2016	1	6
+Vida Remota	2016	1	104
 Vida Remota: O Refúgio de Marty		1	12
 Vida Rural da Geracao Z		1	8
 Vidas Alheias - Mare - Medcezir		1	60
@@ -182,22 +189,24 @@ Vidas Partidas - Paramparca		1	280
 Vidas Processadas		1	10
 Vidas Processadas	2025	1	8
 Vidas Roubadas A Saga de Isabella		1	5
-Vídeos Paranormais		1	42
+Video Girl Ai		1	7
+Vídeos Paranormais		1	44
 Vidrados		1	10
 Vidrados no Natal		1	4
 Vienna Blood		1	11
 Vietna A Guerra Que Mudou os EUA		1	6
 Viewtiful Joe	2004	1	51
 Vigarista Profissional		1	8
-Vigilante		1	8
-Vikings	2013	1	89
-Vikings- Valhalla		1	24
-Vikings: Valhalla	2022	1	24
-Vikki RPM		1	60
-Viktor Delivers		1	9
-Vila Madalena		1	153
-Vilanesco		1	1
-Vilarejo Macabro		1	6
+Vigil		1	5
+Vigilante		2	8
+Vikings	2013	2	89
+Vikings- Valhalla		2	24
+Vikings: Valhalla	2022	2	8
+Vikki RPM		2	60
+Viktor Delivers		2	9
+Vila Madalena		2	153
+Vilanesco		2	1
+Vilarejo Macabro		2	20
 Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord		2	12
 Villainess Level 99 I May Be the Hidden Boss But Im Not the Demon Lord		2	12
 Vilões de Valley View		2	12
@@ -208,6 +217,7 @@ Vincenzo		2	20
 Vingança: Dinheiro e Poder	2023	2	12
 Vingança Sabor Cereja		2	8
 VINLAND SAGA	2019	2	48
+Vinnie Jones in the Country		2	1
 Vintage Voltage		2	10
 Vinte e Cinco, Vinte e Um		2	16
 Vinte e Poucos Anos: Em Austin		2	12
@@ -257,6 +267,7 @@ Vladimir		2	8
 Vladimir	2026	2	8
 Você		2	50
 Você	2018	2	50
+Voce Consegue ou Não?		2	8
 Você é a Batida do Meu Coração		2	20
 Voce e Linda		2	16
 Você é Linda	2009	2	16
@@ -286,23 +297,23 @@ Volta por Cima	2024	2	41
 Volta Priscila	2024	2	4
 Voltando a Ler Mafalda		2	4
 Voltando por Voce		2	8
-Voltando pro meu Corpo		2	8
-Voltando Pro Meu Corpo	2026	2	8
-Volte Sempre		2	30
-Volte Sempre	2025	2	2
-Voltron: O Defensor Lendario	2016	2	75
-Volume		2	6
-Voo 370: O Avião que Desapareceu		2	3
-Voo Criminoso		2	8
-Voo Criminoso	2024	2	8
-Voo IC 814: Sequestro a Bordo		2	6
-Voo IC 814: Sequestro a Bordo	2024	2	6
-Vortex		2	6
+Voltando pro meu Corpo		2	5
+Voltando Pro Meu Corpo	2026	3	8
+Volte Sempre		3	30
+Volte Sempre	2025	3	2
+Voltron: O Defensor Lendario	2016	3	75
+Volume		3	6
+Voo 370: O Avião que Desapareceu		3	3
+Voo Criminoso		3	8
+Voo Criminoso	2024	3	8
+Voo IC 814: Sequestro a Bordo		3	6
+Voo IC 814: Sequestro a Bordo	2024	3	6
+Vortex		3	6
 Vosso Reino		3	14
 Vou Viver de HQ		3	6
 Vovô e Eu		3	85
 Vovô e Eu	1992	3	85
-Voz da Consciência		3	20
+Voz da Consciência	2024	3	21
 Vozes da Segunda Guerra		3	6
 Vozes da Segunda Guerra	2023	3	6
 Vozes da Segunda Guerra: Atrás das Linhas Inimigas		3	4

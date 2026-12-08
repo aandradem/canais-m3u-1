@@ -1,8 +1,7 @@
 A Gatherers Adventure in Isekai		0	12
 A Girl and Her Guard Dog		0	13
-A Guerra Mundial 1914	1945	0	8
+A Guerra Mundial 1914 1945		0	8
 As Garotas do Surfe Havai		0	4
-Ga-Rei Zero		0	11
 Gabriel Monteiro – Herói Fake		0	4
 Gabriela		0	77
 Gachiakuta	2025	0	24
@@ -14,7 +13,6 @@ Gakuen Handsome		0	12
 Gakuen Utopia Manabi Straight!		0	12
 Gal to Kyouryuu (2020)		0	12
 Galáxia Criativa	2013	0	26
-Galaxy Angel		0	25
 Galera do Barulho		0	20
 Galera do Barulho [93825]		0	20
 Galera do Barulho	1989	0	20
@@ -22,8 +20,10 @@ Galera FC		0	8
 Galilei Donna		0	11
 Galileo		0	21
 Galinha Pintadinha Mini	2017	0	52
-Gals Cant Be Kind to Otaku		0	12
+Gals Can't Be Kind to Otaku!?		0	6
+Gals Cant Be Kind to Otaku (2026)		0	12
 Galvao Olha o Que Ele Fez		0	5
+Game Changer		0	1
 Game dos 100		0	10
 Game dos 100	2025	0	1
 Game dos Clones		0	10
@@ -39,6 +39,7 @@ GANBARE DOUKICHAN		0	12
 Gang War Bandidos (2026)		0	4
 Gang War Pusher Street		0	6
 Gangland Undercover Motoqueiros do Crime		0	14
+Ganglion		0	22
 Gangnam Beauty		0	16
 Gangs Of London		0	25
 Gangsta.		0	12
@@ -53,7 +54,7 @@ Gankutsuou		0	23
 Gantz	2004	0	26
 Garavito: O Monstro Serial		0	4
 García!	2022	0	6
-GaReiZero		0	11
+Gardening Australia		0	4
 Garfield e Seus Amigos	1988	0	57
 Gargantia on the Verdurous Planet		0	1
 Gárgulas	1994	0	78
@@ -81,6 +82,7 @@ Garotas Marionetes J		0	22
 Garoto Devora Universo		0	7
 Garoto Devora Universo	2024	0	3
 Garotos Detetives Mortos	2024	0	8
+Gary Barlow's Wine Tour		0	3
 Gary e Seus Demônios		0	13
 Gasaraki		0	25
 Gaslit		0	4
@@ -96,14 +98,16 @@ Gatos Selvagens da Índia		0	2
 Gatos Selvagens da Índia	2020	0	2
 Gatunas		0	20
 Gavan Infinity		0	23
-Gavião Arqueiro		0	6
-Gecko's Garage	2015	0	8
+Gavião Arqueiro		1	6
+Gavin & Stacey		1	20
+Gecko's Garage	2015	1	8
 Geddy Lee Asks: Are Bass Players Human Too	2023	1	4
 Geek Girl	2024	1	10
 Gekidol		1	12
 Gêmeas: Mórbida Semelhança		1	6
 Gêmeas Trans: Uma Nova Vida		1	6
 Gêmeos		1	8
+Gêmeos Tuttle		1	10
 Gen V	2023	1	16
 Genei wo Kakeru Taiyou		1	3
 Genera+ion		1	16
@@ -115,7 +119,7 @@ Gênio Diabólico	2018	1	4
 Genio dos Desejos		1	13
 Gênio dos Desejos	2025	1	13
 Genius		1	36
-Genius	2017	1	36
+Genius	2017	1	20
 Genjitsu Shugi Yuusha no Oukoku Saikenki		1	26
 Genocyber		1	2
 Genshiken		1	12
@@ -123,18 +127,19 @@ Gensou Sangokushi: Tengen Reishinki		1	12
 Gente Ansiosa		1	6
 Gentefied		1	18
 Gentleman Jack		1	15
+Geordie Coppers		1	3
 Geordie Show	2019	1	32
 George Harrison: Living in the Material World		1	2
 George, O Curioso		1	63
 George & Tammy		1	6
-Georgie e Mandy Seu Primeiro Casamento	2024	1	50
+Georgie e Mandy Seu Primeiro Casamento	2024	1	51
 Geração 30 e Poucos		1	8
 Geração Brasil		1	147
 Geração Brasil	2014	1	147
 Geração Z no Perrengue		1	8
 Germinal: A Revolução		1	6
 Get Backers		1	47
-Get Huge: Looksmaxxing to Death		1	3
+Get Huge: Looksmaxxing to Death (2026)		1	3
 GET JIRO		1	10
 Get Millie Black		1	5
 Get Shorty: A Máfia do Cinema		1	27
@@ -148,7 +153,8 @@ Ghost in the Shell- SAC_	2045	1	24
 Ghost in the Shell: Stand Alone Complex		1	26
 Ghost Whisperer	2005	1	107
 Ghosts		1	24
-Gifuu Doudou!!: Kanetsugu to Keiji		1	25
+Gift (KR)	2002	1	2
+Gifuu Doudou Kanetsugu to Keiji		1	25
 Gigablaster		1	119
 Gigantes da Era do Gelo		1	3
 Gigantes da Indústria		1	8
@@ -170,7 +176,7 @@ Ginger		1	58
 Ginny e Georgia		1	30
 Ginny e Georgia	2021	1	28
 Gintama		1	662
-Gintama: Mr. Ginpachi's Zany Class		1	10
+Gintama: Mr. Ginpachi's Zany Class		1	12
 Gintama Mr Ginpachis Zany Class		1	12
 Ginyuu Mokushiroku Meine Liebe		1	13
 Giri/Haji		1	8
@@ -192,12 +198,12 @@ Girlsquad		1	10
 Girly Air Force		1	1
 Given		1	8
 GJ-bu		1	12
-Gladiadores da Natureza		1	4
-Glamorous		1	10
-Glasslip		1	13
-Glee: Em Busca da Fama	2009	1	116
-Glee: O Preço da Fama		1	3
-Glee: O Preço da Fama	2023	1	3
+Gladiadores da Natureza		2	4
+Glamorous		2	10
+Glasslip		2	13
+Glee: Em Busca da Fama	2009	2	116
+Glee: O Preço da Fama		2	3
+Glee: O Preço da Fama	2023	2	3
 Gleipnir		2	13
 Glitch	2015	2	18
 Glitter e Ganância: A História de Lisa Frank	2024	2	4
@@ -207,13 +213,13 @@ Globo Rural		2	10
 GloboNews- 25 Anos Em 25 Entrevistas		2	26
 Gloria		2	36
 Gloria	2025	2	4
-Glory of Special Forces		2	45
+Glory of Special Forces (2022)		2	45
 GLOW	2017	2	30
 Glow Up: Quem Vai Brilhar Mais?	2019	2	40
 GNOSIA		2	21
 GNOSIA	2025	2	20
 Go		2	6
-イナズマイレブンGO		2	45
+イナズマイレブンGO		2	46
 Go!	2025	2	6
 Go Buster!	2018	2	3
 Go Diego Go		2	75
@@ -231,6 +237,7 @@ Gods' Game We Play		2	13
 Godzilla Ponto Singular	2021	2	13
 Godzilla Singular Point		2	13
 Goedam		2	8
+Gogglebox Australia		2	7
 Gokushufudou: Tatsu Imortal		2	14
 Gokushufudou: Tatsu Imortal	2021	2	14
 Gol Contra		2	6
@@ -285,19 +292,20 @@ Grag Hearts Drag		2	2
 GRANBELM		2	11
 Granblue Fantasy The Animation		2	13
 Grand Army		2	9
-Grand Blue Dreaming		2	17
+Grand Blue Dreaming		2	35
 Grand Hotel		2	13
 Grande Dragão		2	8
 Grandes Animais		2	9
 Grandes Animais	2023	2	9
 Grandes Chefs: Torneio dos Campeões		2	35
-Grandes Chefs: Torneio dos Campeões	2020	2	31
-Grandes Expectativas		2	6
-Grandes Expectativas	2023	2	6
-Grandes Fracassos Woodstock 99		2	3
-Grandes Fugas Com Morgan Freeman		2	8
-Grandes Fugas com Morgan Freeman	2021	2	16
-Grandes Investigações: Detetives da Índia		2	4
+Grandes Chefs: Torneio dos Campeões	2020	3	31
+Grandes Demais		3	7
+Grandes Expectativas		3	6
+Grandes Expectativas	2023	3	6
+Grandes Fracassos Woodstock 99		3	3
+Grandes Fugas Com Morgan Freeman		3	8
+Grandes Fugas com Morgan Freeman	2021	3	16
+Grandes Investigações: Detetives da Índia		3	4
 Grandes Jogadas com Shaquille O Neal		3	6
 Grandes Máquinas da História com Dolph Lundgren		3	4
 Grandes Migrações		3	6
@@ -308,7 +316,9 @@ Grandes Roubos da História com Pierce Brosnan	2023	3	8
 Grandes Sonhos		3	8
 Grandpa and Grandma Turn Young Again		3	11
 Grant		3	3
+Grantchester		3	8
 Graos de Perola - İnci Taneleri		3	43
+Graveyard Carz		3	8
 Grávida		3	6
 Gravida por Acidente - Hayat Mucizelere Gebe		3	7
 Gravity Falls: Um Verão de Mistérios	2012	3	41
@@ -320,6 +330,7 @@ Great Pretender	2020	3	32
 Great Teacher Onizuka		3	43
 Great Teacher Onizuka [43017]		3	43
 Greatness Code	2020	3	13
+Green Eyed Killers		3	2
 Green Green		3	12
 Greenhouse Academy		3	40
 Greenleaf		3	61
@@ -341,20 +352,20 @@ Griselda	2024	3	6
 Grizzy e os Lemmings		3	312
 Grotesquerie	2024	3	10
 Grounded for Life		3	23
-Grow Up Show	2026	3	12
+Grow Up Show (2026)		3	12
 Grown-ish		3	69
 Grupo de Estudos		3	10
 GTO		3	12
 Guarda Compartilhada	2025	3	8
 Guarda costas Privado		3	12
-Guardian: The Lonely and Great God 10th Anniversary		3	4
+Guardian: The Lonely and Great God 10th Anniversary (2026)		3	4
 Guardiões da Floresta		3	20
 Guardiões da Justiça		3	7
 Guardiões da Mansão do Terror		3	20
 Guardiões do Futuro Timeranger		3	8
 Gudetama As Aventuras de um Ovinho Preguiçoso		3	10
-Guerra		3	8
-Guerra	2026	3	6
+Guerra		3	7
+Guerra	2026	3	8
 Guerra a Mafia Filadelfia Contra o Crime		3	3
 Guerra à Máfia: Filadélfia Contra o Crime	2025	3	3
 Guerra às Drogas		3	22
@@ -382,22 +393,23 @@ Guerras Russas		3	3
 Guerras Russas	2023	3	3
 Guerreiras		3	8
 Guerreiras Mágicas de Rayearth		3	8
+Guerreiro Ninja Americano		3	1
 Guerreiros do Sol		3	45
 Guerreiros do Sol	2025	3	45
 Guerreiros Nascidos do Vento	2026	3	36
 Guerrero		3	6
-Guga Guns		3	32
-Guga por Kuerten		3	5
-Gugu Toninho e Augusto		3	5
-Gugure! Kokkuri-san		3	9
-Guia Astrológico para Corações Partidos		3	12
-Guia de um Gamer Para Quase Tudo		3	21
-Guillermo Pérez Roldán Confidencial		3	3
-Guilt		3	10
-Guilty Crown		3	22
-Gülcemal		3	13
-GUlizar		3	10
-Guller ve Gunahlar		3	29
+Guga Guns		4	32
+Guga por Kuerten		4	5
+Gugu Toninho e Augusto		4	5
+Gugure! Kokkuri-san		4	9
+Guia Astrológico para Corações Partidos		4	12
+Guia de um Gamer Para Quase Tudo		4	21
+Guillermo Pérez Roldán Confidencial		4	3
+Guilt		4	10
+Guilty Crown		4	22
+Gülcemal		4	13
+GUlizar		4	10
+Guller ve Gunahlar		4	29
 Gundam Build Fighters		4	50
 Gungrave		4	26
 Gunpowder		4	3
@@ -413,7 +425,10 @@ Gyeongseong Creature		4	17
 Gypsy		4	6
 Gypsy	2017	4	10
 Os Gatões	1979	4	13
-The Girls: A Khloé Kardashian Project		4	6
+The Girls: A Khloé Kardashian Project (2026)		4	6
 The Golden Egg		4	12
 The Graft		4	8
+The Great 2022		4	30
+The Great Australian Bake Off		4	1
+The Great British Bake Off		4	2
 The Guest		4	4

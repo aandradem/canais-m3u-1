@@ -1,3 +1,4 @@
+The Ultimate Fighter		0	1
 Übel Blatt	2025	0	12
 Uchi no Maid ga Uzasugiru!		0	12
 Uchi no Shishou wa Shippo ga Nai		0	8
@@ -10,7 +11,7 @@ Uga-Uga	2000	0	150
 Ugly Americans		0	31
 Ugly Betty		0	85
 Ugly Betty	2006	0	84
-Uglymug, Epicfighter		0	12
+Uglymug Epicfighter		0	12
 Última Coisa que Diria a Você		0	11
 Última Coisa que Diria a Você	2021	0	11
 Ultima Hora		0	6
@@ -28,7 +29,9 @@ Ultraman		0	31
 Ultraman Blazar		0	25
 Ultraman Omega		0	8
 Ultraman Teo (2026)		0	20
-Ultras: Paixão e Morte		0	3
+Ultraman Trigger: New Generation Tiga		0	18
+Ultramarine Magmell		0	13
+Ultras: Paixão e Morte (2026)		0	3
 Ulysses: Jeanne d'Arc and the Alchemist Knight		0	12
 Um Advogado Fora da Lei		0	16
 Um Advogado por um Dólar		0	12
@@ -43,14 +46,14 @@ Um Amor Impossível! Ou não...	2025	0	16
 Um Amor no Paraíso		0	12
 Um Amor no Paraíso	2025	0	12
 Um Amor Que Ilumina		0	10
-Um Amor Que Ilumina	2026	0	6
+Um Amor Que Ilumina	2026	0	10
 Um Amor Tao Bom		0	26
 Um Anjo Caiu do Céu		0	140
 Um Anjo Caiu do Céu	2001	0	140
 Um Anjo dos Infernos		0	13
 Um Arremesso Overtime Elite		0	12
 Um Artista Polêmico		0	6
-Um Assassino Entre Amigos		0	6
+Um Assassino Entre Amigos		0	7
 Um Assunto Privado		0	8
 Um Assunto Privado	2022	0	8
 Um Beijo do Gordo		0	4
@@ -95,9 +98,9 @@ Um Dia Qualquer		0	11
 Um Dia Qualquer	2020	0	11
 Um Diabo na Familia O Caso de Ruby Franke		0	3
 Um Distrito do Além		0	6
-Um dos Garotos		0	4
-Um dos Nossos David Chase e a Familia Soprano		0	2
-Um Drink no Inferno		0	30
+Um dos Garotos		1	4
+Um dos Nossos David Chase e a Familia Soprano		1	2
+Um Drink no Inferno		1	30
 Um Espião Entre Amigos		1	6
 Um Espião Entre Amigos	2022	1	6
 Um Espião Infiltrado		1	8
@@ -147,7 +150,7 @@ Um Pouco de Luz do Sol		1	35
 Um Pouco Grande Demais	2018	1	13
 Um Rapaz Adequado		1	6
 Um Refúgio Para o Amor		1	124
-Um Romance Sem Igual		1	8
+Um Romance Sem Igual		1	10
 Um Sonho até Você		1	12
 Um Sonho até Você	2026	1	12
 Um Tanto Familiar		1	8
@@ -163,6 +166,7 @@ Um Vento Louco - Bir Deli Ruzgar		1	6
 Um Yakuza Genial: Tatsu Imortal		1	10
 Uma Advogada Extraordinária		1	16
 Uma Armadilha Chamada Desejo		1	71
+Uma Babá Milionária	2026	1	51
 Uma Bela Impostora		1	101
 Uma Casa de Familia		1	11
 Uma Casa na Pradaria	2026	1	8
@@ -174,6 +178,7 @@ Uma Escolha do Coração		1	76
 Uma Esposa em Miniatura	2026	1	10
 Uma Estrela Mais Radiante Que o Sol	2025	1	12
 Uma Família da Pesada	1999	1	464
+Uma Família de Peso		1	14
 Uma Família Exemplar		1	10
 Uma Família Inusitada	2024	1	12
 Uma Família Perfeita		1	8
@@ -193,11 +198,11 @@ Uma Morte em Vermelho		1	4
 Uma Mulher de Substância		1	3
 Uma Noite de Crime		1	20
 Uma Noite de Primavera	2019	1	16
-Uma Noite em Idaho Os Assassinatos na Faculdade		1	4
-Uma Nova Mulher		1	24
-Uma Nova Mulher	2022	1	24
-Uma Nova Mulher - Zeytin Agaci		1	16
-Uma Nova Vida		1	33
+Uma Noite em Idaho Os Assassinatos na Faculdade		2	4
+Uma Nova Mulher		2	24
+Uma Nova Mulher	2022	2	24
+Uma Nova Mulher - Zeytin Agaci		2	16
+Uma Nova Vida		2	33
 Uma Nova Vida - Yeni Hayat		2	9
 Uma Odisséia Coreana		2	20
 Uma Odisséia Coreana	2017	2	20
@@ -215,7 +220,7 @@ Uma Só Voz Cantando	2022	2	15
 Uma Turma Genial		2	10
 Uma Verdadeira Vida de Inseto		2	10
 Uma Verdadeira Vida de Inseto	2024	2	10
-Uma Vida Nova		2	33
+Uma Vida Nova		2	65
 Uma Vizinha de Outro Mundo		2	12
 Umamusume: Cinderella Gray	2025	2	23
 Umamusume: Pretty Derby		2	39
@@ -233,7 +238,7 @@ Undead Unluck	2023	2	24
 Undefeated Bahamut Chronicle		2	10
 UNDER NINJA		2	12
 Under Salt Marsh		2	6
-Under The Dome		2	38
+Under The Dome		2	39
 Undercover High School		2	12
 Underdogs: Coadjuvantes Selvagens		2	5
 Underground - Uma História de Resistência		2	10
@@ -251,7 +256,7 @@ Unidentified with Demi Lovato		2	4
 Unidos: Manchester City Tricampeão		2	6
 Unidos: Manchester City Tricampeão	2024	2	6
 Unidos pelo Destino - Purgatorio - Limbo - Arafta - Bound by Fate		2	97
-Unigata		2	103
+Unigata		2	104
 UniteUp!		2	25
 Unitopia		2	2
 Universal Basic Guys		2	13
@@ -259,8 +264,9 @@ Universal Basic Guys	2024	2	13
 Universo Ashley Garcia		2	8
 Universos Paralelos		2	6
 Unknown		2	12
-Unlucky Bae		2	10
-Unlucky Bae	2026	2	6
+Unknown Serial Killers of America		2	3
+Unlucky Bae		2	7
+Unlucky Bae	2026	2	10
 Unmasked		2	3
 Unnamed Memory		2	36
 UnREAL		2	39
@@ -284,7 +290,7 @@ Usakame		2	12
 Use Sua Voz		2	3
 Ushinawareta Mirai Wo Motomete		2	12
 Ushio e Tora		2	26
-Uta No Prince-Sama		2	13
+Utan filter – längdlandslaget mot OS		2	32
 Utawarerumono		2	47
 Utopia		2	8
 Uzak Sehir		2	57

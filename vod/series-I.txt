@@ -11,9 +11,9 @@ I'd Do It All Over Again for You (2026)		0	23
 I Hate You Juliet		0	18
 I Have a Crush at Work		0	12
 I Have a Lover		0	50
-I, Jack Wright		0	6
+I Jack Wright		0	6
 I Know This Much Is True		0	6
-I Left my A-Rank Party to Help My Former Students Reach the Dungeon Depths!		0	25
+I Left my A Rank Party to Help My Former Students Reach the Dungeon Depths		0	25
 I Love LA		0	8
 I Love LA	2025	0	8
 I Love Paraisópolis		0	208
@@ -24,7 +24,7 @@ I'm Dying Up Here		0	20
 I'm Dying Up Here	2017	0	20
 I'm Getting Married to a Girl I Hate in My Class		0	12
 I'm Giving the Disgraced Noble Lady I Rescued a Crash Course in Naughtiness		0	12
-I'M KODAMA KAWASHIRI	2022	0	24
+I'M KODAMA KAWASHIRI (2022)		0	24
 I'm Living with an Otaku NEET Kunoichi!?		0	21
 I'm Quitting Heroing	2022	0	12
 I'm Standing on a Million Lives		0	14
@@ -35,15 +35,17 @@ I May Be a Guild Receptionist, but I'll Solo Any Boss to Clock Out on Time		0	12
 I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time		0	12
 I May Destroy You	2020	0	12
 I Parry Everything		0	12
+I Survived a Serial Killer		0	4
 I Told Susent About You		0	10
 I've Been Killing Slimes For 300 Years And Maxed Out My Level		0	14
-I Wanna Be Sup'Tar		0	8
+I Wanna Be Sup'Tar (2026)		0	8
 I Want to End This Love Game	2026	0	12
 I Want to Escape from Princess Lessons		0	12
 I Want to Love You Till Your Dying Day	2026	0	13
 I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability		0	23
+Iain Stirling's Roast The Internet		0	1
 IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas	2026	0	12
-IC- Investigação Criminal		0	12
+IC- Investigação Criminal		0	23
 IC- Investigação Criminal	2026	0	23
 iCarly		0	100
 iCarly [119243]		0	98
@@ -54,7 +56,7 @@ Ichijyoma Mankitsu Gurashi (2026)		0	11
 Ícones da Vida Selvagem		0	14
 Icônica: de Faxineira a Fashionista		0	50
 Icônica: de Faxineira a Fashionista	2026	0	50
-ID:Invaded		0	11
+ID:Invaded		0	13
 Ideias à Venda		0	6
 Ideias à Venda	2022	0	6
 Ideias Sinistras		0	8
@@ -68,6 +70,7 @@ IDOLiSH7		0	48
 Idolls!	2021	0	10
 Idoly Pride		0	12
 Ieyasu	2023	0	48
+If It's for My Daughter, I'd Even Defeat a Demon Lord		0	12
 If You Wish Upon Me		0	16
 II Guerra Mundial: Filmes Perdidos		0	10
 Ijiranaide, Nagatoro-san		0	24
@@ -80,7 +83,7 @@ Ilha das Cobras - Caçadores do Tesouro Perdido	2015	0	6
 Ilha das Formas		0	18
 Ilha das Formas	2023	0	10
 Ilha de Ferro		0	22
-Ilha de Peixe Grande		0	6
+Ilha de Peixe Grande		0	84
 Ilha do Amor	2019	0	51
 Ilha dos Desafios		0	26
 Ilha dos Desafios [6618]		0	115
@@ -95,9 +98,9 @@ Ilhas Tropicais		0	3
 Iludida		0	149
 Iludida	2020	0	149
 Iludida - Sadakatsiz		0	149
-Iluminadas		0	8
-Iluminadas	2022	0	8
-Ilusão Mortal		0	6
+Iluminadas		1	8
+Iluminadas	2022	1	8
+Ilusão Mortal		1	6
 Ilusão Mortal	2026	1	6
 Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic		1	12
 Im Getting Married to a Girl I Hate in My Class		1	12
@@ -117,7 +120,7 @@ Imperfeitos		1	10
 Império		1	306
 Império da Dor		1	6
 Império da Dor	2023	1	6
-Império da Fé: Abusos e Segredos		1	4
+Império da Fé: Abusos e Segredos	2023	1	4
 Império da Ostentação		1	26
 Império da Ostentação: Nova York		1	8
 Imperio de Amsterda		1	7
@@ -134,11 +137,13 @@ In Love Forever The Series	2026	1	9
 In/Spectre		1	14
 In the Clear Moonlit Dusk		1	12
 In the Dark		1	39
+In the Eye of the Storm: Chasers		1	1
 In the Heart of Kunoichi Tsubaki		1	12
 In the Land of Leadale		1	12
 In the Long Run		1	19
 IN THE SOOP Friendcation		1	4
 In Your Heart		1	8
+In Your Heart 2022		1	8
 Inacreditável		1	8
 Inacreditável com Dan Aykroyd		1	10
 Inacreditável com Dan Aykroyd	2023	1	10
@@ -193,12 +198,14 @@ Insaciável		1	22
 Insânia		1	8
 Insatiable		1	12
 Insecure		1	44
-Insensato Coração	2011	1	270
-Inseparable (2026)		1	12
-Inside		1	16
-Inside EUA		1	9
-Inside Man		1	4
+Insensato Coração	2011	2	270
+Inseparable (2026)		2	12
+Inside		2	16
+Inside EUA		2	9
+Inside Man		2	4
 Inside No 9		2	6
+Inside North Koreas Dynasty		2	4
+Inside the Four Seasons: Park Lane		2	2
 Insider		2	16
 Insiders		2	14
 Insight BP		2	19
@@ -243,7 +250,7 @@ InuYasha	2000	2	307
 INUYASHIKI O ÚLTIMO HERÓI		2	1
 INVADERS of the ROKUJYOMA!?		2	12
 Invasão		2	42
-Invasão	2021	2	42
+Invasão	2021	2	29
 Invasão a Paris	2024	2	16
 Invasão Secreta		2	6
 Invasão Secreta	2023	2	6
@@ -273,9 +280,10 @@ Irmandade		2	14
 Irmandade Ariana: Terror Nos Estados Unidos		2	4
 Irmandade Ariana: Terror nos Estados Unidos	2025	2	4
 Irmão do Jorel		2	126
+Irmãos		2	4
 Irmãos à Obra		2	264
 Irmãos à Obra: Lar Sempre Lar		2	51
-Irmãos à Obra: Sob Pressão		2	14
+Irmãos À Obra: Sob Pressão	2026	2	14
 Irmãos Construtores e a Fábrica de Sonhos		2	15
 Irmãos Construtores e a Fábrica de Sonhos	2023	2	15
 Irmãos Coragem	1995	2	153
@@ -285,21 +293,22 @@ Irmãos Sun	2024	2	8
 Irmãos Voltaggio: Batalha de Chefs		2	6
 Irmãs de Cela: New Orleans		2	3
 Irmãs Divorciadas de Tyler Perry		2	16
-Irodorimidori	2022	2	8
+Irodorimidori (2022)		2	8
 IRODUKU: O Mundo em Cores		2	13
 Iron Chef América: Os Legendários		2	12
 Iron Chef Brasil		2	8
 Iron Chef Brasil	2022	2	8
-Iron Chef: Em Busca de uma Lenda		2	8
-Iron Chef- México		2	8
-Iron Wok Jan!		2	12
-Irracional	2024	2	8
-Irracional: A Ciência do Crime		2	11
-Irracional: A Ciência do Crime	2023	2	11
-Irreverent		2	10
-IS: Infinite Stratos		2	23
-Is the Order a Rabbit?		3	10
+Iron Chef: Em Busca de uma Lenda		3	8
+Iron Chef- México		3	8
+Iron Wok Jan! (2026)		3	12
+Irracional	2024	3	8
+Irracional: A Ciência do Crime		3	11
+Irracional: A Ciência do Crime	2023	3	7
+Irreverent		3	10
+IS: Infinite Stratos		3	23
+Is the Order a Rabbit?		3	22
 Isa TKM	2008	3	110
+Isabel Raad: Behind the Curtains		3	3
 Isakapatnam		3	7
 Isekai Cheat Magician		3	11
 Isekai Izakaya: Japanese Food From Another World		3	18
@@ -310,7 +319,7 @@ Isekai Office Worker The Other Worlds Books Depend on the Bean Counter		3	12
 Ishura		3	24
 Ishura	2024	3	24
 Island	1996	3	12
-Isolados no Alasca		3	8
+Isolados no Alasca	2015	3	8
 Israel Ira EUA A Longa Guerra		3	2
 Israel Nos Passos de Jesus		3	5
 Israel Uma Terra Duplamente Prometida		3	2
@@ -321,11 +330,13 @@ Isso é um Bolo	2022	3	24
 Isso e um Bolo Halloween		3	7
 Isso é um Bolo Halloween	2025	3	4
 Isso é um Bolo Vamos Celebrar		3	7
+Isso Nao E Despesa		3	10
 Isso Se Chama Amor		3	16
 Isso Vai Doer		3	7
 Isto é Ciência com Mark Rober		3	6
 Isto É futebol		3	6
 IT: Bem-Vindos a Derry	2025	3	8
+It’ll be Alright on the Night		3	1
 It's a Sin	2021	3	5
 It's Always Sunny in Philadelphia		3	167
 It's Bruno!		3	8
@@ -334,7 +345,7 @@ It: Uma Obra-Prima do Medo		3	1
 Itaewon Class		3	16
 Itazura na Kiss		3	25
 Itoshi no Muuco		3	17
-Its Always Sunny in Philadelphia		3	168
+Its Always Sunny in Philadelphia		3	169
 Its Not Like That		3	3
 Iwa Kakeru! Sport Climbing Girls		3	12
 Iwájú	2024	3	6
@@ -345,5 +356,7 @@ iZombie	2015	3	71
 Izumo: Takeki Tsurugi no Senki		3	12
 O imperio Xyrin		3	16
 The Idolmaster Million Live		3	12
+The Immortal		3	6
+The Incident Room		3	1
 The Invisible Man and His Soon to Be Wife		3	12
 The Irrational		3	27

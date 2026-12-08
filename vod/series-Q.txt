@@ -9,7 +9,7 @@ Quadro Negro - Kara Tahta		0	20
 Quality Assurance in Another World		0	13
 Quando as Cigarras Choram		0	25
 Quando As Luzes Se Apagam		0	6
-Quando Chama o Coração	2014	0	126
+Quando Chama o Coração	2014	0	147
 Quando Eu Encontrar a Lua		0	27
 Quando Me Apaixono		0	182
 Quando Ninguém Nos Vê		0	8
@@ -51,13 +51,15 @@ Que Chegue a Você: Kimi ni Todoke	2009	0	33
 Que Chegue a Você: Kimi ni Todoke	2023	0	12
 Que Cilada!		0	12
 Que Falta Você Me Faz	2025	0	5
-Que História é Essa, Porchat?		0	263
+Que Fria!		0	5
+Que História é Essa, Porchat?		0	264
 Que Legal, Scooby-Doo!	2015	0	52
+Que Monstro Te Mordeu?		0	50
 Que Mundo e Esse		0	45
 Que Mundo Maravilhoso		0	8
 Que Pobres Tao Ricos - Que Pobres Tan Ricos		0	167
 Que Rei Sou Eu?		0	185
-Que Rei Sou Eu?	1989	0	119
+Que Rei Sou Eu?	1989	0	204
 Que Seja Doce		0	431
 Quebra-cabeça Criminal		0	16
 Quebra-Cabeça Mortal		0	2
@@ -78,8 +80,8 @@ Queer As Folk	2000	0	73
 Queer Eye		0	65
 Queer Eye: Brasil		0	6
 Queer Eye: Brasil	2022	0	6
-Queer for Fear: The History of Queer Horror		0	4
-Quem Ama Cuida		0	167
+Queer for Fear The History of Queer Horror		0	4
+Quem Ama Cuida		0	172
 Quem Ama Cuida	2026	0	172
 Quem Casa Quer Casa		0	10
 Quem Contratou o Assassino	2025	0	6
@@ -96,8 +98,8 @@ Quem Está a Teu Lado		0	10
 Quem Financiou Hitler?		0	4
 Quem Matou Malcolm X?		0	6
 Quem Matou Malcolm X	2019	0	6
-Quem Matou María Marta?		0	4
-Quem Matou Nossa Filha		0	4
+Quem Matou María Marta?	2020	1	4
+Quem Matou Nossa Filha		1	4
 Quem Matou Otto Mueller? (2022)		1	8
 Quem Matou Sara?		1	25
 Quem Somos Nós? Edição de Colecionado		1	25
@@ -134,10 +136,10 @@ Quilos Mortais: Como Eles Estão Agora?		1	47
 Quilos Mortais Italia		1	21
 Quilos Mortais: Itália	2018	1	8
 Quilos Mortais México		1	7
-Quilos Mortais México	2024	1	7
+Quilos Mortais México	2024	1	2
 QUINTUPLICOU		1	6
 QUINTUPLICOU	2022	1	6
-Quite the Girl		1	29
+Quite the Girl (2026)		1	29
 Quiz		1	3
 Quiz: Quem Quer Ser um Milionário?		1	3
 The Queen Who Crowns		1	12

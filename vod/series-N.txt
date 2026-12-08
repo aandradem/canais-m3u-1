@@ -1,4 +1,5 @@
-As Nove Emoções		0	9
+A Nova Vida de Ana		0	91
+As Nove Emoções (2021)		0	9
 Na Cama com Pitanda		0	10
 Na Cola dos Assassinos		0	8
 Na Corda Bamba	2019	0	189
@@ -73,7 +74,7 @@ Nao E Bem Assim	2026	0	8
 Não é uma Caixa		0	8
 Não é uma Caixa	2025	0	8
 Não Estou Morta!		0	23
-Não Estou Morta!	2023	0	23
+Não Estou Morta!	2023	0	13
 Não Fale com Estranhos		0	8
 Não Foi Minha Culpa: Brasil		0	10
 Não Foi Minha Culpa: Brasil	2022	0	10
@@ -83,7 +84,7 @@ Não Me Abandone Jamais		0	12
 Nao Me Chame de Senhora		0	12
 Nao Me Esquecerei de Voce		0	8
 Não nos Calaremos		0	8
-Não nos Calaremos	2024	0	8
+Não nos Calaremos	2024	0	7
 Não Provoque		0	10
 Não se Apaixone - Kaderimin Yazıldığı Gün		0	50
 Não solte a minha Mão - Elimi Bırakma		0	59
@@ -97,14 +98,13 @@ Não vou segurar sua mão - Vermem Seni Ellere		0	9
 Naomi		0	13
 Naquela Noite	2026	0	6
 Narco Circus		0	4
-Narco Hack (2026)		0	3
+Narco Hack (2026)		1	3
 Narco-Santos		1	6
 Narcoamérica		1	4
 Narcos	2015	1	30
 Narcos: México	2018	1	30
 Narcosatânica	2023	1	3
 Narcoworld: Histórias do Tráfico		1	4
-Narenare -Cheer for you!		1	12
 Narrativas Negras Não Contadas		1	9
 Narrativas Negras Não Contadas	2024	1	6
 Narue No Sekai		1	12
@@ -123,7 +123,7 @@ Nasdrovia		1	12
 Nasdrovia	2020	1	12
 Nashville: No Ritmo da Fama		1	124
 Natal com Donna Hay		1	4
-Nathan for You		1	30
+Nathan For You		1	30
 National Geographic: As Várias Faces da Terra		1	5
 National Geographic: As Várias Faces da Terra	2021	1	5
 Natsu No Arashi		1	13
@@ -138,7 +138,7 @@ NCIS: Investigação Naval	2003	1	508
 NCIS: Los Angeles	2009	1	322
 NCIS: New York (2026)		1	3
 NCIS: Nova Orleans	2014	1	155
-NCIS: Origins	2024	1	40
+NCIS: Origins	2024	1	43
 NCIS: Sydney	2023	1	38
 NCIS Tony e Ziva		1	10
 NCIS: Tony & Ziva	2025	1	10
@@ -146,9 +146,9 @@ Neagley: Detetive Particular	2026	1	8
 Neanderthal Apocalypse		1	2
 Necaxa		1	10
 Necronomico and the Cosmic Horror Show		1	12
-Necrópolis		1	8
+Necrópolis	2019	1	8
 Needless		1	24
-NEEDY GIRL OVERDOSE	2026	1	13
+NEEDY GIRL OVERDOSE	2026	1	33
 Neemias	2024	1	7
 Negative Positive Angler		1	12
 Negociador		1	8
@@ -168,7 +168,7 @@ Neon Genesis Evangelion: Platinum Edition (Renewal of Evangelion		1	20
 Nerd of the Dead		1	4
 Nero		1	8
 Nero	2025	1	8
-Nesha e Jaz Contra o Peso		1	6
+Nesha e Jaz Contra o Peso		1	8
 Nesha e Jaz Contra o Peso	2025	1	6
 Neuland		1	6
 Nevasca de Natal		1	6
@@ -185,6 +185,7 @@ News Anchor		1	10
 Newtopia	2025	1	8
 NeXt		1	10
 Next Door Witch J		1	12
+Next Gen NYC		1	3
 Next in Fashion		1	14
 Neymar: O Caos Perfeito		1	3
 Nian Wushuang		1	14
@@ -195,7 +196,6 @@ NieR:Automata Ver1.1a	2023	1	24
 Night Head 2041	2041	1	12
 Night Stalker: Tortura e Terror		1	4
 Night Tales	2026	1	24
-Night Warriors: Darkstalkers Revenge		1	3
 Nightflyers		1	10
 Nightsleeper	2024	1	6
 Nijiyon Animation		2	24
@@ -235,7 +235,7 @@ No.1 Sentai Gozyuge	2025	2	43
 No 1 Sentai Gozyuger		2	49
 No.6		2	11
 No Ano Que Vem	2024	2	5
-No Caminho		2	8
+No Caminho		2	14
 No Caminho	2024	2	8
 No Caminho com Irina Rimes	2022	2	7
 No Caminho da Vida - Hayat Yolunda		2	13
@@ -244,7 +244,7 @@ No Escape		2	7
 No Escuro		2	52
 No Escuro	2019	2	52
 No Fogo Com Bronze		2	10
-No Fogo Com Bronze	2026	2	6
+No Fogo Com Bronze	2026	2	10
 No Game, No Life		2	12
 No Limite		2	53
 No Limite da Lei		2	8
@@ -253,10 +253,10 @@ No Longer Allowed in Another World		2	12
 No Man's Land		2	8
 No Mans Land		2	8
 No Mundo da Luna		2	10
-No mundo inteiro,só você se conectou a mim (2026)		2	12
+No mundo inteiro, só você se conectou a mim (2026)		2	12
 No Mundo, Novamente		2	40
 No - Nó - Dugum		2	8
-No Olho da Tempestade	2024	2	16
+No Olho da Tempestade	2024	2	19
 No Olho da Tempestade: Caçadores de Tornados	2026	2	6
 No Rancho Fundo		2	171
 No Rancho Fundo	2024	2	99
@@ -311,7 +311,7 @@ Nossa Cidade - Kasaba		3	8
 Nossa Geração	2025	3	24
 Nossa Historia - Bizim Hikaye		3	70
 Nosso Destino		3	16
-Nosso Destino	2023	3	16
+Nosso Destino	2023	3	2
 Nosso Eterno Verão		3	16
 Nosso Hakone Ekiden		3	4
 Nosso Intérprete		3	36
@@ -322,7 +322,7 @@ Nosso Segredo		3	4
 Nosso Segredo	2005	3	2
 Nosso segredo - İkimizin Sırrı		3	10
 Nosso Universo		3	12
-Nossos Dias Deslumbrantes		3	36
+Nossos Dias Deslumbrantes		3	30
 Nossos Dias Deslumbrantes	2026	3	36
 Nossos Dias Dourados		3	50
 Nossos dias Felizes	2026	3	122
@@ -330,12 +330,13 @@ Nossos momentos de chocolate		3	2
 Nossos Oceanos		3	5
 Nossos Rastros no Vaticano - Vatikandaki Izlerimiz		3	8
 Nostradamus: Fim dos Dias		3	8
+Not Going Out		3	6
 Not Others		3	12
 Not Yours		3	11
 Notas da Última Fila		3	6
 Notas da Última Fila	2026	3	6
 Notre-Dame: Catedral em Chamas		3	6
-Noturno		3	6
+Noturno		3	7
 Noturno	2026	3	7
 Noturnos		3	6
 NOUR	2026	3	10
@@ -351,6 +352,7 @@ Nove às Seis	2026	3	4
 Nove Corpos em um Necrotério Mexicano		3	6
 Nove Corpos em um Necrotério Mexicano	2025	3	6
 Nove Desconhecidos	2021	3	16
+Nove Místicos		3	23
 Nove Peças		3	11
 Nove Peças	2025	3	11
 Novela		3	8
@@ -379,5 +381,6 @@ Nutri Ventures - Em Busca dos 7 Reinos	2012	3	40
 NY Ink		3	19
 Nyaight of the Living Cat		3	12
 Nyanko Days		3	9
+The Never Ending Murder		3	2
 The New Pope		3	9
 The North Water		3	4

@@ -5,6 +5,7 @@ Jack Frost		0	6
 Jack of All Trades Party of None		0	12
 Jack Ryan de Tom Clancy	2018	0	30
 Jack! – Um programa sobre gentileza		0	16
+Jagamae Sangeetham		0	8
 Jaguar		0	6
 Jake Long: O Dragão Ocidental	2005	0	55
 Jaku Chara Tomozaki kun		0	27
@@ -14,6 +15,7 @@ James May: Nosso Homem no ...	2020	0	12
 James May Nosso Homem no Japao		0	15
 James May - O Mestre-Cuca!		0	7
 Jamestown		0	23
+Jamie's 20 Minute Meals		0	1
 Jamie Vs Britney: O Julgamento da Família Spears		0	2
 Jana Marcada para a Vida		0	6
 Jane	2023	0	15
@@ -29,8 +31,9 @@ Jared Fogle: O Monstro do Subway		0	3
 Jasmine		0	6
 Jay e Pamela		0	8
 Jay e Pamela	2025	0	8
-JAŸ-Z in 8		0	8
+JAŸ-Z in 8 (2026)		0	8
 Jeannie	1973	0	16
+Jeannie e um Genio		0	139
 jeen-yuhs Trilogia Kanye		0	3
 Jeffrey Dahmer: Assassino Canibal		0	4
 Jeffrey Dahmer: Assassino Canibal	2019	0	4
@@ -59,7 +62,7 @@ Jezabel		0	81
 JFK One Day In America		0	3
 Jiban - O Policial de Aço		0	52
 Jigoku Sensei Nube		0	3
-Jigokuraku		0	13
+Jigokuraku		0	25
 Jigokuraku	2023	0	23
 Jin		0	22
 Jingai-san no Yome		0	12
@@ -77,13 +80,14 @@ Joan		0	6
 Joan	2024	0	6
 Joan de Arcadia		0	45
 Joan of Arcadia		0	45
+Joana, a Virgem		0	75
 João de Deus: Cura e Crime		0	4
 Joao Rock		0	7
 Joao Sem Deus A Queda de Abadiania		0	3
 Joe Mazza: O Homem das Casas		0	10
 Joe Mazza: O Homem das Casas	2022	0	10
 Joe Pickett		0	20
-Joe, um Cara Comum		0	18
+Joe, um Cara Comum	2023	0	18
 Jogada de Risco	2026	0	8
 Jogando Bem		0	4
 Jogando Bem	2025	0	4
@@ -94,14 +98,15 @@ Jogando Go		0	22
 Jogo Comprado		0	6
 Jogo Cruzado		0	8
 Jogo Cruzado	2025	0	8
-Jogo da Lava		0	20
-Jogo da Lava	2020	0	20
-Jogo de Amor e Fantasia		0	32
-Jogo de Espiões		0	13
+Jogo da Lava		1	20
+Jogo da Lava	2020	1	20
+Jogo de Amor e Fantasia		1	32
+Jogo de Espiões		1	13
 Jogo de Espiões: Histórias da Guerra Fria		1	3
 Jogo do Namoro	2025	1	12
 Jogo Mortal		1	38
 Jogos Copa do Mundo		1	52
+Jogos Copa do Mundo 2022		1	52
 Jogos do Destino		1	58
 Jogos do Destino	2021	1	58
 Jogos do Destino - Baht Oyunu		1	58
@@ -115,10 +120,11 @@ John Wayne Gacy: Palhaço Assassino	2021	1	6
 Johnny Bravo	1997	1	62
 Johnny Depp x Amber Heard		1	3
 Johnny Test		1	234
+Johnny Vegas' Little Shop of Antiques		1	1
 Johnny vs. Amber		1	2
 Joia da Coroa		1	60
 Joia Rara	2013	1	172
-Joia Sagrada		1	1
+Joia Sagrada		1	2
 Joias Sobre Rodas: O Sonho		1	18
 Jojo Nove e Meia		1	23
 JoJo's Bizarre Adventure	2012	1	202
@@ -147,8 +153,9 @@ Joshi Kausei		1	12
 Joshikousei no Mudazukai		1	12
 Josie e as Gatinhas no Espaço		1	16
 Joukamachi no Dandelion		1	12
+Jouran The Princess of Snow and Blood		1	3
 Journal with Witch		1	13
-Journey With You		1	8
+Journey With You		1	7
 Journey With You	2026	1	8
 Jovem Davi		1	5
 Jovem Davi	2023	1	5
@@ -161,6 +168,7 @@ Jovem Solteiro à Procura		1	30
 Jovem Solteiro à Procura	2015	1	30
 Jovens Bruxas		1	177
 Jovens Construtores		1	8
+Jovens e Mães UK: Nova Geração		1	1
 Jovens Herdeiros		1	16
 Jovens Herdeiros	2022	1	16
 Jovens Milionários		1	8
@@ -172,6 +180,7 @@ Juacas	2017	1	25
 Juan Gabriel: Devo, Posso e Quero		1	4
 Juan Gabriel: Devo, Posso e Quero	2025	1	4
 Jubileu		1	10
+Judy Justice		1	18
 Jujutsu Kaisen	2020	1	79
 Julia		1	16
 Julia	2022	1	8
@@ -182,22 +191,23 @@ Julio & Verne		1	13
 Jun e Jun		1	8
 JUNI TAISEN: ZODIAC WAR		1	10
 Junior Bake off Brasil		1	7
+Junior Express		1	92
 Junji Ito Collection		1	12
 Junji Ito: Histórias Macabras do Japão	2023	1	12
 Junjo Romantica		1	22
 Juntas e Separadas		1	10
 Juntas & Separadas	2026	1	10
 Juramento de Honra - Seref Sozu		1	4
-Jurassic World: Acampamento Jurássico	2020	1	49
-Jurassic World: Teoria do Caos	2024	1	39
-Just a Little Game- Os Bastidores da LOUD		1	4
-Just Because!		1	12
-Just Beyond	2021	1	8
-Just Beyond / A Escola do Além		1	8
-Justiça	2016	1	48
-Justica 2		1	28
-Justiça Criminal: Estados Unidos		1	6
-Justiça Implacável		1	26
+Jurassic World: Acampamento Jurássico	2020	2	49
+Jurassic World: Teoria do Caos	2024	2	39
+Just a Little Game- Os Bastidores da LOUD		2	4
+Just Because!		2	12
+Just Beyond	2021	2	8
+Just Beyond / A Escola do Além		2	8
+Justiça	2016	2	48
+Justica 2		2	28
+Justiça Criminal: Estados Unidos		2	6
+Justiça Implacável		2	26
 Justiça Jovem		2	98
 Justiça por Malik Oussekine		2	4
 Justiça por Malik Oussekine	2022	2	4
@@ -206,9 +216,11 @@ Justiça Sem Limites		2	29
 Justica Tardia		2	20
 Justica Verdadeira		2	26
 Justificado		2	78
+Justificado 2010		2	78
 Justified		2	78
 Justified: Cidade Primitiva	2023	2	8
 Juuni Taisen		2	12
+Juushinki Pandora		2	3
 Juvenile Justice		2	10
 Juvenile Justice	2022	2	10
 Juventude Masculina		2	10
@@ -218,5 +230,6 @@ O Jogo da Abelha Rainha		2	10
 O Jogo da Vitima		2	16
 O Jogo de Viena (2026)		2	6
 O Juiz do Inferno		2	14
-O Justiceiro das Sombras		2	30
+O Justiceiro das Sombras	2026	2	30
 The Jetty		2	4
+The Jury: Murder Trial		2	2

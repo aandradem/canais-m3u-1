@@ -384,7 +384,7 @@ def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
     with open(os.path.join(out_dir, "indice.txt"), "wb") as f:
         f.write(indice_bytes)
 
-    arquivos_base = ["destaques.txt", "fichas.txt", "busca.txt"]
+    arquivos_base = ["destaques.txt", "fichas.txt", "busca.txt", "colecoes.txt", "marcas.txt"]
     series_indices = []
     for line in indice_txt.splitlines():
         line = line.strip()
@@ -548,7 +548,7 @@ def fundir_servidores_filmes_usuario(
                 if 0 <= idx < len(bases):
                     full = bases[idx]
         fl = full.lower()
-        if "nixplay.lat" in fl:
+        if "nixplay.lat" in fl or "newlive.cfd" in fl:
             return 0
         if "telaplay93.top" in fl:
             return 1

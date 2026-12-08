@@ -1,7 +1,10 @@
 A Fabrica de Kota		0	15
 A Fabrica de Vidro (2026)		0	6
 A Fenda Silenciosa (2026)		0	10
+A Filha do Rei Demônio é Boazinha Demais!!		0	12
+A Fragância Eterna		0	33
 A Fuga dos Sete		0	33
+As Forças Armadas Mais Severas do Mundo	2024	0	8
 F is for Family	2015	0	44
 F1 Academy		0	7
 F1: Dirigir para Viver		0	78
@@ -18,6 +21,7 @@ Fair Trade: Jogo Sujo		0	8
 Fairfax		0	16
 Fairfax	2021	0	16
 Fairy Gone		0	12
+Fairy Ranmaru: Anata no Kokoro Otasuke Shimasu		0	6
 Fairy Tail	2009	0	293
 FAIRY TAIL 100 YEARS QUEST		0	26
 Fairyland: A Era das Tentações		0	8
@@ -28,7 +32,8 @@ Fala Dercy		0	21
 Falando a Real	2023	0	33
 Falas Femininas Apresenta Louca		0	1
 Falcão e o Soldado Invernal	2021	0	6
-Fall in Love Again		0	21
+Falcon Crest		0	6
+Fall in Love Again		0	6
 Fall in Love Again	2026	0	21
 Fall in You	2025	0	24
 Fallen: Luz e Sombra	2024	0	8
@@ -41,6 +46,7 @@ Família Analógica		0	8
 Família da Meia-Noite	2024	0	4
 Família de Ferro		0	36
 Família de Ferro	2024	0	12
+Família de Heróis		0	5
 Família Dinossauros		0	65
 Família Dinossauros	1991	0	65
 Familia e Tudo		0	177
@@ -60,22 +66,23 @@ Família Sakir Pasa		0	14
 Família Soprano	1999	0	86
 Família Upshaw		0	60
 Family Law		0	40
-Family Register	2026	0	30
+Family Register	2026	0	93
 Famous in Love	2017	0	20
 Fanático		0	5
 Fancy Land		0	24
 Fanfare of Adolescence		0	13
 Fantasmas		0	72
-Fantasmas [126027]		0	94
-Fantasmas	2021	0	96
+Fantasmas [126027]		0	96
+Fantasmas	2021	0	94
 Fantasmas de Beirute		0	4
 Fantastico		0	11
 Fantasy Bishoujo Juniku Ojisan to		0	12
+Fare Dodgers: At War with the Law		0	1
 Farejando Novos Mundos		0	10
 Fargo	2014	0	51
 Farmacia Mundo Paralelo		0	12
 FARMAGIA		0	12
-Farming Life in Another World		0	12
+Farming Life in Another World		0	21
 Farzar		0	10
 Fascinação		0	141
 Fascinação	1998	0	141
@@ -85,19 +92,19 @@ Fast Layne		0	8
 Fastest Car		0	15
 Fastest Cars in the Dirty South		0	7
 Fastlane: Vivendo no Limite	2002	0	22
+Fatal Attraction		0	16
 Fatal Crossing As Garotas da Balsa		0	8
 Fatal Injections		0	8
 Fate: A Saga Winx		0	13
 Fate/Apocrypha		0	17
 Fate/EXTRA Last Encore		0	10
-Fate/Grand Order Absolute Demonic Front: Babylonia		0	13
-Fate/kaleid liner Prisma☆Illya		0	30
-Fate/stay night [Unlimited Blade Works]		0	36
-Fate/stay night	2006	0	25
-Fate/strange Fake		0	13
-Fate/Zero		0	25
-Fated to Love You		0	20
-Fatekaleid liner Prisma Illya		0	30
+Fate/Grand Carnival		1	2
+Fate/Grand Order Absolute Demonic Front: Babylonia		1	13
+Fate/stay night [Unlimited Blade Works]		1	36
+Fate/stay night	2006	1	25
+Fate/strange Fake		1	13
+Fate/Zero		1	25
+Fated to Love You		1	20
 Fatih		1	5
 Fatih Terim: Lenda do Futebol		1	4
 Fatih Terim: Lenda do Futebol	2022	1	4
@@ -128,7 +135,7 @@ Febre do Ouro		1	310
 Febre do Ouro America do Sul		1	5
 Febre do Ouro: Austrália		1	5
 Febre do Ouro: Austrália	2016	1	2
-Febre do Ouro: Caçadores de Riquezas		1	8
+Febre do Ouro: Caçadores de Riquezas		1	12
 Febre do Ouro: Corredeiras do Alasca		1	104
 Febre do Ouro: Família Hoffman		1	34
 Febre do Ouro: Família Hoffman	2022	1	22
@@ -151,12 +158,14 @@ Felicidade [88070]		1	203
 Felicidade	1991	1	203
 Felicidade em Família - Aile Saadeti		1	13
 Felicity		1	84
+Félix de Amor à Vida	2026	1	50
 Feliz		1	18
 Feliz!	2017	1	18
 Feliz Natal e Tal		1	8
 Felizes para Sempre		1	10
 Felizes para Sempre: Contos para Todas as Crianças		1	39
 Felizes para Sempre: Contos para Todas as Crianças	1995	1	39
+Fena: Pirate Princess		1	12
 Fera Ferida		1	320
 Fera Radical		1	203
 Fera Radical	1988	1	202
@@ -183,21 +192,21 @@ Feyenoord: Por Dentro do Time	2021	1	9
 FI - PHI - FI CI		1	22
 Fiasco		1	7
 Fiasco	2024	1	7
-Fichados: Primeira Vez Na Prisão		1	15
+Fichados: Primeira Vez Na Prisão		1	16
 Fidelidade		1	6
 Fidelidade	2022	1	6
 Fiel ao Amor		1	15
 Fiel ao Amor	2023	1	14
 Fifties Professionals		1	6
-Fight For You		1	12
-Fight Inc Por dentro do UFC		1	3
-Fight League Gear Gadget Generators		1	26
-Fight Night: The Million Dollar Heist	2024	1	8
-Fightland		1	8
-Fightland	2026	1	8
-Filhas de Eva		1	12
-Filhas do Sol - Güneşin Kızları		1	39
-Filhinho da Mamãe	2020	1	8
+Fight For You		2	12
+Fight Inc Por dentro do UFC		2	3
+Fight League Gear Gadget Generators		2	26
+Fight Night: The Million Dollar Heist	2024	2	8
+Fightland		2	8
+Fightland	2026	2	8
+Filhas de Eva		2	12
+Filhas do Sol - Güneşin Kızları		2	39
+Filhinho da Mamãe	2020	2	8
 Filho Pródigo		2	33
 Filhos da Anarquia	2008	2	92
 Filhos da Liberdade		2	3
@@ -211,7 +220,7 @@ Film Club		2	6
 Film Club	2025	2	2
 Filmes Que Marcam Época	2019	2	16
 Filthy Rich	2020	2	10
-Filtro		2	32
+Filtro (2025)		2	32
 Fim		2	10
 Fim	2023	2	10
 Fim Das Nações		2	3
@@ -223,17 +232,19 @@ Final Space	2018	2	36
 Finalmente Adultos		2	13
 Finalmente Adultos	2023	2	9
 Finders Keepers		2	4
+Finding Alice		2	6
 Fingida	2026	2	8
 Fique ao Meu Lado		2	11
 Fique Comigo		2	8
 Fique Comigo	2021	2	8
-Fire Country	2022	2	77
+Fire Country	2022	2	78
 Fire Force	2019	2	73
 Fired on Mars		2	8
+Fired Up		2	1
 Firefighter Daigo: Rescuer in Orange		2	23
 Fireflies		2	8
 Fireflies	2025	2	8
-Firefly Wedding (2026)		2	8
+Firefly Wedding (2026)		2	9
 First Love		2	9
 First love Again		2	6
 First Note of Love		2	12
@@ -264,12 +275,12 @@ Flint, o Detetive do Tempo		2	25
 Flint Town		2	8
 Flip Flappers		2	13
 Flocos de Neve -Kardelenler		2	10
-Flor		2	34
+Flor		2	40
 Flor do Caribe		2	213
 Flor do Caribe - Edicao Especial		2	151
 Flordelis: Em Nome da Mãe		2	4
 Flordelis: Questiona ou Adora		2	7
-Flores de Sangue		2	201
+Flores de Sangue		2	303
 Flores de Sangue - Kan Cicekleri		2	408
 Flores do Poder	2026	2	36
 Flores e Esperança		2	7
@@ -287,27 +298,30 @@ Flower of Evil		2	16
 Fluffy Paradise		2	12
 Flying Witch		2	1
 Fog Hill of Five Elements		2	7
-Fogo Ardente		2	39
-Fogo e Agua Criando os Filmes de Avatar		2	2
-Fogos de Artifício do Meu Coração		2	40
-Fogos de Artifício do Meu Coração	2023	2	39
-Folclore		2	13
-Folha Mágica	2013	2	52
-Fome de Loba		2	33
-Fome de Respostas		2	4
-Fome de Respostas	2022	2	4
-Fontes Termais de Outro Mundo Diarios de um entusiasta de termas que foi transportado para um paraiso		2	12
-Food for the Soul		2	12
+Fogo Ardente		3	39
+Fogo e Agua Criando os Filmes de Avatar		3	2
+Fogos de Artifício do Meu Coração		3	40
+Fogos de Artifício do Meu Coração	2023	3	40
+Folclore		3	13
+Folha Mágica	2013	3	52
+Fome de Loba		3	33
+Fome de Respostas		3	4
+Fome de Respostas	2022	3	4
+Fontes Termais de Outro Mundo Diarios de um entusiasta de termas que foi transportado para um paraiso		3	12
+Food for the Soul		3	12
+Food Samouraï		3	6
 Food Truck - A Batalha		3	30
+Food Truck: A Grande Corrida		3	2
 Food Wars Shokugeki no Soma		3	76
 Food Wars! Shokugeki no Soma	2015	3	86
 Foodie Love		3	8
 Foodie Love	2019	3	8
-Fool in love		3	14
+Fool in love		3	16
 Fool Night		3	12
 For All Mankind	2019	3	50
 For Life		3	23
 For Life: Lutando Por Justiça		3	24
+For the People		3	8
 For You in Full Blossom		3	25
 Fora da Bolha		3	6
 Fora da Prisão	2023	3	8
@@ -327,10 +341,13 @@ Força! Nakamura-kun!	2026	3	4
 Forca Negra A Lenda da Associacao Americana de Basquete		3	4
 Força Policial Indiana		3	7
 Força-Queer	2021	3	10
+Forest of Piano		3	16
 Forever		3	8
 Forever	2018	3	22
+Forever Home		3	1
 Forever Love	2020	3	28
 Forever: Uma Vida Eterna		3	22
+Forget That Night Your Majesty		3	9
 Forging Justice	2026	3	33
 Formacao Web Designer Profissional Othon Ciparoni	2024	3	369
 Formula 1 Dirigir para Viver		3	78
@@ -351,13 +368,16 @@ Frasier		3	72
 Frasier	1993	3	10
 Fraturas de um Passado		3	8
 Fraude em Hollywood Brilho Glamour e Golpe		3	3
+FreakAngels		3	9
 Freakazoid: Alto Forte e Maluco	1995	3	24
+Fred's Ultimate Hotels		3	3
 Free!		3	33
 Free Bert		3	6
 Free Bert	2026	3	6
 FreeKs		3	12
 FreeKs	2023	3	13
 Freeridge		3	8
+Fresh Off the Boat		3	2
 Freud		3	8
 Friendly Rivalry		3	16
 Friendly Rivalry (Rivalidade Amigável)		3	16
@@ -378,26 +398,26 @@ Fronteiras	2008	3	100
 Frontera Verde		3	8
 Frontier		3	18
 Frozen Valentine		3	9
-Fruits Basket		3	46
-Fubar		3	16
-Fubar	2023	3	16
-Fudêncio e Seus Amigos	2005	3	148
-Fugindo do Twin Flames		3	3
-Fugitivos, da Marvel	2017	3	33
-Fui um Objeto Sexual A Mulher na TV Espanhola		3	2
-Fukuyadou Honpo – Kyoto love story		3	12
-Fulfill	2026	3	8
-Full Clearing Another World under a Goddess with Zero Believers		3	9
-Full Count: Beisebol Coreano		3	10
-Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!		3	12
-Full Moon		3	26
-Fuller House		3	75
-Fullmetal Alchemist	2003	3	51
-Fullmetal Alchemist- Brotherhood		3	64
-Fumetsu no Anata e		3	62
-Fundação	2021	3	30
-Fundamentos do Prazer		3	3
-Funk Doc Popular e Proibido		3	6
+Fruits Basket		4	46
+Fubar		4	16
+Fubar	2023	4	16
+Fudêncio e Seus Amigos	2005	4	148
+Fugindo do Twin Flames		4	3
+Fugitivos, da Marvel	2017	4	33
+Fui um Objeto Sexual A Mulher na TV Espanhola		4	2
+Fukuyadou Honpo – Kyoto love story		4	12
+Fulfill	2026	4	8
+Full Clearing Another World under a Goddess with Zero Believers		4	9
+Full Count: Beisebol Coreano		4	10
+Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!		4	12
+Full Moon		4	26
+Fuller House		4	75
+Fullmetal Alchemist	2003	4	51
+Fullmetal Alchemist- Brotherhood		4	64
+Fumetsu no Anata e		4	62
+Fundação	2021	4	30
+Fundamentos do Prazer		4	3
+Funk Doc Popular e Proibido		4	6
 Funk.Doc: Popular & Proibido	2022	4	6
 Funkbol		4	5
 Funkbol	2022	4	18
@@ -412,21 +432,24 @@ Futebol A Hora da Verdade		4	10
 Futebol de Rua		4	78
 Futsal Boys!!!!!		4	10
 Futsuu no Joshikousei ga Yattemita.		4	15
-Futurama	1999	4	266
+Futurama	1999	4	272
 Future Man		4	34
 Future Man	2017	4	34
 Futuro Deserto		4	6
 Futuro Deserto	2026	4	6
-Fuufu Ijou, Koibito Miman.		4	12
+Fuufu Ijou, Koibito Miman.		4	15
 Fuuto Tantei		4	12
 Fuzuê		4	173
 Fuzuê	2023	4	88
-FX Fighter Kurumi-chan	2026	4	9
+FX Fighter Kurumi-chan	2026	4	10
+O Fantástico Mundo de Bobby		4	10
 Os Fosters: Família Adotiva		4	104
 The Fall of El Mayo	2026	4	3
 The Famous Five		4	1
 The Fated Magical Princess Who Made Me a Princesss		4	16
 The Ferragnez: La Serie		4	12
-The Five Star Weekend		4	8
+The Five Star Weekend (2026)		4	8
+The Flemish Bandits 2020		4	10
+The Forsaken Saintess and Her Foodie Road Trip in Another World		4	3
 The Founder of Diabolism Q		4	30
-The Frontier Lord Begins with Zero Subjects		4	12
+The Frontier Lord Begins with Zero Subjects (2026)		4	12
