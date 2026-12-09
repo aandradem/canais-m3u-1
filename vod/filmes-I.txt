@@ -1,517 +1,469 @@
-A Ilha dos Monstros (2017)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1824888.mp4
-A Ilha Esquecida (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386259.mp4
 A Ilha Esquecida 4K	dub=22:401823,26:401823
 A Incrivel Cecilia	dub=22:389472,26:389472
-A Incrível Eleanor 4K	dub=22:367700,26:367700,32:250899,http://minhamelhordns.vip:80/movie/65689527/29278256/1853922.mp4
-A Incrível Elisa (2022) (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387276.mp4
-A Incrível História de Henry Sugar 4K	dub=22:217279,26:217279,32:54121,http://minhamelhordns.vip:80/movie/65689527/29278256/1852348.mp4
+A Incrível Eleanor 4K	dub=22:367700,26:367700,32:250899
+A Incrível História de Henry Sugar 4K	dub=22:217279,26:217279,32:54121
 A Incrível História de Henry Sugar e Outros Três Contos 4K	dub=22:389156,26:389156,32:310327
-A Incrível História de Henry Sugar e Outros Três Contos 4K (2024) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386839.mp4
-A Incrivel Jornada II Perdidos em Sao Francisco (1996)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1862008.mp4
-A Incrível Mulher Que Encolheu (1981) (1981)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387007.mp4
-A Indústria do Vício (2024) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387220.mp4
-A Inocente Face do Terror (1972) (1972)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386975.mp4
 a invenção de Brasília	dub=22:380506,26:380506
-a invenção de Brasília - 0 (2001)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2328621.mp4
-As Irmas de Maria Madalena (2002)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1875558.mp4
-I Am a Hero (2016)	dub=20:153017,http://minhamelhordns.vip:80/movie/65689527/29278256/1859140.mp4	leg=18:276624.mp4?lang=leg
-I Am Lisa	dub=18:728773,http://minhamelhordns.vip:80/movie/65689527/29278256/1870719.mp4	leg=18:728773.mp4?lang=leg
-I Am Mother (2019)	dub=18:505948,20:2990.mkv,22:24012,26:24012,32:34011,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780231.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882626.mp4
-I Am Vengeance Retaliation	dub=22:129578,22:129566,26:129578,26:129566,32:4128,32:74830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803618.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859388.mp4	leg=32:74830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789295.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831933.mp4
-I Am What I Am	dub=18:839803,http://minhamelhordns.vip:80/movie/65689527/29278256/1824800.mp4
-I Am What I Am 2	dub=22:358056,26:358056,32:74840	leg=18:1154478.mp4?lang=leg,32:74840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789358.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838927.mp4
-I Am What I Am 2 - 2024 (L) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1823339.mp4
+I Am a Hero (2016)	dub=20:153017	leg=18:276624.mp4?lang=leg
+I Am Lisa	dub=18:728773	leg=18:728773.mp4?lang=leg
+I Am Mother (2019)	dub=18:505948,20:2990.mkv,22:24012,26:24012,32:34011,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780231.mp4
+I Am Vengeance Retaliation	dub=22:129578,22:129566,26:129578,26:129566,32:4128,32:74830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803618.mp4	leg=32:74830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789295.mp4
+I Am What I Am	dub=18:839803
+I Am What I Am 2	dub=22:358056,26:358056,32:74840	leg=18:1154478.mp4?lang=leg,32:74840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789358.mp4
 I Can't Think Straight	leg=18:31216.mp4?lang=leg
-I Live Alone (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1874549.mp4	leg=18:856015.mp4?lang=leg,20:155638,http://minhamelhordns.vip:80/movie/65689527/29278256/2330664.mp4
+I Live Alone (2021)	leg=18:856015.mp4?lang=leg,20:155638
 I Live Here Now	leg=18:1274134.mp4?lang=leg
 I'll Be Right There	dub=22:297089,22:297088,26:297089,26:297088,32:15609,32:74873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775753.mp4	leg=32:74873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789516.mp4
-I'll Be Right There (2024)	dub=20:251019,http://minhamelhordns.vip:80/movie/65689527/29278256/1809643.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1834659.mp4
+I'll Be Right There (2024)	dub=20:251019
 I Love Boosters	dub=22:385850,26:385850,32:308125	leg=32:308125,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799922.mp4
-I Love Us (2021)	dub=22:131091,26:131091,32:74835,http://minhamelhordns.vip:80/movie/65689527/29278256/1880048.mp4	leg=18:858672.mp4?lang=leg,20:155642,32:74835,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789326.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834780.mp4
+I Love Us (2021)	dub=22:131091,26:131091,32:74835	leg=18:858672.mp4?lang=leg,20:155642,32:74835,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789326.mp4
 I Love You (2020) (2020)	leg=20:154109
 I Love You Forever (2025)	leg=20:261386
 I'm Your Man (2011)	leg=20:155644
-I'm Your Venus	dub=22:329894,26:329894,32:74884	leg=18:1275897.mp4?lang=leg,32:74884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789577.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834712.mp4
-I Met A Girl	dub=22:73276,26:73276,32:74845	leg=32:74845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789386.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841994.mp4
+I'm Your Venus	dub=22:329894,26:329894,32:74884	leg=18:1275897.mp4?lang=leg,32:74884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789577.mp4
+I Met A Girl	dub=22:73276,26:73276,32:74845	leg=32:74845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789386.mp4
 I.S.S	dub=22:274993,22:274992,26:274993,26:274992,32:35947,32:74889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780742.mp4	leg=32:74889,32:289501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789610.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796410.mp4
-I.S.S. (2024)	dub=20:242845,http://minhamelhordns.vip:80/movie/65689527/29278256/1880542.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1844372.mp4
+I.S.S. (2024)	dub=20:242845
 I Saw the Face of God in the Jet Wash	dub=22:401697,26:401697	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802798.mp4
-I Saw the TV Glow	dub=22:279133,22:279132,26:279133,26:279132,32:49209,32:74855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783711.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1867655.mp4	leg=32:74855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789430.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828689.mp4
-I Still Believe	dub=22:42504,26:42504,32:74861	leg=32:74861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789453.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835564.mp4
+I Saw the TV Glow	dub=22:279133,22:279132,26:279133,26:279132,32:49209,32:74855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783711.mp4	leg=32:74855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789430.mp4
+I Still Believe	dub=22:42504,26:42504,32:74861	leg=32:74861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789453.mp4
 I Still Believe (2015)	leg=20:155640
-I Swear	dub=22:372952,22:367087,26:372952,26:367087,32:98336	leg=32:98336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794518.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840434.mp4
-I Used to Be Funny	dub=22:267699,26:267699,32:74850,http://minhamelhordns.vip:80/movie/65689527/29278256/1809033.mp4	leg=32:74850,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789410.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849262.mp4
+I Swear	dub=22:372952,22:367087,26:372952,26:367087,32:98336	leg=32:98336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794518.mp4
+I Used to Be Funny	dub=22:267699,26:267699,32:74850	leg=32:74850,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789410.mp4
 I Wanna Dance with Somebody A História de Whitney Houston	dub=22:187881,22:187880,26:187881,26:187880,32:56267,32:26802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785377.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778593.mp4	leg=32:74866,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789486.mp4
-I Wanna Dance with Somebody: A História de Whitney Houston (2022)	dub=20:150950,http://minhamelhordns.vip:80/movie/65689527/29278256/1886725.mp4	leg=20:155643,http://minhamelhordns.vip:80/movie/65689527/29278256/1834972.mp4
-I Wanna Dance with Somebody: A História de Whitney Houston 4K	dub=22:188214,26:188214,32:56267,http://minhamelhordns.vip:80/movie/65689527/29278256/1852712.mp4
+I Wanna Dance with Somebody: A História de Whitney Houston (2022)	dub=20:150950	leg=20:155643
+I Wanna Dance with Somebody A História de Whitney Houston 4K	dub=22:188214,26:188214,32:56267
 I Want Your Sex	dub=18:1288059,22:401041,26:401041	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802631.mp4
-I Was a Simple Man (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1815677.mp4	leg=18:632311.mp4?lang=leg,20:155639
+I Was a Simple Man (2021)	leg=18:632311.mp4?lang=leg,20:155639
 I Wish It Were You Eu Queria Que Fosse Voce	dub=22:389558,26:389558
-I Wrote This For You	dub=22:62560,26:62560,32:74879	leg=32:74879,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789546.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835762.mp4
-Ibiúna, Primavera Brasileira	dub=18:734668,22:242183,26:242183,http://minhamelhordns.vip:80/movie/65689527/29278256/1866633.mp4
-Ibiza: Tudo pelo DJ	dub=18:463053,http://minhamelhordns.vip:80/movie/65689527/29278256/2381073.mp4
-iBoy	dub=18:414190,http://minhamelhordns.vip:80/movie/65689527/29278256/1881646.mp4
+I Wrote This For You	dub=22:62560,26:62560,32:74879	leg=32:74879,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789546.mp4
+Ibiúna, Primavera Brasileira	dub=18:734668,22:242183,26:242183
+Ibiza: Tudo pelo DJ	dub=18:463053
+iBoy	dub=18:414190
 iCarly A Reunião	dub=18:1399732,22:403859,22:403858,26:403859,26:403858	leg=18:1399732.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805999.mp4
-iCarly: A Reunião (2021) (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387066.mp4
-Icaro	dub=18:1071314,http://minhamelhordns.vip:80/movie/65689527/29278256/1867310.mp4
-Icaro I (2018)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2403263.mp4
-Ice 2	dub=18:576917,http://minhamelhordns.vip:80/movie/65689527/29278256/1817649.mp4
-Ice Cold O Caso Jessica Wongso	dub=22:216969,22:216968,26:216969,26:216968,32:74905,http://minhamelhordns.vip:80/movie/65689527/29278256/1865976.mp4	leg=32:74905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789292.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845102.mp4
-Icebox	dub=18:543772,http://minhamelhordns.vip:80/movie/65689527/29278256/1815469.mp4
-Icefall (2025)	dub=18:1242501,22:371170,26:371170,32:250089	leg=20:293742,32:250089,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794859.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2052474.mp4
+Icaro	dub=18:1071314
+Ice 2	dub=18:576917
+Ice Cold O Caso Jessica Wongso	dub=22:216969,22:216968,26:216969,26:216968,32:74905	leg=32:74905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789292.mp4
+Icebox	dub=18:543772
+Icefall (2025)	dub=18:1242501,22:371170,26:371170,32:250089	leg=20:293742,32:250089,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794859.mp4
 Icefall Saque no Gelo	dub=22:376515,22:376514,26:376515,26:376514,32:253442,32:254761,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796245.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804671.mp4	leg=32:253708,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795751.mp4
-Icefall: Saque no Gelo (2025)	dub=20:296356,http://minhamelhordns.vip:80/movie/65689527/29278256/2068701.mp4
-Iceman 2 O Viajante do Tempo	dub=18:490214,22:343038,22:343037,26:343038,26:343037,32:4132,32:74895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803652.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1875257.mp4	leg=32:74895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789233.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850800.mp4
-Iceman: A Roda do Tempo	dub=18:105001,http://minhamelhordns.vip:80/movie/65689527/29278256/1857334.mp4
-Ichi, o Assassino	dub=22:371891,22:371890,26:371891,26:371890,http://minhamelhordns.vip:80/movie/65689527/29278256/2053312.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2053274.mp4
+Icefall: Saque no Gelo (2025)	dub=20:296356
+Iceman 2 O Viajante do Tempo	dub=18:490214,22:343038,22:343037,26:343038,26:343037,32:4132,32:74895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803652.mp4	leg=32:74895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789233.mp4
+Iceman: A Roda do Tempo	dub=18:105001
+Ichi, o Assassino	dub=22:371891,22:371890,26:371891,26:371890
 ID A Indentidade Anônima	dub=18:86985
-Ida Red	dub=22:154574,22:154573,26:154574,26:154573,32:4136,32:74900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803686.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858453.mp4	leg=32:74900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789259.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833455.mp4
+Ida Red	dub=22:154574,22:154573,26:154574,26:154573,32:4136,32:74900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803686.mp4	leg=32:74900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789259.mp4
 Ida Red: O Preço da Liberdade (2021)	dub=18:818192,20:113147	leg=20:155646
-Idade da Água	dub=18:728000,22:353930,26:353930,32:38333,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781304.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1865004.mp4
-Idas e Vindas de Amor	dub=22:26580,26:26580,32:15622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775833.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819328.mp4
+Idade da Água	dub=18:728000,22:353930,26:353930,32:38333,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781304.mp4
+Idas e Vindas de Amor	dub=22:26580,26:26580,32:15622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775833.mp4
 Idas e Vindas do Amor (2010)	dub=18:32856,20:285427,22:406484,22:406483,26:406484,26:406483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085608.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085630.mp4
 Identicos (2018)	dub=18:489988
 Idênticos Dois Destinos Cruzados Por Um Sonho	dub=18:279914,22:405845,22:405844,26:405845,26:405844,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084978.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084942.mp4
 Identidade	dub=32:26807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778612.mp4	leg=32:74906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789322.mp4
-Identidade [541524]	dub=18:541524,22:373821,22:373820,26:373821,26:373820,32:26807,32:74906	leg=32:74906
-Identidade (2003)	dub=18:2832,20:276555,http://minhamelhordns.vip:80/movie/65689527/29278256/1885603.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2055421.mp4
-Identidade (2021)	dub=18:21191,http://minhamelhordns.vip:80/movie/65689527/29278256/1814127.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1841891.mp4
+Identidade [541524]	dub=18:541524,22:373821,22:373820,26:373821,26:373820,32:26807,32:74906
+Identidade (2003)	dub=18:2832,20:276555
+Identidade (2021)	dub=18:21191
 Identidade Especial	dub=18:222216
-Identidade Paranormal	dub=18:41505,22:303058,26:303058,32:49219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783764.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886060.mp4
-Identidade Possessiva	dub=18:1019961,22:313162,26:313162,32:74908,http://minhamelhordns.vip:80/movie/65689527/29278256/1874411.mp4	leg=32:74908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789367.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830947.mp4
-Identidade Roubada	dub=18:18858,22:311225,26:311225,32:26809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778639.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886174.mp4
-Identidades em Jogo (2024)	dub=18:1052280,20:248983,22:288815,22:288814,26:288815,26:288814,32:44684,32:74912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802773.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782622.mp4	leg=32:74912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789391.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832994.mp4
+Identidade Paranormal	dub=18:41505,22:303058,26:303058,32:49219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783764.mp4
+Identidade Possessiva	dub=18:1019961,22:313162,26:313162,32:74908	leg=32:74908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789367.mp4
+Identidade Roubada	dub=18:18858,22:311225,26:311225,32:26809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778639.mp4
+Identidades em Jogo (2024)	dub=18:1052280,20:248983,22:288815,22:288814,26:288815,26:288814,32:44684,32:74912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802773.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782622.mp4	leg=32:74912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789391.mp4
 Identidades em Jogo 4K	dub=22:401874,26:401874
-Identidades em Jogo 4K (2024) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386598.mp4
 Identificação	dub=22:144091,26:144091
-Identity Crisis	dub=18:1079240,http://minhamelhordns.vip:80/movie/65689527/29278256/2386782.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1865987.mp4	leg=32:74914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789414.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845674.mp4
+Identity Crisis	dub=18:1079240	leg=32:74914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789414.mp4
 Identity Crisis [1415138]	dub=18:1415138
-Identity Crisis [31239]	dub=18:31239,22:325020,22:325019,26:325020,26:325019,32:74914	leg=32:74914
+Identity Crisis [31239]	dub=18:31239,22:325020,22:325019,26:325020,26:325019,32:74914
 Idina Menzel: Trajetória de Sucesso (2022)	dub=20:151309
-Idiocracia (2006)	dub=18:7512,20:285430,22:201184,22:20634,26:201184,26:20634,32:15618,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775801.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827021.mp4
+Idiocracia (2006)	dub=18:7512,20:285430,22:201184,22:20634,26:201184,26:20634,32:15618,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775801.mp4
 Idiotas (2026)	dub=18:445466,20:308449,22:402101,22:400967,26:402101,26:400967,32:15613,32:74920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805608.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805618.mp4	leg=18:445466.mp4?lang=leg,32:74920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789458.mp4
-If Anything Happens I Love You	dub=18:713776,22:104134,26:104134,32:74919	leg=32:74919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789435.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840830.mp4
+If Anything Happens I Love You	dub=18:713776,22:104134,26:104134,32:74919	leg=32:74919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789435.mp4
 If Beale Street Could Talk Legendado	leg=22:22082,26:22082,32:74923,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789488.mp4
-If I Go Missing (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1822060.mp4
-If You Were the Last	dub=22:306874,26:306874,32:74925,http://minhamelhordns.vip:80/movie/65689527/29278256/1883449.mp4	leg=32:74925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789518.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837369.mp4
-Igor Guimarães Benigno in Paradise	dub=22:398524,26:398524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801923.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2367134.mp4
-Igual a Tudo na Vida	dub=22:363878,26:363878,32:74944	leg=18:10739.mp4?lang=leg,32:74944,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789643.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839913.mp4
-Igualzinha a Mim	dub=18:49073,22:329613,22:329612,26:329613,26:329612,32:15632,32:74928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775897.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808425.mp4	leg=32:74928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789549.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832757.mp4
-iHostage (2025)	dub=18:1371202,22:318605,22:318604,26:318605,26:318604,32:56272,32:21442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785409.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777478.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878709.mp4	leg=20:261414,32:74933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789580.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837071.mp4
-iHostage 4K	dub=22:364617,26:364617,32:56272,http://minhamelhordns.vip:80/movie/65689527/29278256/1853847.mp4
+If You Were the Last	dub=22:306874,26:306874,32:74925	leg=32:74925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789518.mp4
+Igor Guimarães Benigno in Paradise	dub=22:398524,26:398524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801923.mp4
+Igual a Tudo na Vida	dub=22:363878,26:363878,32:74944	leg=18:10739.mp4?lang=leg,32:74944,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789643.mp4
+Igualzinha a Mim	dub=18:49073,22:329613,22:329612,26:329613,26:329612,32:15632,32:74928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775897.mp4	leg=32:74928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789549.mp4
+iHostage (2025)	dub=18:1371202,22:318605,22:318604,26:318605,26:318604,32:56272,32:21442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785409.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777478.mp4	leg=20:261414,32:74933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789580.mp4
+iHostage 4K	dub=22:364617,26:364617,32:56272
 壹獄壹世界II：劫數難逃 (2023)	dub=18:1026380
-II Guerra Mundial Filmes Perdidos A Guerra no Ar	dub=22:344558,26:344558,32:36938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780954.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1888880.mp4
-Ik ben geen robot	dub=22:338304,26:338304,32:74938	leg=18:1178556.mp4?lang=leg,32:74938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789611.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834823.mp4
+II Guerra Mundial Filmes Perdidos A Guerra no Ar	dub=22:344558,26:344558,32:36938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780954.mp4
+Ik ben geen robot	dub=22:338304,26:338304,32:74938	leg=18:1178556.mp4?lang=leg,32:74938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789611.mp4
 Ike: O Dia D (2004)	dub=18:31065
-Il buco (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1813413.mp4
-Il corpo	dub=22:375954,22:375953,26:375954,26:375953,32:253388,32:254755,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795406.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796079.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2068106.mp4	leg=32:253684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795559.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2068093.mp4
+Il corpo	dub=22:375954,22:375953,26:375954,26:375953,32:253388,32:254755,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795406.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796079.mp4	leg=32:253684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795559.mp4
 Il Divorzio (1970)	dub=20:2615
-Il legionario	dub=18:846800,22:371681,22:371680,26:371681,26:371680,32:250521,32:254756,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796108.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804851.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053310.mp4	leg=32:250476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795079.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053250.mp4
-Il Nibbio	dub=22:350375,26:350375,32:74945	leg=32:74945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789244.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845924.mp4
-Il paradiso del pavone	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1816091.mp4	leg=18:832284.mp4?lang=leg
+Il legionario	dub=18:846800,22:371681,22:371680,26:371681,26:371680,32:250521,32:254756,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796108.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804851.mp4	leg=32:250476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795079.mp4
+Il Nibbio	dub=22:350375,26:350375,32:74945	leg=32:74945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789244.mp4
+Il paradiso del pavone	leg=18:832284.mp4?lang=leg
 Il peccato	leg=18:497835.mp4?lang=leg
-Il Primo Re - (2019)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2070808.mp4
 Il Primo Re Legendado	leg=22:24310,26:24310,32:74953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789274.mp4
 Ilana Glazer Human Magic	dub=22:400755,26:400755	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802397.mp4
-Ilha	dub=22:376783,26:376783,32:253854,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795840.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2069147.mp4
-Ilha Christmas O Reino do Caranguejo-Ladrão	dub=18:746664,22:324823,22:324822,26:324823,26:324822,32:74958,http://minhamelhordns.vip:80/movie/65689527/29278256/1864652.mp4	leg=32:74958,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789306.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848592.mp4
+Ilha	dub=22:376783,26:376783,32:253854,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795840.mp4
+Ilha Christmas O Reino do Caranguejo-Ladrão	dub=18:746664,22:324823,22:324822,26:324823,26:324822,32:74958	leg=32:74958,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789306.mp4
 Ilha das Aranhas	dub=22:401718,26:401718	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802406.mp4
-Ilha das Flores	dub=18:45318,http://minhamelhordns.vip:80/movie/65689527/29278256/1867459.mp4
+Ilha das Flores	dub=18:45318
 Ilha das Sombras	dub=22:187576,22:187564,26:187576,26:187564,32:4140,32:74967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803719.mp4	leg=32:74967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789365.mp4
-Ilha das Sombras (2010)	dub=18:37816,http://minhamelhordns.vip:80/movie/65689527/29278256/1882389.mp4
-Ilha das Sombras (2020)	dub=18:673228,http://minhamelhordns.vip:80/movie/65689527/29278256/1820770.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1848135.mp4
-Ilha de Cachorros	dub=22:20375,26:20375,32:9672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774417.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1824108.mp4
-Ilha de Segredos (2021)	dub=18:847981,20:65512,22:121052,22:121046,26:121052,26:121046,32:4144,32:74963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803754.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871640.mp4	leg=20:155650,32:74963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789339.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834389.mp4
-Ilha do Medo (2010)	dub=18:11324,20:238662,22:104415,26:104415,32:26812,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778660.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886010.mp4
-Ilha do Renascimento (2024)	dub=18:504503,20:277336,22:351558,22:351557,26:351558,26:351557,32:251426,32:4150,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804848.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803788.mp4	leg=32:74972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789389.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837524.mp4
-Ilha do Tesouro (2012)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2342910.mp4
+Ilha das Sombras (2010)	dub=18:37816
+Ilha das Sombras (2020)	dub=18:673228
+Ilha de Cachorros	dub=22:20375,26:20375,32:9672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774417.mp4
+Ilha de Segredos (2021)	dub=18:847981,20:65512,22:121052,22:121046,26:121052,26:121046,32:4144,32:74963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803754.mp4	leg=20:155650,32:74963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789339.mp4
+Ilha do Medo (2010)	dub=18:11324,20:238662,22:104415,26:104415,32:26812,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778660.mp4
+Ilha do Renascimento (2024)	dub=18:504503,20:277336,22:351558,22:351557,26:351558,26:351557,32:251426,32:4150,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804848.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803788.mp4	leg=32:74972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789389.mp4
 Ilha dos Cachorros (2018)	dub=18:399174,20:21058
-Ilha Dos Dinossauros (2014)	dub=18:294093,22:134049,26:134049,32:34007,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780202.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863305.mp4
-Ilha Fantasma (2021)	dub=18:749727,20:240078,22:267957,22:267956,26:267957,26:267956,32:49224,32:74976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783794.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1868437.mp4	leg=32:74976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789412.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845800.mp4
-Ilha Feroz	dub=18:554025,22:148740,26:148740,32:4154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803822.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821789.mp4
-Ilha Silenciosa (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1819768.mp4
-Ilha Vermelha (2018)	dub=18:592660,20:153018,22:26879,26:26879,32:49229,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783821.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882579.mp4
-Ilhados (2021)	dub=18:841793,20:65554,22:128625,26:128625,32:26817,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778682.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814538.mp4
-Illang: A Brigada Lobo (2018)	dub=18:467824,22:22568,26:22568,32:26821,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778705.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882480.mp4
+Ilha Dos Dinossauros (2014)	dub=18:294093,22:134049,26:134049,32:34007,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780202.mp4
+Ilha Fantasma (2021)	dub=18:749727,20:240078,22:267957,22:267956,26:267957,26:267956,32:49224,32:74976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783794.mp4	leg=32:74976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789412.mp4
+Ilha Feroz	dub=18:554025,22:148740,26:148740,32:4154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803822.mp4
+Ilha Vermelha (2018)	dub=18:592660,20:153018,22:26879,26:26879,32:49229,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783821.mp4
+Ilhados (2021)	dub=18:841793,20:65554,22:128625,26:128625,32:26817,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778682.mp4
+Illang: A Brigada Lobo (2018)	dub=18:467824,22:22568,26:22568,32:26821,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778705.mp4
 Iluminados	dub=18:750585
 ILUSAO AGRIDOCE	dub=32:301969	leg=32:301969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797817.mp4
-Ilusao de Morte (2002)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1886451.mp4
-Ilusão Macabra (2026)	dub=18:1339173,20:297261,22:378236,22:378235,26:378236,26:378235,32:255428,32:255491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796333.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796547.mp4	leg=32:255451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796147.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2325777.mp4
+Ilusão Macabra (2026)	dub=18:1339173,20:297261,22:378236,22:378235,26:378236,26:378235,32:255428,32:255491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796333.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796547.mp4	leg=32:255451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796147.mp4
 ILUSAO VERDEJANTE	dub=32:301976	leg=32:301976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798053.mp4
 Ilusões Perdidas	dub=22:171360,22:171358,26:171360,26:171358,32:26823,32:74981,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778346.mp4	leg=32:74981,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789432.mp4
-Ilusões Perdidas (2021)	dub=18:660000,http://minhamelhordns.vip:80/movie/65689527/29278256/1875186.mp4	leg=20:155653,20:155651,http://minhamelhordns.vip:80/movie/65689527/29278256/1850217.mp4
+Ilusões Perdidas (2021)	dub=18:660000	leg=20:155653,20:155651
 Ilusões perdidas (2022)	dub=20:129979
-Ilusões Perigosas	dub=18:18801,22:376920,26:376920,32:253863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796063.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857355.mp4
-Im Not a Robot (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1881410.mp4
-Im Your Venus (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1867111.mp4
-Imaculada (2024)	dub=18:1041613,20:242624,22:273068,22:273067,26:273068,26:273067,32:56277,32:49233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785443.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783849.mp4	leg=32:74983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789456.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845699.mp4
-Imaculada 4K	dub=22:274964,26:274964,32:56277,http://minhamelhordns.vip:80/movie/65689527/29278256/1853006.mp4
+Ilusões Perigosas	dub=18:18801,22:376920,26:376920,32:253863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796063.mp4
+Imaculada (2024)	dub=18:1041613,20:242624,22:273068,22:273067,26:273068,26:273067,32:56277,32:49233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785443.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783849.mp4	leg=32:74983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789456.mp4
+Imaculada 4K	dub=22:274964,26:274964,32:56277
 Imagem da Incompletude	dub=32:253855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795866.mp4
-Imagens do Além (2008)	dub=18:10885,20:304781,22:319849,22:319848,26:319849,26:319848,32:49237,32:75005,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783880.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1884498.mp4	leg=32:75005,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789646.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843173.mp4
-Imagens do Inconsciente - Em Busca do Espaço Cotidiano	dub=18:811104,22:324007,26:324007,http://minhamelhordns.vip:80/movie/65689527/29278256/1866662.mp4
-Imaginário: Brinquedo Diabólico (2024)	dub=18:1125311,20:239625,20:227989,22:255255,22:255253,26:255255,26:255253,32:56281,32:49239,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785524.mp4	leg=32:74989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789519.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845588.mp4
-Imaginário: Brinquedo Diabólico 4K	dub=22:255254,26:255254,32:56281,http://minhamelhordns.vip:80/movie/65689527/29278256/1853505.mp4
-Imagine Dragons Live in Vegas	dub=22:202800,22:202798,26:202800,26:202798,32:56286,32:74987,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785553.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886736.mp4	leg=32:74987,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789489.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835954.mp4
-Imagine Dragons: Live in Vegas 4K	dub=22:202799,26:202799,32:56286,http://minhamelhordns.vip:80/movie/65689527/29278256/1853440.mp4
-Imagine Eu e Você (2006)	dub=18:1544,20:278113,22:199219,26:199219,32:26826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778375.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1817410.mp4
-Imagine Só (2009)	dub=18:19724,20:278851,22:353661,22:353660,26:353661,26:353660,32:15627,32:74999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775864.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863146.mp4	leg=32:74999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789550.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838188.mp4
+Imagens do Além (2008)	dub=18:10885,20:304781,22:319849,22:319848,26:319849,26:319848,32:49237,32:75005,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783880.mp4	leg=32:75005,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789646.mp4
+Imagens do Inconsciente - Em Busca do Espaço Cotidiano	dub=18:811104,22:324007,26:324007
+Imaginário: Brinquedo Diabólico (2024)	dub=18:1125311,20:239625,20:227989,22:255255,22:255253,26:255255,26:255253,32:56281,32:49239,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785524.mp4	leg=32:74989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789519.mp4
+Imaginário Brinquedo Diabólico 4K	dub=22:255254,26:255254,32:56281
+Imagine Dragons Live in Vegas	dub=22:202800,22:202798,26:202800,26:202798,32:56286,32:74987,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785553.mp4	leg=32:74987,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789489.mp4
+Imagine Dragons Live in Vegas 4K	dub=22:202799,26:202799,32:56286
+Imagine Eu e Você (2006)	dub=18:1544,20:278113,22:199219,26:199219,32:26826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778375.mp4
+Imagine Só (2009)	dub=18:19724,20:278851,22:353661,22:353660,26:353661,26:353660,32:15627,32:74999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775864.mp4	leg=32:74999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789550.mp4
 Imagining Zootopia	dub=18:391711
 Imani	leg=18:1064750.mp4?lang=leg
 imbécil	dub=32:15636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775925.mp4
-Imersão	dub=32:44687,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782649.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873383.mp4	leg=32:74994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789581.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830642.mp4
-Imersão [747765]	dub=18:747765,22:181094,22:181088,26:181094,26:181088,32:44687,32:74994	leg=32:74994
+Imersão	dub=32:44687,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782649.mp4	leg=32:74994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789581.mp4
+Imersão [747765]	dub=18:747765,22:181094,22:181088,26:181094,26:181088,32:44687,32:74994
 Imersão (2020)	leg=20:155654
 Imersão (2022)	leg=18:842725.mp4?lang=leg,20:155652
 IMERSO EM SEU AMOR	dub=32:302476	leg=32:302476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798263.mp4
 Immortal	dub=18:731776
-Immortal (2019) (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2068409.mp4
 Imortais	dub=22:378027,22:378026,26:378027,26:378026,32:4157,32:254757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796139.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803855.mp4	leg=32:254654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795956.mp4
-Imortais (2011)	dub=18:37958,http://minhamelhordns.vip:80/movie/65689527/29278256/1856497.mp4
-Imortais (2025)	dub=18:1330441,20:296854,http://minhamelhordns.vip:80/movie/65689527/29278256/2325246.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2325226.mp4
+Imortais (2011)	dub=18:37958
+Imortais (2025)	dub=18:1330441,20:296854
 Imortal? Já Estive Lá, Fiz Isso	dub=32:98525,32:302267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794494.mp4	leg=32:302267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798316.mp4
 Imortal Já Estive Lá Fiz Isso Dublado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802759.mp4
 Impacto	dub=22:393691,22:393690,26:393691,26:393690,32:313329,32:313368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805103.mp4	leg=32:313368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801043.mp4
 Impacto - Carpma	dub=32:303045	leg=32:303045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798908.mp4
-Impacto Fulminante	dub=18:10650,22:42920,26:42920,32:4166,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803466.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859937.mp4
+Impacto Fulminante	dub=18:10650,22:42920,26:42920,32:4166,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803466.mp4
 Impacto Mortal	dub=18:360387
 Impacto Mortal: A Vingança	dub=18:36147
-Impacto Profundo (1998)	dub=18:8656,20:1940,22:20053,26:20053,32:4162,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803920.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882301.mp4
-Imparável (2024)	dub=18:1101448,20:254104,22:305269,22:305268,26:305269,26:305268,32:56301,32:26831,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785141.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778402.mp4	leg=20:261284,32:75002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789614.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841715.mp4
-Imparável 4K	dub=22:305581,26:305581,32:56301,http://minhamelhordns.vip:80/movie/65689527/29278256/1854458.mp4
+Impacto Profundo (1998)	dub=18:8656,20:1940,22:20053,26:20053,32:4162,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803920.mp4
+Imparável (2024)	dub=18:1101448,20:254104,22:305269,22:305268,26:305269,26:305268,32:56301,32:26831,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785141.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778402.mp4	leg=20:261284,32:75002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789614.mp4
+Imparável 4K	dub=22:305581,26:305581,32:56301
 Impasse	dub=32:4158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803889.mp4	leg=32:75010,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789246.mp4
-Impasse [978479]	dub=18:978479,22:150739,22:150738,26:150739,26:150738,32:4158,32:75010	leg=32:75010
-Impasse (2021)	dub=18:718949,http://minhamelhordns.vip:80/movie/65689527/29278256/1872045.mp4	leg=20:155655,http://minhamelhordns.vip:80/movie/65689527/29278256/1849855.mp4
+Impasse [978479]	dub=18:978479,22:150739,22:150738,26:150739,26:150738,32:4158,32:75010
+Impasse (2021)	dub=18:718949	leg=20:155655
 Impasse (2022)	dub=20:279076
 Imperador	dub=22:405781,22:405780,26:405781,26:405780,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084986.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084948.mp4
 IMPERATRIZ COM SISTEMA DE COMPRAS	dub=32:301983	leg=32:301983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797905.mp4
-Imperdoável (2021)	dub=18:645886,20:76635,20:126633,22:142956,22:142954,26:142956,26:142954,32:56291,32:75022,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785589.mp4	leg=32:75022,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789337.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846035.mp4
-Imperdoável 4K	dub=22:147464,26:147464,32:56291,http://minhamelhordns.vip:80/movie/65689527/29278256/1853181.mp4
-Imperfeitamente Perfeita (2025)	dub=18:1206008,20:285475,22:365649,22:365648,26:365649,26:365648,32:97446,32:99929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794107.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794031.mp4	leg=32:100009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794032.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837859.mp4
-Imperfeitamente Perfeita 4K	dub=22:365780,26:365780,32:97446,http://minhamelhordns.vip:80/movie/65689527/29278256/1853660.mp4
+Imperdoável (2021)	dub=18:645886,20:76635,20:126633,22:142956,22:142954,26:142956,26:142954,32:56291,32:75022,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785589.mp4	leg=32:75022,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789337.mp4
+Imperdoável 4K	dub=22:147464,26:147464,32:56291
+Imperfeitamente Perfeita (2025)	dub=18:1206008,20:285475,22:365649,22:365648,26:365649,26:365648,32:97446,32:99929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794107.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794031.mp4	leg=32:100009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794032.mp4
+Imperfeitamente Perfeita 4K	dub=22:365780,26:365780,32:97446
 Império	dub=18:741236
-Império da Luz (2022)	dub=18:814757,20:148814,22:186768,22:186767,26:186768,26:186767,32:56296,32:26836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785622.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778431.mp4	leg=32:75062,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789548.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849702.mp4
-Império da Luz 4K	dub=22:186787,26:186787,32:56296,http://minhamelhordns.vip:80/movie/65689527/29278256/1851833.mp4
-Império do Sol (1987)	dub=18:10110,20:309369,22:157971,26:157971,32:26840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778455.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1888957.mp4
-Império dos Discos, Uma Loja Muito Louca	dub=18:13531,22:330021,22:330020,26:330021,26:330020,http://minhamelhordns.vip:80/movie/65689527/29278256/1887620.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1847368.mp4
+Império da Luz (2022)	dub=18:814757,20:148814,22:186768,22:186767,26:186768,26:186767,32:56296,32:26836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785622.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778431.mp4	leg=32:75062,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789548.mp4
+Império da Luz 4K	dub=22:186787,26:186787,32:56296
+Império do Sol (1987)	dub=18:10110,20:309369,22:157971,26:157971,32:26840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778455.mp4
+Império dos Discos, Uma Loja Muito Louca	dub=18:13531,22:330021,22:330020,26:330021,26:330020
 Império dos Lobos	dub=18:10799,22:401505,22:401504,26:401505,26:401504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802597.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802495.mp4
-Império dos Lobos (2005) (2005)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387473.mp4
-Imperio Proibido	dub=22:98615,26:98615,32:44701,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782733.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855698.mp4
+Imperio Proibido	dub=22:98615,26:98615,32:44701,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782733.mp4
 Imperium: Resistência Sem Líder	dub=18:374617
 Impetigore Herança Maldita	dub=22:183737,22:183729,26:183737,26:183729,32:49244,32:75016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783538.mp4	leg=32:75016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789305.mp4
-Impetigore: Herança Maldita (2019)	dub=20:153019,http://minhamelhordns.vip:80/movie/65689527/29278256/1884434.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1833522.mp4
-Impiedoso (2023)	dub=18:984249,20:266747,22:334607,22:334606,26:334607,26:334606,32:4172,32:75015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803522.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859346.mp4	leg=32:75015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789272.mp4
-Implacável	dub=22:282085,22:23233,26:282085,26:23233,32:4170,32:75032,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803494.mp4	leg=32:75032,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789390.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842054.mp4
-Implacável (2019)	dub=20:40687,http://minhamelhordns.vip:80/movie/65689527/29278256/1879481.mp4
+Impetigore: Herança Maldita (2019)	dub=20:153019
+Impiedoso (2023)	dub=18:984249,20:266747,22:334607,22:334606,26:334607,26:334606,32:4172,32:75015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803522.mp4	leg=32:75015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789272.mp4
+Implacável	dub=22:282085,22:23233,26:282085,26:23233,32:4170,32:75032,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803494.mp4	leg=32:75032,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789390.mp4
+Implacável (2019)	dub=20:40687
 IMPLORANDO PARA QUE EU VOLTE PARA CASA	dub=32:301987	leg=32:301987,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798041.mp4
-Imported	dub=22:341302,26:341302,32:75027,http://minhamelhordns.vip:80/movie/65689527/29278256/1867066.mp4	leg=18:1494409.mp4?lang=leg,32:75027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789364.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850828.mp4
+Imported	dub=22:341302,26:341302,32:75027	leg=18:1494409.mp4?lang=leg,32:75027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789364.mp4
 Impressionando os Anjos Gustavo Mioto	dub=20:102106
-Imprevisto de Natal (2021)	dub=18:874124,20:277869,22:352655,22:352654,26:352655,26:352654,32:582,32:75053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795857.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820915.mp4	leg=32:75053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789487.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837799.mp4
-Imprisoned	dub=22:69943,26:69943,32:75038	leg=32:75038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789413.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833070.mp4
-Improvisação Perigosa (2025)	dub=18:1239193,20:263106,22:328253,22:328252,26:328253,26:328252,32:56305,32:4174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785168.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803555.mp4	leg=32:75043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789434.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835812.mp4
-Improvisação Perigosa 4K	dub=22:328304,26:328304,32:56305,http://minhamelhordns.vip:80/movie/65689527/29278256/1854061.mp4
+Imprevisto de Natal (2021)	dub=18:874124,20:277869,22:352655,22:352654,26:352655,26:352654,32:582,32:75053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795857.mp4	leg=32:75053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789487.mp4
+Imprisoned	dub=22:69943,26:69943,32:75038	leg=32:75038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789413.mp4
+Improvisação Perigosa (2025)	dub=18:1239193,20:263106,22:328253,22:328252,26:328253,26:328252,32:56305,32:4174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785168.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803555.mp4	leg=32:75043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789434.mp4
+Improvisação Perigosa 4K	dub=22:328304,26:328304,32:56305
 IMPULSIONADO PELO AMOR - DRIVEN TO LOVE	dub=32:302061	leg=32:302061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797909.mp4
 Impulsividade	dub=18:1546
-Impulso (2015)	dub=18:1262124,20:251674,22:297819,22:297818,26:297819,26:297818,32:44697,32:75048,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782706.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859635.mp4	leg=32:75048,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789457.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844401.mp4
+Impulso (2015)	dub=18:1262124,20:251674,22:297819,22:297818,26:297819,26:297818,32:44697,32:75048,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782706.mp4	leg=32:75048,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789457.mp4
 ImpunIdade As consequências da lei da maioridade penal no Brasil	dub=22:370712,26:370712,32:250073,32:249757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794802.mp4
 ImpunIdade: As consequências da lei da maioridade penal no Brasil (2026)	dub=20:292475
-ImpunIdade: As consequências da lei da maioridade penal no Brasil 4K	dub=22:371171,26:371171,32:250073,http://minhamelhordns.vip:80/movie/65689527/29278256/2052479.mp4
-Impuratus: A Confissão do Diabo (2023)	dub=18:478530,20:234069,22:256923,22:256922,26:256923,26:256922,32:49254,32:75057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783592.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856438.mp4	leg=32:75057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789517.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841172.mp4
-Impuros: O Filme (2019)	dub=18:871932,20:159110,22:212966,26:212966,32:38342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781349.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820287.mp4
-Imunidade Diplomática	dub=22:382653,26:382653,32:306345,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799528.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2330710.mp4
+ImpunIdade As consequências da lei da maioridade penal no Brasil 4K	dub=22:371171,26:371171,32:250073
+Impuratus: A Confissão do Diabo (2023)	dub=18:478530,20:234069,22:256923,22:256922,26:256923,26:256922,32:49254,32:75057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783592.mp4	leg=32:75057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789517.mp4
+Impuros: O Filme (2019)	dub=18:871932,20:159110,22:212966,26:212966,32:38342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781349.mp4
+Imunidade Diplomática	dub=22:382653,26:382653,32:306345,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799528.mp4
 In Bloom (2013)	dub=20:239576
-In Emma's Footsteps	dub=18:520268,22:358104,26:358104,32:26845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778485.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1875510.mp4
-In/Feliz por Você	dub=22:295703,26:295703	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1850481.mp4
+In Emma's Footsteps	dub=18:520268,22:358104,26:358104,32:26845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778485.mp4
+In/Feliz por Você	dub=22:295703,26:295703
 In from the Side	dub=18:622082,22:195265,26:195265,32:75072	leg=32:75072,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789612.mp4
 In Mamãe Não Vai Te Machucar	dub=18:591889,22:399664,26:399664,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802432.mp4
-In Mamãe Não Vai Te Machucar (2019) (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386816.mp4
 In punta di piedi	dub=18:502786
-In Search of Bass Reeves	dub=18:1292936,22:282086,26:282086,32:75077,http://minhamelhordns.vip:80/movie/65689527/29278256/1890758.mp4	leg=32:75077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789644.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387001.mp4
+In Search of Bass Reeves	dub=18:1292936,22:282086,26:282086,32:75077	leg=32:75077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789644.mp4
 In Search of Darkness 1990 (1994)	dub=22:399586,26:399586	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801842.mp4
-In Search of Tomorrow (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1881559.mp4	leg=20:155658
+In Search of Tomorrow (2022)	leg=20:155658
 In the Blue Light	dub=22:400800,26:400800	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802425.mp4
-In the Earth	dub=22:148633,22:148622,26:148633,26:148622,32:49259,32:75083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783623.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881104.mp4	leg=32:75083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789243.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831060.mp4
+In the Earth	dub=22:148633,22:148622,26:148633,26:148622,32:49259,32:75083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783623.mp4	leg=32:75083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789243.mp4
 In the Hand of Dante	dub=18:1020047,22:384460,26:384460,32:307289	leg=32:307289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799625.mp4
 In The Heart Of The Machine LEG (2022)	leg=20:145946
 In the Land of Saints and Sinners	dub=22:246197,26:246197,32:75067	leg=32:75067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789579.mp4
-In the Same Breath: Verdades e Mentiras da Pandemia (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1867577.mp4	leg=18:776518.mp4?lang=leg,20:155661
-In the Shadow of the Cypress	dub=18:1156619,22:314465,22:313597,26:314465,26:313597,32:40616,32:75088,http://minhamelhordns.vip:80/movie/65689527/29278256/1822916.mp4	leg=32:75088,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789269.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848277.mp4
-In the Trap (2020)	dub=18:646541,20:153021,http://minhamelhordns.vip:80/movie/65689527/29278256/1870912.mp4
+In the Same Breath: Verdades e Mentiras da Pandemia (2021)	leg=18:776518.mp4?lang=leg,20:155661
+In the Shadow of the Cypress	dub=18:1156619,22:314465,22:313597,26:314465,26:313597,32:40616,32:75088	leg=32:75088,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789269.mp4
+In the Trap (2020)	dub=18:646541,20:153021
 In un altro paese	dub=18:245556
-In Whose Name	dub=22:365031,26:365031,32:100015	leg=32:100015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794062.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840083.mp4
-In Youth We Trust	dub=18:1283120,22:316753,26:316753,32:75093,http://minhamelhordns.vip:80/movie/65689527/29278256/1880261.mp4	leg=32:75093,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789300.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850102.mp4
-Inabalável: A Trajetória de Amy Newhouse (2009)	dub=18:188072,20:282837,22:111589,26:111589,32:40823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805387.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1861568.mp4
-Inabitáveis (2020)	dub=18:668044,20:283675,22:366093,22:284028,26:366093,26:284028,32:38347,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781367.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1866681.mp4
-Inabitável	dub=18:724986,22:162388,26:162388,32:26846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778514.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814934.mp4
-Inatividade Paranormal 2 (2014)	dub=18:184345,20:2616,22:310412,22:133097,26:310412,26:133097,32:15645,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775972.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870046.mp4
-Inatividade Paranormal (2013)	dub=18:139038,20:796,22:133093,26:133093,32:15641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775949.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870608.mp4
+In Whose Name	dub=22:365031,26:365031,32:100015	leg=32:100015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794062.mp4
+In Youth We Trust	dub=18:1283120,22:316753,26:316753,32:75093	leg=32:75093,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789300.mp4
+Inabalável: A Trajetória de Amy Newhouse (2009)	dub=18:188072,20:282837,22:111589,26:111589,32:40823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805387.mp4
+Inabitáveis (2020)	dub=18:668044,20:283675,22:366093,22:284028,26:366093,26:284028,32:38347,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781367.mp4
+Inabitável	dub=18:724986,22:162388,26:162388,32:26846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778514.mp4
+Inatividade Paranormal 2 (2014)	dub=18:184345,20:2616,22:310412,22:133097,26:310412,26:133097,32:15645,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775972.mp4
+Inatividade Paranormal (2013)	dub=18:139038,20:796,22:133093,26:133093,32:15641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775949.mp4
 Inaudito	dub=18:480512
 INCENDEIE MEU CORPO E DOMINE MINHA ALMA	dub=32:302159	leg=32:302159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798183.mp4
-Incendiário	dub=22:379462,22:379461,26:379462,26:379461,32:256507,32:256477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796433.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328628.mp4	leg=32:256477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796358.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328487.mp4
-Incêndios (2010)	dub=18:46738,22:311133,26:311133,32:75103,http://minhamelhordns.vip:80/movie/65689527/29278256/1890364.mp4	leg=20:155660,32:75103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789369.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848912.mp4
-Incident	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1866971.mp4	leg=32:75108,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789393.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848164.mp4
-Incident [1108462]	dub=18:1108462,22:314595,26:314595,32:75108	leg=32:75108
+Incendiário	dub=22:379462,22:379461,26:379462,26:379461,32:256507,32:256477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796433.mp4	leg=32:256477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796358.mp4
+Incêndios (2010)	dub=18:46738,22:311133,26:311133,32:75103	leg=20:155660,32:75103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789369.mp4
+Incident	leg=32:75108,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789393.mp4
+Incident [1108462]	dub=18:1108462,22:314595,26:314595,32:75108
 Incisões Perigosas (2020)	dub=18:763368,20:246359,22:281315,22:281314,26:281315,26:281314,32:49264,32:75098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783650.mp4	leg=32:75098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789331.mp4
 Incitamento	dub=18:622962	leg=18:622962.mp4?lang=leg
-Incitement (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1874237.mp4
-Incoerência	dub=22:372953,26:372953,32:251228	leg=18:67415.mp4?lang=leg,32:251228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795064.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2054302.mp4
-Incompatível (2022)	dub=18:756099,20:152608,22:312359,26:312359,32:38356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781416.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818990.mp4
-Incompatível com a Vida (2023)	dub=18:1105948,20:217512,22:237170,26:237170,32:56310,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785198.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1864022.mp4
-Incompatível com a Vida 4K	dub=22:237183,26:237183,32:56310,http://minhamelhordns.vip:80/movie/65689527/29278256/1852941.mp4
+Incoerência	dub=22:372953,26:372953,32:251228	leg=18:67415.mp4?lang=leg,32:251228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795064.mp4
+Incompatível (2022)	dub=18:756099,20:152608,22:312359,26:312359,32:38356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781416.mp4
+Incompatível com a Vida (2023)	dub=18:1105948,20:217512,22:237170,26:237170,32:56310,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785198.mp4
+Incompatível com a Vida 4K	dub=22:237183,26:237183,32:56310
 Inconcebível	dub=18:44202
-Incontrolavel (2010)	dub=18:44048,22:92612,26:92612,32:4178,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803587.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871607.mp4
+Incontrolavel (2010)	dub=18:44048,22:92612,26:92612,32:4178,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803587.mp4
 Incredibles 2	dub=32:56315,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785231.mp4
-Incredibles 2 4K	dub=22:22517,26:22517,32:56315,http://minhamelhordns.vip:80/movie/65689527/29278256/1853999.mp4
-Incriminada por Meu Marido (2021)	dub=18:849938,20:145295,22:144876,26:144876,32:4186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803653.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820275.mp4
+Incredibles 2 4K	dub=22:22517,26:22517,32:56315
+Incriminada por Meu Marido (2021)	dub=18:849938,20:145295,22:144876,26:144876,32:4186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803653.mp4
 Incubus	dub=18:79319
-Incursão (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2345600.mp4
-Indecência	dub=22:187561,22:187559,26:187561,26:187559,32:26854,32:75122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778564.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387255.mp4	leg=18:252279.mp4?lang=leg,32:75122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789459.mp4
-Indecência (2019)	dub=18:607926,http://minhamelhordns.vip:80/movie/65689527/29278256/1871968.mp4	leg=20:155663,http://minhamelhordns.vip:80/movie/65689527/29278256/1827784.mp4
+Indecência	dub=22:187561,22:187559,26:187561,26:187559,32:26854,32:75122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778564.mp4	leg=18:252279.mp4?lang=leg,32:75122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789459.mp4
+Indecência (2019)	dub=18:607926	leg=20:155663
 Indecente	dub=22:146816,22:146813,26:146816,26:146813,32:4182,32:75113,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803619.mp4	leg=32:75113,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789416.mp4
-Indecente (2022)	dub=20:91124,http://minhamelhordns.vip:80/movie/65689527/29278256/1884106.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1829359.mp4
-Independence Day (1996)	dub=18:602,20:1941,22:91998,26:91998,32:4194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803755.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825284.mp4
-Independence Day: O Ressurgimento (2016)	dub=18:47933,22:91999,26:91999,32:4187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803687.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825310.mp4
+Indecente (2022)	dub=20:91124
+Independence Day (1996)	dub=18:602,20:1941,22:91998,26:91998,32:4194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803755.mp4
+Independence Day: O Ressurgimento (2016)	dub=18:47933,22:91999,26:91999,32:4187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803687.mp4
 Indiana Jones 4: The Return of a Legend (2008)	dub=20:73072
-Indiana Jones e A Relíquia do Destino (2023)	dub=18:335977,20:239323,20:186712,22:230297,22:216986,26:230297,26:216986,32:56331,32:11977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785373.mp4	leg=32:75119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789437.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835458.mp4
-Indiana Jones e A Relíquia do Destino 4K	dub=22:230281,26:230281,32:56331,http://minhamelhordns.vip:80/movie/65689527/29278256/1854402.mp4
-Indiana Jones e a Última Cruzada (1989)	dub=18:89,20:73071,20:73069,22:183748,26:183748,32:4190,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803720.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825326.mp4
+Indiana Jones e A Relíquia do Destino (2023)	dub=18:335977,20:239323,20:186712,22:230297,22:216986,26:230297,26:216986,32:56331,32:11977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785373.mp4	leg=32:75119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789437.mp4
+Indiana Jones e A Relíquia do Destino 4K	dub=22:230281,26:230281,32:56331
+Indiana Jones e a Última Cruzada (1989)	dub=18:89,20:73071,20:73069,22:183748,26:183748,32:4190,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803720.mp4
 Indiana Jones e o Reino da Caveira de Cristal	dub=22:157999,26:157999,32:4198,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803789.mp4
-Indiana Jones e o Reino da Caveira de Cristal (2008)	dub=20:73070,http://minhamelhordns.vip:80/movie/65689527/29278256/1826778.mp4
-Indiana Jones e o Templo da Perdicao (1984)	dub=18:87,22:183749,26:183749,32:4202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803821.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825830.mp4
-Indiana Jones e os Caçadores da Arca Perdida	dub=22:183750,26:183750,32:4206,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803854.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827362.mp4
-Indianara	dub=18:597686,22:253274,26:253274,http://minhamelhordns.vip:80/movie/65689527/29278256/1866351.mp4
+Indiana Jones e o Reino da Caveira de Cristal (2008)	dub=20:73070
+Indiana Jones e o Templo da Perdicao (1984)	dub=18:87,22:183749,26:183749,32:4202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803821.mp4
+Indiana Jones e os Caçadores da Arca Perdida	dub=22:183750,26:183750,32:4206,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803854.mp4
+Indianara	dub=18:597686,22:253274,26:253274
 Indiferença	dub=22:247275,22:247274,26:247275,26:247274,32:21446,32:75124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777147.mp4	leg=32:75124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789490.mp4
-Indiferença (2024)	dub=20:239508,20:220095,http://minhamelhordns.vip:80/movie/65689527/29278256/1878462.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1850121.mp4
-Indivisível (2018)	dub=18:514407,22:300622,26:300622,32:36943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780983.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890026.mp4
+Indiferença (2024)	dub=20:239508,20:220095
+Indivisível (2018)	dub=18:514407,22:300622,26:300622,32:36943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780983.mp4
 Indomáveis	dub=22:237186,22:237179,26:237186,26:237179,32:53111,32:75130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784548.mp4	leg=32:75130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789520.mp4
-Indomáveis (2021)	dub=18:744,20:217488,http://minhamelhordns.vip:80/movie/65689527/29278256/1856284.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1850773.mp4
-Indústria Americana (2019)	dub=18:565716,20:926,22:28605,26:28605,http://minhamelhordns.vip:80/movie/65689527/29278256/1866320.mp4
-Indústria do Prazer	dub=18:850025,22:276021,22:276020,26:276021,26:276020,32:44692,32:75135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782678.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873260.mp4	leg=32:75135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789551.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843454.mp4
-Inexplicável (2024)	dub=18:1142364,20:254543,22:309309,26:309309,32:38352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781393.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1813013.mp4
-Infância	dub=22:375931,26:375931,32:253670,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795471.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2068076.mp4
-Infância Roubada	dub=22:384212,22:328177,26:384212,26:328177,32:21459,32:75264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777230.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879868.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871744.mp4	leg=32:75264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789587.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843513.mp4
-Infância Sombria	dub=18:1162858,22:357650,22:357647,26:357650,26:357647,32:594,32:75258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796219.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1869076.mp4	leg=32:75258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789555.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840695.mp4
-Infantaria	dub=18:985166,22:390147,26:390147,32:310712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800622.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2344245.mp4
-Infecção em Nova York (2006)	dub=18:17245,20:280441,22:357577,22:357576,26:357577,26:357576,32:49249,32:75140,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783564.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1869058.mp4	leg=32:75140,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789583.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839939.mp4
+Indomáveis (2021)	dub=18:744,20:217488
+Indústria Americana (2019)	dub=18:565716,20:926,22:28605,26:28605
+Indústria do Prazer	dub=18:850025,22:276021,22:276020,26:276021,26:276020,32:44692,32:75135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782678.mp4	leg=32:75135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789551.mp4
+Inexplicável (2024)	dub=18:1142364,20:254543,22:309309,26:309309,32:38352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781393.mp4
+Infância	dub=22:375931,26:375931,32:253670,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795471.mp4
+Infância Roubada	dub=22:384212,22:328177,26:384212,26:328177,32:21459,32:75264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777230.mp4	leg=32:75264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789587.mp4
+Infância Sombria	dub=18:1162858,22:357650,22:357647,26:357650,26:357647,32:594,32:75258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796219.mp4	leg=32:75258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789555.mp4
+Infantaria	dub=18:985166,22:390147,26:390147,32:310712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800622.mp4
+Infecção em Nova York (2006)	dub=18:17245,20:280441,22:357577,22:357576,26:357577,26:357576,32:49249,32:75140,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783564.mp4	leg=32:75140,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789583.mp4
 Infectado	dub=18:210947
-Infectado (2014) (2014)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387878.mp4
 Infectados (2013)	dub=18:196830,20:153022
 InFeliz por Você	dub=32:75153	leg=32:75153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789613.mp4
-Inferninho	dub=18:471291,22:320230,22:263712,26:320230,26:263712,32:15650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776086.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818867.mp4
-Inferno	dub=22:265150,22:21620,26:265150,26:21620,32:4210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803888.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860248.mp4
-Inferno (2016)	dub=20:304647,http://minhamelhordns.vip:80/movie/65689527/29278256/1885820.mp4
-Inferno Abandonado (2023)	dub=18:1155187,20:279964,22:355572,22:355571,26:355572,26:355571,32:586,32:75168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796195.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820970.mp4	leg=32:75168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789293.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838693.mp4
-Inferno Branco	dub=18:39349,22:401925,22:73277,26:401925,26:73277,32:26850,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778540.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859846.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802672.mp4
-Inferno Carnal	dub=22:370338,26:370338,32:249246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794764.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1872622.mp4
-Inferno de Dante Uma Animacao Epica (2010)	dub=18:31967,22:321259,22:321258,26:321259,26:321258,32:9677,32:75158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774446.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1823092.mp4	leg=32:75158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789645.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847262.mp4
-Inferno na Fronteira (2019)	dub=18:576379,20:40688,20:153389,22:31925,26:31925,32:35028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780389.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890463.mp4
+Inferninho	dub=18:471291,22:320230,22:263712,26:320230,26:263712,32:15650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776086.mp4
+Inferno	dub=22:265150,22:21620,26:265150,26:21620,32:4210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803888.mp4
+Inferno (2016)	dub=20:304647
+Inferno Abandonado (2023)	dub=18:1155187,20:279964,22:355572,22:355571,26:355572,26:355571,32:586,32:75168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796195.mp4	leg=32:75168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789293.mp4
+Inferno Branco	dub=18:39349,22:401925,22:73277,26:401925,26:73277,32:26850,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778540.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802672.mp4
+Inferno Carnal	dub=22:370338,26:370338,32:249246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794764.mp4
+Inferno de Dante Uma Animacao Epica (2010)	dub=18:31967,22:321259,22:321258,26:321259,26:321258,32:9677,32:75158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774446.mp4	leg=32:75158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789645.mp4
+Inferno na Fronteira (2019)	dub=18:576379,20:40688,20:153389,22:31925,26:31925,32:35028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780389.mp4
 Inferno na Ilha	dub=18:73211
-Inferno na montanha	dub=18:862855,22:333240,26:333240,32:4214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803918.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826601.mp4
+Inferno na montanha	dub=18:862855,22:333240,26:333240,32:4214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803918.mp4
 Inferno na Torre	dub=22:398811,22:398810,26:398811,26:398810,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801855.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801939.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801993.mp4
 Inferno na Torre (2024)	dub=18:5919,20:306928
-Inferno no Bronx	dub=22:315822,22:315821,26:315822,26:315821,32:21451,32:75163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777173.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1877358.mp4	leg=32:75163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789261.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832710.mp4
-Inferno no Faroeste 2 (2017)	dub=18:473165,20:63957,20:153392,22:21383,26:21383,32:75174,http://minhamelhordns.vip:80/movie/65689527/29278256/1891382.mp4	leg=20:155662,32:75174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789323.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844517.mp4
-Inferno no Faroeste (2013)	dub=18:151933,20:63956,20:153391,22:21384,26:21384,32:35033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780442.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890822.mp4
-Inferno no Gelo (2019)	dub=18:635782,20:248146,22:285085,22:285084,26:285085,26:285084,32:36957,32:75179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781075.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889279.mp4	leg=32:75179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789353.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848291.mp4
-Inferno no Pântano (2025)	dub=18:1407861,20:290769,22:340967,22:340966,26:340967,26:340966,32:49269,32:75189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783672.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857882.mp4	leg=32:75189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789406.mp4
+Inferno no Bronx	dub=22:315822,22:315821,26:315822,26:315821,32:21451,32:75163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777173.mp4	leg=32:75163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789261.mp4
+Inferno no Faroeste 2 (2017)	dub=18:473165,20:63957,20:153392,22:21383,26:21383,32:75174	leg=20:155662,32:75174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789323.mp4
+Inferno no Faroeste (2013)	dub=18:151933,20:63956,20:153391,22:21384,26:21384,32:35033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780442.mp4
+Inferno no Gelo (2019)	dub=18:635782,20:248146,22:285085,22:285084,26:285085,26:285084,32:36957,32:75179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781075.mp4	leg=32:75179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789353.mp4
+Inferno no Pântano (2025)	dub=18:1407861,20:290769,22:340967,22:340966,26:340967,26:340966,32:49269,32:75189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783672.mp4	leg=32:75189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789406.mp4
 Inferno Sangrento	dub=22:187575,22:187574,26:187575,26:187574,32:49274,32:75199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783695.mp4	leg=32:75199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789447.mp4
 Inferno Sangrento (2020)	dub=18:696822
-Inferno Sangrento (2021)	dub=20:153023,http://minhamelhordns.vip:80/movie/65689527/29278256/1883701.mp4	leg=20:155666,http://minhamelhordns.vip:80/movie/65689527/29278256/1830178.mp4
-Inferno Tropical (2023)	dub=18:995805,20:272278,22:343946,22:343945,26:343946,26:343945,32:4218,32:75184,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803472.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1883648.mp4	leg=32:75184,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789383.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828257.mp4
-Inferno Vermelho	dub=18:9604,22:112964,22:101173,26:112964,26:101173,32:4222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803503.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858109.mp4
-Infestação (2023)	dub=18:1063879,20:250179,22:295390,22:295389,26:295390,26:295389,32:49279,32:75194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783719.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1869646.mp4	leg=32:75194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789426.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842443.mp4
+Inferno Sangrento (2021)	dub=20:153023	leg=20:155666
+Inferno Tropical (2023)	dub=18:995805,20:272278,22:343946,22:343945,26:343946,26:343945,32:4218,32:75184,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803472.mp4	leg=32:75184,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789383.mp4
+Inferno Vermelho	dub=18:9604,22:112964,22:101173,26:112964,26:101173,32:4222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803503.mp4
+Infestação (2023)	dub=18:1063879,20:250179,22:295390,22:295389,26:295390,26:295389,32:49279,32:75194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783719.mp4	leg=32:75194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789426.mp4
 Infestação Assassina	dub=22:407639,22:407638,26:407639,26:407638
-Infidel	dub=22:89581,26:89581,32:75215	leg=32:75215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789536.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844731.mp4
+Infidel	dub=22:89581,26:89581,32:75215	leg=32:75215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789536.mp4
 Infidelidade	dub=22:360851,22:360850,26:360851,26:360850,32:4228,32:75204,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803573.mp4	leg=32:75204,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789477.mp4
-Infidelidade (2002)	dub=20:248095,http://minhamelhordns.vip:80/movie/65689527/29278256/1874249.mp4
-Infidelidade (2019)	dub=18:574883,http://minhamelhordns.vip:80/movie/65689527/29278256/1872265.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1833828.mp4
+Infidelidade (2002)	dub=20:248095
+Infidelidade (2019)	dub=18:574883
 Infiel Marilia Mendonca	dub=20:102107
-Infiesto (2023)	dub=18:1072567,20:148716,32:315090,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801701.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879982.mp4
+Infiesto (2023)	dub=18:1072567,20:148716,32:315090,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801701.mp4
 Infiesto 4K	dub=22:395846,26:395846,32:315090
-Infiesto 4K (2023) (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387485.mp4
 Infiltração (2022)	dub=20:250178
 Infiltrada Golpe de Vingança	dub=22:198187,22:198186,26:198187,26:198186,32:44706,32:75220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782763.mp4	leg=32:75220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789569.mp4
-Infiltrada: Golpe de Vingança (2022)	dub=20:152532,http://minhamelhordns.vip:80/movie/65689527/29278256/1884392.mp4	leg=20:154566,http://minhamelhordns.vip:80/movie/65689527/29278256/1846957.mp4
-Infiltrada no Natal (2019)	dub=18:627471,20:71608,22:89005,26:89005,32:39840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781763.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820465.mp4
+Infiltrada: Golpe de Vingança (2022)	dub=20:152532	leg=20:154566
+Infiltrada no Natal (2019)	dub=18:627471,20:71608,22:89005,26:89005,32:39840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781763.mp4
 Infiltrado	dub=20:126616,22:276104,22:276103,26:276104,26:276103,32:56320,32:4226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785259.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803540.mp4	leg=32:75210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789505.mp4
-Infiltrado (2021)	dub=18:637649,20:73755,http://minhamelhordns.vip:80/movie/65689527/29278256/1877218.mp4	leg=20:155668
-Infiltrado (2023)	dub=18:982940,20:245112,32:300821,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805159.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878755.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1833853.mp4
-Infiltrado 4K	dub=22:131098,26:131098,32:56320,http://minhamelhordns.vip:80/movie/65689527/29278256/1854228.mp4
-Infiltrado Na Klan (2018)	dub=18:487558,20:3169,20:64894,22:21441,26:21441,32:26859,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778582.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1876343.mp4
-Infiltrado na Máfia (2023)	dub=18:1020662,20:278268,22:352973,22:352972,26:352973,26:352972,32:590,32:75225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795621.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1877871.mp4	leg=32:75225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789600.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838009.mp4
-Infiltrados: Venezuela (2023)	dub=18:1150743,20:153543,22:202609,22:202607,26:202609,26:202607,32:56325,32:75230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785289.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1864111.mp4	leg=20:155673,32:75230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789664.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844424.mp4
-Infiltrados: Venezuela 4K	dub=22:202608,26:202608,32:56325,http://minhamelhordns.vip:80/movie/65689527/29278256/1851673.mp4
+Infiltrado (2021)	dub=18:637649,20:73755	leg=20:155668
+Infiltrado (2023)	dub=18:982940,20:245112,32:300821,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805159.mp4
+Infiltrado 4K	dub=22:131098,26:131098,32:56320
+Infiltrado Na Klan (2018)	dub=18:487558,20:3169,20:64894,22:21441,26:21441,32:26859,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778582.mp4
+Infiltrado na Máfia (2023)	dub=18:1020662,20:278268,22:352973,22:352972,26:352973,26:352972,32:590,32:75225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795621.mp4	leg=32:75225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789600.mp4
+Infiltrados: Venezuela (2023)	dub=18:1150743,20:153543,22:202609,22:202607,26:202609,26:202607,32:56325,32:75230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785289.mp4	leg=20:155673,32:75230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789664.mp4
+Infiltrados Venezuela 4K	dub=22:202608,26:202608,32:56325
 Infiltration And Seduction The Lawyers Dangerous Pact	dub=22:389559,26:389559
 Infinimundo	dub=18:1314753,22:404028,26:404028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806439.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806447.mp4
-Infinimundo (2024) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387726.mp4
-Infinito (2021)	dub=18:581726,20:41936.mkv,20:126605,22:119732,22:119730,26:119732,26:119730,32:35938,32:75241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780681.mp4	leg=20:155671,32:75241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789267.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844430.mp4
+Infinito (2021)	dub=18:581726,20:41936.mkv,20:126605,22:119732,22:119730,26:119732,26:119730,32:35938,32:75241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780681.mp4	leg=20:155671,32:75241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789267.mp4
 Infinito 4K	dub=22:119735,26:119735
-Infinitum: Subject Unknown (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1881536.mp4	leg=20:155676
+Infinitum: Subject Unknown (2021)	leg=20:155676
 Infirmary	dub=22:400317,26:400317	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802405.mp4
-Influencer de Mentira	dub=22:168557,22:168554,26:168557,26:168554,32:56326,32:15654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785322.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776113.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1807485.mp4	leg=32:75236,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789632.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846177.mp4
-Influencer de Mentira 4K	dub=22:168527,26:168527,32:56326,http://minhamelhordns.vip:80/movie/65689527/29278256/1852103.mp4
-Influencer do Mal: A História de Jodi Hildebrandt (2025)	dub=18:1591516,20:281919,22:359201,22:359200,26:359201,26:359200,32:310328,32:591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800548.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1865286.mp4	leg=32:75246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789299.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839361.mp4
-Influencer do Mal: A História de Jodi Hildebrandt 4K	dub=22:389190,26:389190,32:310328
-Influencer do Mal: A História de Jodi Hildebrandt 4K (2025) (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387096.mp4
-Influencers	dub=22:357781,26:357781,32:75250,http://minhamelhordns.vip:80/movie/65689527/29278256/1872388.mp4	leg=18:1476740.mp4?lang=leg,32:75250,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789329.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837978.mp4
+Influencer de Mentira	dub=22:168557,22:168554,26:168557,26:168554,32:56326,32:15654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785322.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776113.mp4	leg=32:75236,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789632.mp4
+Influencer de Mentira 4K	dub=22:168527,26:168527,32:56326
+Influencer do Mal: A História de Jodi Hildebrandt (2025)	dub=18:1591516,20:281919,22:359201,22:359200,26:359201,26:359200,32:310328,32:591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800548.mp4	leg=32:75246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789299.mp4
+Influencer do Mal A História de Jodi Hildebrandt 4K	dub=22:389190,26:389190,32:310328
+Influencers	dub=22:357781,26:357781,32:75250	leg=18:1476740.mp4?lang=leg,32:75250,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789329.mp4
 Influência	dub=22:30402,26:30402,32:49284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783747.mp4
-Influência (2019)	dub=18:605373,http://minhamelhordns.vip:80/movie/65689527/29278256/1870387.mp4
-Informante (2023)	dub=18:1070802,20:226707,22:253538,22:253537,26:253538,26:253537,32:44716,32:75253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782827.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1884423.mp4	leg=32:75253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789523.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850085.mp4
-Ingresso Para o Paraíso	dub=22:178554,22:178553,26:178554,26:178553,32:56337,32:15659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785439.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775651.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1817271.mp4	leg=32:75271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789650.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829601.mp4
-Ingresso Para o Paraíso 4K	dub=22:179745,26:179745,32:56337,http://minhamelhordns.vip:80/movie/65689527/29278256/1851762.mp4
-Ingrid Vai para o Oeste	dub=18:411741,http://minhamelhordns.vip:80/movie/65689527/29278256/1808893.mp4
+Influência (2019)	dub=18:605373
+Informante (2023)	dub=18:1070802,20:226707,22:253538,22:253537,26:253538,26:253537,32:44716,32:75253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782827.mp4	leg=32:75253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789523.mp4
+Ingresso Para o Paraíso	dub=22:178554,22:178553,26:178554,26:178553,32:56337,32:15659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785439.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775651.mp4	leg=32:75271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789650.mp4
+Ingresso Para o Paraíso 4K	dub=22:179745,26:179745,32:56337
+Ingrid Vai para o Oeste	dub=18:411741
 Inherit the Witch (2024)	dub=18:1352445
-Inheritance	dub=32:44711,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782795.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1872871.mp4	leg=32:75269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789620.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846254.mp4
-Inheritance [775284]	dub=22:318616,22:318615,26:318616,26:318615,32:44711,32:75269	leg=18:775284.mp4?lang=leg,32:75269
+Inheritance	dub=32:44711,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782795.mp4	leg=32:75269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789620.mp4
+Inheritance [775284]	dub=22:318616,22:318615,26:318616,26:318615,32:44711,32:75269	leg=18:775284.mp4?lang=leg
 Inheritance (2017)	leg=20:155677
-Iniciação (2021)	dub=18:611489,20:73760,22:387057,22:387056,26:387057,26:387056,32:49287,32:75276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783775.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1884269.mp4	leg=32:75276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789678.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846999.mp4
-Inimiga Perfeita (2021)	dub=18:655917,22:142014,22:142012,26:142014,26:142012,32:4230,32:75281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803607.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885260.mp4	leg=20:155678,32:75281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789704.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834597.mp4
-Inimigo Desconhecido (2018)	dub=18:498945,20:287513,22:26581,26:26581,32:44721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782855.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1822003.mp4
-Inimigo do Estado (1998)	dub=18:9798,22:20056,26:20056,32:4238,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803675.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873931.mp4
-Inimigo Íntimo	dub=22:396208,22:396207,26:396208,26:396207,32:52892,32:75297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784599.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878071.mp4	leg=32:75297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789755.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839218.mp4
+Iniciação (2021)	dub=18:611489,20:73760,22:387057,22:387056,26:387057,26:387056,32:49287,32:75276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783775.mp4	leg=32:75276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789678.mp4
+Inimiga Perfeita (2021)	dub=18:655917,22:142014,22:142012,26:142014,26:142012,32:4230,32:75281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803607.mp4	leg=20:155678,32:75281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789704.mp4
+Inimigo Desconhecido (2018)	dub=18:498945,20:287513,22:26581,26:26581,32:44721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782855.mp4
+Inimigo do Estado (1998)	dub=18:9798,22:20056,26:20056,32:4238,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803675.mp4
+Inimigo Íntimo	dub=22:396208,22:396207,26:396208,26:396207,32:52892,32:75297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784599.mp4	leg=32:75297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789755.mp4
 Inimigo Íntimo (2018)	dub=18:4477,20:306221
-Inimigo Íntimo (2018) (2018)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386965.mp4
 Inimigo Invisível	dub=22:375049,22:375048,26:375049,26:375048,32:4234,32:75287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803641.mp4	leg=32:75287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789726.mp4
-Inimigo Invisível (2019)	dub=18:614202,20:153025,20:42341,http://minhamelhordns.vip:80/movie/65689527/29278256/2386659.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858450.mp4	leg=20:155679,http://minhamelhordns.vip:80/movie/65689527/29278256/2387935.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844701.mp4
+Inimigo Invisível (2019)	dub=18:614202,20:153025,20:42341	leg=20:155679
 Inimigo Invisível (2021)	dub=20:129980
-Inimigo Meu- (1985)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1881415.mp4
-Inimigo Mortal (2017)	dub=18:460648,20:2991,22:376784,22:22527,26:376784,26:22527,32:4242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803708.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826766.mp4
-Inimigo Próximo (2018)	dub=18:560412,22:197655,22:197654,26:197655,26:197654,32:44725,32:75292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782449.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878646.mp4	leg=20:155680,32:75292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789784.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849745.mp4
-Inimigo Público nº 1	dub=18:13635,22:94729,26:94729,32:26864,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778605.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1876952.mp4
-Inimigo Público nº 1 Parte 2	dub=18:15362,22:94728,26:94728,32:26868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778626.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1877119.mp4
+Inimigo Mortal (2017)	dub=18:460648,20:2991,22:376784,22:22527,26:376784,26:22527,32:4242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803708.mp4
+Inimigo Próximo (2018)	dub=18:560412,22:197655,22:197654,26:197655,26:197654,32:44725,32:75292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782449.mp4	leg=20:155680,32:75292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789784.mp4
+Inimigo Público nº 1	dub=18:13635,22:94729,26:94729,32:26864,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778605.mp4
+Inimigo Público nº 1 Parte 2	dub=18:15362,22:94728,26:94728,32:26868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778626.mp4
 INIMIGOS CAEM, AMOR PERMANECE	dub=32:301664,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797661.mp4
 INIMIGOS COM BENEFICIOS O CASAMENTO DO CEO ATACA	dub=32:302106	leg=32:302106,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797933.mp4
-Inimigos de Sangue (2013)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1827629.mp4
-Inimigos Íntimos	dub=18:484901,22:34186,26:34186,32:26873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778651.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873419.mp4
-Inimigos Invisiveis (1997)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1868908.mp4
-Inimigos Públicos	dub=22:348803,22:348802,26:348803,26:348802,32:21456,32:75302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777202.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1876012.mp4	leg=32:75302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789817.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836698.mp4
+Inimigos Íntimos	dub=18:484901,22:34186,26:34186,32:26873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778651.mp4
+Inimigos Públicos	dub=22:348803,22:348802,26:348803,26:348802,32:21456,32:75302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777202.mp4	leg=32:75302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789817.mp4
 Initial D Legend 2: Racer	leg=18:321487.mp4?lang=leg
 Initial D Legend 3: Dream	leg=18:372758.mp4?lang=leg
-Initial D Third Stage	dub=18:80741,http://minhamelhordns.vip:80/movie/65689527/29278256/1824770.mp4
+Initial D Third Stage	dub=18:80741
 Initiation (2016)	leg=20:155681
-Injustiça Deuses Entre Nós	dub=22:133997,22:133986,26:133997,26:133986,32:56336,32:35957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785405.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780795.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1822484.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1822342.mp4	leg=32:75303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789848.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836056.mp4
-Injustiça: Deuses Entre Nós 4K	dub=22:314596,26:314596,32:56336,http://minhamelhordns.vip:80/movie/65689527/29278256/1853485.mp4
+Injustiça Deuses Entre Nós	dub=22:133997,22:133986,26:133997,26:133986,32:56336,32:35957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785405.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780795.mp4	leg=32:75303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789848.mp4
+Injustiça Deuses Entre Nós 4K	dub=22:314596,26:314596,32:56336
 Injustice (2001)	dub=18:831405	leg=20:155682
 Injustice (2021)	dub=20:73761
 Injustice System	dub=18:800590
 Inkabi (2024)	dub=18:1259526
 Inocência	dub=22:231336,22:231324,26:231336,26:231324,32:21460,32:75309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777421.mp4	leg=32:75309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789294.mp4
-Inocência (2020)	dub=18:194856,http://minhamelhordns.vip:80/movie/65689527/29278256/1878857.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1832052.mp4
-Inocencia Roubada (2018) (2018)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2387134.mp4
-Inocente	dub=18:83242,22:401981,22:401980,26:401981,26:401980,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802520.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2386641.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802702.mp4
-Inocente ou Culpado	dub=18:41952,22:370340,22:370339,26:370340,26:370339,32:249188,32:249223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794816.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1872625.mp4	leg=32:249223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794549.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838986.mp4
-Inquietação (2023)	dub=18:1072074,20:159312,22:213956,22:213955,26:213956,26:213955,32:49289,32:75308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783799.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885233.mp4	leg=32:75308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789262.mp4
+Inocência (2020)	dub=18:194856
+Inocente	dub=18:83242,22:401981,22:401980,26:401981,26:401980,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802520.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802702.mp4
+Inocente ou Culpado	dub=18:41952,22:370340,22:370339,26:370340,26:370339,32:249188,32:249223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794816.mp4	leg=32:249223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794549.mp4
+Inquietação (2023)	dub=18:1072074,20:159312,22:213956,22:213955,26:213956,26:213955,32:49289,32:75308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783799.mp4	leg=32:75308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789262.mp4
 Inquilinos Macabros	leg=18:977177.mp4?lang=leg
-Insaciável (2026)	dub=18:1363387,20:306929,22:398814,22:384735,26:398814,26:384735,32:307582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085651.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801753.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2367921.mp4	leg=18:1363387.mp4?lang=leg,32:307582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799602.mp4
+Insaciável (2026)	dub=18:1363387,20:306929,22:398814,22:384735,26:398814,26:384735,32:307582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085651.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801753.mp4	leg=18:1363387.mp4?lang=leg,32:307582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799602.mp4
 Insaciável 4K	dub=22:404036,22:403974,26:404036,26:403974
-Insanatório: Quem Entra, Não Sai (2008)	dub=18:17166,20:153026,22:134052,26:134052,http://minhamelhordns.vip:80/movie/65689527/29278256/1870460.mp4
-Insanidade	dub=22:178817,22:178798,26:178817,26:178798,32:49294,32:75314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783827.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2070891.mp4	leg=32:75314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789325.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836030.mp4
+Insanatório: Quem Entra, Não Sai (2008)	dub=18:17166,20:153026,22:134052,26:134052
+Insanidade	dub=22:178817,22:178798,26:178817,26:178798,32:49294,32:75314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783827.mp4	leg=32:75314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789325.mp4
 Insano	dub=22:379418,22:379417,26:379418,26:379417,32:256511,32:256518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796548.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796759.mp4	leg=32:256478,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796388.mp4
-Insano (2024)	dub=20:297717,http://minhamelhordns.vip:80/movie/65689527/29278256/2328643.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2328552.mp4
+Insano (2024)	dub=20:297717
 Insecta	dub=22:404488,26:404488	leg=18:1757324.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806560.mp4
-Insecure O Fim	dub=18:920332,22:144908,22:144902,26:144908,26:144902,32:75320,http://minhamelhordns.vip:80/movie/65689527/29278256/1865876.mp4	leg=32:75320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789385.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831088.mp4
-Insensata Paixão	dub=18:381255,22:347285,22:347284,26:347285,26:347284,32:26878,32:75319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778673.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818049.mp4	leg=32:75319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789355.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841427.mp4
+Insecure O Fim	dub=18:920332,22:144908,22:144902,26:144908,26:144902,32:75320	leg=32:75320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789385.mp4
+Insensata Paixão	dub=18:381255,22:347285,22:347284,26:347285,26:347284,32:26878,32:75319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778673.mp4	leg=32:75319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789355.mp4
 Insensíveis	dub=18:123362
-Inseparable Bros (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1811719.mp4
 Inseparáveis	dub=18:217412
 Inshallah, um Menino!	dub=22:398471,26:398471
 Inside	dub=18:1339909
 Inside (2023)	dub=20:151728	leg=20:155683
-Inside Llewyn Davis Balada de um Homem Comum	dub=18:86829,22:324827,22:324826,26:324827,26:324826,32:26882,32:26886,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778388.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778695.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886909.mp4	leg=32:75325,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789408.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835612.mp4
-Insight (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1881587.mp4	leg=20:155684
+Inside Llewyn Davis Balada de um Homem Comum	dub=18:86829,22:324827,22:324826,26:324827,26:324826,32:26882,32:26886,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778388.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778695.mp4	leg=32:75325,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789408.mp4
+Insight (2020)	leg=20:155684
 Insónia	dub=18:469894,18:26610
 Insônia [293562]	dub=18:293562
-Insonia (2002)	dub=18:320,http://minhamelhordns.vip:80/movie/65689527/29278256/1878112.mp4
-Insônia Mortal	dub=18:677135,http://minhamelhordns.vip:80/movie/65689527/29278256/1871010.mp4	leg=18:677135.mp4?lang=leg,http://minhamelhordns.vip:80/movie/65689527/29278256/2330683.mp4
-Inspetor Aranha (2022)	dub=18:987750,20:147080,22:184069,22:184061,26:184069,26:184061,32:9679,32:75336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773972.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1862311.mp4	leg=20:155685,32:75336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789451.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843394.mp4
-Inspetor Bugiganga	dub=18:332,22:101657,26:101657,32:4246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803742.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863461.mp4
-Inspetor Bugiganga 2	dub=18:19766,22:344560,22:344559,26:344560,26:344559,32:15663,32:75331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775681.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1861085.mp4	leg=32:75331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789428.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828106.mp4
-Inspetor Gallo e o Rapto da Garota de Sanja City (2024) (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393693.mp4
-Inspetor Zende (2025)	dub=18:1404864,20:272071,22:343559,26:343559,32:75341,http://minhamelhordns.vip:80/movie/65689527/29278256/1874333.mp4	leg=32:75341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789479.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840731.mp4
-Inspiração de Natal	dub=22:230282,22:230272,26:230282,26:230272,32:39849,32:75346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781833.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821318.mp4	leg=32:75346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789509.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850093.mp4
+Insonia (2002)	dub=18:320
+Insônia Mortal	dub=18:677135	leg=18:677135.mp4?lang=leg
+Inspetor Aranha (2022)	dub=18:987750,20:147080,22:184069,22:184061,26:184069,26:184061,32:9679,32:75336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773972.mp4	leg=20:155685,32:75336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789451.mp4
+Inspetor Bugiganga	dub=18:332,22:101657,26:101657,32:4246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803742.mp4
+Inspetor Bugiganga 2	dub=18:19766,22:344560,22:344559,26:344560,26:344559,32:15663,32:75331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775681.mp4	leg=32:75331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789428.mp4
+Inspetor Zende (2025)	dub=18:1404864,20:272071,22:343559,26:343559,32:75341	leg=32:75341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789479.mp4
+Inspiração de Natal	dub=22:230282,22:230272,26:230282,26:230272,32:39849,32:75346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781833.mp4	leg=32:75346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789509.mp4
 Instacrime	dub=22:400053,26:400053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802040.mp4
-Instacrime (2020) (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386820.mp4
 Instadocs AI Gone Wild	dub=18:1790935,22:400248,22:400247,26:400248,26:400247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802111.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802256.mp4
-Instadocs Alex Murdaugh Condenacao Anulada (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2361285.mp4
 Instadocs Alex Murdaugh Unconvicted (2026)	dub=22:388660,22:388659,26:388660,26:388659,32:289963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796795.mp4
 Instadocs: Alex Murdaugh, Unconvicted 4K	dub=22:388667,22:388664,26:388667,26:388664
-Instadocs: Alex Murdaugh, Unconvicted 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387457.mp4
-Instadocs IA Rebelde (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2381883.mp4
 Instadocs Jane Doe contra Cornell	dub=22:401793,26:401793	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806516.mp4
-Instadocs Jane Doe contra Cornell (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2385422.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802434.mp4
+Instadocs Jane Doe contra Cornell (2026)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802434.mp4
 Instadocs: Jane Doe v. Cornell	dub=18:1811741
 Instadocs O Jogo dos Palpites	dub=22:388788,22:388787,26:388788,26:388787,32:310009,32:310057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800567.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800460.mp4	leg=32:310030,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800521.mp4
 Instadocs: O Jogo dos Palpites (2026)	dub=20:303715
-Instadocs: O Jogo dos Palpites 4K	dub=22:388786,26:388786,32:310009
-Instadocs: O Jogo dos Palpites 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386990.mp4
+Instadocs O Jogo dos Palpites 4K	dub=22:388786,26:388786,32:310009
 Instadocs: The Decoy Plane (2026)	dub=18:1760262,20:305850,22:395219,22:395218,26:395219,26:395218,32:314658,32:314513,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801994.mp4	leg=32:314513,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801300.mp4
 Instante	dub=22:398409,26:398409	leg=18:1659193.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801654.mp4
-Instinct	dub=32:26891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778418.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873802.mp4
+Instinct	dub=32:26891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778418.mp4
 Instinct [735376]	dub=18:735376,22:185267,26:185267,32:26891
-Instinto	dub=32:26896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778444.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2403258.mp4
+Instinto	dub=32:26896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778444.mp4
 Instinto [1395618]	dub=18:1395618
 Instinto [1435476]	dub=18:1435476,22:94756,26:94756,32:26896
-Instinto (2019)	dub=18:500916,http://minhamelhordns.vip:80/movie/65689527/29278256/1885554.mp4
+Instinto (2019)	dub=18:500916
 Instinto Assassino	dub=22:160427,22:160426,26:160427,26:160426,32:4250,32:75352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803776.mp4	leg=32:75352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789540.mp4
-Instinto Assassino (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1873091.mp4	leg=20:155686,http://minhamelhordns.vip:80/movie/65689527/29278256/1850035.mp4
-Instinto Fatal (2024)	dub=18:1109406,20:288753,22:367823,22:367822,26:367823,26:367822,32:251427,32:98716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804872.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794454.mp4	leg=32:98662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794578.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840532.mp4
+Instinto Assassino (2021)	leg=20:155686
+Instinto Fatal (2024)	dub=18:1109406,20:288753,22:367823,22:367822,26:367823,26:367822,32:251427,32:98716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804872.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794454.mp4	leg=32:98662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794578.mp4
 Instinto Materno	dub=22:383108,22:383107,26:383108,26:383107,32:56346,32:26900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785501.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778468.mp4	leg=32:75357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789571.mp4
-Instinto Materno (2021)	dub=18:768447,20:100769,http://minhamelhordns.vip:80/movie/65689527/29278256/1868379.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1831671.mp4
+Instinto Materno (2021)	dub=18:768447,20:100769
 Instinto Materno (2022)	dub=20:153027	leg=20:155688
-Instinto Materno (2024)	dub=18:758679,20:239701,20:237740,http://minhamelhordns.vip:80/movie/65689527/29278256/1872878.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1836269.mp4
-Instinto Materno (2026)	dub=18:1699155,20:299830,http://minhamelhordns.vip:80/movie/65689527/29278256/2361098.mp4
-Instinto Materno (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386212.mp4
-Instinto Materno 4K	dub=22:261646,26:261646,32:56346,http://minhamelhordns.vip:80/movie/65689527/29278256/1852957.mp4
-Instinto Policial (2020)	dub=18:721510,20:159712,22:219651,22:219650,26:219651,26:219650,32:4254,32:75362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803810.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858437.mp4	leg=32:75362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789603.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841310.mp4
+Instinto Materno (2024)	dub=18:758679,20:239701,20:237740
+Instinto Materno (2026)	dub=18:1699155,20:299830
+Instinto Materno 4K	dub=22:261646,26:261646,32:56346
+Instinto Policial (2020)	dub=18:721510,20:159712,22:219651,22:219650,26:219651,26:219650,32:4254,32:75362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803810.mp4	leg=32:75362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789603.mp4
 Instinto Predador	dub=22:281084,22:281083,26:281084,26:281083,32:4258,32:75373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803843.mp4	leg=32:75373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789670.mp4
-Instinto Predador (2019)	dub=20:65102,http://minhamelhordns.vip:80/movie/65689527/29278256/1825682.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1847525.mp4
-Instinto Radical	dub=18:2089,http://minhamelhordns.vip:80/movie/65689527/29278256/1822199.mp4
-Instinto Secreto (2007)	dub=18:3432,20:287602,20:298955,22:320893,22:320892,26:320893,26:320892,32:21465,32:75388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777446.mp4	leg=32:75388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789345.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833791.mp4
-Instinto Selvagem 1 (1992)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1884902.mp4
-Instinto Selvagem (1992)	dub=18:402,22:395064,22:395063,26:395064,26:395063,32:44730,32:314514,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782478.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885466.mp4	leg=32:314514,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801322.mp4
+Instinto Predador (2019)	dub=20:65102
+Instinto Radical	dub=18:2089
+Instinto Secreto (2007)	dub=18:3432,20:287602,20:298955,22:320893,22:320892,26:320893,26:320892,32:21465,32:75388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777446.mp4	leg=32:75388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789345.mp4
+Instinto Selvagem (1992)	dub=18:402,22:395064,22:395063,26:395064,26:395063,32:44730,32:314514,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782478.mp4	leg=32:314514,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801322.mp4
 Instinto Selvagem 2 (2006)	dub=18:3093,20:204453,22:309528,26:309528,32:21479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777525.mp4
-Instinto Voraz (2024)	dub=18:1141182,20:258657,22:318458,22:318457,26:318458,26:318457,32:49304,32:75368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783888.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1880967.mp4	leg=32:75368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789637.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834588.mp4
-Insubordinados	dub=18:331637,http://minhamelhordns.vip:80/movie/65689527/29278256/2367554.mp4
-Insurreicao (2001)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1889539.mp4
+Instinto Voraz (2024)	dub=18:1141182,20:258657,22:318458,22:318457,26:318458,26:318457,32:49304,32:75368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783888.mp4	leg=32:75368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789637.mp4
+Insubordinados	dub=18:331637
 Inteligência Artificial Ascensão das Máquinas	dub=18:505914,22:378678,22:378677,26:378678,26:378677,32:255437,32:255452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796184.mp4	leg=32:255452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796175.mp4
-Inteligência Artificial: Ascensão das Máquinas (2018)	dub=20:270710,http://minhamelhordns.vip:80/movie/65689527/29278256/1881496.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2325805.mp4
-Inteligência Humana (2026)	dub=18:1268127,20:293136,22:372358,22:372357,26:372358,26:372357,32:308268,32:250643,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799971.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795130.mp4	leg=32:250633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795367.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053567.mp4
+Inteligência Artificial: Ascensão das Máquinas (2018)	dub=20:270710
+Inteligência Humana (2026)	dub=18:1268127,20:293136,22:372358,22:372357,26:372358,26:372357,32:308268,32:250643,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799971.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795130.mp4	leg=32:250633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795367.mp4
 Inteligência Humana 4K	dub=22:386190,26:386190,32:308268
-Inteligência Humana 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386585.mp4
-Intenções Cruéis (2022)	dub=18:853867,20:151340,22:189525,22:189524,26:189525,26:189524,32:44735,32:75398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782509.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886344.mp4	leg=32:75398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789398.mp4
-Intenções Perigosas	dub=22:309529,26:309529,32:26905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778498.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873713.mp4
+Intenções Cruéis (2022)	dub=18:853867,20:151340,22:189525,22:189524,26:189525,26:189524,32:44735,32:75398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782509.mp4	leg=32:75398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789398.mp4
+Intenções Perigosas	dub=22:309529,26:309529,32:26905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778498.mp4
 Intenções Sádicas (2019)	dub=18:551726,20:154960,22:406789,22:406788,26:406789,26:406788
-Intercâmbio de Casais	dub=18:65762,22:348065,22:348064,26:348065,26:348064,32:15667,32:75378,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775704.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1817305.mp4	leg=32:75378,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789281.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836443.mp4
-Interceptor (2022)	dub=18:831946,20:126124,20:126348,22:161523,22:161512,26:161523,26:161512,32:56341,32:4270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785467.mp4	leg=20:155689,32:75383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789313.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835903.mp4
-Interceptor 4K	dub=22:187161,26:187161,32:56341,http://minhamelhordns.vip:80/movie/65689527/29278256/1851269.mp4
-Interestelar (2014)	dub=18:157336,20:41808,20:239687,22:98396,26:98396,32:56351,32:35952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785530.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780770.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882522.mp4
-Interestelar 4K	dub=22:21488,26:21488,32:56351,http://minhamelhordns.vip:80/movie/65689527/29278256/1854358.mp4
+Intercâmbio de Casais	dub=18:65762,22:348065,22:348064,26:348065,26:348064,32:15667,32:75378,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775704.mp4	leg=32:75378,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789281.mp4
+Interceptor (2022)	dub=18:831946,20:126124,20:126348,22:161523,22:161512,26:161523,26:161512,32:56341,32:4270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785467.mp4	leg=20:155689,32:75383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789313.mp4
+Interceptor 4K	dub=22:187161,26:187161,32:56341
+Interestelar (2014)	dub=18:157336,20:41808,20:239687,22:98396,26:98396,32:56351,32:35952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785530.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780770.mp4
+Interestelar 4K	dub=22:21488,26:21488,32:56351
 Interlúdio	dub=18:303
-Intermediário.com	dub=18:38842,22:41200,26:41200,32:26910,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778529.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879126.mp4
-Internet - O Filme (2017)	dub=18:430128,20:1833,22:20635,26:20635,32:15681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775780.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810578.mp4
+Intermediário.com	dub=18:38842,22:41200,26:41200,32:26910,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778529.mp4
+Internet - O Filme (2017)	dub=18:430128,20:1833,22:20635,26:20635,32:15681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775780.mp4
 Interreflections	dub=22:82604,26:82604,32:75393	leg=32:75393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789374.mp4
-InterReflections (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1857574.mp4	leg=20:155690
-Interrompemos a Programação (2021)	dub=18:745078,20:42597,22:112427,26:112427,32:26914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778552.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873681.mp4
+InterReflections (2020)	leg=20:155690
+Interrompemos a Programação (2021)	dub=18:745078,20:42597,22:112427,26:112427,32:26914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778552.mp4
 Interrompida	dub=32:26924,32:75404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778589.mp4	leg=32:75404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789419.mp4
 Intervenção	dub=18:526307,22:145359,26:145359,32:4266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803907.mp4
-Intervencao (2021)	dub=18:651915,http://minhamelhordns.vip:80/movie/65689527/29278256/2386699.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879747.mp4
+Intervencao (2021)	dub=18:651915
 Intervenção, É Proibido Morrer (2021)	dub=20:91125
-Intimidade Entre Estranhos	dub=18:555794,http://minhamelhordns.vip:80/movie/65689527/29278256/1813563.mp4
+Intimidade Entre Estranhos	dub=18:555794
 Íntimo & Pessoal	dub=18:9302,22:394568,22:394567,26:394568,26:394567,32:313924,32:313962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801271.mp4	leg=32:313962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801151.mp4
 Into The Dark	dub=18:385928
 Into the Dark: A Casa da Árvore (2019)	dub=18:580944,20:40689
-Into the Dark - A Invasão	dub=18:680734,22:44560,26:44560,32:49309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783916.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820320.mp4
+Into the Dark - A Invasão	dub=18:680734,22:44560,26:44560,32:49309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783916.mp4
 Into the Thicket	dub=18:1035992
-Intocaveis (2011)	dub=18:77338,20:2617,22:21009,26:21009,32:26919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778570.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810334.mp4
-Intriga Internacional	dub=22:391903,22:391902,26:391903,26:391902,32:311908,32:311876,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800883.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2344919.mp4	leg=32:311876,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800798.mp4
+Intocaveis (2011)	dub=18:77338,20:2617,22:21009,26:21009,32:26919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778570.mp4
+Intriga Internacional	dub=22:391903,22:391902,26:391903,26:391902,32:311908,32:311876,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800883.mp4	leg=32:311876,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800798.mp4
 Intrigas de Estado	dub=18:16995
-Intrigo: Samaria	dub=18:482568,http://minhamelhordns.vip:80/movie/65689527/29278256/1886298.mp4	leg=18:482568.mp4?lang=leg
-Intruder A6 Um Voo para o Inferno (1991)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1889430.mp4
-Intrusion (2021)	dub=18:785752,20:65560,22:129581,22:129573,26:129581,26:129573,32:4262,32:75409,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803876.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885151.mp4	leg=20:155694,32:75409,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789439.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849635.mp4
-Intruso	dub=22:354225,22:238561,26:354225,26:238561,32:56354,32:35942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785559.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780712.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1872461.mp4	leg=32:75414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789461.mp4
-Intruso (2023)	dub=18:760245,http://minhamelhordns.vip:80/movie/65689527/29278256/1880375.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1829274.mp4
-Intruso 4K	dub=22:238560,26:238560,32:56354,http://minhamelhordns.vip:80/movie/65689527/29278256/1854787.mp4
-Inu-Oh (2022)	dub=18:642538,20:160171,22:223118,26:223118,32:9681,https://embedplayer2.xyz/cdn/hls/f76cdda46082747c0cc7b165ebb4ab62/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774007.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887149.mp4
-iNumber Number: O Ouro de Joanesburgo (2023)	dub=18:1129956,20:152612,22:199681,22:199680,26:199681,26:199680,32:4274,32:75419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803482.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858644.mp4	leg=20:155693,32:75419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789495.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847086.mp4
+Intrigo: Samaria	dub=18:482568	leg=18:482568.mp4?lang=leg
+Intrusion (2021)	dub=18:785752,20:65560,22:129581,22:129573,26:129581,26:129573,32:4262,32:75409,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803876.mp4	leg=20:155694,32:75409,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789439.mp4
+Intruso	dub=22:354225,22:238561,26:354225,26:238561,32:56354,32:35942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785559.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780712.mp4	leg=32:75414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789461.mp4
+Intruso (2023)	dub=18:760245
+Intruso 4K	dub=22:238560,26:238560,32:56354
+Inu-Oh (2022)	dub=18:642538,20:160171,22:223118,26:223118,32:9681,https://embedplayer2.xyz/cdn/hls/f76cdda46082747c0cc7b165ebb4ab62/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774007.mp4
+iNumber Number: O Ouro de Joanesburgo (2023)	dub=18:1129956,20:152612,22:199681,22:199680,26:199681,26:199680,32:4274,32:75419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803482.mp4	leg=20:155693,32:75419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789495.mp4
 InuYasha 1: Sentimentos que Transcendem o Tempo	dub=18:42360
 InuYasha 1: Sentimentos que Transcendem o Tempo (2001)	dub=https://embedplayer2.xyz/cdn/hls/eb6496c143a6b9fd5cec5de48294e2ea/master.txt
 InuYasha 2: O Castelo das Ilusões Dentro do Espelho	dub=18:22537
@@ -520,218 +472,192 @@ InuYasha 3: A Espada Dominadora do Mundo (2003)	dub=https://embedplayer2.xyz/cdn
 InuYasha 4: Fogo na Ilha Mística	dub=18:34297
 InuYasha 4: Fogo na Ilha Mística (2004)	dub=https://embedplayer2.xyz/cdn/hls/9d099e1b62a9496ee57fa16fb41b1acd/master.txt
 Invadindo a Sala Secreta do Ceo	dub=32:303175	leg=32:303175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799331.mp4
-Invasão	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1883395.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860695.mp4	leg=32:75434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789586.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834554.mp4
+Invasão	leg=32:75434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789586.mp4
 Invasão [1244880]	dub=18:1244880
-Invasão [497814]	dub=18:497814,22:285086,26:285086,32:75434	leg=32:75434
-Invasão à Casa Branca	dub=18:117263,22:348114,22:348113,26:348114,26:348113,32:4278,32:75481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803512.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803712.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871451.mp4	leg=32:75481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789415.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836498.mp4
-Invasao a Londres	dub=22:20058,26:20058,32:4282,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803545.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857937.mp4
-Invasão à Venezuela (2024)	dub=18:1276825,20:296390,22:372417,22:372416,26:372417,26:372416,32:251429,32:250917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804923.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796220.mp4	leg=32:250933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794926.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053928.mp4
-Invasão Alienígena	dub=18:455551,22:349006,22:349005,26:349006,26:349005,32:49314,32:75461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783566.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881177.mp4	leg=32:75461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789277.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836806.mp4
-Invasão Alienígena: Hudson Valley (2021)	dub=18:861735,20:127395,22:278077,22:278076,26:278077,26:278076,32:34016,32:75456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780261.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1865906.mp4	leg=32:75456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789309.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830448.mp4
-Invasão ao Serviço Secreto (2019)	dub=18:423204,20:41809,20:239675,22:103153,26:103153,32:56357,32:4286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785592.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803578.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2070876.mp4
-Invasao Ao Servico Secreto 4K	dub=22:103152,26:103152,32:56357,http://minhamelhordns.vip:80/movie/65689527/29278256/1852275.mp4
+Invasão [497814]	dub=18:497814,22:285086,26:285086,32:75434
+Invasão à Casa Branca	dub=18:117263,22:348114,22:348113,26:348114,26:348113,32:4278,32:75481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803512.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803712.mp4	leg=32:75481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789415.mp4
+Invasao a Londres	dub=22:20058,26:20058,32:4282,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803545.mp4
+Invasão à Venezuela (2024)	dub=18:1276825,20:296390,22:372417,22:372416,26:372417,26:372416,32:251429,32:250917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804923.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796220.mp4	leg=32:250933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794926.mp4
+Invasão Alienígena	dub=18:455551,22:349006,22:349005,26:349006,26:349005,32:49314,32:75461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783566.mp4	leg=32:75461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789277.mp4
+Invasão Alienígena: Hudson Valley (2021)	dub=18:861735,20:127395,22:278077,22:278076,26:278077,26:278076,32:34016,32:75456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780261.mp4	leg=32:75456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789309.mp4
+Invasão ao Serviço Secreto (2019)	dub=18:423204,20:41809,20:239675,22:103153,26:103153,32:56357,32:4286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785592.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803578.mp4
+Invasao Ao Servico Secreto 4K	dub=22:103152,26:103152,32:56357
 Invasão Bolchevique (2022)	dub=18:962431,20:130070
-Invasão Cósmica (2021)	dub=18:681887,20:65564,22:130203,22:130201,26:130203,26:130201,32:35962,32:75445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780825.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825721.mp4	leg=20:155696,32:75445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789651.mp4
-Invasao de Campo (2017)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1811296.mp4
-Invasão de Domicílio (2006) (2006)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387533.mp4
-Invasão de Domicílio (2021)	dub=18:835551,20:247358,22:282088,22:282087,26:282088,26:282087,32:44746,32:75451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782587.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873245.mp4	leg=32:75451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789681.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828787.mp4
-Invasão de Lua de Mel (2025)	dub=18:1361622,20:255132,22:310402,22:310401,26:310402,26:310401,32:15677,32:75471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775752.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1807609.mp4	leg=20:261311,32:75471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789368.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848436.mp4
-Invasão de Privacidade	dub=22:347122,22:104416,26:347122,26:104416,32:26928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778614.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1872912.mp4
-Invasão de Privacidade (1993)	dub=18:867,20:248101,http://minhamelhordns.vip:80/movie/65689527/29278256/1873544.mp4
-Invasão do Mundo: Batalha de Los Angeles (2011)	dub=18:44943,20:270711,22:384214,22:384213,26:384214,26:384213,32:4290,32:307290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803612.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882615.mp4	leg=32:307290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799655.mp4
-Invasão Final (2021)	dub=18:910762,20:282360,22:254086,26:254086,32:35966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780852.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882283.mp4
-Invasão Noturna	dub=18:541876,http://minhamelhordns.vip:80/movie/65689527/29278256/1822184.mp4
+Invasão Cósmica (2021)	dub=18:681887,20:65564,22:130203,22:130201,26:130203,26:130201,32:35962,32:75445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780825.mp4	leg=20:155696,32:75445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789651.mp4
+Invasão de Domicílio (2021)	dub=18:835551,20:247358,22:282088,22:282087,26:282088,26:282087,32:44746,32:75451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782587.mp4	leg=32:75451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789681.mp4
+Invasão de Lua de Mel (2025)	dub=18:1361622,20:255132,22:310402,22:310401,26:310402,26:310401,32:15677,32:75471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775752.mp4	leg=20:261311,32:75471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789368.mp4
+Invasão de Privacidade	dub=22:347122,22:104416,26:347122,26:104416,32:26928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778614.mp4
+Invasão de Privacidade (1993)	dub=18:867,20:248101
+Invasão do Mundo: Batalha de Los Angeles (2011)	dub=18:44943,20:270711,22:384214,22:384213,26:384214,26:384213,32:4290,32:307290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803612.mp4	leg=32:307290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799655.mp4
+Invasão Final (2021)	dub=18:910762,20:282360,22:254086,26:254086,32:35966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780852.mp4
+Invasão Noturna	dub=18:541876
 Invasão Terrorista	dub=22:231345,22:231329,26:231345,26:231329,32:4294,32:75466,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803646.mp4	leg=32:75466,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789340.mp4
-Invasão Terrorista (2021)	dub=20:209332,http://minhamelhordns.vip:80/movie/65689527/29278256/1859603.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1832496.mp4
+Invasão Terrorista (2021)	dub=20:209332
 Invasão U.S.A.	dub=22:371893,22:371892,26:371893,26:371892,32:250794,32:289488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804909.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805081.mp4	leg=32:250477,32:289502,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795103.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796445.mp4
-Invasão U S.A (1985)	dub=32:300822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805173.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053311.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2053267.mp4
-Invasão Zumbi 2: Península (2020)	dub=18:581392,20:42343,22:401983,22:401982,26:401983,26:401982,32:4298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803679.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826547.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802732.mp4
-Invasão Zumbi (2016)	dub=18:396535,20:248588,22:21756,26:21756,32:49299,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783858.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827039.mp4
-Invasion	dub=22:62559,26:62559,32:75429	leg=32:75429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789557.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829725.mp4
+Invasão U S.A (1985)	dub=32:300822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805173.mp4
+Invasão Zumbi 2: Península (2020)	dub=18:581392,20:42343,22:401983,22:401982,26:401983,26:401982,32:4298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803679.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802732.mp4
+Invasão Zumbi (2016)	dub=18:396535,20:248588,22:21756,26:21756,32:49299,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783858.mp4
+Invasion	dub=22:62559,26:62559,32:75429	leg=32:75429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789557.mp4
 Invasión (1969)	leg=20:155695
-Invasor (2021)	dub=18:734372,20:163890,22:224736,22:224735,26:224736,26:224735,32:44739,32:75424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782538.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873336.mp4	leg=32:75424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789526.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847371.mp4
-Invasor Zim e o Florpus (2019)	dub=18:472983,20:2807,22:28267,26:28267,32:9686,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774043.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820386.mp4
-Invasores	dub=22:400855,22:400854,26:400855,26:400854,32:49318,32:308364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783596.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2393780.mp4	leg=32:308364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800079.mp4
-Invasores (2007)	dub=18:4858,20:304427,http://minhamelhordns.vip:80/movie/65689527/29278256/1882784.mp4
-Invasores da Noite (2021)	dub=18:795778,20:290793,22:369211,22:369210,26:369211,26:369210,32:99460,32:99533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794511.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1883504.mp4	leg=32:99533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794618.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850951.mp4
-Invasores - Nenhum Sistema Está à Salvo (2014)	dub=18:284427,22:339936,22:339935,26:339936,26:339935,32:44744,32:75440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782564.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871459.mp4	leg=32:75440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789619.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828790.mp4
-Invencíveis	dub=18:95524,http://minhamelhordns.vip:80/movie/65689527/29278256/2334422.mp4
+Invasor (2021)	dub=18:734372,20:163890,22:224736,22:224735,26:224736,26:224735,32:44739,32:75424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782538.mp4	leg=32:75424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789526.mp4
+Invasor Zim e o Florpus (2019)	dub=18:472983,20:2807,22:28267,26:28267,32:9686,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774043.mp4
+Invasores	dub=22:400855,22:400854,26:400855,26:400854,32:49318,32:308364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783596.mp4	leg=32:308364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800079.mp4
+Invasores (2007)	dub=18:4858,20:304427
+Invasores da Noite (2021)	dub=18:795778,20:290793,22:369211,22:369210,26:369211,26:369210,32:99460,32:99533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794511.mp4	leg=32:99533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794618.mp4
+Invasores - Nenhum Sistema Está à Salvo (2014)	dub=18:284427,22:339936,22:339935,26:339936,26:339935,32:44744,32:75440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782564.mp4	leg=32:75440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789619.mp4
+Invencíveis	dub=18:95524
 Invencível	dub=22:323405,22:323404,26:323405,26:323404,32:56368,32:26933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785190.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778640.mp4	leg=32:75486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789433.mp4
-Invencível (2006)	dub=18:11652,http://minhamelhordns.vip:80/movie/65689527/29278256/1875962.mp4
-Invencível (2014)	dub=18:765897,20:706,http://minhamelhordns.vip:80/movie/65689527/29278256/1889361.mp4
-Invencível (2025)	dub=20:261201,http://minhamelhordns.vip:80/movie/65689527/29278256/1861075.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1836370.mp4
-Invencível 4K	dub=22:323403,26:323403,32:56368,http://minhamelhordns.vip:80/movie/65689527/29278256/1853081.mp4
-Invencível: Caminho da Redenção (2018)	dub=18:506680,22:26145,26:26145,32:26947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778709.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812067.mp4
+Invencível (2006)	dub=18:11652
+Invencível (2014)	dub=18:765897,20:706
+Invencível (2025)	dub=20:261201
+Invencível 4K	dub=22:323403,26:323403,32:56368
+Invencível: Caminho da Redenção (2018)	dub=18:506680,22:26145,26:26145,32:26947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778709.mp4
 INVENCIVEL DESDE A CELA	dub=32:301662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797593.mp4
 Invencivel : Eve Atômica	dub=20:153844
-Inventário de Imagens Perdidas (2025)	dub=18:1112398,20:299393,22:381787,22:381786,26:381787,26:381786,32:301312,32:301383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797321.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797328.mp4	leg=32:301114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797033.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2330592.mp4
+Inventário de Imagens Perdidas (2025)	dub=18:1112398,20:299393,22:381787,22:381786,26:381787,26:381786,32:301312,32:301383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797321.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797328.mp4	leg=32:301114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797033.mp4
 Inventário de Natal	dub=18:130187,22:401984,26:401984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802761.mp4
-Inventário de Natal (2000) (2000)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387219.mp4
-Inverno (2022)	dub=18:942668,22:157454,26:157454,32:26938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778662.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885593.mp4
+Inverno (2022)	dub=18:942668,22:157454,26:157454,32:26938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778662.mp4
 INVERNO ARDENTE	dub=32:302858	leg=32:302858,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798463.mp4
-Inverno da Alma	dub=18:39013,22:354226,26:354226,32:26942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778686.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1884627.mp4
+Inverno da Alma	dub=18:39013,22:354226,26:354226,32:26942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778686.mp4
 Inverno de Paixao no Grande Hotel	dub=22:389560,26:389560,32:302981,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798755.mp4
-Inverno de Sangue em Veneza	dub=18:931,22:307946,22:307945,26:307946,26:307945,32:44749,32:75476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782612.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1867866.mp4	leg=32:75476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789392.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828756.mp4
-Inverno em Chamas (2023)	dub=18:895956,20:269125,22:342751,22:342750,26:342751,26:342750,32:36952,32:75491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781049.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889577.mp4	leg=32:75491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789454.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836102.mp4
-Inverno em Paris (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1813369.mp4
-Inverno em Sokcho (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1819607.mp4
+Inverno de Sangue em Veneza	dub=18:931,22:307946,22:307945,26:307946,26:307945,32:44749,32:75476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782612.mp4	leg=32:75476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789392.mp4
+Inverno em Chamas (2023)	dub=18:895956,20:269125,22:342751,22:342750,26:342751,26:342750,32:36952,32:75491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781049.mp4	leg=32:75491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789454.mp4
 Inverno Sem Fim (2018)	dub=18:1158986,20:258370
-Inversão	dub=18:74835,http://minhamelhordns.vip:80/movie/65689527/29278256/1860939.mp4
+Inversão	dub=18:74835
 Investe em Mim Jonas Esticado	dub=20:102108
-Investigando Lucy Letby (2026)	dub=18:1620991,20:285474,22:365407,22:365406,26:365407,26:365406,32:311324,32:100018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800616.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837683.mp4	leg=32:100018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794088.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837683.mp4
+Investigando Lucy Letby (2026)	dub=18:1620991,20:285474,22:365407,22:365406,26:365407,26:365406,32:311324,32:100018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800616.mp4	leg=32:100018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794088.mp4
 Investigando Lucy Letby 4K	dub=22:391438,26:391438,32:311324
-Investigando Lucy Letby 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387068.mp4
-Invictus (2009)	dub=18:22954,20:2302,22:355730,22:355729,26:355730,26:355729,32:26961,32:75496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778427.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1876249.mp4	leg=32:75496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789483.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838810.mp4
+Invictus (2009)	dub=18:22954,20:2302,22:355730,22:355729,26:355730,26:355729,32:26961,32:75496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778427.mp4	leg=32:75496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789483.mp4
 Invincible: Atom Eve	dub=18:1675955
-Invisíveis	dub=22:197641,22:197640,26:197641,26:197640,32:26952,32:75506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778731.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2400659.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812949.mp4	leg=32:75506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789544.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845546.mp4
-Invisíveis (2022)	dub=20:151403,http://minhamelhordns.vip:80/movie/65689527/29278256/1813844.mp4	leg=20:155699,20:155697,http://minhamelhordns.vip:80/movie/65689527/29278256/1831023.mp4
-Invitation to a Murder (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1822208.mp4	leg=18:989473.mp4?lang=leg,20:155701,20:155698
-Invocação do Mal 2 (2016)	dub=18:259693,20:798,22:108621,26:108621,32:249269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794553.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870099.mp4
-Invocação do Mal (2013)	dub=18:138843,20:797,22:108620,26:108620,32:249272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794642.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870319.mp4
+Invisíveis	dub=22:197641,22:197640,26:197641,26:197640,32:26952,32:75506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778731.mp4	leg=32:75506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789544.mp4
+Invisíveis (2022)	dub=20:151403	leg=20:155699,20:155697
+Invitation to a Murder (2023)	leg=18:989473.mp4?lang=leg,20:155701,20:155698
+Invocação do Mal 2 (2016)	dub=18:259693,20:798,22:108621,26:108621,32:249269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794553.mp4
+Invocação do Mal (2013)	dub=18:138843,20:797,22:108620,26:108620,32:249272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794642.mp4
 Invocação do Mal 3: A Ordem do Demônio (2021)	dub=18:423108,20:41810,20:42344,22:385791,22:112008,26:385791,26:112008,32:56362,32:249270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785133.mp4	leg=20:155700
-Invocação do Mal 3: A Ordem do Demônio 4K	dub=22:112009,26:112009,32:56362,http://minhamelhordns.vip:80/movie/65689527/29278256/1852571.mp4
-Invocação do Mal 4: O Último Ritual (2025)	dub=18:1038392,20:274046,22:347178,22:347177,26:347178,26:347177,32:256452,32:249271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796553.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794614.mp4	leg=32:75501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789512.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841382.mp4
-Invocação do Mal 4: O Último Ritual 4K	dub=22:379435,26:379435,32:256452,http://minhamelhordns.vip:80/movie/65689527/29278256/2328602.mp4
-Io capitano	dub=22:246826,26:246826,32:75511	leg=32:75511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789575.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832766.mp4
-IO – O Último na Terra (2019)	dub=18:433249,20:2992.mkv,22:21440,26:21440,32:34021,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780292.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882442.mp4
+Invocação do Mal 3 A Ordem do Demônio 4K	dub=22:112009,26:112009,32:56362
+Invocação do Mal 4: O Último Ritual (2025)	dub=18:1038392,20:274046,22:347178,22:347177,26:347178,26:347177,32:256452,32:249271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796553.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794614.mp4	leg=32:75501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789512.mp4
+Invocação do Mal 4 O Último Ritual 4K	dub=22:379435,26:379435,32:256452
+Io capitano	dub=22:246826,26:246826,32:75511	leg=32:75511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789575.mp4
+IO – O Último na Terra (2019)	dub=18:433249,20:2992.mkv,22:21440,26:21440,32:34021,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780292.mp4
 Ip Man: Nasce uma Lenda	dub=18:44249
-Ip Man: Nasce uma Lenda (2010) (2010)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387122.mp4
-Ip Man: O Mestre do Kung Fu (2019)	dub=18:658009,22:89737,26:89737,32:4303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803746.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860135.mp4
-Ip Man: The Awakening (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1876662.mp4	leg=18:875104.mp4?lang=leg
+Ip Man: O Mestre do Kung Fu (2019)	dub=18:658009,22:89737,26:89737,32:4303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803746.mp4
+Ip Man: The Awakening (2021)	leg=18:875104.mp4?lang=leg
 Ip Man: The Awakening (2023)	leg=20:155703
 iPossessed (2025)	dub=20:286819
-Iracema	dub=22:393857,22:393856,26:393857,26:393856,32:313401,32:313417,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801162.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801199.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2367241.mp4	leg=32:313369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801070.mp4
-Iracema Uma Transa Amazônica	dub=22:366094,26:366094,32:97154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794026.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1813399.mp4
-Iris 2 (2013)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1860588.mp4
+Iracema	dub=22:393857,22:393856,26:393857,26:393856,32:313401,32:313417,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801162.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801199.mp4	leg=32:313369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801070.mp4
+Iracema Uma Transa Amazônica	dub=22:366094,26:366094,32:97154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794026.mp4
 Iris (2001)	dub=18:11889
 Iris et les hommes	dub=22:400318,26:400318	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802433.mp4
-Irmã de Neve (2024)	dub=18:1365044,20:251464,22:297276,22:297275,26:297276,26:297275,32:34025,32:75526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780323.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1862471.mp4	leg=32:75526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789673.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835355.mp4
-Irmã do Pecado	dub=18:375846,22:184031,22:183751,26:184031,26:183751,32:4307,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803787.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821717.mp4
-Irmã Dulce (2014)	dub=18:228167,20:1834.mkv,http://minhamelhordns.vip:80/movie/65689527/29278256/1876628.mp4
+Irmã de Neve (2024)	dub=18:1365044,20:251464,22:297276,22:297275,26:297276,26:297275,32:34025,32:75526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780323.mp4	leg=32:75526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789673.mp4
+Irmã do Pecado	dub=18:375846,22:184031,22:183751,26:184031,26:183751,32:4307,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803787.mp4
+Irmã Dulce (2014)	dub=18:228167,20:1834.mkv
 IRMA EU PREPAREI UM NAMORADO BILIONARIO PARA VOCE.	dub=32:302848	leg=32:302848,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798628.mp4
-Irma la Douce (1963)	dub=18:2690,22:113000,22:64456,26:113000,26:64456,32:15672,32:75516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775728.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818414.mp4	leg=20:155702,32:75516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789607.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842044.mp4
-Irmã Morte (2023)	dub=18:955531,20:160156,22:223394,22:223392,26:223394,26:223392,32:26956,32:75521,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802596.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778400.mp4	leg=32:75521,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789640.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842570.mp4
+Irma la Douce (1963)	dub=18:2690,22:113000,22:64456,26:113000,26:64456,32:15672,32:75516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775728.mp4	leg=20:155702,32:75516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789607.mp4
+Irmã Morte (2023)	dub=18:955531,20:160156,22:223394,22:223392,26:223394,26:223392,32:26956,32:75521,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802596.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778400.mp4	leg=32:75521,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789640.mp4
 Irmã Morte 4K	dub=22:402582,26:402582
-Irmã Morte 4K (2023) (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387135.mp4
 Irmandade	dub=18:610774
 IRMANDADE DE MENTIRAS JURAMENTO POR VINGANCA	dub=32:301981	leg=32:301981,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798221.mp4
 Irmandade de Sangue	dub=18:28933
-Irmao de Espiao (2016)	dub=18:267193,http://minhamelhordns.vip:80/movie/65689527/29278256/1858931.mp4
+Irmao de Espiao (2016)	dub=18:267193
 Irmão do Jorel - Especial Carnaval Bruttal (2022)	dub=18:942118,20:113129,22:151947,26:151947,32:255737,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796392.mp4
-Irmão do Jorel Especial de Natal Irmão do Noel	dub=18:1056212,22:181462,26:181462,32:9693,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774111.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1824512.mp4
+Irmão do Jorel Especial de Natal Irmão do Noel	dub=18:1056212,22:181462,26:181462,32:9693,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774111.mp4
 Irmao Escoteiro (2010)	dub=18:46064
 Irmão Sol, Irmã Lua	dub=18:2587
-Irmao Urso 1	dub=22:20376,26:20376,32:9692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774077.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825354.mp4
-Irmão Urso 2 (2006)	dub=18:10010,20:21060,22:20377,26:20377,32:9697,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774145.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1822805.mp4
+Irmao Urso 1	dub=22:20376,26:20376,32:9692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774077.mp4
+Irmão Urso 2 (2006)	dub=18:10010,20:21060,22:20377,26:20377,32:9697,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774145.mp4
 Irmão Urso (2003)	dub=18:10009,20:21059
-Irmãos	dub=32:56363,32:4311,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785161.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803820.mp4	leg=32:75531,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789283.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387461.mp4
-Irmãos [542491]	dub=18:542491,22:290771,22:290769,26:290771,26:290769,32:56363,32:4311	leg=32:75531
-Irmãos (2024)	dub=18:12133,20:249296,http://minhamelhordns.vip:80/movie/65689527/29278256/1877325.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1842583.mp4
-Irmãos 4K	dub=22:290770,26:290770,32:56363,http://minhamelhordns.vip:80/movie/65689527/29278256/1851910.mp4
-Irmãos à Luta	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1860611.mp4	leg=18:1074641.mp4?lang=leg
-Irmãos de Fé (2004)	dub=18:84763,20:283662,22:98818,26:98818,32:38361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781447.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814438.mp4
-Irmãos de Guerra (2022)	dub=18:965571,20:239436,20:217506,22:237172,22:237165,26:237172,26:237165,32:36961,32:75536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781099.mp4	leg=32:75536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789314.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835637.mp4
+Irmãos	dub=32:56363,32:4311,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785161.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803820.mp4	leg=32:75531,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789283.mp4
+Irmãos [542491]	dub=18:542491,22:290771,22:290769,26:290771,26:290769,32:4311,32:75531
+Irmãos (2024)	dub=18:12133,20:249296
+Irmãos 4K	dub=22:290770,26:290770,32:56363
+Irmãos à Luta	leg=18:1074641.mp4?lang=leg
+Irmãos de Fé (2004)	dub=18:84763,20:283662,22:98818,26:98818,32:38361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781447.mp4
+Irmãos de Guerra (2022)	dub=18:965571,20:239436,20:217506,22:237172,22:237165,26:237172,26:237165,32:36961,32:75536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781099.mp4	leg=32:75536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789314.mp4
 Irmãos de Honra	dub=22:185242,22:185241,26:185242,26:185241,32:56373,32:36966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785223.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781121.mp4	leg=32:75546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789375.mp4
-Irmãos de Honra (2022)	dub=18:653851,http://minhamelhordns.vip:80/movie/65689527/29278256/1888903.mp4	leg=20:155704,http://minhamelhordns.vip:80/movie/65689527/29278256/1841402.mp4
+Irmãos de Honra (2022)	dub=18:653851	leg=20:155704
 Irmãos de Honra (2023)	dub=20:148636
-Irmãos de Honra 4K	dub=22:185257,26:185257,32:56373,http://minhamelhordns.vip:80/movie/65689527/29278256/1854718.mp4
-Irmãos de Orfanato (2025)	dub=18:1244975,20:287873,22:367425,22:367424,26:367425,26:367424,32:98269,32:98342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804631.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859153.mp4	leg=32:98342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794548.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840469.mp4
+Irmãos de Honra 4K	dub=22:185257,26:185257,32:56373
+Irmãos de Orfanato (2025)	dub=18:1244975,20:287873,22:367425,22:367424,26:367425,26:367424,32:98269,32:98342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804631.mp4	leg=32:98342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794548.mp4
 Irmãos de Sangue	dub=22:340247,26:340247,32:38375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781527.mp4
-Irmãos de Sangue (2024)	dub=20:269421,http://minhamelhordns.vip:80/movie/65689527/29278256/1858334.mp4
-Irmãos de Sangue: Muhammad Ali e Malcolm X (2021)	dub=18:861604,20:65547,22:127451,22:127417,26:127451,26:127417,32:75541,http://minhamelhordns.vip:80/movie/65689527/29278256/1864098.mp4	leg=32:75541,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789346.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846289.mp4
-Irmãos do Crime (2019)	dub=18:431582,22:193046,22:193045,26:193046,26:193045,32:21470,32:75556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777473.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878684.mp4	leg=20:155705,32:75556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789443.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834511.mp4
+Irmãos de Sangue (2024)	dub=20:269421
+Irmãos de Sangue: Muhammad Ali e Malcolm X (2021)	dub=18:861604,20:65547,22:127451,22:127417,26:127451,26:127417,32:75541	leg=32:75541,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789346.mp4
+Irmãos do Crime (2019)	dub=18:431582,22:193046,22:193045,26:193046,26:193045,32:21470,32:75556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777473.mp4	leg=20:155705,32:75556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789443.mp4
 Irmãos em Fuga (2023)	dub=18:567610,20:287866,32:251428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804897.mp4
-Irmãos em Tempos de Guerra (2021)	dub=18:896319,20:282294,22:360146,22:360145,26:360146,26:360145,32:596,32:75551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795894.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889483.mp4	leg=32:75551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789422.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839478.mp4
-Irmãos Gêmeos (1988)	dub=18:9493,20:285272,22:199888,26:199888,32:15685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775810.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808601.mp4
-Irmãos Implacáveis (2024)	dub=20:238861,22:352661,26:352661,32:75560	leg=18:936622.mp4?lang=leg,32:75560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789400.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837796.mp4
+Irmãos em Tempos de Guerra (2021)	dub=18:896319,20:282294,22:360146,22:360145,26:360146,26:360145,32:596,32:75551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795894.mp4	leg=32:75551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789422.mp4
+Irmãos Gêmeos (1988)	dub=18:9493,20:285272,22:199888,26:199888,32:15685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775810.mp4
+Irmãos Implacáveis (2024)	dub=20:238861,22:352661,26:352661,32:75560	leg=18:936622.mp4?lang=leg,32:75560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789400.mp4
 Irmãos Inimigos	dub=18:43348,22:119729,26:119729,32:255373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796380.mp4
 Irmãos por Acidente	dub=22:265893,22:265892,26:265893,26:265892,32:75566	leg=32:75566,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789469.mp4
-Irmãos por Acidente (2024)	dub=20:239766,http://minhamelhordns.vip:80/movie/65689527/29278256/1867363.mp4
-Irmãos por Escolha (2023)	dub=18:1139162,20:152510,22:198336,26:198336,http://minhamelhordns.vip:80/movie/65689527/29278256/1864194.mp4
-Irmaos Urso: A Viagem de Volta Pra Casa (2013)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1823355.mp4
+Irmãos por Acidente (2024)	dub=20:239766
+Irmãos por Escolha (2023)	dub=18:1139162,20:152510,22:198336,26:198336
 Irmãos Urso: Uma Viagem de Volta para Casa	dub=18:304941
-Irmãs de Sorte (2024)	dub=18:1106052,20:247459,22:284030,22:284029,26:284030,26:284029,32:15694,32:75575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775861.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808266.mp4	leg=32:75575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789529.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833498.mp4
-Irmãs Por Acaso	dub=22:35966,26:35966,32:15690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775832.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810918.mp4
-Irmãs Sheppard: Das Ruas ao Pódio (2021)	dub=18:816518,20:42346,22:112010,26:112010,http://minhamelhordns.vip:80/movie/65689527/29278256/1866369.mp4	leg=20:155706
+Irmãs de Sorte (2024)	dub=18:1106052,20:247459,22:284030,22:284029,26:284030,26:284029,32:15694,32:75575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775861.mp4	leg=32:75575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789529.mp4
+Irmãs Por Acaso	dub=22:35966,26:35966,32:15690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775832.mp4
+Irmãs Sheppard: Das Ruas ao Pódio (2021)	dub=18:816518,20:42346,22:112010,26:112010	leg=20:155706
 Iron Brothers	dub=18:719981
-Iron Cross: The Road to Normandy (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1890236.mp4	leg=20:155707
-Iron Lung Oceano de Sangue	dub=22:380983,26:380983,32:301116	leg=32:301116,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797092.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2329330.mp4
-Iron Maiden: Burning Ambition (2026)	dub=18:1642859,20:299395,20:308445,22:382409,22:382408,26:382409,26:382408,32:301115,http://minhamelhordns.vip:80/movie/65689527/29278256/2330581.mp4	leg=32:301115,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797063.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2330581.mp4
-Iron Maiden: Rock In Rio (2002)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1888691.mp4
+Iron Cross: The Road to Normandy (2022)	leg=20:155707
+Iron Lung Oceano de Sangue	dub=22:380983,26:380983,32:301116	leg=32:301116,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797092.mp4
+Iron Maiden: Burning Ambition (2026)	dub=18:1642859,20:299395,20:308445,22:382409,22:382408,26:382409,26:382408,32:301115	leg=32:301115,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797063.mp4
 Iron Maiden: Rock In Rio 2019 (2019)	dub=20:40691
 Iron Maiden: Rock In Rio 2022 (2022)	dub=20:130105
 Iron Will: O Grande Desafio (1994)	dub=18:24767
-Ironias do Amor (2008)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1819845.mp4
-Irresistible	dub=32:4315,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803853.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1807768.mp4	leg=32:75571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789498.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846817.mp4
+Irresistible	dub=32:4315,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803853.mp4	leg=32:75571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789498.mp4
 Irresistible [420759]	dub=18:420759
-Irresistible [583312]	dub=22:98391,22:68451,26:98391,26:68451,32:4315,32:75571	leg=18:583312.mp4?lang=leg,32:75571
+Irresistible [583312]	dub=22:98391,22:68451,26:98391,26:68451,32:4315,32:75571	leg=18:583312.mp4?lang=leg
 Irresistible (2011)	leg=20:155708
-Irresistible Force	dub=18:170388,http://minhamelhordns.vip:80/movie/65689527/29278256/2387197.mp4
+Irresistible Force	dub=18:170388
 Irresistível (2020)	dub=18:595148,20:73768,20:42347
-Irreversível	dub=18:979,22:355732,22:355731,26:355732,26:355731,32:26965,32:38366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778585.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1877958.mp4	leg=32:38366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781474.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838766.mp4
-Irul: Ghost Hotel (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1874386.mp4	leg=20:155709
+Irreversível	dub=18:979,22:355732,22:355731,26:355732,26:355731,32:26965,32:38366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778585.mp4	leg=32:38366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781474.mp4
+Irul: Ghost Hotel (2021)	leg=20:155709
 Irumudi	dub=22:402262,26:402262	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806001.mp4
 Is God Is	dub=22:383388,26:383388,32:306383	leg=32:306383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799332.mp4
-Is This Goodbye, Charlie Brown?	dub=18:40375,22:324009,22:324008,26:324009,26:324008,http://minhamelhordns.vip:80/movie/65689527/29278256/1820449.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1843900.mp4
-Isabella: o Caso Nardoni (2023)	dub=18:1158959,20:157935,22:209519,26:209519,http://minhamelhordns.vip:80/movie/65689527/29278256/1864799.mp4
-Isca (2024)	dub=18:14805,20:245111,22:277860,22:277859,26:277860,26:277859,32:49323,32:75581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783624.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1869654.mp4	leg=32:75581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789561.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842186.mp4
-Isekai Quartet Movie Another World (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1857459.mp4
-Isi & Ossi (2020)	dub=18:658760,20:41811,20:42083,22:35981,26:35981,32:56378,32:42072,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785250.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782043.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819221.mp4
-Isi & Ossi 4K	dub=22:46140,26:46140,32:56378,http://minhamelhordns.vip:80/movie/65689527/29278256/1851822.mp4
+Is This Goodbye, Charlie Brown?	dub=18:40375,22:324009,22:324008,26:324009,26:324008
+Isabella: o Caso Nardoni (2023)	dub=18:1158959,20:157935,22:209519,26:209519
+Isca (2024)	dub=18:14805,20:245111,22:277860,22:277859,26:277860,26:277859,32:49323,32:75581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783624.mp4	leg=32:75581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789561.mp4
+Isi & Ossi (2020)	dub=18:658760,20:41811,20:42083,22:35981,26:35981,32:56378,32:42072,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785250.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782043.mp4
+Isi & Ossi 4K	dub=22:46140,26:46140,32:56378
 Island Escape (2023)	dub=18:1151703
-Isolado na Pandemia (2020)	dub=18:661950,20:42348,22:93481,26:93481,32:49324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783649.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1872295.mp4
+Isolado na Pandemia (2020)	dub=18:661950,20:42348,22:93481,26:93481,32:49324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783649.mp4
 Isolados	dub=22:408333,22:408332,26:408333,26:408332,32:49339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783745.mp4
-Isolados (2014)	dub=18:228172,20:153031,http://minhamelhordns.vip:80/movie/65689527/29278256/1884873.mp4
-Isolados (2018)	dub=20:294606,http://minhamelhordns.vip:80/movie/65689527/29278256/2387855.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878021.mp4
+Isolados (2014)	dub=18:228172,20:153031
+Isolados (2018)	dub=20:294606
 Isolados Medo Invisível	dub=22:352913,22:352912,26:352913,26:352912,32:35971,32:75596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780881.mp4	leg=32:75596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789666.mp4
-Isolados: Medo Invisível (2020)	dub=20:42668,http://minhamelhordns.vip:80/movie/65689527/29278256/1881033.mp4	leg=20:155710
-Isolamento Mortal (2022)	dub=18:829410,22:266033,26:266033,32:49345,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783803.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1884934.mp4
+Isolados: Medo Invisível (2020)	dub=20:42668	leg=20:155710
+Isolamento Mortal (2022)	dub=18:829410,22:266033,26:266033,32:49345,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783803.mp4
 Isso Ainda Está de Pé	dub=18:1140498,22:394513,22:394512,26:394513,26:394512,32:313907,32:251698,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801210.mp4	leg=32:251698,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795348.mp4
-Isso Ainda Está de Pé (2025)	dub=20:292466,http://minhamelhordns.vip:80/movie/65689527/29278256/2069358.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2055401.mp4
+Isso Ainda Está de Pé (2025)	dub=20:292466
 Isso Muda Tudo	dub=18:541577
 Isto é Pelé (1974)	dub=18:230741,20:62594
-Isto é Spinal Tap (1984)	dub=18:11031,20:285255,22:105427,26:105427,32:15703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775915.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886938.mp4
-Isto e Spinal Tap - 1984 (L) (1984)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2053917.mp4
+Isto é Spinal Tap (1984)	dub=18:11031,20:285255,22:105427,26:105427,32:15703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775915.mp4
 Isto é um Assalto (2018)	dub=18:563769
-Isto Não é Berlin	dub=18:555795,22:138839,22:138834,26:138839,26:138834,32:27011,32:75591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778815.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814004.mp4	leg=32:75591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789633.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833959.mp4
-Isto (não) é um Assalto	dub=22:336840,22:198195,26:336840,26:198195,http://minhamelhordns.vip:80/movie/65689527/29278256/1864820.mp4
+Isto Não é Berlin	dub=18:555795,22:138839,22:138834,26:138839,26:138834,32:27011,32:75591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778815.mp4	leg=32:75591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789633.mp4
+Isto (não) é um Assalto	dub=22:336840,22:198195,26:336840,26:198195
 Isto Não é um Teste (2026)	dub=18:1428990,20:305229,22:394306,22:394305,26:394306,26:394305,32:313733,32:313739,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801194.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801353.mp4	leg=32:313721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801146.mp4
-It	dub=22:333441,22:333440,26:333441,26:333440,32:49329,32:75586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783671.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1891427.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1891406.mp4	leg=32:75586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789595.mp4
-It: A Coisa (2017)	dub=18:346364,20:794,22:348154,26:348154,32:49334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783693.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783718.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870429.mp4
+It	dub=22:333441,22:333440,26:333441,26:333440,32:49329,32:75586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783671.mp4	leg=32:75586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789595.mp4
+It: A Coisa (2017)	dub=18:346364,20:794,22:348154,26:348154,32:49334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783693.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783718.mp4
 It: A Coisa - Capítulo 2 (2019)	dub=20:41812
 IT: Bem Vindos a Derry - Uma Historia de Derry (2026)	dub=20:308866
-It Bem Vindos Uma Historia de Derry (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2385421.mp4
-It Blooms in June	dub=22:275506,26:275506,32:75612,http://minhamelhordns.vip:80/movie/65689527/29278256/1816261.mp4	leg=32:75612,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789320.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833101.mp4
+It Blooms in June	dub=22:275506,26:275506,32:75612	leg=32:75612,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789320.mp4
 It Capítulo 2	dub=22:30657,26:30657,32:49342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783776.mp4
-It: Capítulo Dois (2019)	dub=18:474350,20:927,20:64896,22:259078,26:259078,32:56380,32:56388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785281.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785342.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870059.mp4
-It Capitulo Dois 4K	dub=22:31735,22:31734,26:31735,26:31734,32:56380,32:56388,http://minhamelhordns.vip:80/movie/65689527/29278256/1851696.mp4
+It: Capítulo Dois (2019)	dub=18:474350,20:927,20:64896,22:259078,26:259078,32:56380,32:56388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785281.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785342.mp4
+It Capitulo Dois 4K	dub=22:31735,22:31734,26:31735,26:31734,32:56380,32:56388
 It Ends	dub=22:384473,26:384473,32:307291	leg=32:307291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799693.mp4
-It's a Mystery, Charlie Brown	dub=18:52956,22:323982,22:323981,26:323982,26:323981,http://minhamelhordns.vip:80/movie/65689527/29278256/1821250.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1831258.mp4
-It's an Adventure, Charlie Brown	dub=18:117314,22:323984,22:323983,26:323984,26:323983,http://minhamelhordns.vip:80/movie/65689527/29278256/1820840.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1849603.mp4
-It's Never Over, Jeff Buckley	dub=22:369213,22:369212,26:369213,26:369212,http://minhamelhordns.vip:80/movie/65689527/29278256/1888854.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1850956.mp4
-It's Spring Training, Charlie Brown	dub=18:54920,22:324025,22:324024,26:324025,26:324024,http://minhamelhordns.vip:80/movie/65689527/29278256/1820399.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1834802.mp4
+It's a Mystery, Charlie Brown	dub=18:52956,22:323982,22:323981,26:323982,26:323981
+It's an Adventure, Charlie Brown	dub=18:117314,22:323984,22:323983,26:323984,26:323983
+It's Never Over, Jeff Buckley	dub=22:369213,22:369212,26:369213,26:369212
+It's Spring Training, Charlie Brown	dub=18:54920,22:324025,22:324024,26:324025,26:324024
 It Takes a Lunatic (2019)	dub=20:42764
-Its a Wonderful Knife (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1869173.mp4
-Ivan, O TerrirVel (2020)	dub=18:734364,22:371894,26:371894,http://minhamelhordns.vip:80/movie/65689527/29278256/2053322.mp4
-Ivy e Bean (2022)	dub=18:862558,20:130108,22:172036,22:172032,26:172036,26:172032,32:53101,32:75607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784494.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826491.mp4	leg=32:75607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789290.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845074.mp4
-Ivy e Bean Entram na Dança (2022)	dub=18:1014530,20:130109,22:172028,22:172025,26:172028,26:172025,32:53106,32:75601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784519.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1862550.mp4	leg=32:75601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789695.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842763.mp4
+Ivan, O TerrirVel (2020)	dub=18:734364,22:371894,26:371894
+Ivy e Bean (2022)	dub=18:862558,20:130108,22:172036,22:172032,26:172036,26:172032,32:53101,32:75607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784494.mp4	leg=32:75607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789290.mp4
+Ivy e Bean Entram na Dança (2022)	dub=18:1014530,20:130109,22:172028,22:172025,26:172028,26:172025,32:53106,32:75601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784519.mp4	leg=32:75601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789695.mp4
 Ivy e Bean O Fantasma do Banheiro	dub=22:172027,22:172024,26:172027,26:172024,32:53113,32:75617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784579.mp4	leg=32:75617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789351.mp4
-Ivy e Bean: O Fantasma do Banheiro (2022)	dub=20:130110,http://minhamelhordns.vip:80/movie/65689527/29278256/1861349.mp4	leg=20:155713,http://minhamelhordns.vip:80/movie/65689527/29278256/1848228.mp4
-Iwájú Um Novo Dia	dub=22:366332,26:366332,32:97268	leg=32:97268,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794303.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840102.mp4
+Ivy e Bean: O Fantasma do Banheiro (2022)	dub=20:130110	leg=20:155713
+Iwájú Um Novo Dia	dub=22:366332,26:366332,32:97268	leg=32:97268,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794303.mp4
 Iz sve snage	dub=18:1107511
-Izzy Lyon - O Rei do Giro (2022)	dub=18:832755,20:267118,22:297429,22:297428,26:297429,26:297428,32:15699,32:75627,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775888.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1809440.mp4	leg=32:75627,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789405.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833338.mp4
-O Imperador das Drogas-2022 (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1865498.mp4
+Izzy Lyon - O Rei do Giro (2022)	dub=18:832755,20:267118,22:297429,22:297428,26:297429,26:297428,32:15699,32:75627,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775888.mp4	leg=32:75627,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789405.mp4
 O império de um navegador	dub=22:408346,26:408346
-O Império (do Besteirol) Contra-Ataca: Reboot	dub=22:36062,26:36062,32:17726,http://minhamelhordns.vip:80/movie/65689527/29278256/1827078.mp4
-O Indomavel Assim e Minha Vida (1994)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1811607.mp4
-O Informante (1999) (1999)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1873665.mp4
-O Inquilino (2006) (2006)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387766.mp4
-O Inventor A Procura de Sangue no Vale do Silicio	dub=22:25182,26:25182,http://minhamelhordns.vip:80/movie/65689527/29278256/1866687.mp4
+O Império (do Besteirol) Contra-Ataca Reboot	dub=22:36062,26:36062,32:17726
+O Inventor A Procura de Sangue no Vale do Silicio	dub=22:25182,26:25182
 O Irmao Do Ex Namorado Me Adora	dub=22:389609,26:389609
-Os Infalíveis 4K	dub=22:265895,26:265895,32:57882,http://minhamelhordns.vip:80/movie/65689527/29278256/1852971.mp4
-Os Infectados (2010) (2010)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387605.mp4
-Os Irmaos de Leila (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1815938.mp4
-Os Irmaos Kickboxers (1990)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880069.mp4
-Os Irmãos Mai (2013) (2013)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387118.mp4
-The Inheritance (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1870961.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2330682.mp4
-The Innocent (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880031.mp4
+Os Infalíveis 4K	dub=22:265895,26:265895,32:57882

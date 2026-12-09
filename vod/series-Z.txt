@@ -16,7 +16,7 @@ Zeke e Luther		0	73
 Zeke e Luther	2009	0	63
 Zenki		0	51
 ZENSHU	2025	0	12
-Zerhun		0	100
+Zerhun		0	99
 Zero	2010	0	8
 Zero kara Hajimeru Mahou no Sho		0	12
 Zero no Tsukaima		0	25
@@ -31,7 +31,6 @@ Zoe e Raven	2017	0	30
 Zoey 101		0	59
 Zoey e a Sua Fantástica Playlist		0	25
 Zoey e Sua Fantástica Playlist		0	25
-ZOMBIE LAND SAGA		0	12
 Zombie-Loan		0	13
 ZOMBIES: A Série Reanimada		0	20
 ZOMBIES: A Série Reanimada	2024	0	8

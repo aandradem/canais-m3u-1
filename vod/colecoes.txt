@@ -13383,6 +13383,7 @@ s	A Rainha do Sul	mafia
 s	A Rainha do Tráfico	mafia
 s	A Rainha dos Golpes	remakes
 s	A Regra do Jogo	globoplay
+s	A Reinvenção do Palmeiras	globoplay
 s	A Reserva	netflix
 s	A Retaliação	mafia
 s	A Returners Magic Should Be Special	quadrinhos,bruxaria,viagemtempo
@@ -14350,6 +14351,7 @@ s	Buzzer BeateR	esportes
 s	Bye Bye, Earth	sony,livros
 s	BÖRÜ: Esquadrão Lobo	policiais
 s	Búnker	hbo
+s	C. B. Strike	bbc,livros
 s	C.H.U.E.C.O	disneyplus
 s	CIA	policiais
 s	CITY THE ANIMATION	quadrinhos
@@ -16034,7 +16036,6 @@ s	Hitmakers	netflix
 s	Hitorijime My Hero	quadrinhos,lgbt
 s	Hoje é Dia de Maria	globoplay,bruxaria,escola,musicais
 s	Hokkaido Gals Are Super Adorable!	quadrinhos
-s	Hokuto no Ken - Legends of the Dark King	quadrinhos,distopia,artesmarciais
 s	Hokuto no Ken - Legends of the Dark King -	quadrinhos,distopia,artesmarciais
 s	Holly Hobbie	hulu
 s	Hollywood	netflix
@@ -16537,7 +16538,6 @@ s	Kore wa Zombie Desu ka?	zumbis,vampiros,bruxaria
 s	Koro Sensei Quest!	quadrinhos
 s	Kotaro Vai Morar Sozinho	netflix,quadrinhos
 s	Kotoura-san	quadrinhos,escola
-s	Krypto Salva o Dia	dc,hbo,warner,cachorros
 s	Krypto Salva o Dia!	dc,hbo,warner,cachorros
 s	Krypto, o Supercão	warner,cartoon,superherois,cachorros
 s	Krypton	dc,superherois,quadrinhos
@@ -17808,6 +17808,7 @@ s	O Problema dos 3 Corpos	netflix,livros,alienigenas
 s	O Professor	fx,lgbt
 s	O Professor do Crime - A Série	prime
 s	O Profeta	globoplay
+s	O Profeta da Pandemia	hbo
 s	O Programa do Cheiroso e Sujinho	prime
 s	O Programa: A Indústria dos Internatos Abusivos	netflix
 s	O Príncipe Dragão	netflix,bruxaria
@@ -18172,6 +18173,7 @@ s	Os Top Dez dos Anos 80	anos80
 s	Os Topuria	hbo
 s	Os Trapalhoes	globoplay
 s	Os Ursinhos Gummi	disney
+s	Os Vingadores Unidos	marvel,disney,superherois,quadrinhos,robos
 s	Os Vingadores: A Série	marvel,superherois,quadrinhos
 s	Os Vingadores: Os Super-Heróis Mais Poderosos da Terra	marvel,disney,superherois,quadrinhos
 s	Os Vivos e os Mortos	bbc
@@ -18881,6 +18883,7 @@ s	Salve Jorge	globoplay
 s	Salve-se Quem Puder	globoplay
 s	Salário Mínimo	netflix,escola
 s	Sam e Cat	nickelodeon
+s	Sam e Colby: Investigadores Paranormais	netflix
 s	Sammys Childrens Day	livros,mafia,anos80
 s	Sampa	globoplay
 s	Samurai Jack	cartoon,viagemtempo,robos
@@ -18964,6 +18967,7 @@ s	Segredos em Sulphur Springs	disney
 s	Seguidores	netflix
 s	Segunda Chamada	globoplay
 s	Segunda Chance: Academia de Ginástica	netflix
+s	Segunda Dama	globoplay
 s	Segunda Guerra Mundial - Com Tom Hanks	guerra2
 s	Segunda Guerra em Cores: Caminho para a Vitória	netflix
 s	Segundas Intenções	prime
@@ -19043,6 +19047,7 @@ s	Seu Amigão da Vizinhança: Homem-Aranha	marvel,disneyplus,superherois,quadrin
 s	Seu Homem	marvel,disneyplus,superherois,quadrinhos,escola
 s	Seus Amigos e Vizinhos	appletv
 s	Seven Mortal Sins	demonios
+s	Seveso: Veneno no Ar	hbo,fatosreais
 s	Sex Appeal	globoplay
 s	Sex Education	netflix,escola,lgbt
 s	Sex and the City	hbo
@@ -19147,7 +19152,6 @@ s	Snack Basue	quadrinhos
 s	Sneakerheads	netflix
 s	Sneaky Pete	prime,assalto
 s	Snoopy e Sua Turma	superherois,quadrinhos
-s	Snoopy e sua turma	superherois,quadrinhos
 s	Snow White with the Red Hair	warner,quadrinhos
 s	Snowdrop	anos80
 s	Snowfall	fx,mafia,anos80
@@ -19304,7 +19308,6 @@ s	Strawberry Panic	livros
 s	Street Fighter II: Victory,	games,artesmarciais
 s	Street Food- Ásia	netflix
 s	Street Food: América Latina	netflix
-s	Strike	bbc,livros
 s	Strike the Blood	warner,superherois,vampiros,bruxaria,demonios
 s	Strip Law	netflix,tribunal
 s	Strobe Edge	quadrinhos,escola

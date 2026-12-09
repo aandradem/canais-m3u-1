@@ -1,292 +1,250 @@
 A Galera do Pretinho em Deixa eu te Falar	dub=22:202246,26:202246
-A Garota de Miller 4K	dub=22:261332,26:261332,32:54073,http://minhamelhordns.vip:80/movie/65689527/29278256/1854127.mp4
-A Garota do Livro (2015) (2015)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393618.mp4
-A Garota Francesa 4K	dub=22:286348,26:286348,32:54078,http://minhamelhordns.vip:80/movie/65689527/29278256/1853567.mp4
-A Garota Perdida - 2025 (L) (2025)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2053918.mp4
-A Garota que Chorava Pérolas (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2367095.mp4
-A Gente	dub=22:320210,22:313833,26:320210,26:313833,http://minhamelhordns.vip:80/movie/65689527/29278256/1866253.mp4
-A Good Person - 0	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387818.mp4
-A Grã-Bretanha e a Blitz 4K	dub=22:320552,26:320552,32:54092,http://minhamelhordns.vip:80/movie/65689527/29278256/1851583.mp4
-A Grande Encrenca (1983)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2338001.mp4
-A Grande Entrevista 4K	dub=22:256842,26:256842,32:54083,http://minhamelhordns.vip:80/movie/65689527/29278256/1853184.mp4
-A Grande Familia O Filme (2007)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1863827.mp4
-A Grande Inundação 4K	dub=22:358161,26:358161,32:54088,http://minhamelhordns.vip:80/movie/65689527/29278256/1853737.mp4
+A Garota de Miller 4K	dub=22:261332,26:261332,32:54073
+A Garota Francesa 4K	dub=22:286348,26:286348,32:54078
+A Gente	dub=22:320210,22:313833,26:320210,26:313833
+A Grã-Bretanha e a Blitz 4K	dub=22:320552,26:320552,32:54092
+A Grande Entrevista 4K	dub=22:256842,26:256842,32:54083
+A Grande Inundação 4K	dub=22:358161,26:358161,32:54088
 A Greve da Seleção da França 4K	dub=22:391577,26:391577,32:311321
-A Greve da Seleção da França 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2388069.mp4
-A Guerra Civil (1993) (1993)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386607.mp4
-A Guerra do Amanhã 4K	dub=22:112972,26:112972,32:54097,http://minhamelhordns.vip:80/movie/65689527/29278256/1854434.mp4
-A Guerra do Hambúrguer 2 4K	dub=22:247934,26:247934,32:54107,http://minhamelhordns.vip:80/movie/65689527/29278256/1852317.mp4
-A Guerra dos Botões (1962) (1962)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387919.mp4
-As Gemeas de Voz Marilia Mendonca e Yasmin Santos - 0	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1891515.mp4
-As Golpistas 4K	dub=22:36060,26:36060,32:54653,http://minhamelhordns.vip:80/movie/65689527/29278256/1851867.mp4
-As Grandes Férias (1988) (1988)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386796.mp4
+A Guerra do Amanhã 4K	dub=22:112972,26:112972,32:54097
+A Guerra do Hambúrguer 2 4K	dub=22:247934,26:247934,32:54107
+As Golpistas 4K	dub=22:36060,26:36060,32:54653
 G.D. N	dub=22:399005,26:399005	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801857.mp4
 G.I. Joe A Origem de Cobra	dub=22:403872,22:403871,26:403872,26:403871,32:3841,32:73318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803465.mp4	leg=32:73318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788972.mp4
-G.I. Joe: A Origem de Cobra (2009)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1825205.mp4	leg=20:155049,http://minhamelhordns.vip:80/movie/65689527/29278256/1832960.mp4
-G.I. Joe Origens: Snake Eyes (2021)	dub=18:568620,20:63984.mkv,20:126615,22:130200,22:121156,26:130200,26:121156,32:56008,32:3845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785437.mp4	leg=32:73333,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789069.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848274.mp4
-G.I. Joe Origens: Snake Eyes 4K	dub=22:130202,26:130202,32:56008,http://minhamelhordns.vip:80/movie/65689527/29278256/1852726.mp4
+G.I. Joe: A Origem de Cobra (2009)	leg=20:155049
+G.I. Joe Origens: Snake Eyes (2021)	dub=18:568620,20:63984.mkv,20:126615,22:130200,22:121156,26:130200,26:121156,32:56008,32:3845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785437.mp4	leg=32:73333,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789069.mp4
+G.I. Joe Origens Snake Eyes 4K	dub=22:130202,26:130202,32:56008
 G.I. Joe Retaliação	dub=22:119728,22:119725,26:119728,26:119725,32:3857,32:73348,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803595.mp4	leg=32:73348,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789167.mp4
-G.I. Joe: Retaliação (2013)	dub=20:259999,http://minhamelhordns.vip:80/movie/65689527/29278256/1880681.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1833785.mp4
+G.I. Joe: Retaliação (2013)	dub=20:259999
 G-Loc	dub=22:67487,26:67487,32:73323	leg=32:73323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789003.mp4
-G-Loc (2020)	leg=20:155048,http://minhamelhordns.vip:80/movie/65689527/29278256/1846903.mp4
-G20 (2025)	dub=18:1045938,20:258593,22:318101,22:318099,26:318101,26:318099,32:56013,32:3865,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785468.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803694.mp4	leg=32:73328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789035.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832620.mp4
-G20 4K	dub=22:318100,26:318100,32:56013,http://minhamelhordns.vip:80/movie/65689527/29278256/1851524.mp4
-Gabriel: A Vinganca de um Anjo (2007)	dub=18:9997,http://minhamelhordns.vip:80/movie/65689527/29278256/1855909.mp4
-Gabriel Diniz – Ao Vivo em Recife (2016)	dub=20:64786,22:24390,26:24390,http://minhamelhordns.vip:80/movie/65689527/29278256/1891394.mp4
-Gabriel e a Montanha (2017)	dub=18:453356,20:283665,22:22587,26:22587,32:38278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781258.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814760.mp4
-Gabriel Medina (2020)	dub=18:670303,20:42074,22:35262,26:35262,http://minhamelhordns.vip:80/movie/65689527/29278256/1866189.mp4
-Gabriela, Cravo e Canela (1983)	dub=18:42109,http://minhamelhordns.vip:80/movie/65689527/29278256/1820033.mp4
+G-Loc (2020)	leg=20:155048
+G20 (2025)	dub=18:1045938,20:258593,22:318101,22:318099,26:318101,26:318099,32:56013,32:3865,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785468.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803694.mp4	leg=32:73328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789035.mp4
+G20 4K	dub=22:318100,26:318100,32:56013
+Gabriel: A Vinganca de um Anjo (2007)	dub=18:9997
+Gabriel Diniz – Ao Vivo em Recife (2016)	dub=20:64786,22:24390,26:24390
+Gabriel e a Montanha (2017)	dub=18:453356,20:283665,22:22587,26:22587,32:38278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781258.mp4
+Gabriel Medina (2020)	dub=18:670303,20:42074,22:35262,26:35262
+Gabriela, Cravo e Canela (1983)	dub=18:42109
 Gabriela Rocha - Até Transbordar	dub=18:431768
 Gabriela So Tem 3 Meses E Esta A Solta	dub=22:389553,26:389553
-Gabriels Inferno Part II	dub=22:68447,26:68447,32:73343	leg=32:73343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789138.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845678.mp4
-Gaby Estrella O Filme	dub=22:279205,22:279204,26:279205,26:279204,32:38283,32:73359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781283.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1862403.mp4	leg=32:73359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788835.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845509.mp4
-Gafanhoto (2025)	dub=18:1131460,20:295292,22:375559,22:375558,26:375559,26:375558,32:253369,32:254747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795444.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796263.mp4	leg=32:253374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795512.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2056683.mp4
-Gaga Chromatica Ball	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1888365.mp4	leg=18:1063549.mp4?lang=leg
-Gaga: Five Foot Two	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887386.mp4	leg=18:472424.mp4?lang=leg
-Gaga, o Amor pela Dança (2015)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2344921.mp4
-Gaia (2021)	dub=18:795853,http://minhamelhordns.vip:80/movie/65689527/29278256/1857512.mp4	leg=20:155051
+Gabriels Inferno Part II	dub=22:68447,26:68447,32:73343	leg=32:73343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789138.mp4
+Gaby Estrella O Filme	dub=22:279205,22:279204,26:279205,26:279204,32:38283,32:73359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781283.mp4	leg=32:73359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788835.mp4
+Gafanhoto (2025)	dub=18:1131460,20:295292,22:375559,22:375558,26:375559,26:375558,32:253369,32:254747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795444.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796263.mp4	leg=32:253374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795512.mp4
+Gaga Chromatica Ball	leg=18:1063549.mp4?lang=leg
+Gaga: Five Foot Two	leg=18:472424.mp4?lang=leg
+Gaia (2021)	dub=18:795853	leg=20:155051
 Gaiola Mental (2022)	dub=18:1043565,20:239457
-Gajab Raat (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2383033.mp4
-Gajab Raat (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386218.mp4
 Galáxia do Terror	dub=18:28893
 Galaxy Games	leg=18:995906.mp4?lang=leg
-Galeria Futuro (2021)	dub=18:896244,20:109032,22:150120,26:150120,32:15306,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775707.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810482.mp4
+Galeria Futuro (2021)	dub=18:896244,20:109032,22:150120,26:150120,32:15306,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775707.mp4
 Galinha Pintadinha	dub=18:1615391,22:21405,26:21405,32:37346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781056.mp4
-Galinha Pintadinha 1	dub=18:67200,http://minhamelhordns.vip:80/movie/65689527/29278256/1888674.mp4
+Galinha Pintadinha 1	dub=18:67200
 Galinha Pintadinha – 10 Anos	dub=18:433361
-Galinha Pintadinha 2	dub=18:67201,22:21402,26:21402,32:37348,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781081.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1888298.mp4
-Galinha Pintadinha 3	dub=18:122355,22:21403,26:21403,32:37362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781150.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1824528.mp4
-Galinha Pintadinha 4	dub=18:289354,22:21404,26:21404,32:37353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781104.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887886.mp4
+Galinha Pintadinha 2	dub=18:67201,22:21402,26:21402,32:37348,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781081.mp4
+Galinha Pintadinha 3	dub=18:122355,22:21403,26:21403,32:37362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781150.mp4
+Galinha Pintadinha 4	dub=18:289354,22:21404,26:21404,32:37353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781104.mp4
 Galinha Pintadinha Mini - Volume 7	dub=22:30395,26:30395,32:37357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781125.mp4
 Galinha Pintadinha O Filme	dub=22:405572,22:405571,26:405572,26:405571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085633.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084679.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084675.mp4
-Galinha Pintadinha: O Filme (2026)	dub=20:310000,http://minhamelhordns.vip:80/movie/65689527/29278256/2398076.mp4
+Galinha Pintadinha: O Filme (2026)	dub=20:310000
 Galinha Pintadinha: O Filme 4K	dub=22:406113,26:406113
-Galveston	dub=22:24391,26:24391,32:3897,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803455.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873655.mp4
+Galveston	dub=22:24391,26:24391,32:3897,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803455.mp4
 Galveston: Destinos Cruzados (2018)	dub=18:283601
 Gamal, O Delírio do Sexo	dub=18:330456
 Game Mortal	dub=22:347667,22:347666,26:347667,26:347666,32:35858,32:73338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780517.mp4	leg=32:73338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789105.mp4
-Game Mortal (2024)	dub=20:274553,http://minhamelhordns.vip:80/movie/65689527/29278256/1881192.mp4
+Game Mortal (2024)	dub=20:274553
 Game of Deceit (2023)	dub=18:1104284
-Game of Love (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1822224.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2332127.mp4
-Game of Thrones The Last Watch	dub=22:23605,26:23605,32:73353,http://minhamelhordns.vip:80/movie/65689527/29278256/1865778.mp4	leg=32:73353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789194.mp4
-Game Over (2012)	leg=20:155052,http://minhamelhordns.vip:80/movie/65689527/29278256/2070809.mp4
+Game of Thrones The Last Watch	dub=22:23605,26:23605,32:73353	leg=32:73353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789194.mp4
+Game Over (2012)	leg=20:155052
 Game Over Legendado	leg=22:28765,26:28765,32:73369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788860.mp4
-Game Over Legendado - 2019	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1872954.mp4
-Game Set Love (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1822144.mp4
 Game Star A Jogada Final	dub=22:369403,22:369402,26:369403,26:369402,32:35853,32:73364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781087.mp4	leg=32:73364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788881.mp4
-Game Star: A Jogada Final (2020)	dub=20:274164,http://minhamelhordns.vip:80/movie/65689527/29278256/1881743.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1841026.mp4
-Gamer (2009)	dub=18:18501,22:378047,22:378046,26:378047,26:378046,32:300818,32:3863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805169.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803662.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881339.mp4	leg=32:255386,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796543.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2325353.mp4
-Gananciosos (2024)	dub=18:974250,20:258623,20:258647,22:318103,22:318102,26:318103,26:318102,32:15333,32:73374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775869.mp4	leg=32:73374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788908.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848883.mp4
+Game Star: A Jogada Final (2020)	dub=20:274164
+Gamer (2009)	dub=18:18501,22:378047,22:378046,26:378047,26:378046,32:300818,32:3863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805169.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803662.mp4	leg=32:255386,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796543.mp4
+Gananciosos (2024)	dub=18:974250,20:258623,20:258647,22:318103,22:318102,26:318103,26:318102,32:15333,32:73374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775869.mp4	leg=32:73374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788908.mp4
 Ganar	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801881.mp4
 Gandhari (2026)	dub=18:1355228,20:305855,22:395030,22:395029,26:395030,26:395029,32:314380,32:315404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801537.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801690.mp4	leg=32:314510,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801224.mp4
 Gandhari 4K	dub=22:395954,22:395321,26:395954,26:395321,32:314380,32:315404
-Gandhari 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393678.mp4
 Gandhi	dub=18:783
-Gangs of Godavari	dub=22:269951,26:269951,32:73380,http://minhamelhordns.vip:80/movie/65689527/29278256/1860900.mp4	leg=32:73380,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788932.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846996.mp4
-Gangstas (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1874227.mp4
+Gangs of Godavari	dub=22:269951,26:269951,32:73380	leg=32:73380,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788932.mp4
 Gangster Sem Nome	dub=18:89501
-Gangubai Kathiawadi (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1876588.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2330658.mp4
-Gangues de Lagos (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1878175.mp4	leg=18:1104040.mp4?lang=leg,20:155055
-Gangues de Londres (2019)	dub=18:621191,20:42075,22:45038,26:45038,32:26358,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778587.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879661.mp4
+Gangues de Lagos (2023)	leg=18:1104040.mp4?lang=leg,20:155055
+Gangues de Londres (2019)	dub=18:621191,20:42075,22:45038,26:45038,32:26358,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778587.mp4
 Gangues de Los Angeles (2020)	dub=18:1156347,20:283719,32:251424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804788.mp4
-Gangues de Los Angeles (2020) (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2068413.mp4
-Gangues de Nova York	dub=18:3131,22:101673,26:101673,32:26363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778606.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1875004.mp4
+Gangues de Nova York	dub=18:3131,22:101673,26:101673,32:26363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778606.mp4
 Ganhei O Presidente	dub=22:389554,26:389554
-Ganito, Ganyan, Ganoon	dub=22:392423,22:392422,26:392423,26:392422,http://minhamelhordns.vip:80/movie/65689527/29278256/2361426.mp4
+Ganito, Ganyan, Ganoon	dub=22:392423,22:392422,26:392423,26:392422
 Ganoon	dub=32:311936,32:311950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800772.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800876.mp4	leg=32:311941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801022.mp4
 Gantz (2010)	dub=20:259131
-Gantz (2010) (2010)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387208.mp4
-GANTZ:O (2016)	dub=18:396263,20:259132,22:21297,26:21297,32:33907,https://embedplayer2.xyz/cdn/hls/b1e8602562f43f9c1137f2d8060ced5a/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780278.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1824161.mp4
-Ganymede (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1870676.mp4
-Garantia de Morte (1990)	dub=18:17466,22:106827,26:106827,32:3877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803797.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885784.mp4
+GANTZ:O (2016)	dub=18:396263,20:259132,22:21297,26:21297,32:33907,https://embedplayer2.xyz/cdn/hls/b1e8602562f43f9c1137f2d8060ced5a/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780278.mp4
+Garantia de Morte (1990)	dub=18:17466,22:106827,26:106827,32:3877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803797.mp4
 Garcia & Garcia	dub=22:289606,22:289605,26:289606,26:289605,32:15311,32:73396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775731.mp4	leg=32:73396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789019.mp4
-Garcia & Garcia (2021)	dub=20:249100,http://minhamelhordns.vip:80/movie/65689527/29278256/1808272.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1845241.mp4
+Garcia & Garcia (2021)	dub=20:249100
 GARCOM COM QUEM ME CASEI ERA UM FIGURAO	dub=32:302466	leg=32:302466,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798423.mp4
-Garçonete (2007)	dub=18:10758,20:285421,22:30577,26:30577,32:15347,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775941.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819240.mp4
-Garfield 2	dub=18:9513,32:15316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775755.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1863322.mp4
-Garfield - Fora de Casa (2024)	dub=18:748783,20:242423,22:269954,22:269952,26:269954,26:269952,32:56023,32:9543,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785071.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774230.mp4	leg=32:73390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788986.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848028.mp4
-Garfield - Fora de Casa 4K	dub=22:269953,26:269953,32:56023,http://minhamelhordns.vip:80/movie/65689527/29278256/1852237.mp4
+Garçonete (2007)	dub=18:10758,20:285421,22:30577,26:30577,32:15347,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775941.mp4
+Garfield 2	dub=18:9513,32:15316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775755.mp4
+Garfield - Fora de Casa (2024)	dub=18:748783,20:242423,22:269954,22:269952,26:269954,26:269952,32:56023,32:9543,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785071.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774230.mp4	leg=32:73390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788986.mp4
+Garfield - Fora de Casa 4K	dub=22:269953,26:269953,32:56023
 Garfield Holiday Celebrations	dub=18:429506
 Garfield no Paraíso	dub=18:64170
-Garfield: O Filme (2004)	dub=18:8920,22:31744,26:31744,32:15324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775805.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1861367.mp4
+Garfield: O Filme (2004)	dub=18:8920,22:31744,26:31744,32:15324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775805.mp4
 Garfield: Um Super-Herói Animal	dub=18:19508
-Garganta do Diabo (2003)	dub=18:12767,http://minhamelhordns.vip:80/movie/65689527/29278256/2381471.mp4
-Garis Waktu	dub=22:194201,26:194201,http://minhamelhordns.vip:80/movie/65689527/29278256/1815357.mp4
-Garo Red Requiem	dub=18:75930,22:378676,22:378675,26:378676,26:378675,32:255423,32:255450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805012.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2325810.mp4	leg=32:255450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796116.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2325804.mp4
-Garota (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1813618.mp4
+Garganta do Diabo (2003)	dub=18:12767
+Garis Waktu	dub=22:194201,26:194201
+Garo Red Requiem	dub=18:75930,22:378676,22:378675,26:378676,26:378675,32:255423,32:255450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805012.mp4	leg=32:255450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796116.mp4
 GAROTA BILIONARIA DISFARCADA	dub=32:301671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797416.mp4
 Garota Boa de Bola	dub=18:18598
 Garota Caipira Casou com o Bilionario	dub=32:303172	leg=32:303172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799222.mp4
-Garota da Moto	dub=18:876262,22:139253,26:139253,32:3869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803727.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860234.mp4
-Garota Desconhecida (2023)	dub=18:886544,20:296851,22:378008,22:378007,26:378008,26:378007,32:254638,32:254751,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795750.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796374.mp4	leg=32:254652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795902.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2325229.mp4
+Garota da Moto	dub=18:876262,22:139253,26:139253,32:3869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803727.mp4
+Garota Desconhecida (2023)	dub=18:886544,20:296851,22:378008,22:378007,26:378008,26:378007,32:254638,32:254751,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795750.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796374.mp4	leg=32:254652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795902.mp4
 GAROTA DO INTERIOR VS DONO DO CRIME	dub=32:303057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798812.mp4
-Garota do Século 20 (2022)	dub=18:851644,20:239702,22:178273,22:178269,26:178273,26:178269,32:56028,32:42022,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785103.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782118.mp4	leg=20:155054,32:73385,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788956.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836059.mp4
-Garota do Século 20 4K	dub=22:190981,26:190981,32:56028,http://minhamelhordns.vip:80/movie/65689527/29278256/1854518.mp4
-Garota do Terceiro Andar (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1874377.mp4
-Garota Dourada	dub=18:150665,22:307944,26:307944,32:26367,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778253.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826975.mp4
+Garota do Século 20 (2022)	dub=18:851644,20:239702,22:178273,22:178269,26:178273,26:178269,32:56028,32:42022,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785103.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782118.mp4	leg=20:155054,32:73385,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788956.mp4
+Garota do Século 20 4K	dub=22:190981,26:190981,32:56028
+Garota Dourada	dub=18:150665,22:307944,26:307944,32:26367,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778253.mp4
 Garota em Chamas: Rebelião (2018)	dub=18:530254,20:282348
-Garota Enxuta	dub=18:266565,22:349043,26:349043,32:26372,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778278.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887105.mp4
-Garota Exemplar (2014)	dub=18:210577,20:239750,20:252431,22:348799,22:348798,26:348799,26:348798,32:44616,32:73399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782539.mp4	leg=32:73399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789055.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836679.mp4
-Garota Fantástica	dub=18:22798,22:347119,22:347118,26:347119,26:347118,32:26377,32:73419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778309.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1813695.mp4	leg=32:73419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789191.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841043.mp4
+Garota Enxuta	dub=18:266565,22:349043,26:349043,32:26372,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778278.mp4
+Garota Exemplar (2014)	dub=18:210577,20:239750,20:252431,22:348799,22:348798,26:348799,26:348798,32:44616,32:73399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782539.mp4	leg=32:73399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789055.mp4
+Garota Fantástica	dub=18:22798,22:347119,22:347118,26:347119,26:347118,32:26377,32:73419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778309.mp4	leg=32:73419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789191.mp4
 Garota Infernal (2009)	dub=18:19994,20:285419,22:20625,26:20625,32:15320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775776.mp4
-Garota, Interrompida	dub=18:3558,22:317454,22:317453,26:317454,26:317453,http://minhamelhordns.vip:80/movie/65689527/29278256/1814033.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1844222.mp4
-Garota Mimada (2008)	dub=18:13971,20:285418,22:387052,22:387051,26:387052,26:387051,32:15329,32:308826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775830.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819208.mp4	leg=32:308826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800021.mp4
+Garota, Interrompida	dub=18:3558,22:317454,22:317453,26:317454,26:317453
+Garota Mimada (2008)	dub=18:13971,20:285418,22:387052,22:387051,26:387052,26:387051,32:15329,32:308826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775830.mp4	leg=32:308826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800021.mp4
 Garota Motocross	dub=18:71885
-Garota no Galpao O Sequestro de Abby Hernandez (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1822180.mp4
-Garota Rebelde (2021)	dub=18:945916,20:292951,22:383329,22:383328,26:383329,26:383328,32:250520,32:254749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795719.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796322.mp4	leg=32:250471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794946.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053264.mp4
+Garota Rebelde (2021)	dub=18:945916,20:292951,22:383329,22:383328,26:383329,26:383328,32:250520,32:254749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795719.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796322.mp4	leg=32:250471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794946.mp4
 Garota Renascida Mudando O Destino Tragico Da Mamae	dub=22:389555,26:389555
 Garota Rica	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801877.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802295.mp4
-Garota Roubada (2025)	dub=18:1280450,20:275013,22:348323,22:348322,26:348323,26:348322,32:44621,32:73405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782566.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825764.mp4	leg=32:73405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789089.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836652.mp4
-Garota Veneno (2002)	dub=18:11852,20:261493,22:162583,26:162583,32:15343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775917.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857171.mp4
-Garota vs. Monstro (2012)	dub=18:138038,20:282337,22:317456,22:317455,26:317456,26:317455,32:35863,32:73415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780552.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821434.mp4	leg=32:73415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789152.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829369.mp4
-Garotas do ABC	dub=22:367039,26:367039,32:98060,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794492.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878248.mp4
-Garotas do Calendário	dub=18:8696,22:372754,22:372753,26:372754,26:372753,32:251203,32:251225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795153.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2054261.mp4	leg=32:251225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794976.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2054297.mp4
-Garotas em Fuga (2024)	dub=18:957304,20:237592,22:259336,22:259335,26:259336,26:259335,32:56042,32:15338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785205.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775892.mp4	leg=32:73410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789121.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844213.mp4
-Garotas em Fuga 4K	dub=22:286603,26:286603,32:56042,http://minhamelhordns.vip:80/movie/65689527/29278256/1853508.mp4
+Garota Roubada (2025)	dub=18:1280450,20:275013,22:348323,22:348322,26:348323,26:348322,32:44621,32:73405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782566.mp4	leg=32:73405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789089.mp4
+Garota Veneno (2002)	dub=18:11852,20:261493,22:162583,26:162583,32:15343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775917.mp4
+Garota vs. Monstro (2012)	dub=18:138038,20:282337,22:317456,22:317455,26:317456,26:317455,32:35863,32:73415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780552.mp4	leg=32:73415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789152.mp4
+Garotas do ABC	dub=22:367039,26:367039,32:98060,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794492.mp4
+Garotas do Calendário	dub=18:8696,22:372754,22:372753,26:372754,26:372753,32:251203,32:251225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795153.mp4	leg=32:251225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794976.mp4
+Garotas em Fuga (2024)	dub=18:957304,20:237592,22:259336,22:259335,26:259336,26:259335,32:56042,32:15338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785205.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775892.mp4	leg=32:73410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789121.mp4
+Garotas em Fuga 4K	dub=22:286603,26:286603,32:56042
 Garotas Inocentes (2013)	dub=18:70706
+Garotas Não Choram	dub=18:1477963
 Garotas SA (2008)	dub=18:34482
 Garotas Selvagens	dub=18:617
-Garotas Selvagens (1998) (1998)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387224.mp4
 Garotas Selvagens 2	dub=18:10367
 Garotas Selvagens 3	dub=18:17124
 Garotas Selvagens 4	dub=18:37708
-Garotas Sem Rumo	dub=18:14695,22:30632,26:30632,32:3873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803763.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878962.mp4
-Garotas Só Querem Vingança	dub=18:1283636,22:399904,26:399904,http://minhamelhordns.vip:80/movie/65689527/29278256/2386273.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801922.mp4
+Garotas Sem Rumo	dub=18:14695,22:30632,26:30632,32:3873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803763.mp4
+Garotas Só Querem Vingança	dub=18:1283636,22:399904,26:399904	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801922.mp4
 Garoto	dub=18:354431
 Garoto Rico, Garota Rica	dub=22:399656,22:399655,26:399656,26:399655
-Garoto Rico, Garota Rica (2018) (2018)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393773.mp4
-Garoto Vivo Sonhando (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1888831.mp4
 Garotos	dub=18:244063
-Garotos de Bem (2021)	dub=18:747687,20:132684,22:173313,22:173311,26:173313,26:173311,32:26381,32:73425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778347.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812616.mp4	leg=20:155057,20:155056,32:73425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789213.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847129.mp4
+Garotos de Bem (2021)	dub=18:747687,20:132684,22:173313,22:173311,26:173313,26:173311,32:26381,32:73425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778347.mp4	leg=20:155057,20:155056,32:73425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789213.mp4
 Garotos de Lugar Nenhum: O Livro das Sombras	dub=18:369406
 Garotos de Programa	dub=22:395062,22:395061,26:395062,26:395061,32:314453,32:314511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801176.mp4	leg=32:314511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801251.mp4
-Garotos de Programa (1991) (1991)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387031.mp4
-Garotos em Guerra	dub=18:366656,22:20367,26:20367,32:9551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774305.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1822682.mp4
+Garotos em Guerra	dub=18:366656,22:20367,26:20367,32:9551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774305.mp4
 Garotos Incríveis	dub=18:11004
 Garotos Perdidos 2: A Tribo	dub=18:13489
 Garotos Perdidos 3: A Sede	dub=18:46812
 Garra de Ferro	dub=22:256940,22:256939,26:256940,26:256939,32:56037,32:26386,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785130.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778386.mp4	leg=32:73440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788890.mp4
-Garra de Ferro (2023)	dub=20:234260,http://minhamelhordns.vip:80/movie/65689527/29278256/1875836.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1832461.mp4
-Garra de Ferro 4K	dub=22:263711,26:263711,32:56037,http://minhamelhordns.vip:80/movie/65689527/29278256/1854427.mp4
-Garras de Tigre	dub=18:66006,22:348106,22:348105,26:348106,26:348105,32:3885,32:73445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803863.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858607.mp4	leg=32:73445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788911.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836551.mp4
-Garras de Tigre 2	dub=18:37677,22:348108,22:348107,26:348108,26:348107,32:3881,32:73430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803830.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858610.mp4	leg=32:73430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789237.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836505.mp4
-Garras de Tigre 3	dub=18:205680,22:348110,22:348109,26:348110,26:348109,32:3889,32:73435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803896.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1877633.mp4	leg=32:73435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788869.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836495.mp4
+Garra de Ferro (2023)	dub=20:234260
+Garra de Ferro 4K	dub=22:263711,26:263711,32:56037
+Garras de Tigre	dub=18:66006,22:348106,22:348105,26:348106,26:348105,32:3885,32:73445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803863.mp4	leg=32:73445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788911.mp4
+Garras de Tigre 2	dub=18:37677,22:348108,22:348107,26:348108,26:348107,32:3881,32:73430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803830.mp4	leg=32:73430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789237.mp4
+Garras de Tigre 3	dub=18:205680,22:348110,22:348109,26:348110,26:348109,32:3889,32:73435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803896.mp4	leg=32:73435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788869.mp4
 Garras Vorazes	dub=22:229166,22:229156,26:229166,26:229156,32:48990,32:73462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783631.mp4	leg=32:73462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789059.mp4
-Garras Vorazes (2023)	dub=20:173072,http://minhamelhordns.vip:80/movie/65689527/29278256/1869505.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1850426.mp4
+Garras Vorazes (2023)	dub=20:173072
 Garrincha	dub=18:580513
-Gary (2026)	dub=20:296416,22:377099,22:377098,26:377099,26:377098,32:254216,32:254221,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795564.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795819.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2071035.mp4	leg=18:1688652.mp4?lang=leg,32:254228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796001.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2323940.mp4
-Gary 4K	dub=22:377097,26:377097,32:254216,http://minhamelhordns.vip:80/movie/65689527/29278256/2323983.mp4
-Gary - Um Treinador Muito Louco	dub=22:358817,22:358816,26:358817,26:358816,32:52872,32:73464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784463.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808937.mp4	leg=32:73464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789092.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839137.mp4
+Gary (2026)	dub=20:296416,22:377099,22:377098,26:377099,26:377098,32:254216,32:254221,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795564.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795819.mp4	leg=18:1688652.mp4?lang=leg,32:254228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796001.mp4
+Gary 4K	dub=22:377097,26:377097,32:254216
+Gary - Um Treinador Muito Louco	dub=22:358817,22:358816,26:358817,26:358816,32:52872,32:73464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784463.mp4	leg=32:73464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789092.mp4
 Gaslight (2022)	leg=20:155058
-Gasoline Rainbow	dub=22:264114,26:264114,32:73456,http://minhamelhordns.vip:80/movie/65689527/29278256/1827414.mp4	leg=32:73456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788993.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835643.mp4
+Gasoline Rainbow	dub=22:264114,26:264114,32:73456	leg=32:73456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788993.mp4
 Gasparzinho - Especial do Dia das Bruxas	dub=18:392410
-Gasparzinho, o Fantasminha Camarada (1995)	dub=18:8839,20:309529,22:386805,22:386804,26:386805,26:386804,http://minhamelhordns.vip:80/movie/65689527/29278256/1855371.mp4
-Gassed Up (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880042.mp4
-Gat Bull (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1825005.mp4
+Gasparzinho, o Fantasminha Camarada (1995)	dub=18:8839,20:309529,22:386805,22:386804,26:386805,26:386804
 Gata em Fuga 2	dub=18:273621
-Gata em Fuga (2011) (2011)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387886.mp4
-Gata em Teto de Zinco Quente (1958) (1958)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2068385.mp4
-Gatao: A Decisão (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1878206.mp4	leg=20:155062
-Gatao: Tal Pai, Tal Filho	dub=22:320084,26:320084,http://minhamelhordns.vip:80/movie/65689527/29278256/1859021.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1830032.mp4
+Gatao: A Decisão (2021)	leg=20:155062
+Gatao: Tal Pai, Tal Filho	dub=22:320084,26:320084
 Gatas de Aço	dub=18:68868
 Gatilheiro (2025)	dub=18:1450529
-Gatillero	dub=22:345275,22:345274,26:345275,26:345274,32:44626,32:73451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782590.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859270.mp4	leg=32:73451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788961.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841162.mp4
+Gatillero	dub=22:345275,22:345274,26:345275,26:345274,32:44626,32:73451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782590.mp4	leg=32:73451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788961.mp4
 Gatillero cuenta pendiente	dub=18:841250
 Gatinhas e Gatões (1984)	dub=18:15144,20:252017
-Gatinhas e Gatões (1984) (1984)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393609.mp4
 Gatinhas Espertas (1987)	dub=18:134153,20:285271
-Gato	dub=18:10588,22:380467,26:380467,32:290803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796566.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328651.mp4
-Gato de Botas 2: O Último Pedido (2023)	dub=18:315162,20:148942,22:187156,22:187154,26:187156,26:187154,32:56033,32:9552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785173.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774338.mp4	leg=32:73450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788935.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831924.mp4
-Gato de Botas 2: O Último Pedido 4K	dub=22:187157,26:187157,32:56033,http://minhamelhordns.vip:80/movie/65689527/29278256/1851259.mp4
-Gato de Botas (2011)	dub=18:417859,20:220538,22:112416,22:20368,26:112416,26:20368,32:9547,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774271.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856614.mp4
-Gato de Botas: Preso Num Conto Épico	dub=18:462650,http://minhamelhordns.vip:80/movie/65689527/29278256/1862259.mp4
-Gato Galáctico e O Feitiço do Tempo (2024)	dub=18:1209095,20:239591,20:226701,22:253536,26:253536,32:38286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781310.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826900.mp4
+Gato	dub=18:10588,22:380467,26:380467,32:290803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796566.mp4
+Gato de Botas 2: O Último Pedido (2023)	dub=18:315162,20:148942,22:187156,22:187154,26:187156,26:187154,32:56033,32:9552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785173.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774338.mp4	leg=32:73450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788935.mp4
+Gato de Botas 2 O Último Pedido 4K	dub=22:187157,26:187157,32:56033
+Gato de Botas (2011)	dub=18:417859,20:220538,22:112416,22:20368,26:112416,26:20368,32:9547,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774271.mp4
+Gato de Botas: Preso Num Conto Épico	dub=18:462650
+Gato Galáctico e O Feitiço do Tempo (2024)	dub=18:1209095,20:239591,20:226701,22:253536,26:253536,32:38286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781310.mp4
 Gato Selvagem	dub=18:1019446
-Gato Sórdido (2016)	dub=18:355066,20:2799,22:33376,26:33376,32:15352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775958.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1824046.mp4
+Gato Sórdido (2016)	dub=18:355066,20:2799,22:33376,26:33376,32:15352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775958.mp4
 Gatos, Fios-dentais e Amassos (2008)	dub=18:12689
-Gatos no Museu (2023)	dub=18:923579,20:239485,20:218910,22:243868,22:243867,26:243868,26:243867,32:9556,32:73458,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774369.mp4	leg=32:73458,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789025.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850118.mp4
-Gatos Numa Roubada	dub=18:10646,22:134076,26:134076,32:15359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775698.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1816872.mp4
+Gatos no Museu (2023)	dub=18:923579,20:239485,20:218910,22:243868,22:243867,26:243868,26:243867,32:9556,32:73458,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774369.mp4	leg=32:73458,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789025.mp4
+Gatos Numa Roubada	dub=18:10646,22:134076,26:134076,32:15359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775698.mp4
 Gatta Kusthi 2	dub=22:402264,26:402264	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805993.mp4
-Gattaca: A Experiência Genética (1997)	dub=18:782,20:260004,22:383331,22:383330,26:383331,26:383330,32:35867,32:306381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780582.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1883014.mp4	leg=32:306381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799873.mp4
+Gattaca: A Experiência Genética (1997)	dub=18:782,20:260004,22:383331,22:383330,26:383331,26:383330,32:35867,32:306381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780582.mp4	leg=32:306381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799873.mp4
 Gaua	dub=22:399657,26:399657	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801882.mp4
 Gaúcho Negro	dub=18:84744
-Gauguin Viagem Ao Taiti	dub=22:24308,26:24308,32:26391,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778411.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819352.mp4
+Gauguin Viagem Ao Taiti	dub=22:24308,26:24308,32:26391,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778411.mp4
 Gauguin : Voyage de Tahiti (2017)	dub=18:446132
 Gavin o Ratinho Corajoso	dub=22:20369,26:20369,32:9560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774400.mp4
 Gavin - Um Ratinho Corajoso (2015)	dub=18:400328
 Geleira Sangrenta	dub=18:210913
-Gelo em Chamas (2019)	dub=18:599379,20:40672,20:42753,22:26862,26:26862,http://minhamelhordns.vip:80/movie/65689527/29278256/1864155.mp4
-Gêmea Assassina (2020)	dub=18:705054,22:230591,22:230587,26:230591,26:230587,32:3992,32:74043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803819.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821271.mp4	leg=20:155552,32:74043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788988.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850419.mp4
+Gelo em Chamas (2019)	dub=18:599379,20:40672,20:42753,22:26862,26:26862
+Gêmea Assassina (2020)	dub=18:705054,22:230591,22:230587,26:230591,26:230587,32:3992,32:74043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803819.mp4	leg=20:155552,32:74043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788988.mp4
 GEMEAS FOFAS E SEU PAPAI CEO	dub=32:302471	leg=32:302471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798596.mp4
-Gêmeo Maligno (2022)	dub=18:477462,20:145426,22:178822,22:178811,26:178822,26:178811,32:49034,32:74054,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783556.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1885240.mp4	leg=20:155553,32:74054,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789021.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842158.mp4
+Gêmeo Maligno (2022)	dub=18:477462,20:145426,22:178822,22:178811,26:178822,26:178811,32:49034,32:74054,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783556.mp4	leg=20:155553,32:74054,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789021.mp4
 Gêmeo Maligno LEG (2022)	leg=20:145928
 GEMEOS TRAZEM AMOR PARA CASA - TWIN KIDS BRING LOVE HOME	dub=32:301953	leg=32:301953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797848.mp4
 Gemidos de Prazer	dub=18:88174
-Gemini Man (2019)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2070830.mp4
 Gemini Man Legendado	leg=22:30661,26:30661,32:73469,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789127.mp4
 Gemini O Planeta Sombrio	dub=22:343138,22:343137,26:343138,26:343137,32:35872,32:73477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780611.mp4	leg=32:73477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789210.mp4
-Gemini: O Planeta Sombrio (2022)	dub=18:575322,20:152973,http://minhamelhordns.vip:80/movie/65689527/29278256/1881828.mp4	leg=20:155059,http://minhamelhordns.vip:80/movie/65689527/29278256/1846160.mp4
+Gemini: O Planeta Sombrio (2022)	dub=18:575322,20:152973	leg=20:155059
 Gemini: O Planeta Sombrio (2023)	dub=20:148628
 Gemini: O Planeta Sombrio LEG (2022)	leg=20:146021
-Genealogia da Esperança (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1813267.mp4	leg=20:155061
-General Hadik (2023)	dub=18:925615,20:247328,22:281508,22:281507,26:281508,26:281507,32:26400,32:73475,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778463.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1874982.mp4	leg=32:73475,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789157.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850774.mp4
+Genealogia da Esperança (2021)	leg=20:155061
+General Hadik (2023)	dub=18:925615,20:247328,22:281508,22:281507,26:281508,26:281507,32:26400,32:73475,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778463.mp4	leg=32:73475,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789157.mp4
 GENERAL VOCE ERROU	dub=32:301668,32:301974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797797.mp4	leg=32:301974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797983.mp4
 Generation Ikea	dub=22:404228,26:404228	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806501.mp4
 Generation Ikea (2023)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806316.mp4
-Generation X (1996)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1822105.mp4
 Gênesis	dub=22:273057,26:273057,32:40818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805384.mp4
-Gênesis (1994)	dub=18:2703,http://minhamelhordns.vip:80/movie/65689527/29278256/1876120.mp4
+Gênesis (1994)	dub=18:2703
 Genesis (2018)	dub=20:6061
-Genesis | In Concert (1977)	dub=18:60714,22:144896,26:144896,http://minhamelhordns.vip:80/movie/65689527/29278256/1887805.mp4
+Genesis | In Concert (1977)	dub=18:60714,22:144896,26:144896
 Gengis Khan (1965)	dub=18:4868,20:91353
-Genie - A Magia do Natal (2023)	dub=18:1189198,20:217753,22:239797,22:239796,26:239797,26:239796,32:33911,32:73481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780309.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856341.mp4	leg=32:73481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789186.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843792.mp4
+Genie - A Magia do Natal (2023)	dub=18:1189198,20:217753,22:239797,22:239796,26:239797,26:239796,32:33911,32:73481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780309.mp4	leg=32:73481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789186.mp4
 GENIO 2.0 LACOS FAMILIARES ROMPIDOS - O GENIO INDEPENDENTE	dub=32:301970	leg=32:301970,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797849.mp4
 Gênio Desafiando a Gravidade e o Amor	dub=18:73527
-Gênio Indomável (1997)	dub=18:489,20:180436,22:352209,22:352208,26:352209,26:352208,32:26573,32:74059,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778376.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812044.mp4	leg=32:74059,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789053.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837632.mp4
+Gênio Indomável (1997)	dub=18:489,20:180436,22:352209,22:352208,26:352209,26:352208,32:26573,32:74059,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778376.mp4	leg=32:74059,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789053.mp4
 GENIO MEDICA, NAO E ALGUEM PARA MEXER	dub=32:302481	leg=32:302481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798429.mp4
-Gênios da Trapaça	dub=22:376716,26:376716,32:253824	leg=18:934866.mp4?lang=leg,32:253824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795628.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2069172.mp4
-Gênios do Crime (2016)	dub=18:213681,20:2610,32:311933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805104.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1877783.mp4
+Gênios da Trapaça	dub=22:376716,26:376716,32:253824	leg=18:934866.mp4?lang=leg,32:253824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795628.mp4
+Gênios do Crime (2016)	dub=18:213681,20:2610,32:311933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805104.mp4
 Genro Não! Ele é Guardião dos Três Mundos	dub=32:98122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794472.mp4
 Genro Não Ele é Guardião dos Três Mundos Dublado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802627.mp4
-Gente Como a Gente	dub=18:16619,22:308391,22:308390,26:308391,26:308390,32:26409,32:73486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778527.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814001.mp4	leg=32:73486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789234.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849275.mp4
-Gente de Bem (2018)	dub=18:452731,20:2603,22:20992,26:20992,32:26395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778439.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810790.mp4
+Gente Como a Gente	dub=18:16619,22:308391,22:308390,26:308391,26:308390,32:26409,32:73486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778527.mp4	leg=32:73486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789234.mp4
+Gente de Bem (2018)	dub=18:452731,20:2603,22:20992,26:20992,32:26395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778439.mp4
 Gente Fina é Outra Coisa	dub=18:265821
-Gente Grande 1	dub=22:20627,26:20627,32:15354,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775975.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810892.mp4
-Gente Grande 2 (2013)	dub=18:109418,20:2602,22:20628,26:20628,32:15363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775724.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810572.mp4
+Gente Grande 1	dub=22:20627,26:20627,32:15354,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775975.mp4
+Gente Grande 2 (2013)	dub=18:109418,20:2602,22:20628,26:20628,32:15363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775724.mp4
 Gente Grande (2010)	dub=18:38365,20:2601
 Gente Que Vai E Volta	dub=22:22486,26:22486,32:15364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775751.mp4
-Gente que Vai e Volta (2019)	dub=20:221537,20:285405,http://minhamelhordns.vip:80/movie/65689527/29278256/1818738.mp4
+Gente que Vai e Volta (2019)	dub=20:221537,20:285405
 GENTILEZA OU AMOR	dub=32:301973	leg=32:301973,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797951.mp4
-George A. Romero's Resident Evil	dub=18:1019923,22:312859,26:312859,32:73491	leg=32:73491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789260.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841394.mp4
-George A Romeros Resident Evil (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1864899.mp4
-George Clooney Leading Man	dub=18:1374428,22:299619,26:299619,32:73496,http://minhamelhordns.vip:80/movie/65689527/29278256/1866944.mp4	leg=32:73496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788878.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387357.mp4
-George Foreman: Sua História (2023)	dub=18:878361,20:192940,22:230296,22:230273,26:230296,26:230273,32:26405,32:73506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778495.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1875911.mp4	leg=20:155063,32:73506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788921.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828412.mp4
+George A. Romero's Resident Evil	dub=18:1019923,22:312859,26:312859,32:73491	leg=32:73491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789260.mp4
+George Clooney Leading Man	dub=18:1374428,22:299619,26:299619,32:73496	leg=32:73496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788878.mp4
+George Foreman: Sua História (2023)	dub=18:878361,20:192940,22:230296,22:230273,26:230296,26:230273,32:26405,32:73506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778495.mp4	leg=20:155063,32:73506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788921.mp4
 George Michael: Freedom Uncut (2022)	leg=18:965132.mp4?lang=leg,20:155064
 George O Curioso 2 Siga Aquele Macaco (2009)	dub=18:23903
-George, o Curioso (2006)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1827622.mp4
-George o Curioso 3 (2015)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1826090.mp4
 George, o Curioso 3: De Volta para a Selva	dub=18:338103,22:400046,22:400045,26:400046,26:400045
-George, o Curioso: Aventuras no Mar (2021)	dub=18:918832,20:217507,22:237167,22:237164,26:237167,26:237164,http://minhamelhordns.vip:80/movie/65689527/29278256/1825663.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1837130.mp4
+George, o Curioso: Aventuras no Mar (2021)	dub=18:918832,20:217507,22:237167,22:237164,26:237167,26:237164
 George,o Curioso - Uma Aventura na Primavera	dub=18:270029
-George, O Rei da Floresta (1997)	dub=18:10603,20:2604,22:103139,26:103139,32:15369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775782.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1862908.mp4
+George, O Rei da Floresta (1997)	dub=18:10603,20:2604,22:103139,26:103139,32:15369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775782.mp4
 George Washington (2026)	dub=18:1308767,20:304445,22:392264,22:392263,26:392264,26:392263,32:312531,32:311842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801063.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800630.mp4	leg=32:311871,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800653.mp4
 George Washington 4K	dub=22:393191,26:393191,32:312531
-George Washington 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386791.mp4
 George Washington - O Primeiro Presidente da América	dub=22:291897,22:291896,26:291897,26:291896,32:26414,32:73511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778553.mp4	leg=32:73511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788948.mp4
-George Washington - O Primeiro Presidente da América (2022)	dub=20:249433,http://minhamelhordns.vip:80/movie/65689527/29278256/1875222.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1835819.mp4
-Geração Alpha	dub=18:1097791,22:408055,26:408055,http://minhamelhordns.vip:80/movie/65689527/29278256/2402472.mp4
-Geração do Futuro (2023)	dub=18:889675,20:239430,22:317458,22:317457,26:317458,26:317457,32:35884,32:73517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780701.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1880988.mp4	leg=32:73517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788991.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847167.mp4
-Geracao Prozac (2001)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1819616.mp4
-Gerda	dub=32:26419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778573.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812406.mp4	leg=32:73501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788899.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833234.mp4
-Gerda [656097]	dub=18:656097,22:317272,22:317271,26:317272,26:317271,32:26419,32:73501	leg=32:73501
+George Washington - O Primeiro Presidente da América (2022)	dub=20:249433
+Geração Alpha	dub=18:1097791,22:408055,26:408055
+Geração do Futuro (2023)	dub=18:889675,20:239430,22:317458,22:317457,26:317458,26:317457,32:35884,32:73517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780701.mp4	leg=32:73517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788991.mp4
+Gerda	dub=32:26419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778573.mp4	leg=32:73501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788899.mp4
+Gerda [656097]	dub=18:656097,22:317272,22:317271,26:317272,26:317271,32:26419,32:73501
 Gerônimo Uma Lenda Americana	dub=22:377227,22:377226,26:377227,26:377226,32:254255,32:254263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795595.mp4	leg=32:254263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795833.mp4
-Gerônimo: Uma Lenda Americana (1993)	dub=20:153385,http://minhamelhordns.vip:80/movie/65689527/29278256/1890769.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2323647.mp4
-Get Duked! (2019)	dub=18:580629,20:42076,22:69940,26:69940,32:15370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775817.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858176.mp4
-Get on Up: A História de James Brown (2014)	dub=18:239566,20:279939,22:369405,22:369404,26:369405,26:369404,32:26423,32:73522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778631.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887211.mp4	leg=32:73522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789023.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837635.mp4
-Getúlio (2014)	dub=18:259719,20:1832,22:124502,26:124502,32:38289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781336.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1876392.mp4
-Ghislaine Maxwell: Filthy Rich (2022)	dub=18:1040599,20:145924,22:181401,26:181401,http://minhamelhordns.vip:80/movie/65689527/29278256/1866127.mp4
-Ghost - Do Outro Lado da Vida (1990)	dub=18:251,20:1031,20:91354,22:91416,26:91416,32:42012,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781996.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1883822.mp4
-Ghost House (2017)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2070805.mp4
+Gerônimo: Uma Lenda Americana (1993)	dub=20:153385
+Get Duked! (2019)	dub=18:580629,20:42076,22:69940,26:69940,32:15370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775817.mp4
+Get on Up: A História de James Brown (2014)	dub=18:239566,20:279939,22:369405,22:369404,26:369405,26:369404,32:26423,32:73522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778631.mp4	leg=32:73522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789023.mp4
+Getúlio (2014)	dub=18:259719,20:1832,22:124502,26:124502,32:38289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781336.mp4
+Ghislaine Maxwell: Filthy Rich (2022)	dub=18:1040599,20:145924,22:181401,26:181401
+Ghost - Do Outro Lado da Vida (1990)	dub=18:251,20:1031,20:91354,22:91416,26:91416,32:42012,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781996.mp4
 Ghost House Legendado	leg=22:28106,26:28106,32:73531,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789090.mp4
 Ghost in the Cell	dub=22:401203,26:401203	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802408.mp4
 Ghost in the Graveyard (2019)	dub=20:261126
@@ -295,268 +253,242 @@ Ghost in the Shell Arise: Limite 2 - Sussurros Fantasmas (2013)	dub=18:212168
 Ghost in the Shell Arise: Limite 3 - Lágrimas Fantasmas	dub=18:240341
 Ghost in the Shell Arise: Limite 4 - Fantasma Solitário (2014)	dub=18:279254
 Ghost in the Shell: O Fantasma do Futuro (1995)	dub=18:9323
-Ghost in the Shell O Homem Risonho	dub=18:18839,22:328233,26:328233,32:9565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774457.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1822835.mp4
+Ghost in the Shell O Homem Risonho	dub=18:18839,22:328233,26:328233,32:9565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774457.mp4
 Ghost in the Shell: O Novo Filme	dub=18:334376
-Ghost in the Shell: SAC_2045 – Guerra Sustentável	dub=18:965244,22:395690,26:395690,32:314404,http://minhamelhordns.vip:80/movie/65689527/29278256/2384388.mp4
+Ghost in the Shell: SAC_2045 – Guerra Sustentável	dub=18:965244,22:395690,26:395690,32:314404
 Ghost in the Shell: SAC_2045 – Guerra Sustentável (2022)	dub=18:965244,20:125280,32:314404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801547.mp4
-Ghost Killer	dub=22:371663,26:371663,32:250472	leg=18:1330435.mp4?lang=leg,32:250472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794966.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053252.mp4
+Ghost Killer	dub=22:371663,26:371663,32:250472	leg=18:1330435.mp4?lang=leg,32:250472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794966.mp4
 Ghost Lab	dub=22:108556,26:108556,32:26428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778655.mp4
-Ghost Lab (2021)	dub=20:42331,20:152974,http://minhamelhordns.vip:80/movie/65689527/29278256/1882777.mp4	leg=20:155066
-Ghost Town - Um Espírito Atrás de Mim (2008)	dub=18:12797,20:251068,22:120647,26:120647,32:15374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775849.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855254.mp4
-Ghostbusters: Apocalipse de Gelo (2024)	dub=18:967847,20:239663,20:237558,22:259319,22:259317,26:259319,26:259317,32:56046,32:33914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785236.mp4	leg=32:73536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789155.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835567.mp4
-Ghostbusters: Apocalipse de Gelo 4K	dub=22:259318,26:259318,32:56046,http://minhamelhordns.vip:80/movie/65689527/29278256/1852530.mp4
-Ghostbusters: Mais Além (2021)	dub=18:425909,20:76404,20:126624,22:145363,22:145362,26:145363,26:145362,32:56051,32:15378,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785263.mp4	leg=20:155068,32:73527,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789056.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832276.mp4
-Ghostbusters: Mais Além 4K	dub=22:146757,26:146757,32:56051,http://minhamelhordns.vip:80/movie/65689527/29278256/1852488.mp4
-Ghosted: Sem Resposta (2023)	dub=18:868759,20:151852,22:192601,26:192601,32:56056,32:73542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785296.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860989.mp4	leg=32:73542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789125.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829195.mp4
-Ghosted: Sem Resposta 4K	dub=22:193256,26:193256,32:56056,http://minhamelhordns.vip:80/movie/65689527/29278256/1852379.mp4
-Ghostland: Terra Sem Lei (2021)	dub=18:523638,20:76403,http://minhamelhordns.vip:80/movie/65689527/29278256/1856036.mp4
+Ghost Lab (2021)	dub=20:42331,20:152974	leg=20:155066
+Ghost Town - Um Espírito Atrás de Mim (2008)	dub=18:12797,20:251068,22:120647,26:120647,32:15374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775849.mp4
+Ghostbusters: Apocalipse de Gelo (2024)	dub=18:967847,20:239663,20:237558,22:259319,22:259317,26:259319,26:259317,32:56046,32:33914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785236.mp4	leg=32:73536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789155.mp4
+Ghostbusters Apocalipse de Gelo 4K	dub=22:259318,26:259318,32:56046
+Ghostbusters: Mais Além (2021)	dub=18:425909,20:76404,20:126624,22:145363,22:145362,26:145363,26:145362,32:56051,32:15378,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785263.mp4	leg=20:155068,32:73527,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789056.mp4
+Ghostbusters Mais Além 4K	dub=22:146757,26:146757,32:56051
+Ghosted: Sem Resposta (2023)	dub=18:868759,20:151852,22:192601,26:192601,32:56056,32:73542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785296.mp4	leg=32:73542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789125.mp4
+Ghosted Sem Resposta 4K	dub=22:193256,26:193256,32:56056
+Ghostland: Terra Sem Lei (2021)	dub=18:523638,20:76403
 Ghosts of Red Ridge (2024)	dub=18:1337133
-Ghosts Of War	dub=22:63077,26:63077,32:73547	leg=32:73547,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789183.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849567.mp4
-Gia Fama e Destruição	dub=22:134028,26:134028,32:42026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782147.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818700.mp4
+Ghosts Of War	dub=22:63077,26:63077,32:73547	leg=32:73547,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789183.mp4
+Gia Fama e Destruição	dub=22:134028,26:134028,32:42026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782147.mp4
 Giannis: A Incrível Jornada	leg=18:1231942.mp4?lang=leg
-Giannis The Marvelous Journey (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1865073.mp4
 Gigantes	dub=22:292297,22:292296,26:292297,26:292296,32:9561,32:73558,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774433.mp4	leg=32:73558,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789231.mp4
-Gigantes (2024)	dub=18:945013,20:249547,http://minhamelhordns.vip:80/movie/65689527/29278256/1823028.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1833929.mp4
-Gigantes de Aço (2011)	dub=18:39254,20:242432,22:348801,22:348800,26:348801,26:348800,32:3893,32:73552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803925.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882175.mp4	leg=32:73552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789209.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836727.mp4
+Gigantes (2024)	dub=18:945013,20:249547
+Gigantes de Aço (2011)	dub=18:39254,20:242432,22:348801,22:348800,26:348801,26:348800,32:3893,32:73552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803925.mp4	leg=32:73552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789209.mp4
 Gigantes em Luta	dub=22:388685,22:388684,26:388685,26:388684,32:35011,32:310029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780723.mp4	leg=32:310029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800492.mp4
-Gigantes em Luta (1967)	dub=20:63954,20:153388,http://minhamelhordns.vip:80/movie/65689527/29278256/1890947.mp4
-Gigantes Solitários (2019)	dub=18:618231,20:153197,22:201990,22:201989,26:201990,26:201989,32:26432,32:73563,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778679.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812108.mp4	leg=20:155067,32:73563,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789256.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837309.mp4
-Gigi & Nate (2022)	dub=18:829503,20:151743,22:192596,22:192595,26:192596,26:192595,32:26437,32:73568,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778281.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1813762.mp4	leg=32:73568,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789287.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849225.mp4
+Gigantes em Luta (1967)	dub=20:63954,20:153388
+Gigantes Solitários (2019)	dub=18:618231,20:153197,22:201990,22:201989,26:201990,26:201989,32:26432,32:73563,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778679.mp4	leg=20:155067,32:73563,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789256.mp4
+Gigi & Nate (2022)	dub=18:829503,20:151743,22:192596,22:192595,26:192596,26:192595,32:26437,32:73568,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778281.mp4	leg=32:73568,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789287.mp4
 Gigolo Americano (1980)	dub=18:2768
-Gigolô Europeu por Acidente (2005)	dub=18:11453,20:2605,22:33377,26:33377,32:15383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775970.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808642.mp4
-Gigolo por Acidente (1999)	dub=18:10402,22:307323,22:307322,26:307323,26:307322,32:15381,32:73573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775911.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1817209.mp4	leg=32:73573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788903.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850166.mp4
-Gilbert Grape: Aprendiz de Sonhador (1993)	dub=18:1587,http://minhamelhordns.vip:80/movie/65689527/29278256/1819898.mp4
-Gilberto Gil Tempo Rei	dub=22:379460,26:379460,32:256501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796631.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2328647.mp4
-Gilberto Gil Um Deus em seu Jardim	dub=18:865125,22:138929,26:138929,32:38293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781380.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886821.mp4
-Gilda, Lúcia e o Bode (2020)	dub=18:779918,20:42332,22:380522,22:94168,26:380522,26:94168,http://minhamelhordns.vip:80/movie/65689527/29278256/1821551.mp4
-Gilda Não Me Arrependo Desse Amor	dub=18:416680,22:113026,26:113026,32:26442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778308.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886790.mp4
-GIMS: Ícone do Rap	dub=18:739246,22:73273,26:73273,http://minhamelhordns.vip:80/movie/65689527/29278256/1887770.mp4
-Gintama	dub=18:432985,http://minhamelhordns.vip:80/movie/65689527/29278256/1883470.mp4
-Gintama 2: Quebrando As Regras	dub=18:519176,http://minhamelhordns.vip:80/movie/65689527/29278256/1857486.mp4
-Gintama: Yoshiwara em Chamas (2026)	dub=18:1530941,22:394630,22:394629,26:394630,26:394629,32:314109,32:314128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801062.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801389.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2360829.mp4	leg=32:314118,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801183.mp4
+Gigolô Europeu por Acidente (2005)	dub=18:11453,20:2605,22:33377,26:33377,32:15383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775970.mp4
+Gigolo por Acidente (1999)	dub=18:10402,22:307323,22:307322,26:307323,26:307322,32:15381,32:73573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775911.mp4	leg=32:73573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788903.mp4
+Gilbert Grape: Aprendiz de Sonhador (1993)	dub=18:1587
+Gilberto Gil Tempo Rei	dub=22:379460,26:379460,32:256501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796631.mp4
+Gilberto Gil Um Deus em seu Jardim	dub=18:865125,22:138929,26:138929,32:38293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781380.mp4
+Gilda, Lúcia e o Bode (2020)	dub=18:779918,20:42332,22:380522,22:94168,26:380522,26:94168
+Gilda Não Me Arrependo Desse Amor	dub=18:416680,22:113026,26:113026,32:26442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778308.mp4
+GIMS: Ícone do Rap	dub=18:739246,22:73273,26:73273
+Gintama	dub=18:432985
+Gintama 2: Quebrando As Regras	dub=18:519176
+Gintama: Yoshiwara em Chamas (2026)	dub=18:1530941,22:394630,22:394629,26:394630,26:394629,32:314109,32:314128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801062.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801389.mp4	leg=32:314118,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801183.mp4
 Giovanni Improtta	dub=18:194143
-Girassóis Silvestres (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1815674.mp4	leg=20:155069
-Girl	dub=22:353472,22:117380,26:353472,26:117380,32:44631,32:73584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782616.mp4	leg=32:73584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788955.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838156.mp4
+Girassóis Silvestres (2022)	leg=20:155069
+Girl	dub=22:353472,22:117380,26:353472,26:117380,32:44631,32:73584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782616.mp4	leg=32:73584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788955.mp4
 Girl (1998)	leg=20:155071
-Girl (2020)	dub=20:42660,http://minhamelhordns.vip:80/movie/65689527/29278256/1872255.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1846690.mp4
-Girl In The Basement (2015)	dub=18:801335,22:110262,26:110262,32:73578	leg=20:155070,32:73578,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788930.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844707.mp4
-Girl Lost 2 - Uma História de Hollywood (2020)	dub=18:771185,22:288516,22:288515,26:288516,26:288515,32:26451,32:73589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778365.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871724.mp4	leg=32:73589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789017.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843847.mp4
-Girl Lost - A Garota de Programa (2018)	dub=18:525102,22:347121,22:347120,26:347121,26:347120,32:26456,32:73610,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778577.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1813677.mp4	leg=32:73610,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788984.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841093.mp4
-Girl On The Third Floor	dub=18:580630,22:32239,26:32239,32:73590	leg=18:580630.mp4?lang=leg,32:73590,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789049.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844081.mp4
-Girl Picture (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1817667.mp4
-Girl You Know Its True (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1876465.mp4
+Girl (2020)	dub=20:42660
+Girl In The Basement (2015)	dub=18:801335,22:110262,26:110262,32:73578	leg=20:155070,32:73578,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788930.mp4
+Girl Lost 2 - Uma História de Hollywood (2020)	dub=18:771185,22:288516,22:288515,26:288516,26:288515,32:26451,32:73589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778365.mp4	leg=32:73589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789017.mp4
+Girl Lost - A Garota de Programa (2018)	dub=18:525102,22:347121,22:347120,26:347121,26:347120,32:26456,32:73610,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778577.mp4	leg=32:73610,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788984.mp4
+Girl On The Third Floor	dub=18:580630,22:32239,26:32239,32:73590	leg=18:580630.mp4?lang=leg,32:73590,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789049.mp4
 Girls (2014)	dub=18:1397485,32:73605	leg=18:1397485.mp4?lang=leg,20:155072,32:73605,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789149.mp4
 Girls! Beyond the Bottom	dub=32:73615	leg=32:73615,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789178.mp4
 Girls Like Girls	dub=22:392320,26:392320,32:311922	leg=32:311922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800894.mp4
 Girls Like Girls Uma História de Amor Entre Garotas	dub=22:400956,26:400956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802540.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802417.mp4
-Girls Like Girls: Uma História de Amor Entre Garotas (2026)	dub=20:308461,http://minhamelhordns.vip:80/movie/65689527/29278256/2383043.mp4
-Girls Like Girls: Uma História de Amor Entre Garotas (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386213.mp4
+Girls Like Girls: Uma História de Amor Entre Garotas (2026)	dub=20:308461
 Girls Like Girls: Uma História de Amor Entre Garotas 4K	dub=22:400963,26:400963
-Girls Like Girls: Uma História de Amor Entre Garotas 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386821.mp4
 Girls! Shin Shou	dub=32:73626	leg=32:73626,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789247.mp4
-Girls State	dub=22:256270,26:256270,32:73595,http://minhamelhordns.vip:80/movie/65689527/29278256/1867389.mp4	leg=18:986355.mp4?lang=leg,32:73595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789084.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840884.mp4
-Girls Will Be Girls	dub=22:310386,26:310386,32:73600,http://minhamelhordns.vip:80/movie/65689527/29278256/1819982.mp4	leg=18:21059.mp4?lang=leg,32:73600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789117.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844861.mp4
-Girlz (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1811095.mp4
-Gisaku A Chave do Tempo (2005)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1827696.mp4
-Gisaku e a Chave do Tempo	dub=18:50007,22:372756,22:372755,26:372756,26:372755,32:251182,32:251226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804589.mp4	leg=32:251226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795005.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2054283.mp4
+Girls State	dub=22:256270,26:256270,32:73595	leg=18:986355.mp4?lang=leg,32:73595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789084.mp4
+Girls Will Be Girls	dub=22:310386,26:310386,32:73600	leg=18:21059.mp4?lang=leg,32:73600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789117.mp4
+Gisaku e a Chave do Tempo	dub=18:50007,22:372756,22:372755,26:372756,26:372755,32:251182,32:251226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804589.mp4	leg=32:251226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795005.mp4
 Give Me Liberty	dub=22:47416,26:47416,32:73632	leg=32:73632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789275.mp4
-Give Me Liberty (2019)	leg=20:155073,http://minhamelhordns.vip:80/movie/65689527/29278256/1841220.mp4
-Given 1 O Filme (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1887378.mp4
-Given 2 Movie Hiiragi Mix (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1823115.mp4
-Given 3 O filme Ao Mar (2024)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1824744.mp4
-Given Movie Hiiragi Mix	dub=18:1230477	leg=32:73620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789203.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830402.mp4
+Give Me Liberty (2019)	leg=20:155073
+Given Movie Hiiragi Mix	dub=18:1230477	leg=32:73620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789203.mp4
 Given Movie: Hiiragi Mix	dub=18:1230477,22:300634,26:300634,32:73620	leg=18:1230477.mp4?lang=leg,32:73620
-Given On The Other Hand	dub=22:363191,26:363191,32:73621	leg=32:73621,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789224.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839776.mp4
-Gladiador 2 (2024)	dub=18:558449,20:254300,20:252800,22:300645,22:300644,26:300645,26:300644,32:56059,32:3909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785327.mp4	leg=20:261262,32:73637,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789308.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842946.mp4
-Gladiador 2 4K	dub=22:300648,26:300648,32:56059,http://minhamelhordns.vip:80/movie/65689527/29278256/1854437.mp4
-Gladiador (2000)	dub=18:98,20:249419,22:92576,26:92576,32:3901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803483.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826533.mp4
-Gladiadores (2025)	dub=18:1499984,20:288766,22:367825,22:367824,26:367825,26:367824,32:98575,32:98652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804662.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859171.mp4	leg=32:98652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794516.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840522.mp4
-Gladiator: O Desafio (1992)	dub=18:16219,22:73274,26:73274,32:3905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803513.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860267.mp4
-Glamour Girls (2022)	dub=18:982981,20:126371,22:163590,22:163589,26:163590,26:163589,32:26446,32:73642,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778334.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814092.mp4	leg=20:155074,32:73642,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788907.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841272.mp4
+Given On The Other Hand	dub=22:363191,26:363191,32:73621	leg=32:73621,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789224.mp4
+Gladiador 2 (2024)	dub=18:558449,20:254300,20:252800,22:300645,22:300644,26:300645,26:300644,32:56059,32:3909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785327.mp4	leg=20:261262,32:73637,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789308.mp4
+Gladiador 2 4K	dub=22:300648,26:300648,32:56059
+Gladiador (2000)	dub=18:98,20:249419,22:92576,26:92576,32:3901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803483.mp4
+Gladiadores (2025)	dub=18:1499984,20:288766,22:367825,22:367824,26:367825,26:367824,32:98575,32:98652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804662.mp4	leg=32:98652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794516.mp4
+Gladiator: O Desafio (1992)	dub=18:16219,22:73274,26:73274,32:3905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803513.mp4
+Glamour Girls (2022)	dub=18:982981,20:126371,22:163590,22:163589,26:163590,26:163589,32:26446,32:73642,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778334.mp4	leg=20:155074,32:73642,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788907.mp4
 Glass (2015)	leg=20:155075
 Glass Legendado	leg=22:22109,26:22109,32:73647,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788933.mp4
 Glass Onion Um Mistério Knives Out	dub=22:182650,22:182641,26:182650,26:182641,32:56062,32:44640,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785359.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782667.mp4	leg=32:73667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788990.mp4
-Glass Onion: Um Mistério Knives Out (2022)	dub=20:146979,http://minhamelhordns.vip:80/movie/65689527/29278256/1884169.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1843387.mp4
-Glass Onion: Um Mistério Knives Out 4K	dub=22:184037,26:184037,32:56062,http://minhamelhordns.vip:80/movie/65689527/29278256/1852268.mp4
+Glass Onion: Um Mistério Knives Out (2022)	dub=20:146979
+Glass Onion Um Mistério Knives Out 4K	dub=22:184037,26:184037,32:56062
 Glaube Hoffnung Liebe (2017)	leg=20:155076
-Glimmer Man: O Homem das Sombras	dub=18:9625,http://minhamelhordns.vip:80/movie/65689527/29278256/2335092.mp4
+Glimmer Man: O Homem das Sombras	dub=18:9625
 Glitter O Brilho de uma Estrela	dub=22:401502,22:401501,26:401502,26:401501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802568.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802437.mp4
-Glitter: O Brilho de uma Estrela (2001) (2001)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386710.mp4
-Globo de Neve	dub=18:68591,22:144085,26:144085,32:33917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780366.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821641.mp4
-Glória	dub=32:26452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778556.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387393.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1813969.mp4	leg=32:73657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789026.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843824.mp4
-Glória [245749]	dub=18:245749,22:329660,22:329659,26:329660,26:329659,32:26452,32:73657	leg=32:73657
-Glória (1999) (1999)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386741.mp4
-Gloria (2013) (2013)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2068384.mp4
-Gloria! Acordes para a Liberdade	dub=18:1231035,22:343126,26:343126,32:73652,http://minhamelhordns.vip:80/movie/65689527/29278256/1888506.mp4	leg=18:1231035.mp4?lang=leg,32:73652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788959.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837391.mp4
-Gloria Bell (2019)	dub=18:491473,20:40673,22:26579,26:26579,32:42017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782060.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819234.mp4
-Glória Feita de Sangue	dub=18:975,22:371885,22:371884,26:371885,26:371884,32:250836,32:250473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794996.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890180.mp4	leg=32:250473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794990.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053270.mp4
-Glorious (2022)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1857717.mp4	leg=20:155078
+Globo de Neve	dub=18:68591,22:144085,26:144085,32:33917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780366.mp4
+Glória	dub=32:26452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778556.mp4	leg=32:73657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789026.mp4
+Glória [245749]	dub=18:245749,22:329660,22:329659,26:329660,26:329659,32:26452,32:73657
+Gloria! Acordes para a Liberdade	dub=18:1231035,22:343126,26:343126,32:73652	leg=18:1231035.mp4?lang=leg,32:73652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788959.mp4
+Gloria Bell (2019)	dub=18:491473,20:40673,22:26579,26:26579,32:42017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782060.mp4
+Glória Feita de Sangue	dub=18:975,22:371885,22:371884,26:371885,26:371884,32:250836,32:250473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794996.mp4	leg=32:250473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794990.mp4
+Glorious (2022)	leg=20:155078
 Gnomeu e Julieta	dub=22:20370,26:20370,32:9574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774021.mp4
 Gnomeu e Julieta O Misterio do Jardim	dub=22:21465,26:21465,32:9570,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773976.mp4
-Gnomeu e Julieta: O Mistério do Jardim (2018)	dub=20:64973,http://minhamelhordns.vip:80/movie/65689527/29278256/1823152.mp4
-Go Don't Go (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1881447.mp4
+Gnomeu e Julieta: O Mistério do Jardim (2018)	dub=20:64973
 Go! Festa Inesquecível (2019)	dub=18:648337,20:40674,22:34184,26:34184,32:37369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781176.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806528.mp4
-Go! Festa Inesquecível (2019) (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1886854.mp4
 Go! Go! Cory Carson: Chrissy	dub=18:696048
 Go Where You Are Episode	dub=22:389556,26:389556
 GOAT	dub=22:350966,22:350965,26:350966,26:350965,32:48994,32:73662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783825.mp4	leg=32:73662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789064.mp4
-GOAT (2025)	dub=18:986097,20:276957,http://minhamelhordns.vip:80/movie/65689527/29278256/1884587.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1836609.mp4
-Goblin - O Sacrifício (2010)	dub=18:70740,20:152975,22:348063,22:348062,26:348063,26:348062,32:48996,32:73675,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783855.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855586.mp4	leg=32:73675,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789130.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836449.mp4
+GOAT (2025)	dub=18:986097,20:276957
+Goblin - O Sacrifício (2010)	dub=18:70740,20:152975,22:348063,22:348062,26:348063,26:348062,32:48996,32:73675,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783855.mp4	leg=32:73675,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789130.mp4
 God Complex - O Complexo Industrial da Censura	dub=22:365059,22:365058,26:365059,26:365058,32:97439,32:99986,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794079.mp4	leg=32:99986,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794515.mp4
-God Complex - O Complexo Industrial da Censura (2025)	dub=18:1456032,20:284654,http://minhamelhordns.vip:80/movie/65689527/29278256/1865483.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1840005.mp4
-God Complex - O Complexo Industrial da Censura (2025) (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386739.mp4
-God Complex - O Complexo Industrial da Censura 4K	dub=22:365122,26:365122,32:97439,http://minhamelhordns.vip:80/movie/65689527/29278256/2388052.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1891553.mp4
-God's Country (2022)	dub=18:428493,20:143847,22:194868,22:194867,26:194868,26:194867,32:35020,32:73678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780777.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890863.mp4	leg=20:155077,32:73678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789162.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834752.mp4
-Godard par Godard	dub=22:362256,26:362256,32:73672	leg=18:1122965.mp4?lang=leg,32:73672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789097.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839642.mp4
-Gods of the Deep (2023)	dub=22:249704,26:249704,32:73683,http://minhamelhordns.vip:80/movie/65689527/29278256/1881514.mp4	leg=18:854887.mp4?lang=leg,32:73683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789188.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845847.mp4
+God Complex - O Complexo Industrial da Censura (2025)	dub=18:1456032,20:284654
+God Complex - O Complexo Industrial da Censura 4K	dub=22:365122,26:365122,32:97439
+God's Country (2022)	dub=18:428493,20:143847,22:194868,22:194867,26:194868,26:194867,32:35020,32:73678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780777.mp4	leg=20:155077,32:73678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789162.mp4
+Godard par Godard	dub=22:362256,26:362256,32:73672	leg=18:1122965.mp4?lang=leg,32:73672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789097.mp4
+Gods of the Deep (2023)	dub=22:249704,26:249704,32:73683	leg=18:854887.mp4?lang=leg,32:73683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789188.mp4
 Godzilla	dub=22:100383,26:100383,32:3913,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803580.mp4
-Godzilla (1998)	dub=18:929,http://minhamelhordns.vip:80/movie/65689527/29278256/1881707.mp4
+Godzilla (1998)	dub=18:929
 Godzilla 2 Rei dos Monstros (2019)	dub=18:373571
-Godzilla (2014)	dub=18:124905,20:1933,http://minhamelhordns.vip:80/movie/65689527/29278256/1882806.mp4
+Godzilla (2014)	dub=18:124905,20:1933
 Godzilla: Cidade no Limiar da Batalha (2018)	dub=18:492719,https://embedplayer2.xyz/cdn/hls/937a65037b90acf598770d3e9a8a6760/master.txt
-Godzilla e Kong: O Novo Império (2024)	dub=18:823464,20:239699,20:237713,22:260576,22:260574,26:260576,26:260574,32:56067,32:35877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785389.mp4	leg=32:73692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789236.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830599.mp4
-Godzilla e Kong: O Novo Império 4K	dub=22:260575,26:260575,32:56067,http://minhamelhordns.vip:80/movie/65689527/29278256/1853237.mp4
+Godzilla e Kong: O Novo Império (2024)	dub=18:823464,20:239699,20:237713,22:260576,22:260574,26:260576,26:260574,32:56067,32:35877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785389.mp4	leg=32:73692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789236.mp4
+Godzilla e Kong O Novo Império 4K	dub=22:260575,26:260575,32:56067
 Godzilla II Rei dos Monstros	dub=22:100384,26:100384,32:56071,32:3917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785424.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803614.mp4
-Godzilla II: Rei dos Monstros (2019)	dub=20:41792,20:2978,http://minhamelhordns.vip:80/movie/65689527/29278256/2070908.mp4
-Godzilla II Rei dos Monstros 4K	dub=22:28284,26:28284,32:56071,http://minhamelhordns.vip:80/movie/65689527/29278256/1851573.mp4
-Godzilla, King of the Monsters (1998)	leg=20:155079,http://minhamelhordns.vip:80/movie/65689527/29278256/2070762.mp4
+Godzilla II: Rei dos Monstros (2019)	dub=20:41792,20:2978
+Godzilla II Rei dos Monstros 4K	dub=22:28284,26:28284,32:56071
+Godzilla, King of the Monsters (1998)	leg=20:155079
 Godzilla King of the Monsters Legendado	leg=22:28107,26:28107,32:73688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789211.mp4
-Godzilla Minus One (2023)	dub=18:940721,20:239739,20:238632,22:278121,22:278120,26:278121,26:278120,32:49000,32:49003,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802081.mp4	leg=32:73698,32:73702,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789273.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789304.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830273.mp4
+Godzilla Minus One (2023)	dub=18:940721,20:239739,20:238632,22:278121,22:278120,26:278121,26:278120,32:49000,32:49003,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802081.mp4	leg=32:73698,32:73702,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789273.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789304.mp4
 Godzilla Minus One 4K	dub=22:400246,26:400246
-Godzilla Minus One 4K (2023) (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387239.mp4
 Godzilla Minus Zero (2026)	dub=18:1381071,20:309041
 Godzilla: O Devorador de Planetas	dub=18:536115
-Godzilla: O Devorador de Planetas (2018)	dub=18:536115,20:2976.mkv,http://minhamelhordns.vip:80/movie/65689527/29278256/1825044.mp4
+Godzilla: O Devorador de Planetas (2018)	dub=18:536115,20:2976.mkv
 Godzilla: Planeta dos Monstros	dub=18:449574
-Godzilla Ressurge	dub=22:180164,26:180164,32:35881,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780670.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882676.mp4
-Godzilla vs. Kong (2021)	dub=18:399566,20:41793,20:239284,22:108075,22:100382,26:108075,26:100382,32:56075,32:35887,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785454.mp4	leg=20:155080,32:73709,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788919.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842807.mp4
-Godzilla Vs Kong 4K	dub=22:108076,26:108076,32:56075,http://minhamelhordns.vip:80/movie/65689527/29278256/1852568.mp4
+Godzilla Ressurge	dub=22:180164,26:180164,32:35881,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780670.mp4
+Godzilla vs. Kong (2021)	dub=18:399566,20:41793,20:239284,22:108075,22:100382,26:108075,26:100382,32:56075,32:35887,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785454.mp4	leg=20:155080,32:73709,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788919.mp4
+Godzilla Vs Kong 4K	dub=22:108076,26:108076,32:56075
 Going Bananas	leg=18:292201.mp4?lang=leg
 Going Postal The Legacy Foretold	dub=22:384474,26:384474,32:307287	leg=32:307287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799565.mp4
 Going to the Dogs	dub=18:1568272
-Gol 1	dub=22:20993,26:20993,32:26461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778625.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810848.mp4
+Gol 1	dub=22:20993,26:20993,32:26461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778625.mp4
 Gol 2	dub=18:548405,22:20994,26:20994,32:26457,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778601.mp4
 Gol! 2 - Vivendo o Sonho (2007)	dub=20:42710
 Gol 3	dub=22:20995,26:20995,32:26470,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778674.mp4
 Gol! 3 - Assumindo o Mundial (2009)	dub=20:2297.avi,20:42711
-Gol! - O Sonho Impossível (2005)	dub=20:2296,20:42709,http://minhamelhordns.vip:80/movie/65689527/29278256/1816240.mp4
+Gol! - O Sonho Impossível (2005)	dub=20:2296,20:42709
 Gold	dub=18:159344
 Golda (2023)	dub=18:899524
 Golda - A Mulher de uma Nação	dub=22:340965,22:340964,26:340965,26:340964,32:26465,32:73708,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778653.mp4	leg=32:73708,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789336.mp4
-Golda - A Mulher de uma Nação (2023)	dub=20:160157,http://minhamelhordns.vip:80/movie/65689527/29278256/1889039.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1828579.mp4
-Golden Arm	dub=22:133978,22:133963,26:133978,26:133963,32:15388,32:73714,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776015.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808044.mp4	leg=32:73714,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788947.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830316.mp4
-Golden Kamuy (2024)	dub=18:1171462,20:239707,20:238368,22:261645,22:261644,26:261645,26:261644,32:9579,32:73717,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774055.mp4	leg=32:73717,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788975.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846716.mp4
+Golda - A Mulher de uma Nação (2023)	dub=20:160157
+Golden Arm	dub=22:133978,22:133963,26:133978,26:133963,32:15388,32:73714,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776015.mp4	leg=32:73714,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788947.mp4
+Golden Kamuy (2024)	dub=18:1171462,20:239707,20:238368,22:261645,22:261644,26:261645,26:261644,32:9579,32:73717,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774055.mp4	leg=32:73717,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788975.mp4
 Golden Kamuy 3 - Invasão a Prisão Abashiri (2026)	dub=18:1397201,20:302883,22:386960,22:386959,26:386960,26:386959,32:308806,32:308807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799958.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805135.mp4	leg=32:308805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799937.mp4
-Golfinhos de Perto com Bertie Gregory	dub=18:1541827,22:344529,22:344528,26:344529,26:344528,32:73721,http://minhamelhordns.vip:80/movie/65689527/29278256/1820150.mp4	leg=32:73721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789007.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827848.mp4
-Gölgeler ve Suretler	dub=18:128015,22:313289,22:313288,26:313289,26:313288,32:26578,32:74064,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778403.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1875129.mp4	leg=32:74064,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789086.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828753.mp4
+Golfinhos de Perto com Bertie Gregory	dub=18:1541827,22:344529,22:344528,26:344529,26:344528,32:73721	leg=32:73721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789007.mp4
+Gölgeler ve Suretler	dub=18:128015,22:313289,22:313288,26:313289,26:313288,32:26578,32:74064,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778403.mp4	leg=32:74064,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789086.mp4
 Golpe Baixo	dub=22:319157,22:20629,26:319157,26:20629,32:15392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776027.mp4
 Golpe Baixo (1974)	dub=18:9291,20:21055
-Golpe Baixo (2005)	dub=20:2606,http://minhamelhordns.vip:80/movie/65689527/29278256/1876962.mp4
-Golpe Baixo (2018)	dub=18:545303,http://minhamelhordns.vip:80/movie/65689527/29278256/1823179.mp4
-Golpe de Classe (2020)	dub=22:76920,26:76920,32:73725	leg=18:743382.mp4?lang=leg,20:155081,32:73725,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789040.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831918.mp4
-Golpe de Genio	dub=18:113655,22:336839,22:102562,26:336839,26:102562,32:15396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776041.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776062.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818602.mp4
-Golpe de Mestre (1973)	dub=18:9277,22:398522,22:398521,26:398522,26:398521,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801916.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878313.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801625.mp4
-Golpe de Risco	dub=18:452551,22:22025,26:22025,32:3921,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803647.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1827142.mp4
+Golpe Baixo (2005)	dub=20:2606
+Golpe Baixo (2018)	dub=18:545303
+Golpe de Classe (2020)	dub=22:76920,26:76920,32:73725	leg=18:743382.mp4?lang=leg,20:155081,32:73725,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789040.mp4
+Golpe de Genio	dub=18:113655,22:336839,22:102562,26:336839,26:102562,32:15396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776041.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776062.mp4
+Golpe de Mestre (1973)	dub=18:9277,22:398522,22:398521,26:398522,26:398521,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801916.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801625.mp4
+Golpe de Risco	dub=18:452551,22:22025,26:22025,32:3921,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803647.mp4
 Golpe de Sorte (2023)	dub=18:859235,20:259457
-Golpe de Superação (2025)	dub=18:1391385,20:258229,22:316362,22:316361,26:316362,26:316361,32:26474,32:73732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778697.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871924.mp4	leg=20:261375,32:73732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789109.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834087.mp4
-Golpe Duplo (2015)	dub=18:256591,20:239469,20:1032,22:180692,22:21568,26:180692,26:21568,32:26479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778718.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879088.mp4
-Golpe Explosivo (2026)	dub=18:1242265,20:302935,22:387401,22:387398,26:387401,26:387398,32:314381,32:309046,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801565.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800231.mp4	leg=32:309051,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800407.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2335090.mp4
+Golpe de Superação (2025)	dub=18:1391385,20:258229,22:316362,22:316361,26:316362,26:316361,32:26474,32:73732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778697.mp4	leg=20:261375,32:73732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789109.mp4
+Golpe Duplo (2015)	dub=18:256591,20:239469,20:1032,22:180692,22:21568,26:180692,26:21568,32:26479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778718.mp4
+Golpe Explosivo (2026)	dub=18:1242265,20:302935,22:387401,22:387398,26:387401,26:387398,32:314381,32:309046,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801565.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800231.mp4	leg=32:309051,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800407.mp4
 Golpe Explosivo 4K	dub=22:395360,26:395360,32:314381
-Golpe Explosivo 4K (2026) (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387832.mp4
-Golpe Fulminante	dub=18:37498,22:260986,26:260986,32:3929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803714.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859850.mp4
-Golpe Parisiense (2023)	dub=18:958502,20:279540,22:358138,22:358137,26:358138,26:358137,32:565,32:73743,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795779.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1811352.mp4	leg=32:73743,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789207.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1839063.mp4
-Golpe Perigoso	dub=22:246172,26:246172,32:73734	leg=18:1133602.mp4?lang=leg,32:73734,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789141.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829390.mp4
+Golpe Fulminante	dub=18:37498,22:260986,26:260986,32:3929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803714.mp4
+Golpe Parisiense (2023)	dub=18:958502,20:279540,22:358138,22:358137,26:358138,26:358137,32:565,32:73743,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795779.mp4	leg=32:73743,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789207.mp4
+Golpe Perigoso	dub=22:246172,26:246172,32:73734	leg=18:1133602.mp4?lang=leg,32:73734,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789141.mp4
 Golpes Certeiros	dub=22:394632,26:394632,32:314119	leg=32:314119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801212.mp4
-Golpes de Vingança (2022)	dub=18:890656,22:150129,22:150126,26:150129,26:150126,32:3925,32:73727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803680.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855489.mp4	leg=20:155084,32:73727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789076.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830614.mp4
-Gone in the Night	dub=22:182283,22:182279,26:182283,26:182279,32:44645,32:73748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782698.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2386778.mp4	leg=32:73748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789232.mp4
+Golpes de Vingança (2022)	dub=18:890656,22:150129,22:150126,26:150129,26:150126,32:3925,32:73727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803680.mp4	leg=20:155084,32:73727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789076.mp4
+Gone in the Night	dub=22:182283,22:182279,26:182283,26:182279,32:44645,32:73748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782698.mp4	leg=32:73748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789232.mp4
 Gone in the Night (2022)	dub=20:146769
 GONE, YET LOVED BY HIM	dub=32:302151	leg=32:302151,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797914.mp4
-Gonjiam: Manicômio Assombrado (2018)	dub=18:508642,20:268278,http://minhamelhordns.vip:80/movie/65689527/29278256/1884678.mp4
+Gonjiam: Manicômio Assombrado (2018)	dub=18:508642,20:268278
 Gonzaga De Pai Pra Filho	dub=22:20996,26:20996,32:26483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778736.mp4
 Gonzaguinha: Da Maior Liberdade	dub=18:1743138,22:407602,26:407602
-Good Bad Ugly	dub=22:323712,26:323712,32:73754,http://minhamelhordns.vip:80/movie/65689527/29278256/1859090.mp4	leg=18:1259024.mp4?lang=leg,32:73754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789291.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845474.mp4
+Good Bad Ugly	dub=22:323712,26:323712,32:73754	leg=18:1259024.mp4?lang=leg,32:73754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789291.mp4
 Good Boy (2023)	dub=20:179988
-Good Boys (2019)	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2070840.mp4
 Good Boys Legendado	leg=22:30636,26:30636,32:73738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789182.mp4
-Good Morning, Killer	dub=22:372757,26:372757,http://minhamelhordns.vip:80/movie/65689527/29278256/2054273.mp4
-Good News	dub=22:348837,22:348836,26:348837,26:348836,32:26488,32:73758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778761.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887102.mp4	leg=32:73758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789321.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836745.mp4
-Good News (2025)	dub=18:1296404,20:275364,http://minhamelhordns.vip:80/movie/65689527/29278256/1876461.mp4
+Good Morning, Killer	dub=22:372757,26:372757
+Good News	dub=22:348837,22:348836,26:348837,26:348836,32:26488,32:73758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778761.mp4	leg=32:73758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789321.mp4
+Good News (2025)	dub=18:1296404,20:275364
 Goodbye Butterfly	dub=22:93484,26:93484,32:73752	leg=32:73752,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789258.mp4
 Goodbye Fairyland	dub=32:313366	leg=32:313366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800987.mp4
 Goodbye Horses As Várias Vidas de Q Lazzarus	dub=22:394639,26:394639,32:314120	leg=32:314120,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801243.mp4
-Goodbye Stranger	dub=22:376719,26:376719,32:253822	leg=32:253822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795573.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2069167.mp4
+Goodbye Stranger	dub=22:376719,26:376719,32:253822	leg=32:253822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795573.mp4
 Goodnight Moon & Other Sleepytime Tales	dub=18:96899
 Goosebumps 2 Halloween Assombrado	dub=22:353927,22:353926,26:353927,26:353926,32:15401,32:73768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776084.mp4	leg=32:73768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788926.mp4
-Goosebumps 2: Halloween Assombrado (2018)	dub=20:2979,20:260335	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1838281.mp4
+Goosebumps 2: Halloween Assombrado (2018)	dub=20:2979,20:260335
 Goosebumps - Monstros e Arrepios	dub=22:21740,26:21740,32:56080,32:49013,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785486.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783977.mp4
-Goosebumps: Monstros e Arrepios (2015)	dub=20:3160,20:260334,http://minhamelhordns.vip:80/movie/65689527/29278256/1826571.mp4
-Goosebumps - Monstros e Arrepios 4K	dub=22:22505,26:22505,32:56080,http://minhamelhordns.vip:80/movie/65689527/29278256/1852022.mp4
-Gorete Canivete	dub=18:1141277,22:408065,26:408065,http://minhamelhordns.vip:80/movie/65689527/29278256/2402473.mp4
-Gorongosa O Paraíso Renasce	dub=18:1019362,22:334599,22:334598,26:334599,26:334598,32:73763,http://minhamelhordns.vip:80/movie/65689527/29278256/1864589.mp4	leg=32:73763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789356.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833486.mp4
-Gospel (2022)	dub=18:1069561,20:155738,22:208228,22:208225,26:208228,26:208225,32:15403,32:73773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776159.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886906.mp4	leg=32:73773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788951.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850475.mp4
+Goosebumps: Monstros e Arrepios (2015)	dub=20:3160,20:260334
+Goosebumps - Monstros e Arrepios 4K	dub=22:22505,26:22505,32:56080
+Gorete Canivete	dub=18:1141277,22:408065,26:408065
+Gorongosa O Paraíso Renasce	dub=18:1019362,22:334599,22:334598,26:334599,26:334598,32:73763	leg=32:73763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789356.mp4
+Gospel (2022)	dub=18:1069561,20:155738,22:208228,22:208225,26:208228,26:208225,32:15403,32:73773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776159.mp4	leg=32:73773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788951.mp4
 Gospel de Natal	dub=18:1559980,22:404046,22:404045,26:404046,26:404045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085624.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085629.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806324.mp4
 Gospel de Natal (2026)	dub=20:309375
-Gospel de Natal (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386169.mp4
 Gospel de Natal 4K	dub=22:404270,22:404205,26:404270,26:404205
 Gospel: Fernanda Brum - Da Eternidade	dub=22:21963,26:21963
 Gosto de Sangue	dub=18:11368
-Gosto Infernal (2025)	dub=18:1365149,20:293674,22:372724,22:372723,26:372724,26:372723,32:251117,32:254752,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794985.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796401.mp4	leg=32:251111,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795531.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2054280.mp4
+Gosto Infernal (2025)	dub=18:1365149,20:293674,22:372724,22:372723,26:372724,26:372723,32:251117,32:254752,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794985.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796401.mp4	leg=32:251111,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795531.mp4
 Gosto se Discute (2017)	dub=18:482016
-Gostos e Cores (2018)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2381074.mp4
-Gostosas,Lindas e Sexies	dub=18:440460,http://minhamelhordns.vip:80/movie/65689527/29278256/1811710.mp4
+Gostosas,Lindas e Sexies	dub=18:440460
 Gota D'Água	dub=18:1113638
-Gotcha Uma Arma do Barulho (1985)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1872531.mp4
 Gotoubun no Hanayome Movie LEG (2022)	leg=20:145953
 Gotti	dub=18:14786
-Gotti - O Chefe da Máfia (2018)	dub=18:339103,22:30396,26:30396,32:26507,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778323.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1875074.mp4
-Goyo (2024)	dub=18:1191610,20:242397,22:267978,22:267977,26:267978,26:267977,32:42033,32:73779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782192.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818108.mp4	leg=32:73779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788977.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832731.mp4
+Gotti - O Chefe da Máfia (2018)	dub=18:339103,22:30396,26:30396,32:26507,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778323.mp4
+Goyo (2024)	dub=18:1191610,20:242397,22:267978,22:267977,26:267978,26:267977,32:42033,32:73779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782192.mp4	leg=32:73779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788977.mp4
 GPK: The Kill Room	dub=18:1418450
-Graça e Coragem (2021)	dub=18:347616,22:162970,22:162969,26:162970,26:162969,32:26511,32:73826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778353.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1817124.mp4	leg=20:155085,32:73826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789271.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835404.mp4
-Graça e Perdão (2010)	dub=18:45792,20:282827,22:111588,26:111588,32:40809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805372.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1822013.mp4
+Graça e Coragem (2021)	dub=18:347616,22:162970,22:162969,26:162970,26:162969,32:26511,32:73826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778353.mp4	leg=20:155085,32:73826,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789271.mp4
+Graça e Perdão (2010)	dub=18:45792,20:282827,22:111588,26:111588,32:40809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805372.mp4
 Graças a Deus	dub=22:30397,26:30397,32:26516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778380.mp4
-Graças a Deus (2019)	dub=20:2298,http://minhamelhordns.vip:80/movie/65689527/29278256/1814517.mp4
-Grace (2018)	dub=18:546377,22:30637,26:30637,32:15406,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775645.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821969.mp4
+Graças a Deus (2019)	dub=20:2298
+Grace (2018)	dub=18:546377,22:30637,26:30637,32:15406,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775645.mp4
 Grace by Night	dub=22:374490,22:374489,26:374490,26:374489,32:253612,32:254753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795504.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796432.mp4	leg=32:253323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795372.mp4
-Grace by Night (2024)	dub=20:294435,http://minhamelhordns.vip:80/movie/65689527/29278256/2055685.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2055688.mp4
-Grace: Entre a Fé e a Fama (2013)	dub=18:206284,20:282835,22:21524,26:21524,32:40804,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805368.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887908.mp4
+Grace by Night (2024)	dub=20:294435
+Grace: Entre a Fé e a Fama (2013)	dub=18:206284,20:282835,22:21524,26:21524,32:40804,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805368.mp4
 Grace Kelly: Uma Princesa American	dub=22:360849,26:360849
-Gracinha	dub=18:893656,22:312298,26:312298,32:26497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778275.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1888126.mp4
-Grafted	dub=22:307930,26:307930,32:73799	leg=18:1201262.mp4?lang=leg,32:73799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789111.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833458.mp4
-Gran Torino	dub=18:13223,22:322005,22:175805,26:322005,26:175805,32:26492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778785.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814745.mp4
-Gran Turismo: De Jogador a Corredor (2023)	dub=18:980489,20:239311,20:159618,22:217202,22:217201,26:217202,26:217201,32:56085,32:3932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785091.mp4	leg=32:73789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789043.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2384477.mp4
-Gran Turismo: De Jogador a Corredor 4K	dub=22:217275,26:217275,32:56085,http://minhamelhordns.vip:80/movie/65689527/29278256/1852515.mp4
-Grand Canyon ao Extremo (2019)	dub=18:584765,20:42334,22:310600,22:92558,26:310600,26:92558,http://minhamelhordns.vip:80/movie/65689527/29278256/1864775.mp4
+Gracinha	dub=18:893656,22:312298,26:312298,32:26497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778275.mp4
+Grafted	dub=22:307930,26:307930,32:73799	leg=18:1201262.mp4?lang=leg,32:73799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789111.mp4
+Gran Torino	dub=18:13223,22:322005,22:175805,26:322005,26:175805,32:26492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778785.mp4
+Gran Turismo: De Jogador a Corredor (2023)	dub=18:980489,20:239311,20:159618,22:217202,22:217201,26:217202,26:217201,32:56085,32:3932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785091.mp4	leg=32:73789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789043.mp4
+Gran Turismo De Jogador a Corredor 4K	dub=22:217275,26:217275,32:56085
+Grand Canyon ao Extremo (2019)	dub=18:584765,20:42334,22:310600,22:92558,26:310600,26:92558
 Grand Finale	dub=32:15410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775668.mp4	leg=32:73784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789010.mp4
-Grand Finale [368187]	dub=18:368187,22:338550,22:338549,26:338550,26:338549,32:15410,32:73784	leg=32:73784
-Grand Finale (2024)	dub=20:268650,http://minhamelhordns.vip:80/movie/65689527/29278256/1809299.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1835693.mp4
-Grand Prix	dub=18:20379,http://minhamelhordns.vip:80/movie/65689527/29278256/1860842.mp4
+Grand Finale [368187]	dub=18:368187,22:338550,22:338549,26:338550,26:338549,32:15410,32:73784
+Grand Finale (2024)	dub=20:268650
+Grand Prix	dub=18:20379
 Grand Prix A Toda Velocidade	dub=22:380280,22:380279,26:380280,26:380279,32:289927,32:289962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796671.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796777.mp4	leg=32:289941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796557.mp4
-Grand Prix: A Toda Velocidade (2025)	dub=20:298941,http://minhamelhordns.vip:80/movie/65689527/29278256/2328475.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/2328583.mp4
+Grand Prix: A Toda Velocidade (2025)	dub=20:298941
 Grand Prix of Europe (2025)	dub=18:1316147,32:289525,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796687.mp4
 Grand Theft Auto VI: Um Olhar Estendido (2026)	dub=20:305228,22:394388,26:394388,32:313698,32:313720,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800959.mp4	leg=32:313720,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801115.mp4
-Grand Theft Auto VI: Um Olhar Estendido 4K	dub=22:394406,26:394406,32:313698
-Grand Theft Auto VI: Um Olhar Estendido 4K (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386924.mp4
-Grand Theft Hamlet	dub=18:1234397,22:312852,26:312852,32:73794,http://minhamelhordns.vip:80/movie/65689527/29278256/1824909.mp4	leg=32:73794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789078.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1842683.mp4
-Grand Tour	dub=18:1098709,http://minhamelhordns.vip:80/movie/65689527/29278256/1827632.mp4
-Grande Albert	dub=18:15045,http://minhamelhordns.vip:80/movie/65689527/29278256/1862060.mp4
-Grande Demais para Quebrar (2011)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1876637.mp4
+Grand Theft Auto VI Um Olhar Estendido 4K	dub=22:394406,26:394406,32:313698
+Grand Theft Hamlet	dub=18:1234397,22:312852,26:312852,32:73794	leg=32:73794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789078.mp4
+Grand Tour	dub=18:1098709
+Grande Albert	dub=18:15045
 Grande Hotel	dub=32:15415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775725.mp4
 Grande Hotel [231488]	dub=18:231488,22:104411,26:104411,32:15415
-Grande Hotel (1995)	dub=18:5,http://minhamelhordns.vip:80/movie/65689527/29278256/1810375.mp4
+Grande Hotel (1995)	dub=18:5
 Grande Marido Malvado por Favor Acorde 2	dub=32:302943	leg=32:302943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798858.mp4
-Grande Menina, Pequena Mulher	dub=18:14926,22:316424,26:316424,http://minhamelhordns.vip:80/movie/65689527/29278256/1808070.mp4
-Grande Problema (2002)	dub=18:2185,32:251425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804820.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1886308.mp4
-Grande Saída	dub=18:407719,22:365256,22:365255,26:365256,26:365255,32:96715,32:99991,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794317.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1813466.mp4	leg=32:99991,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794545.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840043.mp4
-Grande Sertão (2024)	dub=18:1097175,20:250126,22:294984,26:294984,32:38298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781400.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2386651.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1879369.mp4
+Grande Menina, Pequena Mulher	dub=18:14926,22:316424,26:316424
+Grande Problema (2002)	dub=18:2185,32:251425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804820.mp4
+Grande Saída	dub=18:407719,22:365256,22:365255,26:365256,26:365255,32:96715,32:99991,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794317.mp4	leg=32:99991,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794545.mp4
+Grande Sertão (2024)	dub=18:1097175,20:250126,22:294984,26:294984,32:38298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781400.mp4
 Grande Tubarão Branco (2021)	dub=18:534072,20:42664,22:117391,22:117060,26:117391,26:117060,32:73805	leg=20:155082,32:73805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789143.mp4
 Grandes Astros: Superman (2011)	dub=18:56590
-Grandes Esperanças (1998)	dub=18:9410,22:20997,26:20997,32:26502,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778301.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818661.mp4
-Grandes Garotos (2013)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2341567.mp4
-Grandes Hits	dub=22:256848,26:256848,32:73815,http://minhamelhordns.vip:80/movie/65689527/29278256/1888753.mp4	leg=18:1011082.mp4?lang=leg,32:73815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789196.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831576.mp4
+Grandes Esperanças (1998)	dub=18:9410,22:20997,26:20997,32:26502,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778301.mp4
+Grandes Hits	dub=22:256848,26:256848,32:73815	leg=18:1011082.mp4?lang=leg,32:73815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789196.mp4
 Grandes Olhos	dub=18:87093,22:399659,22:399658,26:399659,26:399658,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802100.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801908.mp4
-Grandes Olhos (2014) (2014)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387577.mp4
-Granizo (2022)	dub=18:682344,20:297250,22:369986,22:369985,26:369986,26:369985,32:300917,32:15420,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796984.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775761.mp4	leg=32:73809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789171.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848573.mp4
-Grave Torture (2024)	dub=18:1119527,http://minhamelhordns.vip:80/movie/65689527/29278256/1871216.mp4
+Granizo (2022)	dub=18:682344,20:297250,22:369986,22:369985,26:369986,26:369985,32:300917,32:15420,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796984.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775761.mp4	leg=32:73809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789171.mp4
+Grave Torture (2024)	dub=18:1119527
 Graveto Marilia Mendonca	dub=20:102105
 Graveyard Shark (2024)	dub=18:1265614
 Gravida Acidentalmente	dub=32:303187	leg=32:303187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799244.mp4
@@ -564,230 +496,197 @@ Gravida aos 40 anos O amor Inesperado do Ceo (2025)	dub=32:303438	leg=32:303438,
 GRAVIDA DO MEU RIGIDO CEO PAI	dub=32:302193	leg=32:302193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797859.mp4
 GRAVIDA E CASADA COM UMA ESTRELA DE CINEMA	dub=22:389557,26:389557,32:302679	leg=32:302679,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798357.mp4
 GRAVIDA E MIMADA PELO BILIONARIO	dub=32:301972	leg=32:301972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797918.mp4
-Grávida e Perseguida	dub=18:764853,22:362859,26:362859,32:53543,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784739.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1821115.mp4
+Grávida e Perseguida	dub=18:764853,22:362859,26:362859,32:53543,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784739.mp4
 GRAVIDA E SEM VOLTA	dub=32:302460	leg=32:302460,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798716.mp4
 Gravida Pelo pai do meu ex	dub=32:303293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799235.mp4
 Gravidade	dub=22:108286,26:108286,32:33920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780395.mp4
-Gravidade (2013)	dub=18:49047,http://minhamelhordns.vip:80/movie/65689527/29278256/1882293.mp4
-Gravidez a Qualquer Custo (2023)	dub=18:1081683,20:239644,20:236529,22:259066,22:259065,26:259066,26:259065,32:15414,32:73825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775699.mp4	leg=32:73825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789241.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835021.mp4
-Gravidez Inesperada (2021)	dub=18:872284,22:184078,22:184060,26:184078,26:184060,32:15433,32:73820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775853.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1809729.mp4	leg=20:155086,32:73820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789218.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837365.mp4
+Gravidade (2013)	dub=18:49047
+Gravidez a Qualquer Custo (2023)	dub=18:1081683,20:239644,20:236529,22:259066,22:259065,26:259066,26:259065,32:15414,32:73825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775699.mp4	leg=32:73825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789241.mp4
+Gravidez Inesperada (2021)	dub=18:872284,22:184078,22:184060,26:184078,26:184060,32:15433,32:73820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775853.mp4	leg=20:155086,32:73820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789218.mp4
 GRAVIDEZ INESPERADA, PAIXAO DESTINADA	dub=32:302461	leg=32:302461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798257.mp4
-Gravidez Monstruosa	dub=18:580632,22:41198,26:41198,32:33926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780026.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881978.mp4
+Gravidez Monstruosa	dub=18:580632,22:41198,26:41198,32:33926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780026.mp4
 GRAVIDEZ PERFEITA	dub=32:302473	leg=32:302473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798668.mp4
 GRAVIDEZ POR ENGANO	dub=32:302832	leg=32:302832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798586.mp4
-Grease 2: Os Tempos da Brilhantina Voltaram (1982)	dub=18:9037,20:285275,22:317460,22:317459,26:317460,26:317459,32:15429,32:73837,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775816.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887704.mp4	leg=32:73837,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788924.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841802.mp4
-Grease: Ao Vivo (2016)	dub=18:348089,20:285420,22:105243,26:105243,32:15424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775786.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1888291.mp4
-Grease - Nos Tempos da Brilhantina (1978)	dub=18:621,20:1033,20:91355,22:21569,26:21569,32:42049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781884.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1817446.mp4
-Great Freedom (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880000.mp4	leg=20:155087
-Great Photo Lovely Life (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1867591.mp4
-GREAT PRETENDER razbliuto (2024)	dub=18:1220441,http://minhamelhordns.vip:80/movie/65689527/29278256/1824783.mp4	leg=https://embedplayer2.xyz/cdn/hls/42de6b0936e88178bc55ab2eda483a91/master.txt
-Great White	dub=22:108306,26:108306,32:73832	leg=32:73832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789303.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843226.mp4
+Grease 2: Os Tempos da Brilhantina Voltaram (1982)	dub=18:9037,20:285275,22:317460,22:317459,26:317460,26:317459,32:15429,32:73837,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775816.mp4	leg=32:73837,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788924.mp4
+Grease: Ao Vivo (2016)	dub=18:348089,20:285420,22:105243,26:105243,32:15424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775786.mp4
+Grease - Nos Tempos da Brilhantina (1978)	dub=18:621,20:1033,20:91355,22:21569,26:21569,32:42049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781884.mp4
+Great Freedom (2021)	leg=20:155087
+GREAT PRETENDER razbliuto (2024)	dub=18:1220441	leg=https://embedplayer2.xyz/cdn/hls/42de6b0936e88178bc55ab2eda483a91/master.txt
+Great White	dub=22:108306,26:108306,32:73832	leg=32:73832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789303.mp4
 Great White (1998)	leg=20:155088
-Great White Serial Killer Sea of Blood	dub=18:1326790,22:335696,22:335695,26:335696,26:335695,32:73842,http://minhamelhordns.vip:80/movie/65689527/29278256/1864088.mp4	leg=32:73842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788953.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837014.mp4
-Greed	dub=32:15438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775881.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1808390.mp4	leg=32:73836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789335.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845676.mp4
-Greed [1440251]	dub=18:1440251,22:95990,22:48263,26:95990,26:48263,32:15438,32:73836	leg=32:73836
+Great White Serial Killer Sea of Blood	dub=18:1326790,22:335696,22:335695,26:335696,26:335695,32:73842	leg=32:73842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788953.mp4
+Greed	dub=32:15438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775881.mp4	leg=32:73836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789335.mp4
+Greed [1440251]	dub=18:1440251,22:95990,22:48263,26:95990,26:48263,32:15438,32:73836
 Greed (2020)	leg=20:155089
 Greed: A Indústria da Moda (2019)	dub=20:285429
-Green Book: O Guia (2018)	dub=18:490132,20:3161,20:2299,22:21436,26:21436,32:56090,32:26518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785117.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778413.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1876174.mp4
-Green Book O Guia 4K	dub=22:22506,26:22506,32:56090,http://minhamelhordns.vip:80/movie/65689527/29278256/1851752.mp4
+Green Book: O Guia (2018)	dub=18:490132,20:3161,20:2299,22:21436,26:21436,32:56090,32:26518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785117.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778413.mp4
+Green Book O Guia 4K	dub=22:22506,26:22506,32:56090
 Green Day: Bullet in a Bible	leg=18:26627.mp4?lang=leg
 Green Day: MTV World Stage	leg=18:77763.mp4?lang=leg
-Green Night	dub=22:352658,26:352658,32:73847,http://minhamelhordns.vip:80/movie/65689527/29278256/1815345.mp4	leg=32:73847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788979.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837802.mp4
-Green Rush (2020)	dub=22:64455,26:64455,32:73858	leg=18:693551.mp4?lang=leg,20:155090,32:73858,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789045.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847587.mp4
-Greenfield - Segredos Explosivos	dub=22:148655,22:148653,26:148655,26:148653,32:256163,32:73853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805079.mp4	leg=32:73853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789013.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849411.mp4
+Green Night	dub=22:352658,26:352658,32:73847	leg=32:73847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788979.mp4
+Green Rush (2020)	dub=22:64455,26:64455,32:73858	leg=18:693551.mp4?lang=leg,20:155090,32:73858,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789045.mp4
+Greenfield - Segredos Explosivos	dub=22:148655,22:148653,26:148655,26:148653,32:256163,32:73853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805079.mp4	leg=32:73853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789013.mp4
 Greenfield - Segredos Explosivos (2019)	leg=20:155545
-Greenland	dub=22:89003,26:89003,32:73863	leg=32:73863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789080.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832666.mp4
+Greenland	dub=22:89003,26:89003,32:73863	leg=32:73863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789080.mp4
 Greenland (2014)	leg=20:155542
-Greice (2024)	dub=18:1067231,20:248742,22:395625,26:395625,32:314619,32:314657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801429.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801966.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1819869.mp4
-Gremlins (1984)	dub=18:927,22:94724,26:94724,32:33922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780423.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857042.mp4
-Gremlins 2: A Nova Geracao (1990)	dub=18:928,22:120707,26:120707,32:33931,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780055.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1855382.mp4
-Grenal: O Maior Clássico das Américas (2026)	dub=18:1770768,20:307699,22:400202,26:400202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802283.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802327.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2381700.mp4
-Grenal: O Maior Clássico das Américas (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386189.mp4
+Greice (2024)	dub=18:1067231,20:248742,22:395625,26:395625,32:314619,32:314657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801429.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801966.mp4
+Gremlins (1984)	dub=18:927,22:94724,26:94724,32:33922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780423.mp4
+Gremlins 2: A Nova Geracao (1990)	dub=18:928,22:120707,26:120707,32:33931,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780055.mp4
+Grenal: O Maior Clássico das Américas (2026)	dub=18:1770768,20:307699,22:400202,26:400202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802283.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802327.mp4
 Greta	dub=32:26522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778437.mp4
 Greta [816654]	dub=18:816654,22:138902,22:69602,26:138902,26:69602,32:26522
-Greta (2009)	dub=18:26035,http://minhamelhordns.vip:80/movie/65689527/29278256/1818617.mp4
-Greta (2019)	dub=18:471506,http://minhamelhordns.vip:80/movie/65689527/29278256/1812429.mp4	leg=20:155546,http://minhamelhordns.vip:80/movie/65689527/29278256/2070867.mp4
+Greta (2009)	dub=18:26035
+Greta (2019)	dub=18:471506	leg=20:155546
 Greta Legendado	leg=22:23237,26:23237,32:73868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789112.mp4
-Greta Thunberg: O Futuro e Hoje (2020)	dub=18:676831,http://minhamelhordns.vip:80/movie/65689527/29278256/1865119.mp4
+Greta Thunberg: O Futuro e Hoje (2020)	dub=18:676831
 Gretchen	dub=32:306418,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799507.mp4
-Grey Gardens Do Luxo à Decadência	dub=18:19851,22:131023,26:131023,32:26529,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778490.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1876331.mp4
-Greyhound	dub=22:62504,26:62504,32:73873	leg=32:73873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789144.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1833243.mp4
-Greyhound - Na Mira do Inimigo (2020)	dub=18:516486,20:41980,22:62503,26:62503,32:3933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803781.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889205.mp4
+Grey Gardens Do Luxo à Decadência	dub=18:19851,22:131023,26:131023,32:26529,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778490.mp4
+Greyhound	dub=22:62504,26:62504,32:73873	leg=32:73873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789144.mp4
+Greyhound - Na Mira do Inimigo (2020)	dub=18:516486,20:41980,22:62503,26:62503,32:3933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803781.mp4
 Greyhounds (2012)	leg=20:155544
-Greystoke: A Lenda de Tarzan,o Rei da Selva (1984)	dub=18:11002,22:130220,26:130220,http://minhamelhordns.vip:80/movie/65689527/29278256/1827350.mp4
-Gridman Universe	dub=18:915403,22:292862,26:292862,32:73878,http://minhamelhordns.vip:80/movie/65689527/29278256/1824970.mp4	leg=18:915403.mp4?lang=leg,32:73878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789170.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844061.mp4
-Griffin in Summer	dub=22:350370,26:350370,32:73883,http://minhamelhordns.vip:80/movie/65689527/29278256/1811707.mp4	leg=18:1275974.mp4?lang=leg,32:73883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789195.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845937.mp4
+Greystoke: A Lenda de Tarzan,o Rei da Selva (1984)	dub=18:11002,22:130220,26:130220
+Gridman Universe	dub=18:915403,22:292862,26:292862,32:73878	leg=18:915403.mp4?lang=leg,32:73878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789170.mp4
+Griffin in Summer	dub=22:350370,26:350370,32:73883	leg=18:1275974.mp4?lang=leg,32:73883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789195.mp4
 Gringa	dub=22:284547,22:284545,26:284547,26:284545,32:56095,32:15451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785160.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775959.mp4	leg=32:73888,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789217.mp4
-Gringa (2023)	dub=18:801787,20:248151,http://minhamelhordns.vip:80/movie/65689527/29278256/1807420.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1841509.mp4
-Gringa 4K	dub=22:284546,26:284546,32:56095,http://minhamelhordns.vip:80/movie/65689527/29278256/1853220.mp4
-Gringo: Vivo ou Morto (2018)	dub=18:340022,20:285426,22:333435,22:333434,26:333435,26:333434,32:15446,32:73893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775927.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1857907.mp4	leg=32:73893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789251.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1844744.mp4
+Gringa (2023)	dub=18:801787,20:248151
+Gringa 4K	dub=22:284546,26:284546,32:56095
+Gringo: Vivo ou Morto (2018)	dub=18:340022,20:285426,22:333435,22:333434,26:333435,26:333434,32:15446,32:73893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775927.mp4	leg=32:73893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789251.mp4
 Grisaia: Phantom Trigger The Animation	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=601980&versao=dub
 Grisaia: Phantom Trigger The Animation - Stargazer	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=601980&versao=dub
 GRISALHA A VISTOSA, AMOR A CINZA	dub=32:302254	leg=32:302254,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798265.mp4
 Grite, Grite Outra Vez (1970)	dub=18:42594
 Grito da Terra	dub=18:341863,22:397906,26:397906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801847.mp4
-Grito da Terra (1964) (1964)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393595.mp4
-Grito de Horror	dub=18:11298,22:105244,26:105244,32:49008,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783950.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1867934.mp4
-Grito de Horror 2	dub=18:29794,22:105245,26:105245,32:49017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783437.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1873467.mp4
-Grito de Horror 3: A Nova Raça	dub=18:32595,http://minhamelhordns.vip:80/movie/65689527/29278256/1870733.mp4
-Grito de Horror 4: Um Arrepio na Noite	dub=18:38500,http://minhamelhordns.vip:80/movie/65689527/29278256/1871145.mp4
-Grito de Horror 5: O Renascimento	dub=18:35945,http://minhamelhordns.vip:80/movie/65689527/29278256/1868903.mp4
-Grito de Horror 6	dub=18:36421,http://minhamelhordns.vip:80/movie/65689527/29278256/1868900.mp4
-Grito de Pânico (2015)	dub=18:309013,20:152976,http://minhamelhordns.vip:80/movie/65689527/29278256/1886318.mp4
-Grito do Silencio (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1889460.mp4
-Grito Silencioso (2020)	dub=18:673168,20:152977,22:77649,26:77649,32:49014,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783406.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870443.mp4
-Gritos de Horror: O Renascimento (2011)	dub=18:75623,20:152979,http://minhamelhordns.vip:80/movie/65689527/29278256/1871268.mp4
+Grito de Horror	dub=18:11298,22:105244,26:105244,32:49008,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783950.mp4
+Grito de Horror 2	dub=18:29794,22:105245,26:105245,32:49017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783437.mp4
+Grito de Horror 3: A Nova Raça	dub=18:32595
+Grito de Horror 4: Um Arrepio na Noite	dub=18:38500
+Grito de Horror 5: O Renascimento	dub=18:35945
+Grito de Horror 6	dub=18:36421
+Grito de Pânico (2015)	dub=18:309013,20:152976
+Grito Silencioso (2020)	dub=18:673168,20:152977,22:77649,26:77649,32:49014,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783406.mp4
+Gritos de Horror: O Renascimento (2011)	dub=18:75623,20:152979
 Gritos do Além	dub=18:60950
-Gritos Mortais (2007)	dub=18:14001,20:152980,22:21741,26:21741,32:49020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783468.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1870422.mp4
+Gritos Mortais (2007)	dub=18:14001,20:152980,22:21741,26:21741,32:49020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783468.mp4
 Grizzly Night (2026)	dub=18:1249508,32:289524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796651.mp4
-Groenlândia O Eldorado do Gelo	dub=22:365060,26:365060,32:99997	leg=18:1608797.mp4?lang=leg,32:99997,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794575.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1840077.mp4
-Groomed: Uma História de Abusos	dub=18:800329,http://minhamelhordns.vip:80/movie/65689527/29278256/1866911.mp4
-GRUPO REVELACAO AO VIVO NO MORRO - 0	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1888524.mp4
-GTMAX (2024)	dub=18:1171640,20:250222,22:295701,22:295700,26:295701,26:295700,32:3937,32:73896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803847.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1859447.mp4	leg=32:73896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789282.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1849314.mp4
+Groenlândia O Eldorado do Gelo	dub=22:365060,26:365060,32:99997	leg=18:1608797.mp4?lang=leg,32:99997,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794575.mp4
+Groomed: Uma História de Abusos	dub=18:800329
+GTMAX (2024)	dub=18:1171640,20:250222,22:295701,22:295700,26:295701,26:295700,32:3937,32:73896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803847.mp4	leg=32:73896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789282.mp4
 GTOリバイバル	dub=22:388177,26:388177,32:309520	leg=32:309520,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800255.mp4
 GUARDA-COSTAS SUPREMO UM SOCO UM JOGO NOVO	dub=32:302770	leg=32:302770,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798493.mp4
 Guarde o Coração na Palma da Mão e Caminhe	dub=22:401716,26:401716	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802728.mp4
-Guardians of Time (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1863752.mp4	leg=20:155541
-Guardião do Espelho (2025)	dub=18:1440646,20:274527,22:347669,22:347668,26:347669,26:347668,32:38303,32:73915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781431.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1868629.mp4	leg=32:73915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788999.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836950.mp4
+Guardians of Time (2023)	leg=20:155541
+Guardião do Espelho (2025)	dub=18:1440646,20:274527,22:347669,22:347668,26:347669,26:347668,32:38303,32:73915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781431.mp4	leg=32:73915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788999.mp4
 Guardiões	dub=22:184081,22:184080,26:184081,26:184080,32:3941,32:73920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803880.mp4	leg=32:73920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789032.mp4
-Guardiões (2021)	dub=18:81188,http://minhamelhordns.vip:80/movie/65689527/29278256/1859598.mp4	leg=20:155547,http://minhamelhordns.vip:80/movie/65689527/29278256/1835725.mp4
-Guardiões da Galáxia (2014)	dub=18:118340,20:41796,20:63911,22:98654,26:98654,32:56100,32:3945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785191.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803909.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1826218.mp4
-Guardioes da Galaxia 4K	dub=22:21482,26:21482,32:56100,http://minhamelhordns.vip:80/movie/65689527/29278256/1854810.mp4
-Guardiões da Galáxia: Especial de Festas (2022)	dub=18:774752,20:145875,22:181103,22:181084,26:181103,26:181084,32:15442,32:73904,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775907.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1825391.mp4	leg=18:774752.mp4?lang=leg,32:73904,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789362.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1829287.mp4
+Guardiões (2021)	dub=18:81188	leg=20:155547
+Guardiões da Galáxia (2014)	dub=18:118340,20:41796,20:63911,22:98654,26:98654,32:56100,32:3945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785191.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803909.mp4
+Guardioes da Galaxia 4K	dub=22:21482,26:21482,32:56100
+Guardiões da Galáxia: Especial de Festas (2022)	dub=18:774752,20:145875,22:181103,22:181084,26:181103,26:181084,32:15442,32:73904,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775907.mp4	leg=18:774752.mp4?lang=leg,32:73904,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789362.mp4
 Guardiões da Galáxia: Especial de Festas LEG (2022)	leg=20:145988
 Guardiões da Galáxia Vol. 2 (2017)	dub=18:283995,20:63912,22:316403,22:98659,26:316403,26:98659,32:3935,32:35892,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780759.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803814.mp4
-Guardiões da Galáxia: Vol. 3 (2023)	dub=18:447365,20:154681,22:205550,22:202243,26:205550,26:202243,32:56105,32:308267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785222.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799947.mp4	leg=18:447365.mp4?lang=leg,20:153459,32:73898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789333.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836263.mp4
-Guardiões da Galáxia: Vol. 3 4K	dub=22:386179,22:205923,26:386179,26:205923,32:56105,32:308267,http://minhamelhordns.vip:80/movie/65689527/29278256/1852412.mp4
+Guardiões da Galáxia: Vol. 3 (2023)	dub=18:447365,20:154681,22:205550,22:202243,26:205550,26:202243,32:56105,32:308267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785222.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799947.mp4	leg=18:447365.mp4?lang=leg,20:153459,32:73898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789333.mp4
+Guardiões da Galáxia Vol. 3 4K	dub=22:386179,22:205923,26:386179,26:205923,32:56105,32:308267
 Guardiões da Galáxia: Volume 3 (2023)	dub=20:152096
 Guardiões da Noite (2004)	dub=20:152981
-Guardiões das Ilhas Galápagos	dub=22:334695,26:334695,32:73910,http://minhamelhordns.vip:80/movie/65689527/29278256/1865653.mp4	leg=32:73910,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788968.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831567.mp4
+Guardiões das Ilhas Galápagos	dub=22:334695,26:334695,32:73910	leg=32:73910,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788968.mp4
 Guardiões de Oz	dub=18:268689
 Guardiões do Ceu (2013)	dub=18:239318
-Guardiões do Tempo (2020)	dub=18:594958,22:163282,22:163278,26:163282,26:163278,32:33936,32:73908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780085.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1856276.mp4	leg=20:155543,32:73908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788940.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831045.mp4
-Guardiões do Tesouro (2011)	dub=18:75713,22:124512,22:122923,26:124512,26:122923,32:300819,32:3949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805181.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803456.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820248.mp4
-Guarnieri	dub=22:388686,26:388686,32:310047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800609.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2344281.mp4
-Guava Island (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1888552.mp4
+Guardiões do Tempo (2020)	dub=18:594958,22:163282,22:163278,26:163282,26:163278,32:33936,32:73908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780085.mp4	leg=20:155543,32:73908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788940.mp4
+Guardiões do Tesouro (2011)	dub=18:75713,22:124512,22:122923,26:124512,26:122923,32:300819,32:3949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805181.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803456.mp4
+Guarnieri	dub=22:388686,26:388686,32:310047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800609.mp4
 Guaxinins Assassinos Armados Até os Dentes	dub=22:254650,22:254649,26:254650,26:254649,32:49025,32:73930,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783499.mp4	leg=32:73930,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789099.mp4
-Guaxinins Assassinos: Armados Até os Dentes (2019)	dub=20:227962,http://minhamelhordns.vip:80/movie/65689527/29278256/1858688.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1846392.mp4
-Guaxuma	dub=18:530392,22:292298,26:292298,http://minhamelhordns.vip:80/movie/65689527/29278256/1822790.mp4
+Guaxinins Assassinos: Armados Até os Dentes (2019)	dub=20:227962
+Guaxuma	dub=18:530392,22:292298,26:292298
 Guerra	dub=18:752592
 Guerra 2	dub=22:356892,22:356891,26:356892,26:356891,32:551,32:73934,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795847.mp4	leg=32:73934,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789133.mp4
-Guerra 2 (2025)	dub=18:1109086,20:280264,http://minhamelhordns.vip:80/movie/65689527/29278256/2387600.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1891453.mp4
-Guerra Alienígena	dub=18:516237,22:193051,22:193050,26:193051,26:193050,32:35901,32:73925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780812.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881849.mp4	leg=32:73925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789066.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1830002.mp4
+Guerra 2 (2025)	dub=18:1109086,20:280264
+Guerra Alienígena	dub=18:516237,22:193051,22:193050,26:193051,26:193050,32:35901,32:73925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780812.mp4	leg=32:73925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789066.mp4
 Guerra ao Cartel	dub=22:283254,22:283253,26:283254,26:283253,32:3953,32:73939,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803485.mp4	leg=32:73939,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789163.mp4
-Guerra ao Cartel (2023)	dub=20:247368,http://minhamelhordns.vip:80/movie/65689527/29278256/1857911.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1833258.mp4
-Guerra ao Terror (2008)	dub=18:12162,20:260328,22:239602,26:239602,32:26526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778462.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889836.mp4
-Guerra ao Tráfico (2023)	dub=18:1169368,20:251673,22:297817,22:297816,26:297817,26:297816,32:3957,32:73941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803515.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1858186.mp4	leg=32:73941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789189.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832122.mp4
+Guerra ao Cartel (2023)	dub=20:247368
+Guerra ao Terror (2008)	dub=18:12162,20:260328,22:239602,26:239602,32:26526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778462.mp4
+Guerra ao Tráfico (2023)	dub=18:1169368,20:251673,22:297817,22:297816,26:297817,26:297816,32:3957,32:73941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803515.mp4	leg=32:73941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789189.mp4
 Guerra Biológica	dub=18:6058
 Guerra Civil	dub=22:347670,22:264348,26:347670,26:264348,32:56110,32:36928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785255.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780893.mp4	leg=32:73956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789263.mp4
-Guerra Civil (2024)	dub=20:239748,20:238698,http://minhamelhordns.vip:80/movie/65689527/29278256/2387956.mp4	leg=http://minhamelhordns.vip:80/movie/65689527/29278256/1842739.mp4
-Guerra Civil 4K	dub=22:264347,26:264347,32:56110,http://minhamelhordns.vip:80/movie/65689527/29278256/1852511.mp4
+Guerra Civil (2024)	dub=20:239748,20:238698
+Guerra Civil 4K	dub=22:264347,26:264347,32:56110
 Guerra Contra Aliens	dub=22:22026,26:22026,32:3969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803615.mp4
-Guerra contra Aliens (2019)	dub=20:40677,http://minhamelhordns.vip:80/movie/65689527/29278256/1882511.mp4
-Guerra Contra o Terror (2023)	dub=18:1077969,20:239636,20:251617,22:297427,22:297426,26:297427,26:297426,32:3961,32:73946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803548.mp4	leg=32:73946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789215.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843817.mp4
-Guerra contra Todos	dub=18:333663,22:371887,22:371886,26:371887,26:371886,32:250793,32:250474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804883.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053341.mp4	leg=32:250474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795020.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2053291.mp4
-Guerra das Colas (2019)	dub=18:624417,20:65098,22:82556,26:82556,32:26532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778520.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1875410.mp4
-Guerra de Algodão (2020)	dub=18:471287,20:42336,22:398523,22:92611,26:398523,26:92611,32:26541,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778568.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1814406.mp4
-Guerra de Canudos	dub=18:50370,22:404778,26:404778,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806770.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2387342.mp4
+Guerra contra Aliens (2019)	dub=20:40677
+Guerra Contra o Terror (2023)	dub=18:1077969,20:239636,20:251617,22:297427,22:297426,26:297427,26:297426,32:3961,32:73946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803548.mp4	leg=32:73946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789215.mp4
+Guerra contra Todos	dub=18:333663,22:371887,22:371886,26:371887,26:371886,32:250793,32:250474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804883.mp4	leg=32:250474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795020.mp4
+Guerra das Colas (2019)	dub=18:624417,20:65098,22:82556,26:82556,32:26532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778520.mp4
+Guerra de Algodão (2020)	dub=18:471287,20:42336,22:398523,22:92611,26:398523,26:92611,32:26541,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778568.mp4
+Guerra de Canudos	dub=18:50370,22:404778,26:404778,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806770.mp4
 Guerra de Cocaína - A Luta Pelo Fim	dub=18:731894
-Guerra de Likes (2021)	dub=18:709629,20:42337,22:100349,26:100349,32:15456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775976.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1810503.mp4	leg=20:155540
-Guerra dos Monstros (2015)	dub=18:218784,20:285433,22:24309,26:24309,32:15460,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775985.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1882874.mp4
-Guerra dos Mundos	dub=22:100018,26:100018,32:33940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780266.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1883083.mp4
-Guerra dos Mundos (2005)	dub=18:74,http://minhamelhordns.vip:80/movie/65689527/29278256/1826679.mp4
+Guerra de Likes (2021)	dub=18:709629,20:42337,22:100349,26:100349,32:15456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775976.mp4	leg=20:155540
+Guerra dos Monstros (2015)	dub=18:218784,20:285433,22:24309,26:24309,32:15460,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775985.mp4
+Guerra dos Mundos	dub=22:100018,26:100018,32:33940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780266.mp4
+Guerra dos Mundos (2005)	dub=18:74
 Guerra dos Sexos (2010)	dub=18:338227,20:2608
-Guerra é Guerra! (2012)	dub=18:59962,20:2609,22:20998,26:20998,32:26536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778545.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860442.mp4
-Guerra e Paz (1956) (1956)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386591.mp4
-Guerra e Revolta	dub=18:1075676,22:289608,22:289607,26:289608,26:289607,32:3965,32:73961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803582.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1875857.mp4	leg=32:73961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789296.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1845530.mp4
-Guerra Entre Gangues (2007)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880076.mp4
-Guerra Entre Herdeiros (2022)	dub=18:910858,20:166188,22:226065,22:226059,26:226065,26:226059,32:15474,32:73951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775657.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1811932.mp4	leg=32:73951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789239.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1843024.mp4
+Guerra é Guerra! (2012)	dub=18:59962,20:2609,22:20998,26:20998,32:26536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778545.mp4
+Guerra e Revolta	dub=18:1075676,22:289608,22:289607,26:289608,26:289607,32:3965,32:73961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803582.mp4	leg=32:73961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789296.mp4
+Guerra Entre Herdeiros (2022)	dub=18:910858,20:166188,22:226065,22:226059,26:226065,26:226059,32:15474,32:73951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775657.mp4	leg=32:73951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789239.mp4
 Guerra Fria (2018)	leg=18:440298.mp4?lang=leg
 Guerra Interior	dub=18:302626
-Guerra Mundial Z (2013)	dub=18:72190,20:1934,22:382988,22:382987,26:382988,26:382987,32:49029,32:301107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783527.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881173.mp4	leg=32:301107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796862.mp4
+Guerra Mundial Z (2013)	dub=18:72190,20:1934,22:382988,22:382987,26:382988,26:382987,32:49029,32:301107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783527.mp4	leg=32:301107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796862.mp4
 Guerra nas Estrelas (1977)	dub=18:11,20:282359,20:2159,22:328183,26:328183,32:35906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780842.mp4
 Guerra nas Estrelas O Império Contra-Ataca	dub=22:328184,26:328184,32:35910,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780870.mp4
 Guerra nas Estrelas: O Retorno de Jedi (1983)	dub=18:1892,20:2157,22:328185,26:328185,32:35915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780899.mp4
 Guerra nas Ruas	dub=18:273817
 Guerra nas Ruas [475964]	dub=18:475964
-Guerra no Pacífico	dub=18:921912,http://minhamelhordns.vip:80/movie/65689527/29278256/1867207.mp4
-Guerra Oculta (2022)	dub=18:848123,20:150951,22:355682,22:187873,26:355682,26:187873,32:3972,32:73966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803650.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1867330.mp4	leg=20:155549,32:301108,32:73966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796883.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789327.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838728.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1834412.mp4
-Guerra Primitiva (2025)	dub=18:1257009,22:396146,22:396145,26:396146,26:396145,32:315662,32:315719,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801683.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805253.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889495.mp4	leg=18:1257009.mp4?lang=leg,20:276159,32:315684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801523.mp4
+Guerra no Pacífico	dub=18:921912
+Guerra Oculta (2022)	dub=18:848123,20:150951,22:355682,22:187873,26:355682,26:187873,32:3972,32:73966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803650.mp4	leg=20:155549,32:301108,32:73966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796883.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789327.mp4
+Guerra Primitiva (2025)	dub=18:1257009,22:396146,22:396145,26:396146,26:396145,32:315662,32:315719,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801683.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805253.mp4	leg=18:1257009.mp4?lang=leg,20:276159,32:315684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801523.mp4
 Guerra Sem Fim A Espada é a Lei	dub=22:89506,26:89506,32:3980,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803717.mp4
-Guerra Sem Fim: A Espada é a Lei (2020)	dub=20:42338,http://minhamelhordns.vip:80/movie/65689527/29278256/1827109.mp4
-Guerra Sem Regras (2024)	dub=18:799583,20:244924,22:276028,22:276026,26:276028,26:276026,32:56115,32:36948,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785285.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781014.mp4	leg=32:73977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788952.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846208.mp4
-Guerra Sem Regras 4K	dub=22:276027,26:276027,32:56115,http://minhamelhordns.vip:80/movie/65689527/29278256/1852675.mp4
-Guerra Sob a Terra (2021)	dub=18:810413,20:282319,22:142434,22:142429,26:142434,26:142429,32:26545,32:73982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778586.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889653.mp4	leg=20:155548,32:73982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788981.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832760.mp4
+Guerra Sem Fim: A Espada é a Lei (2020)	dub=20:42338
+Guerra Sem Regras (2024)	dub=18:799583,20:244924,22:276028,22:276026,26:276028,26:276026,32:56115,32:36948,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785285.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781014.mp4	leg=32:73977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788952.mp4
+Guerra Sem Regras 4K	dub=22:276027,26:276027,32:56115
+Guerra Sob a Terra (2021)	dub=18:810413,20:282319,22:142434,22:142429,26:142434,26:142429,32:26545,32:73982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778586.mp4	leg=20:155548,32:73982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788981.mp4
 Guerras de Drones	dub=18:429524
-Guerras de Verão	dub=18:28874,22:374295,22:374294,26:374295,26:374294,32:253289,32:253583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795262.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2055246.mp4	leg=32:253583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795083.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2055443.mp4
-Guerreira De Sangue	dub=22:20037,26:20037,32:3976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803684.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860129.mp4
-Guerreiras do Ar (2024)	dub=18:598997,20:280039,22:355550,22:355549,26:355550,26:355549,32:547,32:73971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795870.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1889422.mp4	leg=32:73971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789357.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838700.mp4
-Guerreiras do K-Pop (2025)	dub=18:803796,20:264124,22:341310,22:341309,26:341310,26:341309,32:9583,32:73985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774089.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887013.mp4	leg=32:73985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789011.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1836181.mp4
-Guerreiro	dub=18:59440,22:171555,26:171555,32:26550,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778618.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1860260.mp4
-Guerreiro Americano	dub=22:376781,22:376780,26:376781,26:376780,32:253763,32:253823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804834.mp4	leg=32:253823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795599.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/2325191.mp4
-Guerreiro da Escuridão (2017)	dub=18:425298,20:1935,22:399661,22:399660,26:399661,26:399660,32:3984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803752.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1871536.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801953.mp4
+Guerras de Verão	dub=18:28874,22:374295,22:374294,26:374295,26:374294,32:253289,32:253583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795262.mp4	leg=32:253583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795083.mp4
+Guerreira De Sangue	dub=22:20037,26:20037,32:3976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803684.mp4
+Guerreiras do Ar (2024)	dub=18:598997,20:280039,22:355550,22:355549,26:355550,26:355549,32:547,32:73971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795870.mp4	leg=32:73971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789357.mp4
+Guerreiras do K-Pop (2025)	dub=18:803796,20:264124,22:341310,22:341309,26:341310,26:341309,32:9583,32:73985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774089.mp4	leg=32:73985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789011.mp4
+Guerreiro	dub=18:59440,22:171555,26:171555,32:26550,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778618.mp4
+Guerreiro Americano	dub=22:376781,22:376780,26:376781,26:376780,32:253763,32:253823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804834.mp4	leg=32:253823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795599.mp4
+Guerreiro da Escuridão (2017)	dub=18:425298,20:1935,22:399661,22:399660,26:399661,26:399660,32:3984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803752.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801953.mp4
 Guerreiro do Fogo	leg=18:14818.mp4?lang=leg
-Guerreiro Virtual (2022)	dub=18:875279,20:159416,22:215903,22:215902,26:215903,26:215902,32:3988,32:73988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803785.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1880807.mp4	leg=32:73988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789044.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1831995.mp4
+Guerreiro Virtual (2022)	dub=18:875279,20:159416,22:215903,22:215902,26:215903,26:215902,32:3988,32:73988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803785.mp4	leg=32:73988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789044.mp4
 Guerreiros da Morte	dub=18:25646
 Guerreiros da Virtude	dub=18:49478
-Guerreiros de Fogo (1985)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1857606.mp4
 Guerreiros do Amanhã (2010)	dub=18:43930
-Guerreiros do Basquete	dub=18:858414,22:288362,22:288361,26:288362,26:288361,32:26559,32:73994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778289.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812511.mp4	leg=32:73994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789079.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1847040.mp4
-Guerreiros do Futuro (2018)	dub=18:411135,20:791,22:22577,26:22577,32:33945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780298.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1881859.mp4
-Guerreiros Mágicos A Lenda das Oito Luas	dub=22:282083,26:282083,32:74015,http://minhamelhordns.vip:80/movie/65689527/29278256/1824844.mp4	leg=18:1134424.mp4?lang=leg,32:74015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789199.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828069.mp4
+Guerreiros do Basquete	dub=18:858414,22:288362,22:288361,26:288362,26:288361,32:26559,32:73994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778289.mp4	leg=32:73994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789079.mp4
+Guerreiros do Futuro (2018)	dub=18:411135,20:791,22:22577,26:22577,32:33945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780298.mp4
+Guerreiros Mágicos A Lenda das Oito Luas	dub=22:282083,26:282083,32:74015	leg=18:1134424.mp4?lang=leg,32:74015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789199.mp4
 Guerreiros no Espaço (2013)	dub=20:248612
-Guerrilha Sem Face	dub=18:20689,22:330019,22:330018,26:330019,26:330018,32:21428,32:74004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777400.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1878565.mp4	leg=32:74004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789145.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1848499.mp4
-Gueules noires	dub=22:266662,26:266662,32:73999,http://minhamelhordns.vip:80/movie/65689527/29278256/1826122.mp4	leg=32:73999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789113.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1828048.mp4
+Guerrilha Sem Face	dub=18:20689,22:330019,22:330018,26:330019,26:330018,32:21428,32:74004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777400.mp4	leg=32:74004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789145.mp4
+Gueules noires	dub=22:266662,26:266662,32:73999	leg=32:73999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789113.mp4
 Gugu, o Bom de Cama (1979)	dub=18:320618
-Guia de Viagem para o Amor (2023)	dub=18:813726,20:151857,22:192606,22:192605,26:192606,26:192605,32:311019,32:42047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800650.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781854.mp4	leg=32:74018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789221.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1835600.mp4
+Guia de Viagem para o Amor (2023)	dub=18:813726,20:151857,22:192606,22:192605,26:192606,26:192605,32:311019,32:42047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800650.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781854.mp4	leg=32:74018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789221.mp4
 Guia de Viagem para o Amor 4K	dub=22:390342,26:390342,32:311019
-Guia de Viagem para o Amor 4K (2023) (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387387.mp4
-Guia Romântico para Lugares Perdidos (2020)	dub=18:727024,22:161527,22:161521,26:161527,26:161521,32:26554,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778646.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1812210.mp4	leg=20:155550
-Guiado pelo Luar (2022)	dub=18:1075969,20:159447,22:215885,22:215880,26:215885,26:215880,32:26564,32:74009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778322.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1887680.mp4	leg=32:74009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789176.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1832521.mp4
+Guia Romântico para Lugares Perdidos (2020)	dub=18:727024,22:161527,22:161521,26:161527,26:161521,32:26554,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778646.mp4	leg=20:155550
+Guiado pelo Luar (2022)	dub=18:1075969,20:159447,22:215885,22:215880,26:215885,26:215880,32:26564,32:74009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778322.mp4	leg=32:74009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789176.mp4
 GUIANDO MINHA FAMILIA ENTRE PRAGAS E CAOS	dub=32:302645	leg=32:302645,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798691.mp4
-Guigo Offline	dub=18:488913,22:353003,26:353003,32:38304,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781450.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1820927.mp4
+Guigo Offline	dub=18:488913,22:353003,26:353003,32:38304,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781450.mp4
 Guilty Pleasure	dub=18:1367099	leg=18:1367099.mp4?lang=leg
-Gulabo Sitabo	dub=18:611356,http://minhamelhordns.vip:80/movie/65689527/29278256/1811203.mp4	leg=18:611356.mp4?lang=leg
-Gump 2 - Aventura em Dobro (2024)	dub=18:1155690,20:290803,22:370145,22:370144,26:370145,26:370144,32:249173,32:249222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804605.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1861991.mp4	leg=32:249222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794517.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1838089.mp4
-Gump: Uma Lição de Vida (2021)	dub=18:725133,20:227953,22:254851,22:254850,26:254851,26:254850,32:26568,32:74021,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778348.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1861058.mp4	leg=32:74021,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789245.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1837299.mp4
-Gun City	dub=18:529210,http://minhamelhordns.vip:80/movie/65689527/29278256/1878347.mp4
-Gunda	dub=22:340461,26:340461,http://minhamelhordns.vip:80/movie/65689527/29278256/1866246.mp4
-Gundala	dub=22:63101,26:63101,32:74027	leg=32:74027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789302.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1850449.mp4
-Gundala A Ascensao de um Heroi (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1827616.mp4
+Gulabo Sitabo	dub=18:611356	leg=18:611356.mp4?lang=leg
+Gump 2 - Aventura em Dobro (2024)	dub=18:1155690,20:290803,22:370145,22:370144,26:370145,26:370144,32:249173,32:249222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804605.mp4	leg=32:249222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794517.mp4
+Gump: Uma Lição de Vida (2021)	dub=18:725133,20:227953,22:254851,22:254850,26:254851,26:254850,32:26568,32:74021,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778348.mp4	leg=32:74021,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789245.mp4
+Gun City	dub=18:529210
+Gunda	dub=22:340461,26:340461
+Gundala	dub=22:63101,26:63101,32:74027	leg=32:74027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789302.mp4
 Gunpowder Milkshake 2	leg=20:155551
-Guns Akimbo	dub=22:41199,26:41199,32:74026	leg=32:74026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789270.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1846877.mp4
+Guns Akimbo	dub=22:41199,26:41199,32:74026	leg=32:74026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789270.mp4
 Guns N' Roses - Rock in Rio 2022 (2022)	dub=20:132688
-Gunslingers	dub=22:352371,22:352370,26:352371,26:352370,32:563,32:74038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796038.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1890615.mp4	leg=32:74038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789363.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1841227.mp4
-Guru do Amor	dub=18:12177,22:189985,26:189985,32:15465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775996.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1818802.mp4
+Gunslingers	dub=22:352371,22:352370,26:352371,26:352370,32:563,32:74038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796038.mp4	leg=32:74038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789363.mp4
+Guru do Amor	dub=18:12177,22:189985,26:189985,32:15465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775996.mp4
 Guru Guru Gokil	dub=22:68448,26:68448,32:74033	leg=32:74033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789334.mp4
 Gusttavo Lima - 50/50	dub=18:421753
 Gusttavo Lima - 50/50 (2016)	dub=20:64805
-Guy (2018)	dub=18:518668,20:285428,22:34185,26:34185,32:15469,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775629.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1888270.mp4
-Gwen (2018)	dub=18:543768	leg=18:543768.mp4?lang=leg,20:155554,http://minhamelhordns.vip:80/movie/65689527/29278256/2070853.mp4
+Guy (2018)	dub=18:518668,20:285428,22:34185,26:34185,32:15469,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775629.mp4
+Gwen (2018)	dub=18:543768	leg=18:543768.mp4?lang=leg,20:155554
 Gwen Legendado	leg=22:30610,26:30610,32:74048,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788958.mp4
-GWF Women's Wrestling Revolution 5 (2017)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2367545.mp4
-O Gangster, O Policial, O Diabo (2019)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1880312.mp4
-O Garoto de Ouro (2014) (2014)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2393722.mp4
-O Garoto do Futuro 1 (1985)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1856031.mp4
-O Garoto-Formiga 2: A Vingança da Fúria Vermelha (2014)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2381224.mp4
-O Garoto Perdido - 0	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387592.mp4
-O Garoto que Desapareceu (2025)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2402467.mp4
-O Garoto que Hackeou o Twitter (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2400665.mp4,http://minhamelhordns.vip:80/movie/65689527/29278256/1891537.mp4
 O Genro 4K	dub=22:391644,26:391644,32:311738
-O Golpe De Ouro (2018)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1827684.mp4
-O Golpista Russo (2026) (2026)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386234.mp4
-O Grande Arco de Paris	dub=22:408175,26:408175
-O Grande Dragao Branco 4 O Capitulo Final (1999)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1860714.mp4
-O Grande Fotógrafo (1953) (1953)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387373.mp4
-O Grande Golpe (2012) (2012)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387211.mp4
-O Grande Ivan 4K	dub=22:85135,26:85135,32:57451,http://minhamelhordns.vip:80/movie/65689527/29278256/1851164.mp4
-O Grande Mestre 4: A Batalha Final 4K	dub=22:91270,26:91270,32:57458,http://minhamelhordns.vip:80/movie/65689527/29278256/1854804.mp4
-O Grinch (2000) (2000)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1861273.mp4
-O Grinch 4K	dub=22:21495,26:21495,32:57455,http://minhamelhordns.vip:80/movie/65689527/29278256/1853426.mp4
-O Grito (2004) (2004)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2387166.mp4
-O Guarda Costas 1 - (2004)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1859071.mp4
-O Guarda Costas Tempos Insanos (1976)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1811701.mp4
-Os Garotos Estão de Volta (2009) (2009)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/2386912.mp4
+O Grande Ivan 4K	dub=22:85135,26:85135,32:57451
+O Grande Mestre 4 A Batalha Final 4K	dub=22:91270,26:91270,32:57458
+O Grinch 4K	dub=22:21495,26:21495,32:57455
 The Gallerist	dub=22:407557,22:407554,26:407557,26:407554
 The Gallerist 4K	dub=22:407608,26:407608
-The Girl From Tomorrow (2023)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1815594.mp4
-The Girl Who Got Away (2021)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1886480.mp4
-The Good Traitor (2020)	dub=http://minhamelhordns.vip:80/movie/65689527/29278256/1876687.mp4

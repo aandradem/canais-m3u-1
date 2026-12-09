@@ -1,49 +1,51 @@
 {
-  "data": "2026-12-08T00:23:06.553446+00:00",
+  "data": "2026-12-09T19:56:14.508640+00:00",
   "servidores_testados": 6,
-  "servidores_ativos": 3,
-  "servidores_caidos": 3,
+  "servidores_ativos": 1,
+  "servidores_caidos": 5,
   "hosts_caidos": [
+    "4t75eg.cloud (enioromano22)",
     "4t75eg.cloud (frc-561250)",
+    "4t75eg.cloud (fernando935)",
     "telaplay93.top:80 (LuizDavi@)",
-    "dbonline.tech-cdn.top:80 (ke-vin-0928392083)"
+    "aponteiecair.lat:80 (65689527)"
   ],
   "detalhes": [
     {
       "servidor": "4t75eg.cloud (enioromano22)",
-      "ativo": true,
-      "ms": 469,
-      "status": "Active"
+      "ativo": false,
+      "ms": 99999,
+      "status": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "servidor": "4t75eg.cloud (frc-561250)",
       "ativo": false,
       "ms": 99999,
-      "status": "HTTP Error 404: Not Found"
+      "status": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "servidor": "4t75eg.cloud (fernando935)",
-      "ativo": true,
-      "ms": 719,
-      "status": "Active"
+      "ativo": false,
+      "ms": 99999,
+      "status": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "servidor": "telaplay93.top:80 (LuizDavi@)",
       "ativo": false,
       "ms": 99999,
-      "status": "<urlopen error [Errno 11002] getaddrinfo failed>"
+      "status": "<urlopen error [Errno -3] Temporary failure in name resoluti"
     },
     {
       "servidor": "aponteiecair.lat:80 (65689527)",
-      "ativo": true,
-      "ms": 108,
-      "status": "Active"
+      "ativo": false,
+      "ms": 99999,
+      "status": "<urlopen error timed out>"
     },
     {
       "servidor": "dbonline.tech-cdn.top:80 (ke-vin-0928392083)",
-      "ativo": false,
-      "ms": 99999,
-      "status": "timed out"
+      "ativo": true,
+      "ms": 449,
+      "status": "Active"
     }
   ]
 }

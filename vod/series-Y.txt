@@ -1,6 +1,3 @@
-The Yorkshire Auction House		0	2
-The Yorkshire Vet		0	1
-The Young and the Restless		0	14
 The Yuzuki Familys Four Sons		0	12
 Y: O Último Homem		0	10
 Yabani		0	167
@@ -36,8 +33,6 @@ Yellowjackets	2021	0	32
 Yellowstone	2018	0	53
 Yellowstone One Fifty		0	4
 Yellowstone Selvagem		0	2
-Yemin		0	172
-Yeraltı		0	15
 Yin Yang Yo!	2006	0	49
 Yo Gabba Gabbalândia!		0	10
 Yo Gabba Gabbalândia!	2024	0	10
@@ -49,7 +44,7 @@ YOLO		0	24
 Yona of the Dawn		0	20
 Yonder		0	6
 Yong Pal		0	18
-Yoroi Shinden Samurai Troopers		0	21
+Yoroi Shinden Samurai Troopers		0	12
 Yoru no Kurage wa Oyogenai		0	12
 You and I Are Polar Opposites	2026	0	38
 You Are Mine		0	10
@@ -62,7 +57,6 @@ You Have My Heart	2026	0	22
 You Make Me Dance		0	8
 You Maniac	2026	0	9
 You Me Her		0	39
-You're Killing Me		0	6
 You re the Best Lee Soon Shin		0	50
 You're the Worst		0	62
 You're the Worst	2014	0	62
@@ -98,12 +92,12 @@ Yu Yu Hakusho	2023	0	199
 Yugo The Negotiator		0	13
 Yumeiro Pâtissière		0	46
 Yumekui Merry		0	13
-Yumemiru Danshi wa Genjitsushugisha		1	12
-Yunus Emre Aşkın Yolculuğu		1	44
-Yurei Deco		1	12
-Yuri!!! on ICE		1	12
-Yuri!!! on ICE	2016	1	12
-Yurikuma Arashi		1	11
+Yumemiru Danshi wa Genjitsushugisha		0	12
+Yunus Emre Aşkın Yolculuğu		0	44
+Yurei Deco		0	12
+Yuri!!! on ICE		0	12
+Yuri!!! on ICE	2016	0	12
+Yurikuma Arashi		0	11
 YuruYuri		1	21
 Yuuna and the Haunted Hot Springs		1	6
 Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita		1	12
